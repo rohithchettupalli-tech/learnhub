@@ -10,7 +10,7 @@ const PORT = Number(process.env.PORT || 3001);
 const GEMINI_API_KEY = process.env.GEMINI_API_KEY || "";
 const GEMINI_MODEL = process.env.GEMINI_MODEL || "gemini-2.5-flash";
 
-const allowedOrigins = (process.env.ALLOWED_ORIGINS || "http://localhost:8080,http://127.0.0.1:5500,https://rohithchettupalli-tech.github.io")
+const allowedOrigins = (process.env.ALLOWED_ORIGINS || "http://localhost:8080,http://127.0.0.1:8080,http://127.0.0.1:5500,https://rohithchettupalli-tech.github.io")
     .split(",")
     .map(s => s.trim())
     .filter(Boolean);
