@@ -1,8 +1,9 @@
 /* =========================================================
-   TECHSPACE INTERACTIVE CODING PLAYGROUND
+   TECHSPACE INTERACTIVE CODING PLAYGROUND + AI ERROR FIXER
    - HTML/CSS/JS sandboxed iframe + postMessage console
    - Isolated JS Web Worker with 3s infinite-loop guard
    - Python 3 WebAssembly sandbox via lazy-loaded Pyodide
+   - Built-in AI Error Assistant inspecting code + runtime errors
    - Local project persistence in Techspace.Store
    ========================================================= */
 
@@ -40,9 +41,15 @@ document.addEventListener("DOMContentLoaded", () => {
     const webTabButtons = document.getElementById("webTabButtons");
     const singleLangLabel = document.getElementById("singleLangLabel");
     const outputPaneTitle = document.getElementById("outputPaneTitle");
+    const aiFixErrorBtn = document.getElementById("aiFixErrorBtn");
+    const pgAiAskBtn = document.getElementById("pgAiAskBtn");
+    const pgAiQuestion = document.getElementById("pgAiQuestion");
+    const pgAiOutput = document.getElementById("pgAiOutput");
 
-    let mode = "web"; // 'web' | 'js' | 'py'
-    let activeWebTab = "html"; // 'html' | 'css' | 'js'
+    let mode = "web";
+    let activeWebTab = "html";
+    let editorInitialized = false;
+    let lastError = "";
     let buffers = {
         html: TEMPLATES.starter.html,
         css: TEMPLATES.starter.css,
@@ -57,6 +64,7 @@ document.addEventListener("DOMContentLoaded", () => {
     let pyodideLoading = false;
 
     function syncBufferFromEditor() {
+        if (!editorInitialized) return;
         if (mode === "web") buffers[activeWebTab] = editor.value;
         else if (mode === "js") buffers.singleJs = editor.value;
         else buffers.singlePy = editor.value;
@@ -66,12 +74,28 @@ document.addEventListener("DOMContentLoaded", () => {
         if (mode === "web") editor.value = buffers[activeWebTab];
         else if (mode === "js") editor.value = buffers.singleJs;
         else editor.value = buffers.singlePy;
+        editorInitialized = true;
+    }
+
+    function setErrorState(errText) {
+        if (errText) {
+            lastError = errText;
+            aiFixErrorBtn.classList.add("error-alert-btn");
+            aiFixErrorBtn.textContent = "Fix Detected Error";
+        } else {
+            lastError = "";
+            aiFixErrorBtn.classList.remove("error-alert-btn");
+            aiFixErrorBtn.innerHTML = "&#10024; AI Debug &amp; Fix";
+        }
     }
 
     function appendLog(msg) {
         if (consoleOutput.textContent === "Console output ready.") consoleOutput.textContent = "";
         consoleOutput.textContent += msg + "\n";
         consoleOutput.scrollTop = consoleOutput.scrollHeight;
+        if (/Error|ERR:|Uncaught|Traceback|SyntaxError|TypeError|ReferenceError|NameError/i.test(msg)) {
+            setErrorState(msg);
+        }
     }
 
     window.addEventListener("message", e => {
@@ -82,6 +106,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     function runWebPreview() {
         syncBufferFromEditor();
+        setErrorState("");
         consoleOutput.textContent = "";
         const consoleBridge = `<script>
             (function(){
@@ -102,6 +127,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     function runJsWorker() {
         syncBufferFromEditor();
+        setErrorState("");
         consoleOutput.textContent = "";
         if (worker) { worker.terminate(); clearTimeout(workerTimer); }
         const wCode = `
@@ -109,7 +135,7 @@ document.addEventListener("DOMContentLoaded", () => {
             const console = { log: send, info: send, warn: send, error: (...a) => send('ERROR:', ...a) };
             onmessage = (e) => {
                 try { new Function('console', e.data)(console); }
-                catch (err) { send('Runtime Error:', err.message); }
+                catch (err) { send('Runtime Error:', err.name + ': ' + err.message); }
             };
         `;
         worker = new Worker(URL.createObjectURL(new Blob([wCode], { type: "text/javascript" })));
@@ -123,6 +149,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     async function runPythonSandbox() {
         syncBufferFromEditor();
+        setErrorState("");
         consoleOutput.textContent = "";
         if (!pyodideInstance) {
             if (pyodideLoading) return;
@@ -163,6 +190,106 @@ document.addEventListener("DOMContentLoaded", () => {
         else runPythonSandbox();
     }
 
+    function buildOfflineDiagnostics() {
+        const err = lastError || consoleOutput.textContent.trim();
+        const codeSnap = mode === "web"
+            ? `HTML:\n${buffers.html}\n\nJS:\n${buffers.js}`
+            : (mode === "js" ? buffers.singleJs : buffers.singlePy);
+        const notes = [];
+
+        if (/Cannot read properties of null.*addEventListener|null is not an object/i.test(err)) {
+            notes.push("• Cause: document.getElementById(...) or querySelector(...) returned null because the element ID/selector in your JS does not match any tag in the HTML tab.");
+            notes.push("• Fix: Check that every ID referenced in JS exists in the HTML tab with exact spelling (case-sensitive), or guard with `if (el) { el.addEventListener(...); }`.");
+        }
+        if (/ReferenceError|is not defined/i.test(err)) {
+            notes.push("• Cause: A variable or function name is used before being declared or has a typo.");
+            notes.push("• Fix: Check spelling and declare variables with `const` / `let` (JS) or assign them before reading (Python).");
+        }
+        if (/SyntaxError|Unexpected token|Unexpected end of input/i.test(err)) {
+            notes.push("• Cause: Missing closing bracket `)`, `}`, `]`, quote `'`/`\"`, or colon `:` (in Python).");
+            notes.push("• Fix: Check the line shown in the error AND the line right above it for unclosed quotes or brackets.");
+        }
+        if (/IndentationError/i.test(err)) {
+            notes.push("• Cause: Python requires consistent 4-space indentation inside `def`, `if`, `for`, and `while` blocks.");
+            notes.push("• Fix: Indent lines inside blocks evenly with 4 spaces (do not mix tabs and spaces).");
+        }
+        if (/NameError/i.test(err)) {
+            notes.push("• Cause: Python cannot find the variable or function name.");
+            notes.push("• Fix: Check spelling/capitalization and make sure string text is wrapped in quotes like `\"hello\"`.");
+        }
+        if (/ZeroDivisionError/i.test(err)) {
+            notes.push("• Cause: Division or modulo by `0`.");
+            notes.push("• Fix: Guard denominators with `if divisor != 0:` before dividing.");
+        }
+        if (/TypeError/i.test(err) && notes.length === 0) {
+            notes.push("• Cause: An operation received the wrong data type (e.g., calling a non-function, or adding `str` + `int` in Python).");
+            notes.push("• Fix: Print `typeof x` (JS) or `type(x)` (Python) right before the failing line and convert types explicitly.");
+        }
+
+        const opens = (codeSnap.match(/\(/g) || []).length;
+        const closes = (codeSnap.match(/\)/g) || []).length;
+        if (opens !== closes) {
+            notes.push(`• Static Check: Parentheses mismatch detected (${opens} '(' vs ${closes} ')').`);
+        }
+
+        if (!notes.length) {
+            if (!err || /ready|Clicked:|Squares:/i.test(err)) {
+                return `Code Check (${mode.toUpperCase()}): No runtime errors are currently shown in the console.\n\nTips to keep your code clean:\n• Use descriptive variable names and handle empty/null inputs.\n• Test edge cases in the editor and watch console output update live.`;
+            }
+            notes.push("• Read the last line of the error message first—it tells you the exception type and failing symbol.");
+            notes.push("• Add `console.log(...)` (JS) or `print(...)` (Python) above the failing line to inspect values.");
+        }
+
+        return `Playground AI Error Analysis (${mode.toUpperCase()})\n` +
+            (lastError ? `Detected Error: ${lastError.trim()}\n\n` : "\n") +
+            notes.join("\n") +
+            `\n\nTip: For full interactive LLM tutoring, start server/server.js (see server/README.md).`;
+    }
+
+    async function askPlaygroundAi() {
+        syncBufferFromEditor();
+        const customQ = pgAiQuestion.value.trim();
+        const topic = mode === "py" ? "Python" : (mode === "js" ? "JavaScript" : "HTML, CSS & JavaScript");
+        const codeContext = mode === "web"
+            ? `HTML:\n${buffers.html}\n\nCSS:\n${buffers.css}\n\nJS:\n${buffers.js}`
+            : (mode === "js" ? buffers.singleJs : buffers.singlePy);
+        const prompt = `${customQ || "Please explain any error in this playground code and show how to fix it."}\n\nConsole/Error:\n${lastError || consoleOutput.textContent}\n\nCode:\n${codeContext}`;
+
+        pgAiAskBtn.disabled = true;
+        pgAiAskBtn.textContent = "Analyzing...";
+        pgAiOutput.textContent = "Inspecting your code and console output...";
+
+        const endpoint = localStorage.getItem("techspace_ai_endpoint") || "http://localhost:3001/api/ai";
+        const shouldTryBackend = !(location.hostname.endsWith("github.io") && endpoint.includes("localhost"));
+
+        if (shouldTryBackend) {
+            try {
+                const ctrl = new AbortController();
+                const timer = setTimeout(() => ctrl.abort(), 1200);
+                const res = await fetch(endpoint, {
+                    method: "POST",
+                    headers: { "Content-Type": "application/json" },
+                    body: JSON.stringify({ mode: "error", topic, prompt: prompt.slice(0, 3800), hintFirst: false }),
+                    signal: ctrl.signal
+                });
+                clearTimeout(timer);
+                const data = await res.json();
+                if (res.ok && data.reply) {
+                    pgAiOutput.textContent = data.reply;
+                    pgAiAskBtn.disabled = false;
+                    pgAiAskBtn.innerHTML = "Analyze &amp; Fix &rarr;";
+                    return;
+                }
+            } catch (_) {
+                // Fall back cleanly to offline analyzer
+            }
+        }
+
+        pgAiOutput.textContent = buildOfflineDiagnostics();
+        pgAiAskBtn.disabled = false;
+        pgAiAskBtn.innerHTML = "Analyze &amp; Fix &rarr;";
+    }
+
     function setMode(nextMode) {
         syncBufferFromEditor();
         mode = nextMode;
@@ -178,6 +305,7 @@ document.addEventListener("DOMContentLoaded", () => {
         outputPaneTitle.textContent = mode === "web" ? "Live Preview & Console" : "Execution Console";
 
         loadEditorFromBuffer();
+        setErrorState("");
         if (mode === "web") runWebPreview();
         else consoleOutput.textContent = "Press Run to execute code safely in sandbox.";
     }
@@ -214,7 +342,9 @@ document.addEventListener("DOMContentLoaded", () => {
     });
 
     document.getElementById("runCodeBtn").onclick = runActiveMode;
-    document.getElementById("clearConsoleBtn").onclick = () => { consoleOutput.textContent = ""; };
+    document.getElementById("clearConsoleBtn").onclick = () => { consoleOutput.textContent = ""; setErrorState(""); };
+    aiFixErrorBtn.onclick = () => { askPlaygroundAi(); pgAiOutput.scrollIntoView({ behavior: "smooth", block: "nearest" }); };
+    pgAiAskBtn.onclick = askPlaygroundAi;
 
     document.getElementById("copyCodeBtn").onclick = () => {
         if (navigator.clipboard) {
@@ -294,6 +424,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 if (proj.mode === "js") buffers.singleJs = proj.js || buffers.singleJs;
                 else buffers.js = proj.js || buffers.js;
                 buffers.singlePy = proj.py || buffers.singlePy;
+                editorInitialized = false;
                 setMode(proj.mode || "web");
                 showToast(`Loaded "${proj.name}"`);
             });
@@ -308,7 +439,6 @@ document.addEventListener("DOMContentLoaded", () => {
         });
     }
 
-    // Handle URL query params (?mode=python or ?template=portfolio)
     const params = new URLSearchParams(location.search);
     const tplParam = params.get("template");
     const modeParam = params.get("mode");

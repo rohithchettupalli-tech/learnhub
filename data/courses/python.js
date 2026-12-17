@@ -780,6 +780,276 @@ window.TECHSPACE_COURSES.python = {
           "explanation": "Parameterized queries keep user data separate from SQL syntax."
         }
       ]
+    },
+    {
+      "title": "14. Testing, Code Quality & Packaging",
+      "summary": "Write reliable automated tests with unittest and pytest, format code with ruff/black, and package projects cleanly.",
+      "lessons": [
+        {
+          "title": "Assertions and unittest Basics",
+          "overview": "Automated unit tests verify that functions return expected results and handle edge cases without manual re-checking.",
+          "why": "Whenever you change code later, running your test suite immediately catches accidental regressions.",
+          "steps": [
+            "Import Python's built-in unittest module.",
+            "Create a class inheriting from unittest.TestCase.",
+            "Write methods starting with test_ and use self.assertEqual(actual, expected)."
+          ],
+          "syntax": "import unittest\nclass TestMath(unittest.TestCase):\n    def test_add(self):\n        self.assertEqual(2 + 3, 5)",
+          "examples": [
+            {
+              "title": "Simple Calculator Unit Test",
+              "lang": "Python",
+              "code": "import unittest\n\ndef add(a, b):\n    return a + b\n\nclass TestCalc(unittest.TestCase):\n    def test_positive(self):\n        self.assertEqual(add(2, 3), 5)\n\n    def test_negative(self):\n        self.assertEqual(add(-1, 1), 0)\n\nunittest.main()",
+              "output": "Ran 2 tests in 0.001s\nOK",
+              "lineByLine": [
+                "Every method named test_* runs automatically.",
+                "self.assertEqual compares the function output with the expected value."
+              ]
+            }
+          ],
+          "useCases": [
+            "Verifying API logic",
+            "Preventing regressions before Git commits"
+          ],
+          "commonErrors": [
+            "Forgetting the test_ prefix on test method names so unittest skips them."
+          ],
+          "bestPractices": [
+            "Test both normal inputs and edge cases (0, empty list, negative numbers)."
+          ],
+          "recap": "unittest is built into Python and keeps functions dependable.",
+          "practice": "Write a test checking that add(0, 0) equals 0 and add(10, -5) equals 5.",
+          "solution": "def test_zero(self): self.assertEqual(add(0, 0), 0); self.assertEqual(add(10, -5), 5)"
+        },
+        {
+          "title": "pytest and Parametrized Tests",
+          "overview": "pytest lets you write clean tests using plain Python assert statements instead of verbose classes.",
+          "why": "pytest gives clear failure diffs and lets one test function check many input cases via @pytest.mark.parametrize.",
+          "steps": [
+            "Install with pip install pytest.",
+            "Write def test_name(): with plain assert statements.",
+            "Run pytest in your project folder."
+          ],
+          "syntax": "import pytest\n@pytest.mark.parametrize('x,want', [(2,4),(3,9)])\ndef test_sq(x, want): assert x*x == want",
+          "examples": [
+            {
+              "title": "Testing Even Check with pytest",
+              "lang": "Python",
+              "code": "def is_even(n):\n    return n % 2 == 0\n\ndef test_even_numbers():\n    assert is_even(4) is True\n    assert is_even(7) is False",
+              "output": "2 passed in 0.02s",
+              "lineByLine": [
+                "Plain assert checks boolean expressions directly without self.assert*."
+              ]
+            }
+          ],
+          "useCases": [
+            "Modern Python backend & ML test suites",
+            "GitHub Actions CI test steps"
+          ],
+          "commonErrors": [
+            "Using assert in production code for user validation (python -O strips assert statements)."
+          ],
+          "bestPractices": [
+            "Put tests in a tests/ directory matching test_*.py."
+          ],
+          "recap": "pytest simplifies Python testing with plain asserts and parametrized inputs.",
+          "practice": "Write a pytest function testing str.upper() on 'techspace'.",
+          "solution": "def test_upper(): assert 'techspace'.upper() == 'TECHSPACE'"
+        },
+        {
+          "title": "Formatting, Linting & pyproject.toml",
+          "overview": "Modern Python projects configure project metadata, dependencies, and linters in pyproject.toml.",
+          "why": "Consistent formatting with black or ruff removes style debates and catches unused imports/variables before code runs.",
+          "steps": [
+            "Define [project] name, version, and dependencies in pyproject.toml.",
+            "Run ruff check . to find lint issues and ruff format . to format code."
+          ],
+          "syntax": "[project]\nname = \"mytool\"\nversion = \"0.1.0\"\nrequires-python = \">=3.10\"",
+          "examples": [
+            {
+              "title": "Minimal pyproject.toml Configuration",
+              "lang": "TOML",
+              "code": "[project]\nname = \"study_tracker\"\nversion = \"0.1.0\"\ndependencies = [\"requests>=2.32\"]\n\n[tool.ruff]\nline-length = 88",
+              "output": "Allows pip install -e . and consistent ruff formatting across editors.",
+              "lineByLine": [
+                "dependencies lists required PyPI packages cleanly in one standard file."
+              ]
+            }
+          ],
+          "useCases": [
+            "Shareable Python packages",
+            "Team CI style enforcement"
+          ],
+          "commonErrors": [
+            "Hardcoding absolute local file paths in package imports."
+          ],
+          "bestPractices": [
+            "Use pip install -e . during local development so imports stay clean."
+          ],
+          "recap": "pyproject.toml + ruff/pytest give Python projects production polish.",
+          "practice": "Add pytest as an optional dev dependency under [project.optional-dependencies].",
+          "solution": "[project.optional-dependencies]\ndev = [\"pytest>=8.0\"]"
+        }
+      ],
+      "practicalTask": {
+        "title": "Test-Driven String Helper",
+        "goal": "Write a slugify(text) function and 3 assert checks for spaces, uppercase, and trimming.",
+        "steps": [
+          "Write test assertions first.",
+          "Implement slugify(text) using .strip().lower().replace(' ', '-').",
+          "Run checks."
+        ],
+        "starter": "def slugify(text: str) -> str:\n    return text.strip().lower().replace(' ', '-')\n\nassert slugify('Learn Python') == 'learn-python'\nprint('All checks passed!')",
+        "expected": "All checks passed!"
+      },
+      "quiz": [
+        {
+          "q": "Which built-in Python module lets you write unit tests without installing third-party packages?",
+          "options": [
+            "pytest",
+            "unittest",
+            "mypy"
+          ],
+          "answer": 1,
+          "explanation": "unittest ships in Python's standard library."
+        }
+      ]
+    },
+    {
+      "title": "15. Web APIs, CLI Automation & Deployment",
+      "summary": "Consume REST APIs, build command-line tools with argparse, and structure deployable Python apps.",
+      "lessons": [
+        {
+          "title": "Calling REST APIs Safely",
+          "overview": "Python scripts fetch JSON data from web APIs using urllib.request or the popular requests library.",
+          "why": "Weather apps, AI tools, and automation scripts all communicate over HTTP JSON APIs.",
+          "steps": [
+            "Always pass timeout=10 so network hangs never freeze your script forever.",
+            "Call response.raise_for_status() to catch HTTP 4xx/5xx errors.",
+            "Decode JSON with response.json()."
+          ],
+          "syntax": "r = requests.get(url, timeout=10)\nr.raise_for_status()\ndata = r.json()",
+          "examples": [
+            {
+              "title": "Fetching Public JSON with Built-in urllib",
+              "lang": "Python",
+              "code": "import urllib.request\n\nurl = 'https://api.github.com/zen'\nreq = urllib.request.Request(url, headers={'User-Agent': 'Techspace-Learner'})\nwith urllib.request.urlopen(req, timeout=5) as resp:\n    print('Status:', resp.status)\n    print('Message:', resp.read().decode('utf-8'))",
+              "output": "Status: 200\nMessage: Keep it logically awesome.",
+              "lineByLine": [
+                "timeout=5 prevents hanging on slow networks.",
+                "decode('utf-8') turns response bytes into a readable string."
+              ]
+            }
+          ],
+          "useCases": [
+            "Integrating third-party APIs",
+            "Monitoring web endpoints",
+            "Fetching datasets"
+          ],
+          "commonErrors": [
+            "Omitting timeout= on requests.get(), causing background jobs to hang indefinitely."
+          ],
+          "bestPractices": [
+            "Store API keys in os.environ, never hardcoded in Python source files."
+          ],
+          "recap": "Always set HTTP timeouts, check status codes, and keep secrets in environment variables.",
+          "practice": "Write a requests.get snippet with timeout=5 and status check.",
+          "solution": "import requests\nr = requests.get('https://api.github.com', timeout=5)\nr.raise_for_status()\nprint(r.status_code)"
+        },
+        {
+          "title": "Building CLI Tools with argparse",
+          "overview": "The built-in argparse module turns Python scripts into clean terminal tools with --flags and automatic --help docs.",
+          "why": "Passing flags like --name Asha --count 3 is cleaner and safer than editing variables inside your script.",
+          "steps": [
+            "Create parser = argparse.ArgumentParser(description='...').",
+            "Register options via parser.add_argument('--name', default='World').",
+            "Parse with args = parser.parse_args()."
+          ],
+          "syntax": "import argparse\np = argparse.ArgumentParser()\np.add_argument('--name', default='Student')\nargs = p.parse_args()",
+          "examples": [
+            {
+              "title": "Greeting CLI Script",
+              "lang": "Python",
+              "code": "import argparse\n\nparser = argparse.ArgumentParser(description='Techspace Greeter')\nparser.add_argument('--name', default='Asha')\nparser.add_argument('--repeat', type=int, default=1)\nargs = parser.parse_args([])\n\nfor _ in range(args.repeat):\n    print(f'Hello, {args.name}!')",
+              "output": "Hello, Asha!",
+              "lineByLine": [
+                "type=int automatically validates and converts the --repeat argument to an integer."
+              ]
+            }
+          ],
+          "useCases": [
+            "Developer CLI utilities",
+            "Data batch scripts",
+            "CI automation"
+          ],
+          "commonErrors": [
+            "Forgetting type=int when accepting numeric CLI flags (argparse reads strings by default)."
+          ],
+          "bestPractices": [
+            "Provide helpful descriptions and sensible defaults for optional flags."
+          ],
+          "recap": "argparse builds professional CLI interfaces with zero external dependencies.",
+          "practice": "Add a boolean flag --verbose using action='store_true'.",
+          "solution": "parser.add_argument('--verbose', action='store_true')"
+        },
+        {
+          "title": "Running Subprocesses & Project Structure",
+          "overview": "Use subprocess.run([...]) to invoke external tools safely and organize real projects into src/ and tests/.",
+          "why": "Passing an argument list instead of shell=True prevents command injection bugs when filenames contain spaces or symbols.",
+          "steps": [
+            "Call subprocess.run(['python', '--version'], capture_output=True, text=True, check=True).",
+            "Avoid shell=True with untrusted user strings."
+          ],
+          "syntax": "import subprocess\nres = subprocess.run(['python', '--version'], capture_output=True, text=True)\nprint(res.stdout)",
+          "examples": [
+            {
+              "title": "Safe Subprocess Check",
+              "lang": "Python",
+              "code": "import subprocess, sys\n\nres = subprocess.run([sys.executable, '-c', 'print(2 + 3)'], capture_output=True, text=True, check=True)\nprint('Output:', res.stdout.strip())",
+              "output": "Output: 5",
+              "lineByLine": [
+                "sys.executable ensures the exact active Python interpreter is invoked.",
+                "check=True raises CalledProcessError if the subprocess exits non-zero."
+              ]
+            }
+          ],
+          "useCases": [
+            "Build/test runners",
+            "Git & Docker automation wrappers"
+          ],
+          "commonErrors": [
+            "Using shell=True with user-supplied input, exposing command injection vulnerabilities."
+          ],
+          "bestPractices": [
+            "Keep clean separation: src/ for logic, tests/ for pytest, .env excluded via .gitignore."
+          ],
+          "recap": "Safe subprocess calls, clean folder structure, and env configs prepare Python projects for production.",
+          "practice": "Why is subprocess.run(['ls', folder]) safer than subprocess.run(f'ls {folder}', shell=True)?",
+          "solution": "Passing a list bypasses shell interpretation so special characters like ';' cannot execute injected commands."
+        }
+      ],
+      "practicalTask": {
+        "title": "CLI Word Counter",
+        "goal": "Build a Python snippet counting words and characters cleanly.",
+        "steps": [
+          "Split text with .split().",
+          "Print word count and char count."
+        ],
+        "starter": "text = 'Python is clean and powerful'\nprint('Words:', len(text.split()), 'Chars:', len(text))",
+        "expected": "Words: 5 Chars: 28"
+      },
+      "quiz": [
+        {
+          "q": "Why should you avoid shell=True in subprocess.run() with user input?",
+          "options": [
+            "Slower startup",
+            "Prevents shell command injection vulnerabilities",
+            "Disables stdout"
+          ],
+          "answer": 1,
+          "explanation": "Passing an argument list prevents shell metacharacters from executing arbitrary commands."
+        }
+      ]
     }
   ],
   "projects": [

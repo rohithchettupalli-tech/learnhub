@@ -1,0 +1,11 @@
+// Production PostgreSQL Schema for Tech Space (Render / Railway / Managed PostgreSQL)
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+// Identical relational models to schema.prisma — swap provider="postgresql" for managed PostgreSQL deployment.

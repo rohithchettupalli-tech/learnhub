@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Techspace Learning Hub — featured courses, 15 technology categories, career roadmaps, and hands-on projects.">
+    <title>Explore Techspace — Courses, Categories &amp; Paths</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="css/styles.css?v=4">
+    <script src="data/catalog.js"></script>
+    <script src="js/app.js?v=4"></script>
+    <script src="js/home.js?v=4" defer></script>
+</head>
+<body>
+    <a href="#mainContent" class="skip-link">Skip to main content</a>
+    <header id="siteHeader" class="site-header"></header>
+
+    <main id="mainContent">
+        <!-- REAL STUDENT PROGRESS STRIP (Rendered ONLY when saved data exists) -->
+        <section id="realProgressSection" class="section" style="display:none; padding: 28px 0 0;"></section>
+
+        <!-- HUB HEADER -->
+        <section class="section" style="padding: 40px 0 12px;">
+            <div class="container">
+                <nav class="breadcrumbs" aria-label="Breadcrumb">
+                    <a href="index.html">Home</a>
+                    <span class="sep">/</span>
+                    <span aria-current="page">Get Started</span>
+                </nav>
+                <div class="section-header" style="margin-bottom:0;">
+                    <div>
+                        <span class="section-eyebrow">Techspace Learning Hub</span>
+                        <h1 class="section-title">Everything You Need To Build Your Engineering Future</h1>
+                        <p class="section-subtitle">Choose a featured course, browse 15 technology categories, follow a career roadmap, or jump into hands-on projects.</p>
+                    </div>
+                    <div class="flex-gap">
+                        <a href="technologies.html" class="btn btn-primary">Explore All 90 Courses &rarr;</a>
+                        <a href="dashboard.html" class="btn btn-secondary">Student Dashboard</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FEATURED COURSES -->
+        <section class="section" style="padding-top:36px;">
+            <div class="container">
+                <div class="section-header">
+                    <div>
+                        <span class="section-eyebrow">Curriculum</span>
+                        <h2 class="section-title">Featured Courses</h2>
+                        <p class="section-subtitle">Deep, beginner-friendly lessons with runnable code examples, expected outputs, common errors, quizzes, and real projects.</p>
+                    </div>
+                    <a href="technologies.html" class="btn btn-secondary">All 90 Technologies &rarr;</a>
+                </div>
+                <div id="homeFeaturedGrid" class="grid-4"></div>
+            </div>
+        </section>
+
+        <!-- TECHNOLOGY CATEGORIES -->
+        <section class="section section-alt">
+            <div class="container">
+                <div class="section-header">
+                    <div>
+                        <span class="section-eyebrow">Domains</span>
+                        <h2 class="section-title">Explore by Technology Category</h2>
+                        <p class="section-subtitle">Every core engineering track organized cleanly—from programming fundamentals and full-stack web to AI, cybersecurity, cloud, and embedded systems.</p>
+                    </div>
+                    <a href="technologies.html" class="btn btn-secondary">Open Explorer &rarr;</a>
+                </div>
+                <div id="homeCategoriesGrid" class="grid-3"></div>
+            </div>
+        </section>
+
+        <!-- POPULAR LEARNING PATHS -->
+        <section class="section">
+            <div class="container">
+                <div class="section-header">
+                    <div>
+                        <span class="section-eyebrow">Career Tracks</span>
+                        <h2 class="section-title">Popular Learning Paths</h2>
+                        <p class="section-subtitle">Follow curated, step-by-step engineering roadmaps linking directly to Techspace courses and portfolio projects.</p>
+                    </div>
+                    <a href="roadmaps.html" class="btn btn-secondary">All 9 Roadmaps &rarr;</a>
+                </div>
+                <div id="homeRoadmapsGrid" class="grid-2"></div>
+            </div>
+        </section>
+
+        <!-- LATEST PROJECTS -->
+        <section class="section section-alt">
+            <div class="container">
+                <div class="section-header">
+                    <div>
+                        <span class="section-eyebrow">Hands-On Practice</span>
+                        <h2 class="section-title">Latest Guided Projects</h2>
+                        <p class="section-subtitle">Turn theory into portfolio-ready builds with clear objectives, implementation steps, and interactive tools.</p>
+                    </div>
+                    <a href="projects.html" class="btn btn-secondary">View Project Library &rarr;</a>
+                </div>
+                <div id="homeProjectsGrid" class="grid-3"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="siteFooter" class="site-footer"></footer>
+</body>
+</html>

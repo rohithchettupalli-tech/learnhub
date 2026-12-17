@@ -3,11 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Techspace Interactive Coding Playground — write HTML, CSS, JavaScript, and Python safely in-browser with live preview and local project saving.">
+    <meta name="description" content="Techspace Interactive Coding Playground — write HTML, CSS, JavaScript, and Python safely in-browser with live preview, AI error assistant, and local project saving.">
     <title>Coding Playground — Techspace</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/styles.css?v=4">
     <style>
         .pg-toolbar {
             display: flex;
@@ -82,10 +82,34 @@
             overflow-y: auto;
             white-space: pre-wrap;
         }
+        .pg-ai-card {
+            margin-top: 18px;
+            background: var(--bg-elevated);
+            border: 1px solid var(--border);
+            border-left: 4px solid var(--accent);
+            border-radius: var(--radius-lg);
+            padding: 20px 24px;
+        }
+        .pg-ai-output {
+            margin-top: 12px;
+            padding: 14px 16px;
+            background: var(--bg-subtle);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-md);
+            white-space: pre-wrap;
+            font-size: 0.92rem;
+            line-height: 1.65;
+            color: var(--text-secondary);
+        }
+        .error-alert-btn {
+            background: var(--danger);
+            color: #ffffff;
+            border-color: var(--danger);
+        }
     </style>
     <script src="data/catalog.js"></script>
-    <script src="js/app.js"></script>
-    <script src="js/playground.js" defer></script>
+    <script src="js/app.js?v=4"></script>
+    <script src="js/playground.js?v=4" defer></script>
 </head>
 <body>
     <a href="#mainContent" class="skip-link">Skip to main content</a>
@@ -101,9 +125,9 @@
 
             <div class="section-header" style="margin-bottom: 18px;">
                 <div>
-                    <span class="section-eyebrow">Sandboxed Studio</span>
+                    <span class="section-eyebrow">Sandboxed Studio + AI Error Fixer</span>
                     <h1 class="section-title">Interactive Coding Playground</h1>
-                    <p class="section-subtitle">Write HTML/CSS/JavaScript with live preview, run JavaScript in an isolated Web Worker, or execute Python 3 safely via WebAssembly (Pyodide).</p>
+                    <p class="section-subtitle">Write HTML/CSS/JavaScript with live preview, run JavaScript in an isolated Web Worker, execute Python 3 via Pyodide, and debug errors instantly with the built-in AI Assistant.</p>
                 </div>
             </div>
 
@@ -148,12 +172,32 @@
                 <div class="pg-pane">
                     <div class="pg-tabs">
                         <strong id="outputPaneTitle" style="font-size:0.9rem;">Live Preview &amp; Console</strong>
-                        <button type="button" id="clearConsoleBtn" class="btn btn-ghost btn-sm" style="padding:4px 10px;">Clear Console</button>
+                        <div class="flex-gap">
+                            <button type="button" id="aiFixErrorBtn" class="btn btn-secondary btn-sm" style="padding:4px 10px;">&#10024; AI Debug &amp; Fix</button>
+                            <button type="button" id="clearConsoleBtn" class="btn btn-ghost btn-sm" style="padding:4px 10px;">Clear Console</button>
+                        </div>
                     </div>
                     <iframe id="previewFrame" class="pg-preview" sandbox="allow-scripts" title="Live HTML CSS JS Preview"></iframe>
                     <div id="consoleOutput" class="pg-console" aria-live="polite">Console output ready.</div>
                 </div>
             </div>
+
+            <!-- Playground AI Error Assistant -->
+            <section class="pg-ai-card" aria-label="Playground AI Error Assistant">
+                <div class="flex-between">
+                    <div>
+                        <span class="badge badge-accent">Playground AI Assistant</span>
+                        <h2 class="card-title mt-1">Clear Errors &amp; Debug Current Code</h2>
+                        <p class="text-muted" style="font-size:0.88rem;">Automatically inspects your active code and any console error to give step-by-step fix guidance (uses live backend if running, or built-in static analyzer).</p>
+                    </div>
+                    <div class="flex-gap">
+                        <input type="text" id="pgAiQuestion" class="input" placeholder="Optional: ask why an error happened..." style="min-width:240px; padding:8px 12px; font-size:0.86rem;">
+                        <button type="button" id="pgAiAskBtn" class="btn btn-primary btn-sm">Analyze &amp; Fix &rarr;</button>
+                        <a href="ai-assistant.html" class="btn btn-ghost btn-sm">Full AI Tutor</a>
+                    </div>
+                </div>
+                <div id="pgAiOutput" class="pg-ai-output">No errors detected yet. If your code throws an error (or you want a code check), click <strong>&#10024; AI Debug &amp; Fix</strong> or <strong>Analyze &amp; Fix &rarr;</strong>.</div>
+            </section>
 
             <!-- Saved Local Projects -->
             <section class="mt-3">

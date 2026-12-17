@@ -34,6 +34,19 @@
                 targetRole: "Full-Stack Developer",
                 bio: ""
             },
+            resume: {
+                headline: "Aspiring Software Engineer",
+                email: "",
+                location: "",
+                github: "",
+                linkedin: "",
+                website: "",
+                summary: "",
+                education: [],
+                experience: [],
+                customProjects: [],
+                customSkills: ""
+            },
             enrolledCourses: [],
             savedCourses: [],
             completedLessons: {},
@@ -78,6 +91,11 @@
         setProfile(profile) {
             return this.update(s => {
                 s.profile = Object.assign({}, s.profile, profile);
+            });
+        },
+        setResume(resume) {
+            return this.update(s => {
+                s.resume = Object.assign({}, defaultState().resume, s.resume || {}, resume);
             });
         },
         enrollCourse(courseId) {
@@ -291,23 +309,29 @@
        ========================================================= */
     const NAV_ITEMS = [
         { href: "index.html", label: "Home", key: "home" },
-        { href: "technologies.html", label: "Technologies", key: "technologies" },
+        { href: "technologies.html", label: "Courses", key: "technologies" },
         { href: "roadmaps.html", label: "Roadmaps", key: "roadmaps" },
         { href: "projects.html", label: "Projects", key: "projects" },
+        { href: "portfolio.html", label: "Portfolio", key: "portfolio" },
         { href: "playground.html", label: "Playground", key: "playground" },
         { href: "ai-assistant.html", label: "AI Tutor", key: "ai" },
-        { href: "dashboard.html", label: "Dashboard", key: "dashboard" }
+        { href: "about.html", label: "About", key: "about" },
+        { href: "contact.html", label: "Contact Us", key: "contact" }
     ];
 
     function detectActivePage() {
         const path = (location.pathname.split("/").pop() || "index.html").toLowerCase();
         if (path === "" || path === "index.html") return "home";
+        if (path.includes("explore")) return "home";
         if (path.includes("technolog") || path.includes("course")) return "technologies";
         if (path.includes("roadmap")) return "roadmaps";
         if (path.includes("project")) return "projects";
+        if (path.includes("portfolio")) return "portfolio";
         if (path.includes("playground")) return "playground";
         if (path.includes("ai-assistant")) return "ai";
-        if (path.includes("dashboard")) return "dashboard";
+        if (path.includes("about")) return "about";
+        if (path.includes("contact")) return "contact";
+        if (path.includes("dashboard")) return "portfolio";
         return "";
     }
 
@@ -329,9 +353,8 @@
                         ${linksHtml}
                     </ul>
                     <div class="nav-actions">
-                        <button type="button" class="icon-btn search-trigger" id="openGlobalSearchBtn" aria-label="Search Techspace (Ctrl+K)">
+                        <button type="button" class="icon-btn search-trigger" id="openGlobalSearchBtn" aria-label="Search Techspace">
                             <span>&#128269; <span class="search-label">Search...</span></span>
-                            <span class="kbd">Ctrl K</span>
                         </button>
                         <button type="button" class="icon-btn" id="themeToggleBtn" aria-label="Toggle color theme"></button>
                         <button type="button" class="icon-btn mobile-menu-btn" id="mobileMenuBtn" aria-expanded="false" aria-controls="mobileDrawer" aria-label="Open navigation menu">&#9776;</button>
@@ -387,10 +410,11 @@
                         <div class="footer-col">
                             <h4>Contact &amp; Links</h4>
                             <ul class="footer-links">
-                                <li><a href="mailto:Techspace@gmail.com">Techspace@gmail.com</a></li>
+                                <li><a href="mailto:teamtechspace2026@gmail.com">teamtechspace2026@gmail.com</a></li>
                                 <li>Guntur, Andhra Pradesh</li>
-                                <li><a href="tel:7993747939">+91 7993747939</a></li>
-                                <li><a href="https://github.com/rohithchettupalli-tech/tech-space" target="_blank" rel="noopener noreferrer">GitHub Repository</a></li>
+                                <li><a href="contact.html">Contact Us</a></li>
+                                <li><a href="about.html">About Techspace</a></li>
+                                <li><a href="https://github.com/rohithchettupalli-tech/TECHSPACE" target="_blank" rel="noopener noreferrer">GitHub Repository</a></li>
                             </ul>
                         </div>
                     </div>

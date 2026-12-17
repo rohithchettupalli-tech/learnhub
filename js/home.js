@@ -191,7 +191,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
             const subject = encodeURIComponent(`Techspace Inquiry from ${name}`);
             const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\n${msg}`);
-            status.innerHTML = `Message validated! Because Techspace runs on static GitHub Pages, <a href="mailto:Techspace@gmail.com?subject=${subject}&body=${body}" style="color:var(--primary); text-decoration:underline; font-weight:700;">click here to send via your email client</a> or email <strong>Techspace@gmail.com</strong>.`;
+            status.innerHTML = `Message validated! Because Techspace runs on static GitHub Pages, <a href="mailto:teamtechspace2026@gmail.com?subject=${subject}&body=${body}" style="color:var(--primary); text-decoration:underline; font-weight:700;">click here to send via your email client</a> or email <strong>teamtechspace2026@gmail.com</strong>.`;
             status.style.color = "var(--success)";
             showToast("Contact message ready to send.");
             contactForm.reset();

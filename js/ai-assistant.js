@@ -27,10 +27,16 @@ document.addEventListener("DOMContentLoaded", () => {
     async function checkBackend() {
         const endpoint = urlEl.value.trim();
         localStorage.setItem(ENDPOINT_KEY, endpoint);
+        if (location.hostname.endsWith("github.io") && endpoint.includes("localhost")) {
+            backendOnline = false;
+            statusBadge.className = "badge badge-neutral";
+            statusBadge.textContent = "Offline Study Helper (Static)";
+            return false;
+        }
         const healthUrl = endpoint.replace(/\/api\/ai\/?$/, "/api/health");
         try {
             const ctrl = new AbortController();
-            const t = setTimeout(() => ctrl.abort(), 1800);
+            const t = setTimeout(() => ctrl.abort(), 600);
             const res = await fetch(healthUrl, { signal: ctrl.signal });
             clearTimeout(t);
             if (res.ok) {

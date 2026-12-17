@@ -1,0 +1,388 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model Role {
+  id          Int     @id @default(autoincrement())
+  name        String  @unique
+  description String  @default("")
+  users       User[]
+}
+
+model User {
+  id              Int       @id @default(autoincrement())
+  email           String    @unique
+  fullName        String    @default("")
+  targetRole      String    @default("Full-Stack Developer")
+  bio             String    @default("")
+  roleId          Int
+  isActive        Boolean   @default(true)
+  lastLoginAt     DateTime?
+  createdAt       DateTime  @default(now())
+  updatedAt       DateTime  @updatedAt
+
+  role            Role      @relation(fields: [roleId], references: [id])
+  enrollments     Enrollment[]
+  lessonProgress  LessonProgress[]
+  roadmapProgress StudentRoadmapProgress[]
+  quizAttempts    QuizAttempt[]
+  submissions     Submission[]
+  codingSubs      CodingSubmission[]
+  certificates    Certificate[]
+  notifications   Notification[]
+
+  @@index([roleId])
+}
+
+model OtpToken {
+  id          Int       @id @default(autoincrement())
+  email       String
+  otpHash     String
+  expiresAt   DateTime
+  attempts    Int       @default(0)
+  maxAttempts Int       @default(5)
+  usedAt      DateTime?
+  invalidated Boolean   @default(false)
+  createdAt   DateTime  @default(now())
+
+  @@index([email])
+}
+
+model Technology {
+  id          Int      @id @default(autoincrement())
+  slug        String   @unique
+  name        String
+  icon        String   @default("TC")
+  category    String
+  tagsJson    String   @default("[]")
+  difficulty  String   @default("Beginner")
+  featured    Boolean  @default(false)
+  description String
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  course      Course?
+
+  @@index([category])
+  @@index([difficulty])
+}
+
+model Course {
+  id              Int      @id @default(autoincrement())
+  technologyId    Int      @unique
+  slug            String   @unique
+  title           String
+  summary         String
+  introWhat       String   @default("")
+  introWhy        String   @default("")
+  introWhere      String   @default("")
+  prerequisites   String   @default("[]")
+  toolsRequired   String   @default("[]")
+  setupGuide      String   @default("")
+  resourcesJson   String   @default("[]")
+  careerJson      String   @default("{}")
+  estimatedHours  Int      @default(12)
+  published       Boolean  @default(true)
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+
+  technology      Technology       @relation(fields: [technologyId], references: [id], onDelete: Cascade)
+  modules         Module[]
+  enrollments     Enrollment[]
+  lessonProgress  LessonProgress[]
+  quizzes         Quiz[]
+  certificates    Certificate[]
+}
+
+model Module {
+  id          Int      @id @default(autoincrement())
+  courseId    Int
+  title       String
+  level       String   @default("Beginner")
+  description String   @default("")
+  sortOrder   Int      @default(1)
+
+  course      Course   @relation(fields: [courseId], references: [id], onDelete: Cascade)
+  lessons     Lesson[]
+  quizzes     Quiz[]
+
+  @@index([courseId])
+}
+
+model Lesson {
+  id             Int      @id @default(autoincrement())
+  moduleId       Int
+  slug           String
+  title          String
+  objectivesJson String   @default("[]")
+  explanation    String
+  codeExample    String   @default("")
+  lineByLine     String   @default("")
+  expectedOutput String   @default("")
+  commonMistakes String   @default("")
+  exercisesJson  String   @default("[]")
+  summary        String   @default("")
+  sortOrder      Int      @default(1)
+
+  module         Module           @relation(fields: [moduleId], references: [id], onDelete: Cascade)
+  progress       LessonProgress[]
+
+  @@unique([moduleId, slug])
+  @@index([moduleId])
+}
+
+model Enrollment {
+  id           Int      @id @default(autoincrement())
+  userId       Int
+  courseId     Int
+  lastLessonId Int?
+  progressPct  Int      @default(0)
+  enrolledAt   DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  user         User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  course       Course   @relation(fields: [courseId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, courseId])
+  @@index([userId])
+}
+
+model LessonProgress {
+  id          Int      @id @default(autoincrement())
+  userId      Int
+  courseId    Int
+  lessonId    Int
+  completedAt DateTime @default(now())
+
+  user        User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  course      Course   @relation(fields: [courseId], references: [id], onDelete: Cascade)
+  lesson      Lesson   @relation(fields: [lessonId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, lessonId])
+  @@index([userId, courseId])
+}
+
+model Roadmap {
+  id                Int      @id @default(autoincrement())
+  slug              String   @unique
+  title             String
+  level             String   @default("Beginner to Job-Ready")
+  categoryType      String   @default("Career-based")
+  duration          String   @default("14–18 Weeks")
+  summary           String
+  prerequisitesJson String   @default("[]")
+  skillsJson        String   @default("[]")
+  projectsJson      String   @default("[]")
+  careerGuidance    String   @default("")
+  createdAt         DateTime @default(now())
+
+  stages            RoadmapStage[]
+  progress          StudentRoadmapProgress[]
+}
+
+model RoadmapStage {
+  id          Int                @id @default(autoincrement())
+  roadmapId   Int
+  stageNumber Int
+  title       String
+  description String             @default("")
+
+  roadmap     Roadmap            @relation(fields: [roadmapId], references: [id], onDelete: Cascade)
+  milestones  RoadmapMilestone[]
+
+  @@unique([roadmapId, stageNumber])
+}
+
+model RoadmapMilestone {
+  id                      Int      @id @default(autoincrement())
+  stageId                 Int
+  title                   String
+  description             String   @default("")
+  techSlug                String   @default("")
+  prerequisiteMilestoneId Int?
+  recommendedProject      String   @default("")
+  assessmentTopic         String   @default("")
+  estimatedHours          Int      @default(8)
+  sortOrder               Int      @default(1)
+
+  stage                   RoadmapStage             @relation(fields: [stageId], references: [id], onDelete: Cascade)
+  studentProgress         StudentRoadmapProgress[]
+
+  @@index([stageId])
+}
+
+model StudentRoadmapProgress {
+  id          Int      @id @default(autoincrement())
+  userId      Int
+  roadmapId   Int
+  milestoneId Int
+  completedAt DateTime @default(now())
+
+  user        User             @relation(fields: [userId], references: [id], onDelete: Cascade)
+  roadmap     Roadmap          @relation(fields: [roadmapId], references: [id], onDelete: Cascade)
+  milestone   RoadmapMilestone @relation(fields: [milestoneId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, milestoneId])
+  @@index([userId, roadmapId])
+}
+
+model Quiz {
+  id        Int           @id @default(autoincrement())
+  courseId  Int
+  moduleId  Int?
+  title     String
+  passScore Int           @default(60)
+
+  course    Course        @relation(fields: [courseId], references: [id], onDelete: Cascade)
+  module    Module?       @relation(fields: [moduleId], references: [id], onDelete: SetNull)
+  questions Question[]
+  attempts  QuizAttempt[]
+
+  @@index([courseId])
+}
+
+model Question {
+  id           Int    @id @default(autoincrement())
+  quizId       Int
+  prompt       String
+  optionsJson  String
+  correctIndex Int
+  explanation  String @default("")
+
+  quiz         Quiz   @relation(fields: [quizId], references: [id], onDelete: Cascade)
+
+  @@index([quizId])
+}
+
+model QuizAttempt {
+  id          Int      @id @default(autoincrement())
+  userId      Int
+  quizId      Int
+  score       Int
+  total       Int
+  passed      Boolean
+  answersJson String   @default("[]")
+  attemptedAt DateTime @default(now())
+
+  user        User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  quiz        Quiz     @relation(fields: [quizId], references: [id], onDelete: Cascade)
+
+  @@index([userId, quizId])
+}
+
+model CodingProblem {
+  id              Int                @id @default(autoincrement())
+  slug            String             @unique
+  title           String
+  difficulty      String             @default("Beginner")
+  topic           String             @default("Algorithms")
+  languagesJson   String             @default("[\"Python\",\"JavaScript\",\"Java\",\"C++\",\"C\"]")
+  statement       String
+  examplesJson    String             @default("[]")
+  constraints     String             @default("")
+  hintsJson       String             @default("[]")
+  testCasesJson   String             @default("[]")
+  starterCodeJson String             @default("{}")
+  submissions     CodingSubmission[]
+}
+
+model CodingSubmission {
+  id          Int           @id @default(autoincrement())
+  userId      Int
+  problemId   Int
+  language    String
+  code        String
+  passedCount Int           @default(0)
+  totalCount  Int           @default(0)
+  score       Int           @default(0)
+  status      String        @default("evaluated")
+  output      String        @default("")
+  submittedAt DateTime      @default(now())
+
+  user        User          @relation(fields: [userId], references: [id], onDelete: Cascade)
+  problem     CodingProblem @relation(fields: [problemId], references: [id], onDelete: Cascade)
+
+  @@index([userId, problemId])
+}
+
+model Project {
+  id             Int          @id @default(autoincrement())
+  slug           String       @unique
+  title          String
+  description    String
+  category       String
+  difficulty     String       @default("Beginner")
+  techsJson      String       @default("[]")
+  objectivesJson String       @default("[]")
+  stepsJson      String       @default("[]")
+  expectedOutput String       @default("")
+  githubUrl      String       @default("")
+  demoUrl        String       @default("")
+  isOfficial     Boolean      @default(true)
+  createdAt      DateTime     @default(now())
+
+  submissions    Submission[]
+}
+
+model Submission {
+  id          Int      @id @default(autoincrement())
+  userId      Int
+  projectId   Int?
+  title       String
+  category    String
+  description String
+  techsJson   String   @default("[]")
+  githubUrl   String
+  demoUrl     String   @default("")
+  status      String   @default("pending")
+  feedback    String   @default("")
+  submittedAt DateTime @default(now())
+
+  user        User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  project     Project? @relation(fields: [projectId], references: [id], onDelete: SetNull)
+
+  @@index([userId])
+}
+
+model Certificate {
+  id              Int      @id @default(autoincrement())
+  certificateCode String   @unique
+  userId          Int
+  courseId        Int
+  title           String
+  issuedAt        DateTime @default(now())
+
+  user            User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  course          Course   @relation(fields: [courseId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, courseId])
+}
+
+model Notification {
+  id        Int      @id @default(autoincrement())
+  userId    Int
+  title     String
+  message   String
+  type      String   @default("info")
+  isRead    Boolean  @default(false)
+  createdAt DateTime @default(now())
+
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+}
+
+model FeedbackMessage {
+  id        Int      @id @default(autoincrement())
+  name      String
+  email     String
+  subject   String   @default("General Inquiry")
+  message   String
+  status    String   @default("open")
+  createdAt DateTime @default(now())
+}

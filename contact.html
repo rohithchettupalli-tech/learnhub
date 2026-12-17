@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Techspace — connect via email or GitHub for questions, feedback, and collaboration.">
+    <title>Contact Us — Techspace</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="css/styles.css?v=4">
+    <script src="data/catalog.js"></script>
+    <script src="js/app.js?v=4"></script>
+    <script src="js/home.js?v=4" defer></script>
+</head>
+<body>
+    <a href="#mainContent" class="skip-link">Skip to main content</a>
+    <header id="siteHeader" class="site-header"></header>
+
+    <main id="mainContent" class="section" style="padding-top: 36px;">
+        <div class="container">
+            <nav class="breadcrumbs" aria-label="Breadcrumb">
+                <a href="index.html">Home</a>
+                <span class="sep">/</span>
+                <span aria-current="page">Contact Us</span>
+            </nav>
+
+            <div class="section-header" style="margin-bottom: 24px;">
+                <div>
+                    <span class="section-eyebrow">Get in Touch</span>
+                    <h1 class="section-title">Contact Techspace</h1>
+                    <p class="section-subtitle">Have feedback, course suggestions, or questions about Techspace? Reach out directly via email or GitHub.</p>
+                </div>
+            </div>
+
+            <div class="grid-2" style="align-items:start;">
+                <div class="card" style="padding: 28px;">
+                    <h2 class="card-title">Connect With Us</h2>
+                    <p class="card-desc">We welcome course feedback, bug reports, and student project showcases.</p>
+                    <div style="display:flex; flex-direction:column; gap:12px; margin-top:8px;">
+                        <p><strong>Email:</strong> <a href="mailto:teamtechspace2026@gmail.com" style="color:var(--primary); font-weight:600;">teamtechspace2026@gmail.com</a></p>
+                        <p><strong>Location:</strong> Guntur, Andhra Pradesh, India</p>
+                        <p><strong>GitHub:</strong> <a href="https://github.com/rohithchettupalli-tech/TECHSPACE" target="_blank" rel="noopener noreferrer" style="color:var(--primary); font-weight:600;">rohithchettupalli-tech/TECHSPACE</a></p>
+                    </div>
+                </div>
+
+                <form id="homeContactForm" class="card" style="padding: 28px;" novalidate>
+                    <h2 class="card-title">Send a Message</h2>
+                    <label>
+                        <span style="display:block; font-size:0.86rem; font-weight:600; margin-bottom:6px;">Your Name</span>
+                        <input type="text" id="contactName" class="input" style="width:100%;" placeholder="e.g., Asha" required>
+                    </label>
+                    <label>
+                        <span style="display:block; font-size:0.86rem; font-weight:600; margin-bottom:6px;">Email Address</span>
+                        <input type="email" id="contactEmail" class="input" style="width:100%;" placeholder="you@example.com" required>
+                    </label>
+                    <label>
+                        <span style="display:block; font-size:0.86rem; font-weight:600; margin-bottom:6px;">Message</span>
+                        <textarea id="contactMessage" class="textarea" rows="4" style="width:100%;" placeholder="Tell us what you'd like to learn or improve..." required></textarea>
+                    </label>
+                    <div id="contactStatus" style="font-size:0.88rem; min-height:20px;"></div>
+                    <button type="submit" class="btn btn-primary">Prepare Message &rarr;</button>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <footer id="siteFooter" class="site-footer"></footer>
+</body>
+</html>

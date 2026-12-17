@@ -3,27 +3,26 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Techspace — Learn. Build. Shape Your Future. Structured technology courses, career roadmaps, interactive coding playground, and hands-on engineering projects.">
+    <meta name="description" content="Techspace — Learn. Build. Shape Your Future. Click Get Started to open the Techspace developer learning hub.">
     <title>Techspace — Learn. Build. Shape Your Future.</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/styles.css?v=4">
     <script src="data/catalog.js"></script>
-    <script src="js/app.js"></script>
-    <script src="js/home.js" defer></script>
+    <script src="js/app.js?v=4"></script>
 </head>
 <body>
     <a href="#mainContent" class="skip-link">Skip to main content</a>
 
     <header id="siteHeader" class="site-header"></header>
 
-    <main id="mainContent">
-        <!-- HERO SECTION -->
-        <section class="hero-section">
+    <main id="mainContent" style="display:flex; align-items:center;">
+        <!-- WELCOME LANDING SECTION ONLY (Click Get Started to open next page) -->
+        <section class="hero-section" style="width:100%; min-height:calc(100vh - var(--nav-height)); display:flex; align-items:center;">
             <div class="container">
                 <div class="hero-grid">
                     <div>
-                        <div class="hero-badge">&#9733; Techspace Developer Learning Platform</div>
+                        <div class="hero-badge">&#9733; Welcome to Techspace</div>
                         <h1 class="hero-title">
                             Learn. Build. <span class="gradient-text">Shape Your Future.</span>
                         </h1>
@@ -31,14 +30,12 @@
                             Step into a world where your ideas take shape. Discover structured pathways, step-by-step technology courses, hands-on projects, and interactive coding tools built to take you from core fundamentals to production engineering.
                         </p>
                         <div class="hero-actions">
-                            <a href="technologies.html" class="btn btn-primary btn-lg">Explore Technologies &rarr;</a>
-                            <a href="course.html?id=python" id="heroStartBtn" class="btn btn-secondary btn-lg">Start Learning</a>
-                            <a href="playground.html" class="btn btn-ghost btn-lg">Open Playground</a>
+                            <a href="explore.html" class="btn btn-primary btn-lg">Get Started &rarr;</a>
                         </div>
                         <div class="hero-highlights">
                             <span><i class="dot"></i> 15 Technology Categories</span>
-                            <span><i class="dot"></i> Progressive Topic-by-Topic Lessons</span>
-                            <span><i class="dot"></i> 9 Guided Career Roadmaps</span>
+                            <span><i class="dot"></i> 90 Technology Courses</span>
+                            <span><i class="dot"></i> 9 Career Roadmaps</span>
                         </div>
                     </div>
 
@@ -56,156 +53,24 @@ def build_future(skill, project):
 print(build_future("Python &amp; AI", "RAG Study Assistant"))</code></pre>
                             <div class="hero-quick-links">
                                 <a href="technologies.html" class="quick-tile">
-                                    <strong>Technology Explorer</strong>
-                                    <span>Search &amp; filter 90 technologies</span>
+                                    <strong>Courses &amp; Explorer</strong>
+                                    <span>90 technologies across 15 domains</span>
                                 </a>
-                                <a href="playground.html" class="quick-tile">
-                                    <strong>Coding Playground</strong>
-                                    <span>HTML, CSS, JS &amp; Python sandbox</span>
+                                <a href="projects.html" class="quick-tile">
+                                    <strong>Project Library</strong>
+                                    <span>Guided Beginner to Advanced builds</span>
                                 </a>
-                                <a href="ai-assistant.html" class="quick-tile">
-                                    <strong>AI Learning Tutor</strong>
-                                    <span>Line-by-line help &amp; quizzes</span>
+                                <a href="portfolio.html" class="quick-tile">
+                                    <strong>Developer Portfolio</strong>
+                                    <span>Showcase your real progress</span>
                                 </a>
                                 <a href="dashboard.html" class="quick-tile">
                                     <strong>Student Dashboard</strong>
-                                    <span>Track real progress &amp; streaks</span>
+                                    <span>Track streaks &amp; completed lessons</span>
                                 </a>
                             </div>
                         </div>
                     </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- REAL STUDENT PROGRESS STRIP (Rendered ONLY when saved data exists) -->
-        <section id="realProgressSection" class="section" style="display:none; padding: 28px 0 0;"></section>
-
-        <!-- FEATURED COURSES -->
-        <section class="section">
-            <div class="container">
-                <div class="section-header">
-                    <div>
-                        <span class="section-eyebrow">Curriculum</span>
-                        <h2 class="section-title">Featured Courses</h2>
-                        <p class="section-subtitle">Deep, beginner-friendly lessons with runnable code examples, expected outputs, common errors, quizzes, and real projects.</p>
-                    </div>
-                    <a href="technologies.html" class="btn btn-secondary">All 90 Technologies &rarr;</a>
-                </div>
-                <div id="homeFeaturedGrid" class="grid-4"></div>
-            </div>
-        </section>
-
-        <!-- TECHNOLOGY CATEGORIES -->
-        <section class="section section-alt">
-            <div class="container">
-                <div class="section-header">
-                    <div>
-                        <span class="section-eyebrow">Domains</span>
-                        <h2 class="section-title">Explore by Technology Category</h2>
-                        <p class="section-subtitle">Every core engineering track organized cleanly—from programming fundamentals and full-stack web to AI, cybersecurity, cloud, and embedded systems.</p>
-                    </div>
-                    <a href="technologies.html" class="btn btn-secondary">Open Explorer &rarr;</a>
-                </div>
-                <div id="homeCategoriesGrid" class="grid-3"></div>
-            </div>
-        </section>
-
-        <!-- POPULAR LEARNING PATHS -->
-        <section class="section">
-            <div class="container">
-                <div class="section-header">
-                    <div>
-                        <span class="section-eyebrow">Career Tracks</span>
-                        <h2 class="section-title">Popular Learning Paths</h2>
-                        <p class="section-subtitle">Follow curated, step-by-step engineering roadmaps linking directly to Techspace courses and portfolio projects.</p>
-                    </div>
-                    <a href="roadmaps.html" class="btn btn-secondary">All 9 Roadmaps &rarr;</a>
-                </div>
-                <div id="homeRoadmapsGrid" class="grid-2"></div>
-            </div>
-        </section>
-
-        <!-- LATEST PROJECTS -->
-        <section class="section section-alt">
-            <div class="container">
-                <div class="section-header">
-                    <div>
-                        <span class="section-eyebrow">Hands-On Practice</span>
-                        <h2 class="section-title">Latest Guided Projects</h2>
-                        <p class="section-subtitle">Turn theory into portfolio-ready builds with clear objectives, implementation steps, and interactive tools.</p>
-                    </div>
-                    <a href="projects.html" class="btn btn-secondary">View Project Library &rarr;</a>
-                </div>
-                <div id="homeProjectsGrid" class="grid-3"></div>
-            </div>
-        </section>
-
-        <!-- WHY CHOOSE TECHSPACE -->
-        <section class="section" id="about">
-            <div class="container">
-                <div class="section-header centered">
-                    <span class="section-eyebrow">Built for Real Mastery</span>
-                    <h2 class="section-title">Why Choose Techspace</h2>
-                    <p class="section-subtitle">Techspace is designed to take you from core fundamentals to advanced engineering without overwhelming clutter or shallow definitions.</p>
-                </div>
-                <div class="grid-4">
-                    <div class="card">
-                        <div class="card-icon">01</div>
-                        <h3 class="card-title">Progressive Learning Flow</h3>
-                        <p class="card-desc">Courses open cleanly with main topics first. Expand one module at a time, read focused subtopic lessons, and navigate with Previous/Next controls.</p>
-                    </div>
-                    <div class="card">
-                        <div class="card-icon">02</div>
-                        <h3 class="card-title">Code, Output &amp; Pitfalls</h3>
-                        <p class="card-desc">Every lesson pairs simple intuition with accurate syntax, runnable examples, expected output, real-world use cases, and common error fixes.</p>
-                    </div>
-                    <div class="card">
-                        <div class="card-icon">03</div>
-                        <h3 class="card-title">Practice Inside the Browser</h3>
-                        <p class="card-desc">Experiment immediately in the HTML/CSS/JS &amp; Python Playground, test your understanding with module quizzes, and save projects locally.</p>
-                    </div>
-                    <div class="card">
-                        <div class="card-icon">04</div>
-                        <h3 class="card-title">Honest Real Progress</h3>
-                        <p class="card-desc">No inflated stats or fake certificates. Track actual completed lessons, streaks, bookmarks, and badges stored directly in your browser.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- CONTACT SECTION -->
-        <section class="section section-alt" id="contact">
-            <div class="container">
-                <div class="grid-2" style="align-items:start;">
-                    <div>
-                        <span class="section-eyebrow">Get in Touch</span>
-                        <h2 class="section-title">Contact Techspace</h2>
-                        <p class="section-subtitle mb-3">Have feedback, course suggestions, or questions about Techspace? Connect with our team in Guntur, Andhra Pradesh.</p>
-                        <div class="card">
-                            <p><strong>Email:</strong> <a href="mailto:Techspace@gmail.com" style="color:var(--primary);">Techspace@gmail.com</a></p>
-                            <p><strong>Location:</strong> Guntur, Andhra Pradesh, India</p>
-                            <p><strong>Phone:</strong> <a href="tel:7993747939" style="color:var(--primary);">+91 7993747939</a></p>
-                            <p><strong>GitHub:</strong> <a href="https://github.com/rohithchettupalli-tech/tech-space" target="_blank" rel="noopener noreferrer" style="color:var(--primary);">rohithchettupalli-tech/tech-space</a></p>
-                        </div>
-                    </div>
-                    <form id="homeContactForm" class="card" novalidate>
-                        <h3 class="card-title">Send a Message</h3>
-                        <label>
-                            <span style="display:block; font-size:0.86rem; font-weight:600; margin-bottom:6px;">Your Name</span>
-                            <input type="text" id="contactName" class="input" style="width:100%;" placeholder="e.g., Asha" required>
-                        </label>
-                        <label>
-                            <span style="display:block; font-size:0.86rem; font-weight:600; margin-bottom:6px;">Email Address</span>
-                            <input type="email" id="contactEmail" class="input" style="width:100%;" placeholder="you@example.com" required>
-                        </label>
-                        <label>
-                            <span style="display:block; font-size:0.86rem; font-weight:600; margin-bottom:6px;">Message</span>
-                            <textarea id="contactMessage" class="textarea" rows="4" style="width:100%;" placeholder="Tell us what you'd like to learn or improve..." required></textarea>
-                        </label>
-                        <div id="contactStatus" style="font-size:0.88rem; min-height:20px;"></div>
-                        <button type="submit" class="btn btn-primary">Prepare Message &rarr;</button>
-                    </form>
                 </div>
             </div>
         </section>

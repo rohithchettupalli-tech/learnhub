@@ -1,9 +1,11 @@
 /* =========================================================
    TECHSPACE COURSE LEARNING ENGINE
-   Implements progressive disclosure:
+   Implements progressive disclosure + side headings:
    1. Course intro + main topic headings ONLY on open
    2. Click heading -> expand ONLY that heading's subheadings
-   3. Click subheading -> open dedicated lesson view
+   3. Click subheading -> open dedicated Lesson Workspace with:
+      - Left Sidebar: "On This Lesson" side headings + Topic tree
+      - Main Reading Area: structured sections with Copy buttons
    4. Back to Topics (preserves open module), Back to Courses
    5. Previous / Next Lesson sequence navigation
    6. Manual Mark Complete persistence + Quizzes + Projects
@@ -15,7 +17,6 @@ window.TECHSPACE_COURSES = window.TECHSPACE_COURSES || {};
     const COURSE_BUNDLE_MAP = {
         python: "data/courses/python.js",
         javascript: "data/courses/javascript.js",
-        // Web & Frontend
         html: "data/courses/web-frontend.js",
         css: "data/courses/web-frontend.js",
         typescript: "data/courses/web-frontend.js",
@@ -25,7 +26,6 @@ window.TECHSPACE_COURSES = window.TECHSPACE_COURSES || {};
         vue: "data/courses/web-frontend.js",
         tailwind: "data/courses/web-frontend.js",
         bootstrap: "data/courses/web-frontend.js",
-        // Backend & Full-Stack
         nodejs: "data/courses/backend-apis.js",
         express: "data/courses/backend-apis.js",
         django: "data/courses/backend-apis.js",
@@ -38,7 +38,6 @@ window.TECHSPACE_COURSES = window.TECHSPACE_COURSES || {};
         php: "data/courses/backend-apis.js",
         ruby: "data/courses/backend-apis.js",
         elixir: "data/courses/backend-apis.js",
-        // Systems & Languages
         java: "data/courses/systems-languages.js",
         c: "data/courses/systems-languages.js",
         cpp: "data/courses/systems-languages.js",
@@ -52,7 +51,6 @@ window.TECHSPACE_COURSES = window.TECHSPACE_COURSES || {};
         perl: "data/courses/systems-languages.js",
         solidity: "data/courses/systems-languages.js",
         fortran: "data/courses/systems-languages.js",
-        // Data Science, ML, AI, GenAI
         r: "data/courses/data-ml-ai.js",
         numpy: "data/courses/data-ml-ai.js",
         pandas: "data/courses/data-ml-ai.js",
@@ -73,11 +71,9 @@ window.TECHSPACE_COURSES = window.TECHSPACE_COURSES || {};
         "neural-networks": "data/courses/data-ml-ai.js",
         nlp: "data/courses/data-ml-ai.js",
         "computer-vision": "data/courses/data-ml-ai.js",
-        // Databases
         sql: "data/courses/databases.js",
         mongodb: "data/courses/databases.js",
         postgresql: "data/courses/databases.js",
-        // Cloud, DevOps & Cybersecurity
         bash: "data/courses/cloud-devops-sec.js",
         powershell: "data/courses/cloud-devops-sec.js",
         yara: "data/courses/cloud-devops-sec.js",
@@ -92,7 +88,6 @@ window.TECHSPACE_COURSES = window.TECHSPACE_COURSES || {};
         "aws-cloud": "data/courses/cloud-devops-sec.js",
         "git-github": "data/courses/cloud-devops-sec.js",
         "linux-admin": "data/courses/cloud-devops-sec.js",
-        // App, Game & Embedded Systems
         flutter: "data/courses/mobile-game-embedded.js",
         "react-native": "data/courses/mobile-game-embedded.js",
         "objective-c": "data/courses/mobile-game-embedded.js",
@@ -118,7 +113,7 @@ window.TECHSPACE_COURSES = window.TECHSPACE_COURSES || {};
         if (loadedScripts.has(src)) return Promise.resolve();
         return new Promise((resolve, reject) => {
             const s = document.createElement("script");
-            s.src = src;
+            s.src = src + "?v=4";
             s.onload = () => {
                 loadedScripts.add(src);
                 resolve();
@@ -177,7 +172,6 @@ window.TECHSPACE_COURSES = window.TECHSPACE_COURSES || {};
         document.title = `${courseTitle} Course — Techspace`;
         if (crumbEl) crumbEl.textContent = courseTitle;
 
-        // Flatten lessons in exact sequential order
         const flatLessons = [];
         (course.modules || []).forEach((mod, modIdx) => {
             (mod.lessons || []).forEach((lesson, lessonIdx) => {
@@ -193,10 +187,9 @@ window.TECHSPACE_COURSES = window.TECHSPACE_COURSES || {};
 
         Store.setCourseTotal(courseId, flatLessons.length);
 
-        // UI state preserved while navigating back & forth
         const uiState = {
-            view: "outline", // 'outline' | 'lesson' | 'quiz' | 'task' | 'project'
-            expandedModules: new Set(), // starts EMPTY so only main headings show initially
+            view: "outline",
+            expandedModules: new Set(),
             activeFlatIndex: 0,
             activeModuleIdx: 0,
             activeProjectIdx: 0,
@@ -220,7 +213,6 @@ window.TECHSPACE_COURSES = window.TECHSPACE_COURSES || {};
                     if (pre) copyText(pre.innerText, btn);
                 });
             });
-            // Also support legacy <pre> blocks in migrated HTML lessons
             container.querySelectorAll("pre").forEach(pre => {
                 if (pre.closest(".code-card")) return;
                 const wrap = document.createElement("div");
@@ -401,8 +393,7 @@ window.TECHSPACE_COURSES = window.TECHSPACE_COURSES || {};
             root.querySelectorAll(".subtopic-btn").forEach(btn => {
                 btn.addEventListener("click", () => {
                     uiState.lastOutlineScrollY = window.scrollY;
-                    const flatIdx = Number(btn.dataset.flatIndex);
-                    openLesson(flatIdx);
+                    openLesson(Number(btn.dataset.flatIndex));
                 });
             });
 
@@ -428,24 +419,47 @@ window.TECHSPACE_COURSES = window.TECHSPACE_COURSES || {};
             });
         }
 
-        function renderStructuredLessonBody(lesson) {
-            // Support rich structured object OR migrated HTML body
+        function buildLessonContentAndToc(lesson, entry) {
+            const toc = [];
             if (lesson.html) {
-                return `<div class="lesson-block">${lesson.html}</div>`;
+                // Enhance migrated HTML with clear top-level side headings + jump anchors
+                const htmlBlock = `
+                    <div class="lesson-block" id="sec-overview">
+                        <h2>Concept Guide &amp; Examples</h2>
+                        <p>Below is the detailed walkthrough, syntax patterns, and runnable examples for <strong>${escapeHtml(lesson.title)}</strong> in ${escapeHtml(courseTitle)}.</p>
+                        <div>${lesson.html}</div>
+                    </div>
+                    <div class="callout callout-tip" id="sec-practices">
+                        <h2 style="border:none; padding:0; margin:0 0 8px;">Study Checklist &amp; Practice</h2>
+                        <ul style="margin:0;">
+                            <li>Run each code block locally or in the <a href="playground.html?mode=${courseId === "python" ? "python" : "web"}" style="color:var(--primary); text-decoration:underline; font-weight:700;">Techspace Playground</a>.</li>
+                            <li>Modify inputs and verify edge cases (empty values, negative numbers, wrong types).</li>
+                            <li>Complete the module's Practical Task and Topic Quiz from the topic list before moving on.</li>
+                        </ul>
+                    </div>
+                `;
+                toc.push({ id: "sec-overview", label: "Concept Guide & Examples" });
+                toc.push({ id: "sec-practices", label: "Study Checklist & Practice" });
+                return { html: htmlBlock, toc };
             }
+
             const parts = [];
             if (lesson.overview) {
-                parts.push(`<div class="lesson-block"><h2>Overview &amp; Core Meaning</h2><p>${escapeHtml(lesson.overview)}</p>${lesson.why ? `<p><strong>Why it is used:</strong> ${escapeHtml(lesson.why)}</p>` : ""}</div>`);
+                toc.push({ id: "sec-overview", label: "Overview & Meaning" });
+                parts.push(`<div class="lesson-block" id="sec-overview"><h2>Overview &amp; Core Meaning</h2><p>${escapeHtml(lesson.overview)}</p>${lesson.why ? `<p><strong>Why it is used:</strong> ${escapeHtml(lesson.why)}</p>` : ""}</div>`);
             }
             if (lesson.prerequisites && lesson.prerequisites.length) {
-                parts.push(`<div class="lesson-block"><h2>Prerequisites</h2><ul>${lesson.prerequisites.map(p => `<li>${escapeHtml(p)}</li>`).join("")}</ul></div>`);
+                toc.push({ id: "sec-prereqs", label: "Prerequisites" });
+                parts.push(`<div class="lesson-block" id="sec-prereqs"><h2>Prerequisites</h2><ul>${lesson.prerequisites.map(p => `<li>${escapeHtml(p)}</li>`).join("")}</ul></div>`);
             }
             if (lesson.steps && lesson.steps.length) {
-                parts.push(`<div class="lesson-block"><h2>Step-by-Step Explanation</h2><ol>${lesson.steps.map(s => `<li>${escapeHtml(s)}</li>`).join("")}</ol></div>`);
+                toc.push({ id: "sec-steps", label: "Step-by-Step Guide" });
+                parts.push(`<div class="lesson-block" id="sec-steps"><h2>Step-by-Step Explanation</h2><ol>${lesson.steps.map(s => `<li>${escapeHtml(s)}</li>`).join("")}</ol></div>`);
             }
             if (lesson.syntax) {
+                toc.push({ id: "sec-syntax", label: "Syntax & Rules" });
                 parts.push(`
-                    <div class="lesson-block">
+                    <div class="lesson-block" id="sec-syntax">
                         <h2>Syntax &amp; Rules</h2>
                         <div class="code-card">
                             <div class="code-card-header"><span>Syntax</span><div class="code-card-actions"><button type="button" class="code-btn" data-copy-target="1">Copy</button></div></div>
@@ -455,7 +469,8 @@ window.TECHSPACE_COURSES = window.TECHSPACE_COURSES || {};
                 `);
             }
             if (lesson.examples && lesson.examples.length) {
-                parts.push(`<div class="lesson-block"><h2>Code Examples &amp; Expected Output</h2>`);
+                toc.push({ id: "sec-examples", label: "Examples & Output" });
+                parts.push(`<div class="lesson-block" id="sec-examples"><h2>Code Examples &amp; Expected Output</h2>`);
                 lesson.examples.forEach((ex, i) => {
                     const playgroundBtn = ["html", "css", "javascript", "python"].includes(courseId)
                         ? `<a class="code-btn" href="playground.html?mode=${courseId === "python" ? "python" : "web"}">Playground</a>`
@@ -482,20 +497,25 @@ window.TECHSPACE_COURSES = window.TECHSPACE_COURSES || {};
                 parts.push(`</div>`);
             }
             if (lesson.useCases && lesson.useCases.length) {
-                parts.push(`<div class="lesson-block"><h2>Real-World Use Cases</h2><ul>${lesson.useCases.map(u => `<li>${escapeHtml(u)}</li>`).join("")}</ul></div>`);
+                toc.push({ id: "sec-usecases", label: "Real-World Use Cases" });
+                parts.push(`<div class="lesson-block" id="sec-usecases"><h2>Real-World Use Cases</h2><ul>${lesson.useCases.map(u => `<li>${escapeHtml(u)}</li>`).join("")}</ul></div>`);
             }
             if (lesson.commonErrors && lesson.commonErrors.length) {
-                parts.push(`<div class="callout callout-warn"><h2 style="border:none; padding:0; margin:0 0 8px;">Common Errors &amp; How to Fix Them</h2><ul>${lesson.commonErrors.map(err => `<li>${escapeHtml(err)}</li>`).join("")}</ul></div>`);
+                toc.push({ id: "sec-errors", label: "Common Errors & Fixes" });
+                parts.push(`<div class="callout callout-warn" id="sec-errors"><h2 style="border:none; padding:0; margin:0 0 8px;">Common Errors &amp; How to Fix Them</h2><ul>${lesson.commonErrors.map(err => `<li>${escapeHtml(err)}</li>`).join("")}</ul></div>`);
             }
             if (lesson.bestPractices && lesson.bestPractices.length) {
-                parts.push(`<div class="callout callout-tip"><h2 style="border:none; padding:0; margin:0 0 8px;">Best Practices &amp; Notes</h2><ul>${lesson.bestPractices.map(b => `<li>${escapeHtml(b)}</li>`).join("")}</ul></div>`);
+                toc.push({ id: "sec-practices", label: "Best Practices" });
+                parts.push(`<div class="callout callout-tip" id="sec-practices"><h2 style="border:none; padding:0; margin:0 0 8px;">Best Practices &amp; Notes</h2><ul>${lesson.bestPractices.map(b => `<li>${escapeHtml(b)}</li>`).join("")}</ul></div>`);
             }
             if (lesson.recap) {
-                parts.push(`<div class="callout callout-recap"><h2 style="border:none; padding:0; margin:0 0 8px;">Quick Recap</h2><p style="margin:0;">${escapeHtml(lesson.recap)}</p></div>`);
+                toc.push({ id: "sec-recap", label: "Quick Recap" });
+                parts.push(`<div class="callout callout-recap" id="sec-recap"><h2 style="border:none; padding:0; margin:0 0 8px;">Quick Recap</h2><p style="margin:0;">${escapeHtml(lesson.recap)}</p></div>`);
             }
             if (lesson.practice) {
+                toc.push({ id: "sec-practice", label: "Practice Exercise" });
                 parts.push(`
-                    <div class="lesson-block">
+                    <div class="lesson-block" id="sec-practice">
                         <h2>Practice Exercise</h2>
                         <p>${escapeHtml(lesson.practice)}</p>
                         ${lesson.solution ? `
@@ -510,7 +530,7 @@ window.TECHSPACE_COURSES = window.TECHSPACE_COURSES || {};
                     </div>
                 `);
             }
-            return parts.join("");
+            return { html: parts.join(""), toc };
         }
 
         function openLesson(flatIdx) {
@@ -524,43 +544,102 @@ window.TECHSPACE_COURSES = window.TECHSPACE_COURSES || {};
             const done = Store.isLessonComplete(courseId, entry.key);
             const prevItem = flatIdx > 0 ? flatLessons[flatIdx - 1] : null;
             const nextItem = flatIdx < flatLessons.length - 1 ? flatLessons[flatIdx + 1] : null;
+            const { html: lessonBodyHtml, toc } = buildLessonContentAndToc(entry.lesson, entry);
+
+            // Side Headings Navigation: "On This Lesson" + Module/Subtopic outline
+            const tocHtml = toc.map(item =>
+                `<a class="side-toc-link" href="#${escapeHtml(item.id)}">${escapeHtml(item.label)}</a>`
+            ).join("");
+
+            const sideTreeHtml = (course.modules || []).map((mod, mIdx) => {
+                const isOpen = uiState.expandedModules.has(mIdx);
+                const subsHtml = (mod.lessons || []).map((l, lIdx) => {
+                    const fIdx = flatLessons.findIndex(x => x.modIdx === mIdx && x.lessonIdx === lIdx);
+                    const isCur = fIdx === flatIdx;
+                    const isDone = Store.isLessonComplete(courseId, `${mIdx}:${l.title}`);
+                    return `
+                        <button type="button" class="side-sub-btn ${isCur ? "active" : ""}" data-side-flat="${fIdx}">
+                            <span>${escapeHtml(l.title)}</span>
+                            ${isDone ? `<span aria-label="Completed">&#10003;</span>` : ""}
+                        </button>
+                    `;
+                }).join("");
+                return `
+                    <div class="side-mod-group ${isOpen ? "open" : ""}">
+                        <button type="button" class="side-mod-btn" data-side-mod="${mIdx}" aria-expanded="${isOpen}">
+                            <span>${escapeHtml(mod.title)}</span>
+                            <span>${isOpen ? "&#9662;" : "&#9656;"}</span>
+                        </button>
+                        <div class="side-sub-list">${subsHtml}</div>
+                    </div>
+                `;
+            }).join("");
 
             root.innerHTML = `
-                <article class="lesson-view">
-                    <div class="lesson-header-bar">
-                        <div class="flex-gap">
-                            <button type="button" class="btn btn-secondary btn-sm" id="backToTopicsBtn">&larr; Back to Topics</button>
-                            <a href="technologies.html" class="btn btn-ghost btn-sm">Back to Courses</a>
+                <div class="lesson-workspace">
+                    <aside class="lesson-sidebar" aria-label="Lesson and Course Side Headings">
+                        <div class="sidebar-heading">On This Lesson</div>
+                        <nav class="side-toc-list" aria-label="Lesson section headings">
+                            ${tocHtml}
+                        </nav>
+
+                        <div class="sidebar-heading">${escapeHtml(courseTitle)} Topics</div>
+                        <div id="sideTopicTree">${sideTreeHtml}</div>
+                    </aside>
+
+                    <article class="lesson-view">
+                        <div class="lesson-header-bar">
+                            <div class="flex-gap">
+                                <button type="button" class="btn btn-secondary btn-sm" id="backToTopicsBtn">&larr; Back to Topics</button>
+                                <a href="technologies.html" class="btn btn-ghost btn-sm">Back to Courses</a>
+                            </div>
+                            <button type="button" class="btn ${done ? "btn-secondary" : "btn-primary"} btn-sm" id="toggleCompleteBtn">
+                                ${done ? "&#10003; Lesson Completed" : "Mark Lesson as Complete"}
+                            </button>
                         </div>
-                        <button type="button" class="btn ${done ? "btn-secondary" : "btn-primary"} btn-sm" id="toggleCompleteBtn">
-                            ${done ? "&#10003; Lesson Completed" : "Mark Lesson as Complete"}
-                        </button>
-                    </div>
 
-                    <div class="lesson-article" id="lessonArticleBody">
-                        <div class="course-meta-row">
-                            <span class="badge badge-primary">${escapeHtml(entry.moduleTitle)}</span>
-                            <span class="badge badge-neutral">Lesson ${flatIdx + 1} of ${flatLessons.length}</span>
+                        <div class="lesson-article" id="lessonArticleBody">
+                            <div class="course-meta-row">
+                                <span class="badge badge-primary">${escapeHtml(entry.moduleTitle)}</span>
+                                <span class="badge badge-neutral">Lesson ${flatIdx + 1} of ${flatLessons.length}</span>
+                            </div>
+                            <h1>${escapeHtml(entry.lesson.title)}</h1>
+                            <p class="lesson-subtitle">${escapeHtml(courseTitle)} Curriculum</p>
+
+                            ${lessonBodyHtml}
                         </div>
-                        <h1>${escapeHtml(entry.lesson.title)}</h1>
-                        <p class="lesson-subtitle">${escapeHtml(courseTitle)} Curriculum</p>
 
-                        ${renderStructuredLessonBody(entry.lesson)}
-                    </div>
-
-                    <div class="lesson-footer-nav">
-                        <button type="button" class="btn btn-secondary" id="prevLessonBtn" ${!prevItem ? "disabled style='opacity:0.45; cursor:not-allowed;'" : ""}>
-                            &larr; ${prevItem ? `Previous: ${escapeHtml(prevItem.lesson.title)}` : "Previous Lesson"}
-                        </button>
-                        <button type="button" class="btn btn-ghost" id="bottomBackTopicsBtn">Topic List</button>
-                        <button type="button" class="btn btn-primary" id="nextLessonBtn" ${!nextItem ? "disabled style='opacity:0.45; cursor:not-allowed;'" : ""}>
-                            ${nextItem ? `Next: ${escapeHtml(nextItem.lesson.title)}` : "Next Lesson"} &rarr;
-                        </button>
-                    </div>
-                </article>
+                        <div class="lesson-footer-nav">
+                            <button type="button" class="btn btn-secondary" id="prevLessonBtn" ${!prevItem ? "disabled style='opacity:0.45; cursor:not-allowed;'" : ""}>
+                                &larr; ${prevItem ? `Previous: ${escapeHtml(prevItem.lesson.title)}` : "Previous Lesson"}
+                            </button>
+                            <button type="button" class="btn btn-ghost" id="bottomBackTopicsBtn">Topic List</button>
+                            <button type="button" class="btn btn-primary" id="nextLessonBtn" ${!nextItem ? "disabled style='opacity:0.45; cursor:not-allowed;'" : ""}>
+                                ${nextItem ? `Next: ${escapeHtml(nextItem.lesson.title)}` : "Next Lesson"} &rarr;
+                            </button>
+                        </div>
+                    </article>
+                </div>
             `;
 
             attachCopyButtons(document.getElementById("lessonArticleBody"));
+
+            root.querySelectorAll("[data-side-mod]").forEach(btn => {
+                btn.addEventListener("click", () => {
+                    const mIdx = Number(btn.dataset.sideMod);
+                    if (uiState.expandedModules.has(mIdx)) uiState.expandedModules.delete(mIdx);
+                    else uiState.expandedModules.add(mIdx);
+                    const grp = btn.closest(".side-mod-group");
+                    const nowOpen = uiState.expandedModules.has(mIdx);
+                    grp.classList.toggle("open", nowOpen);
+                    btn.setAttribute("aria-expanded", String(nowOpen));
+                    btn.lastElementChild.innerHTML = nowOpen ? "&#9662;" : "&#9656;";
+                });
+            });
+
+            root.querySelectorAll("[data-side-flat]").forEach(btn => {
+                btn.addEventListener("click", () => openLesson(Number(btn.dataset.sideFlat)));
+            });
 
             const goBackToOutline = () => {
                 renderOutline();
@@ -576,12 +655,8 @@ window.TECHSPACE_COURSES = window.TECHSPACE_COURSES || {};
                 openLesson(flatIdx);
             };
 
-            if (prevItem) {
-                document.getElementById("prevLessonBtn").onclick = () => openLesson(flatIdx - 1);
-            }
-            if (nextItem) {
-                document.getElementById("nextLessonBtn").onclick = () => openLesson(flatIdx + 1);
-            }
+            if (prevItem) document.getElementById("prevLessonBtn").onclick = () => openLesson(flatIdx - 1);
+            if (nextItem) document.getElementById("nextLessonBtn").onclick = () => openLesson(flatIdx + 1);
             window.scrollTo({ top: 0, behavior: "smooth" });
         }
 
