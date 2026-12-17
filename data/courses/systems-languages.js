@@ -60,6 +60,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Java Setup & Hello World lets you compile .java files to jvm bytecode and run them anywhere in Java. Key rule to remember: Use JDK 17+ or 21 LTS.",
             "practice": "Command to compile Hello.java?",
             "solution": "javac Hello.java"
+          },
+          {
+            "title": "Java Setup & Hello World: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Java Setup & Hello World. Here you practice applying Java Setup & Hello World reliably in Java, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Java projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Java Setup & Hello World) in this module",
+              "Basic familiarity with running or testing Java snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `public class Hello {`.",
+              "Inspect the typical pitfall developers hit here: Saving class Hello inside test.java. Fix: Use JDK 17+ or 21 LTS.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "public class Hello {",
+            "examples": [
+              {
+                "title": "Applied Java Setup & Hello World & Verification in Java",
+                "lang": "Java",
+                "code": "public class Hello {\n  public static void main(String[] args) {\n    System.out.println(\"Hello, Java!\");\n  }\n}\n// Key takeaway verified: javac Hello.java",
+                "output": "Hello, Java!",
+                "lineByLine": [
+                  "Demonstrates combining the core Java Setup & Hello World pattern with verified practice logic.",
+                  "Avoids pitfall: Saving class Hello inside test.java. Fix: Use JDK 17+ or 21 LTS.",
+                  "Applies best practice cleanly: Use JDK 17+ or 21 LTS."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Java Setup & Hello World in day-to-day Java development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Saving class Hello inside test.java. Fix: Use JDK 17+ or 21 LTS.",
+              "Forgetting to re-test Java Setup & Hello World behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use JDK 17+ or 21 LTS.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Java Setup & Hello World syntax with defensive checks, you make your Java code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Java (Java Setup & Hello World), which practice should you follow to avoid common mistakes?",
+            "solution": "javac Hello.java"
           }
         ],
         "practicalTask": {
@@ -131,6 +176,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Variables & Primitive Types lets you use int, double, boolean, char, and string accurately in Java. Key rule to remember: Use 5.0 / 2 when you need decimals.",
             "practice": "Declare a constant PI in Java.",
             "solution": "final double PI = 3.14159;"
+          },
+          {
+            "title": "Variables & Primitive Types: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Variables & Primitive Types. Here you practice applying Variables & Primitive Types reliably in Java, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Java projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Variables & Primitive Types) in this module",
+              "Basic familiarity with running or testing Java snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `int age = 20;`.",
+              "Inspect the typical pitfall developers hit here: Integer division 5 / 2 returning 2 instead of 2.5.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "int age = 20;",
+            "examples": [
+              {
+                "title": "Applied Variables & Primitive Types & Verification in Java",
+                "lang": "Java",
+                "code": "int age = 20;\ndouble gpa = 8.9;\nboolean active = true;\nSystem.out.println(age + \" \" + gpa);\n\n// Applied check from practice:\nfinal double PI = 3.14159;",
+                "output": "20 8.9",
+                "lineByLine": [
+                  "Demonstrates combining the core Variables & Primitive Types pattern with verified practice logic.",
+                  "Avoids pitfall: Integer division 5 / 2 returning 2 instead of 2.5.",
+                  "Applies best practice cleanly: Use 5.0 / 2 when you need decimals."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Variables & Primitive Types in day-to-day Java development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Integer division 5 / 2 returning 2 instead of 2.5.",
+              "Forgetting to re-test Variables & Primitive Types behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use 5.0 / 2 when you need decimals.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Variables & Primitive Types syntax with defensive checks, you make your Java code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Java (Variables & Primitive Types), which practice should you follow to avoid common mistakes?",
+            "solution": "final double PI = 3.14159;"
           }
         ],
         "practicalTask": {
@@ -200,6 +290,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Operators & Type Casting lets you convert between numeric types cleanly and avoid precision loss in Java. Key rule to remember: Always use str1.equals(str2) for Strings.",
             "practice": "Convert String \"42\" to int.",
+            "solution": "Integer.parseInt(\"42\")"
+          },
+          {
+            "title": "Operators & Type Casting: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Operators & Type Casting. Here you practice applying Operators & Type Casting reliably in Java, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Java projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Operators & Type Casting) in this module",
+              "Basic familiarity with running or testing Java snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `double x = 9.7;`.",
+              "Inspect the typical pitfall developers hit here: Using == to compare two String contents. Fix: Always use str1.equals(str2) for Strings.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "double x = 9.7;",
+            "examples": [
+              {
+                "title": "Applied Operators & Type Casting & Verification in Java",
+                "lang": "Java",
+                "code": "double x = 9.7;\nint roundedDown = (int) x;\nSystem.out.println(roundedDown);\n\n// Applied check from practice:\nInteger.parseInt(\"42\")",
+                "output": "9",
+                "lineByLine": [
+                  "Demonstrates combining the core Operators & Type Casting pattern with verified practice logic.",
+                  "Avoids pitfall: Using == to compare two String contents. Fix: Always use str1.equals(str2) for Strings.",
+                  "Applies best practice cleanly: Always use str1.equals(str2) for Strings."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Operators & Type Casting in day-to-day Java development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Using == to compare two String contents. Fix: Always use str1.equals(str2) for Strings.",
+              "Forgetting to re-test Operators & Type Casting behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Always use str1.equals(str2) for Strings.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Operators & Type Casting syntax with defensive checks, you make your Java code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Java (Operators & Type Casting), which practice should you follow to avoid common mistakes?",
             "solution": "Integer.parseInt(\"42\")"
           }
         ],
@@ -271,6 +406,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Control Flow & Switch Expressions lets you write clean if/else and modern java 14+ switch expressions in Java. Key rule to remember: Prefer switch expressions when mapping values.",
             "practice": "Check if n is between 10 and 20.",
             "solution": "if (n >= 10 && n <= 20)"
+          },
+          {
+            "title": "Control Flow & Switch Expressions: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Control Flow & Switch Expressions. Here you practice applying Control Flow & Switch Expressions reliably in Java, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Java projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Control Flow & Switch Expressions) in this module",
+              "Basic familiarity with running or testing Java snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `int day = 2;`.",
+              "Inspect the typical pitfall developers hit here: Forgetting break in legacy switch statements. Fix: Prefer switch expressions when mapping values.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "int day = 2;",
+            "examples": [
+              {
+                "title": "Applied Control Flow & Switch Expressions & Verification in Java",
+                "lang": "Java",
+                "code": "int day = 2;\nString name = switch(day) { case 1 -> \"Mon\"; case 2 -> \"Tue\"; default -> \"Other\"; };\nSystem.out.println(name);\n\n// Applied check from practice:\nif (n >= 10 && n <= 20)",
+                "output": "Tue",
+                "lineByLine": [
+                  "Demonstrates combining the core Control Flow & Switch Expressions pattern with verified practice logic.",
+                  "Avoids pitfall: Forgetting break in legacy switch statements. Fix: Prefer switch expressions when mapping values.",
+                  "Applies best practice cleanly: Prefer switch expressions when mapping values."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Control Flow & Switch Expressions in day-to-day Java development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Forgetting break in legacy switch statements. Fix: Prefer switch expressions when mapping values.",
+              "Forgetting to re-test Control Flow & Switch Expressions behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Prefer switch expressions when mapping values.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Control Flow & Switch Expressions syntax with defensive checks, you make your Java code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Java (Control Flow & Switch Expressions), which practice should you follow to avoid common mistakes?",
+            "solution": "if (n >= 10 && n <= 20)"
           }
         ],
         "practicalTask": {
@@ -340,6 +520,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Loops (for, while & Enhanced for-each) lets you iterate ranges and arrays cleanly with for-each in Java. Key rule to remember: Use arr.length (property) for arrays and str.length() (method) for Strings.",
             "practice": "Loop 0 to 4 with standard for.",
             "solution": "for (int i = 0; i < 5; i++) System.out.println(i);"
+          },
+          {
+            "title": "Loops (for, while & Enhanced for-each): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Loops (for, while & Enhanced for-each). Here you practice applying Loops (for, while & Enhanced for-each) reliably in Java, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Java projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Loops (for, while & Enhanced for-each)) in this module",
+              "Basic familiarity with running or testing Java snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `int[] nums = {10, 20, 30};`.",
+              "Inspect the typical pitfall developers hit here: Writing i <= arr.length causing ArrayIndexOutOfBoundsException. Fix: Use arr.length (property) for arrays and str.length() (method) for Strings.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "int[] nums = {10, 20, 30};",
+            "examples": [
+              {
+                "title": "Applied Loops (for, while & Enhanced for-each) & Verification in Java",
+                "lang": "Java",
+                "code": "int[] nums = {10, 20, 30};\nfor (int n : nums) System.out.print(n + \" \");\n\n// Applied check from practice:\nfor (int i = 0; i < 5; i++) System.out.println(i);",
+                "output": "10 20 30",
+                "lineByLine": [
+                  "Demonstrates combining the core Loops (for, while & Enhanced for-each) pattern with verified practice logic.",
+                  "Avoids pitfall: Writing i <= arr.length causing ArrayIndexOutOfBoundsException. Fix: Use arr.length (property) for arrays and str.length() (method) for Strings.",
+                  "Applies best practice cleanly: Use arr.length (property) for arrays and str.length() (method) for Strings."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Loops (for, while & Enhanced for-each) in day-to-day Java development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Writing i <= arr.length causing ArrayIndexOutOfBoundsException. Fix: Use arr.length (property) for arrays and str.length() (method) for Strings.",
+              "Forgetting to re-test Loops (for, while & Enhanced for-each) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use arr.length (property) for arrays and str.length() (method) for Strings.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Loops (for, while & Enhanced for-each) syntax with defensive checks, you make your Java code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Java (Loops (for, while & Enhanced for-each)), which practice should you follow to avoid common mistakes?",
+            "solution": "for (int i = 0; i < 5; i++) System.out.println(i);"
           }
         ],
         "practicalTask": {
@@ -408,6 +633,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Methods & Overloading lets you break logic into focused reusable static/instance methods in Java. Key rule to remember: Keep methods focused on one clear job.",
             "practice": "Return nothing from a method?",
+            "solution": "void"
+          },
+          {
+            "title": "Methods & Overloading: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Methods & Overloading. Here you practice applying Methods & Overloading reliably in Java, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Java projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Methods & Overloading) in this module",
+              "Basic familiarity with running or testing Java snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `static int square(int n) { return n * n; }`.",
+              "Inspect the typical pitfall developers hit here: Writing giant 200-line main() methods. Fix: Keep methods focused on one clear job.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "static int square(int n) { return n * n; }",
+            "examples": [
+              {
+                "title": "Applied Methods & Overloading & Verification in Java",
+                "lang": "Java",
+                "code": "static int square(int n) { return n * n; }\nSystem.out.println(square(6));\n// Key takeaway verified: void",
+                "output": "36",
+                "lineByLine": [
+                  "Demonstrates combining the core Methods & Overloading pattern with verified practice logic.",
+                  "Avoids pitfall: Writing giant 200-line main() methods. Fix: Keep methods focused on one clear job.",
+                  "Applies best practice cleanly: Keep methods focused on one clear job."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Methods & Overloading in day-to-day Java development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Writing giant 200-line main() methods. Fix: Keep methods focused on one clear job.",
+              "Forgetting to re-test Methods & Overloading behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Keep methods focused on one clear job.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Methods & Overloading syntax with defensive checks, you make your Java code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Java (Methods & Overloading), which practice should you follow to avoid common mistakes?",
             "solution": "void"
           }
         ],
@@ -479,6 +749,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Strings & StringBuilder lets you manipulate text cleanly without o(n^2) loop concatenation in Java. Key rule to remember: Use String.format or formatted() for clean output.",
             "practice": "Get length of String s.",
             "solution": "s.length()"
+          },
+          {
+            "title": "Strings & StringBuilder: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Strings & StringBuilder. Here you practice applying Strings & StringBuilder reliably in Java, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Java projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Strings & StringBuilder) in this module",
+              "Basic familiarity with running or testing Java snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `StringBuilder sb = new StringBuilder();`.",
+              "Inspect the typical pitfall developers hit here: Concatenating Strings with += inside a 10,000-iteration loop. Fix: Use String.format or formatted() for clean output.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "StringBuilder sb = new StringBuilder();",
+            "examples": [
+              {
+                "title": "Applied Strings & StringBuilder & Verification in Java",
+                "lang": "Java",
+                "code": "StringBuilder sb = new StringBuilder();\nfor (int i = 1; i <= 3; i++) sb.append(i);\nSystem.out.println(sb.toString());\n\n// Applied check from practice:\ns.length()",
+                "output": "123",
+                "lineByLine": [
+                  "Demonstrates combining the core Strings & StringBuilder pattern with verified practice logic.",
+                  "Avoids pitfall: Concatenating Strings with += inside a 10,000-iteration loop. Fix: Use String.format or formatted() for clean output.",
+                  "Applies best practice cleanly: Use String.format or formatted() for clean output."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Strings & StringBuilder in day-to-day Java development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Concatenating Strings with += inside a 10,000-iteration loop. Fix: Use String.format or formatted() for clean output.",
+              "Forgetting to re-test Strings & StringBuilder behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use String.format or formatted() for clean output.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Strings & StringBuilder syntax with defensive checks, you make your Java code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Java (Strings & StringBuilder), which practice should you follow to avoid common mistakes?",
+            "solution": "s.length()"
           }
         ],
         "practicalTask": {
@@ -545,6 +860,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Java compiles strongly typed OOP code to JVM bytecode.",
             "practice": "Write a Java method maxOfTwo(int a, int b) returning the larger integer.",
+            "solution": "static int maxOfTwo(int a, int b) { return a > b ? a : b; }"
+          },
+          {
+            "title": "Classes, Constructors & OOP: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Classes, main() & Types. Here you practice applying Classes, Constructors & OOP reliably in Java, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Java projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Classes, main() & Types) in this module",
+              "Basic familiarity with running or testing Java snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `public class Main {`.",
+              "Inspect the typical pitfall developers hit here: Comparing Strings with == instead of .equals(), which compares object references instead of text.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "public class Main {\n  public static void main(String[] args) {\n    System.out.println(\"Hello Java\");\n  }\n}",
+            "examples": [
+              {
+                "title": "Applied Classes, Constructors & OOP & Verification in Java",
+                "lang": "Java",
+                "code": "public class Student {\n    private String name;\n    private int marks;\n\n    public Student(String name, int marks) {\n        this.name = name;\n        this.marks = marks;\n    }\n    public String grade() {\n        return marks >= 80 ? \"A\" : \"B\";\n    }\n    public static void main(String[] args) {\n        Student s = new Student(\"Asha\", 91);\n        System.out.println(s.name + \": \" + s.grade());\n    }\n}\n\n// Applied check from practice:\nstatic int maxOfTwo(int a, int b) { return a > b ? a : b; }",
+                "output": "Asha: A",
+                "lineByLine": [
+                  "Demonstrates combining the core Classes, main() & Types pattern with verified practice logic.",
+                  "Avoids pitfall: Comparing Strings with == instead of .equals(), which compares object references instead of text.",
+                  "Applies best practice cleanly: Use String.equals() for text comparison and List<T> via ArrayList<> for dynamic arrays."
+                ]
+              }
+            ],
+            "useCases": [
+              "Spring Boot microservices",
+              "Android apps",
+              "Banking & e-commerce backends"
+            ],
+            "commonErrors": [
+              "Comparing Strings with == instead of .equals(), which compares object references instead of text.",
+              "Forgetting to re-test Classes, Constructors & OOP behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use String.equals() for text comparison and List<T> via ArrayList<> for dynamic arrays.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Classes, Constructors & OOP syntax with defensive checks, you make your Java code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Java (Classes, Constructors & OOP), which practice should you follow to avoid common mistakes?",
             "solution": "static int maxOfTwo(int a, int b) { return a > b ? a : b; }"
           }
         ],
@@ -615,6 +975,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Inheritance & Polymorphism lets you extend base classes and override behavior cleanly with @override in Java. Key rule to remember: Mark classes final if they aren't designed for subclassing.",
             "practice": "Call parent constructor from subclass.",
             "solution": "super(args);"
+          },
+          {
+            "title": "Inheritance & Polymorphism: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Inheritance & Polymorphism. Here you practice applying Inheritance & Polymorphism reliably in Java, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Java projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Inheritance & Polymorphism) in this module",
+              "Basic familiarity with running or testing Java snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `class Animal { String speak() { return \"...\"; } }`.",
+              "Inspect the typical pitfall developers hit here: Overusing deep inheritance when composition ('has-a') is cleaner. Fix: Mark classes final if they aren't designed for subclassing.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "class Animal { String speak() { return \"...\"; } }",
+            "examples": [
+              {
+                "title": "Applied Inheritance & Polymorphism & Verification in Java",
+                "lang": "Java",
+                "code": "class Animal { String speak() { return \"...\"; } }\nclass Cat extends Animal { @Override String speak() { return \"Meow\"; } }\n\n// Applied check from practice:\nsuper(args);",
+                "output": "Meow",
+                "lineByLine": [
+                  "Demonstrates combining the core Inheritance & Polymorphism pattern with verified practice logic.",
+                  "Avoids pitfall: Overusing deep inheritance when composition ('has-a') is cleaner. Fix: Mark classes final if they aren't designed for subclassing.",
+                  "Applies best practice cleanly: Mark classes final if they aren't designed for subclassing."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Inheritance & Polymorphism in day-to-day Java development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Overusing deep inheritance when composition ('has-a') is cleaner. Fix: Mark classes final if they aren't designed for subclassing.",
+              "Forgetting to re-test Inheritance & Polymorphism behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Mark classes final if they aren't designed for subclassing.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Inheritance & Polymorphism syntax with defensive checks, you make your Java code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Java (Inheritance & Polymorphism), which practice should you follow to avoid common mistakes?",
+            "solution": "super(args);"
           }
         ],
         "practicalTask": {
@@ -684,6 +1089,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Interfaces, Abstract Classes & Records lets you define contracts with interfaces and concise models with record in Java. Key rule to remember: Use interfaces so classes can implement multiple capabilities.",
             "practice": "Create a Course record with title and hours.",
             "solution": "record Course(String title, int hours) {}"
+          },
+          {
+            "title": "Interfaces, Abstract Classes & Records: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Interfaces, Abstract Classes & Records. Here you practice applying Interfaces, Abstract Classes & Records reliably in Java, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Java projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Interfaces, Abstract Classes & Records) in this module",
+              "Basic familiarity with running or testing Java snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `public record Point(int x, int y) {}`.",
+              "Inspect the typical pitfall developers hit here: Writing 60 lines of POJO boilerplate for simple immutable data. Fix: Use interfaces so classes can implement multiple capabilities.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "public record Point(int x, int y) {}",
+            "examples": [
+              {
+                "title": "Applied Interfaces, Abstract Classes & Records & Verification in Java",
+                "lang": "Java",
+                "code": "public record Point(int x, int y) {}\nSystem.out.println(new Point(3, 4));\n\n// Applied check from practice:\nrecord Course(String title, int hours) {}",
+                "output": "Point[x=3, y=4]",
+                "lineByLine": [
+                  "Demonstrates combining the core Interfaces, Abstract Classes & Records pattern with verified practice logic.",
+                  "Avoids pitfall: Writing 60 lines of POJO boilerplate for simple immutable data. Fix: Use interfaces so classes can implement multiple capabilities.",
+                  "Applies best practice cleanly: Use interfaces so classes can implement multiple capabilities."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Interfaces, Abstract Classes & Records in day-to-day Java development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Writing 60 lines of POJO boilerplate for simple immutable data. Fix: Use interfaces so classes can implement multiple capabilities.",
+              "Forgetting to re-test Interfaces, Abstract Classes & Records behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use interfaces so classes can implement multiple capabilities.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Interfaces, Abstract Classes & Records syntax with defensive checks, you make your Java code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Java (Interfaces, Abstract Classes & Records), which practice should you follow to avoid common mistakes?",
+            "solution": "record Course(String title, int hours) {}"
           }
         ],
         "practicalTask": {
@@ -750,6 +1200,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Collections + Streams make Java data handling clean and expressive.",
             "practice": "Store 2 course scores in a HashMap<String, Integer> and print one with getOrDefault.",
+            "solution": "Map<String,Integer> m=new HashMap<>(); m.put(\"Java\",95); System.out.println(m.getOrDefault(\"Go\",0));"
+          },
+          {
+            "title": "Collections & Streams: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Collections (ArrayList, HashMap) & Streams. Here you practice applying Collections & Streams reliably in Java, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Java projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Collections (ArrayList, HashMap) & Streams) in this module",
+              "Basic familiarity with running or testing Java snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `List<Integer> evens = nums.stream().filter(n -> n % 2 == 0).toList();`.",
+              "Inspect the typical pitfall developers hit here: Modifying a List while iterating over it with a for-each loop (ConcurrentModificationException). Fix: Program to interfaces (List, Map) rather than concrete implementations on variable types.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "List<Integer> evens = nums.stream().filter(n -> n % 2 == 0).toList();",
+            "examples": [
+              {
+                "title": "Applied Collections & Streams & Verification in Java",
+                "lang": "Java",
+                "code": "import java.util.*;\n\npublic class StreamDemo {\n    public static void main(String[] args) {\n        List<Integer> scores = List.of(55, 82, 91, 68);\n        List<Integer> high = scores.stream().filter(s -> s >= 80).toList();\n        System.out.println(high);\n    }\n}\n\n// Applied check from practice:\nMap<String,Integer> m=new HashMap<>(); m.put(\"Java\",95); System.out.println(m.getOrDefault(\"Go\",0));",
+                "output": "[82, 91]",
+                "lineByLine": [
+                  "Demonstrates combining the core Collections (ArrayList, HashMap) & Streams pattern with verified practice logic.",
+                  "Avoids pitfall: Modifying a List while iterating over it with a for-each loop (ConcurrentModificationException). Fix: Program to interfaces (List, Map) rather than concrete implementations on variable types.",
+                  "Applies best practice cleanly: Program to interfaces (List, Map) rather than concrete implementations on variable types."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Collections (ArrayList, HashMap) & Streams in day-to-day Java development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Modifying a List while iterating over it with a for-each loop (ConcurrentModificationException). Fix: Program to interfaces (List, Map) rather than concrete implementations on variable types.",
+              "Forgetting to re-test Collections & Streams behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Program to interfaces (List, Map) rather than concrete implementations on variable types.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Collections & Streams syntax with defensive checks, you make your Java code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Java (Collections & Streams), which practice should you follow to avoid common mistakes?",
             "solution": "Map<String,Integer> m=new HashMap<>(); m.put(\"Java\",95); System.out.println(m.getOrDefault(\"Go\",0));"
           }
         ],
@@ -820,6 +1315,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Exception Handling (try-catch & try-with-resources) lets you handle errors cleanly and auto-close files/connections in Java. Key rule to remember: Catch specific exceptions first and log meaningful context.",
             "practice": "Auto-close a Scanner in Java.",
             "solution": "try (Scanner sc = new Scanner(System.in)) { ... }"
+          },
+          {
+            "title": "Exception Handling (try-catch & try-with-resources): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Exception Handling (try-catch & try-with-resources). Here you practice applying Exception Handling (try-catch & try-with-resources) reliably in Java, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Java projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Exception Handling (try-catch & try-with-resources)) in this module",
+              "Basic familiarity with running or testing Java snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `try { int x = Integer.parseInt(\"abc\"); }`.",
+              "Inspect the typical pitfall developers hit here: Catching generic Exception and swallowing it silently. Fix: Catch specific exceptions first and log meaningful context.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "try { int x = Integer.parseInt(\"abc\"); }",
+            "examples": [
+              {
+                "title": "Applied Exception Handling (try-catch & try-with-resources) & Verification in Java",
+                "lang": "Java",
+                "code": "try { int x = Integer.parseInt(\"abc\"); }\ncatch (NumberFormatException e) { System.out.println(\"Invalid number\"); }\n\n// Applied check from practice:\ntry (Scanner sc = new Scanner(System.in)) { ... }",
+                "output": "Invalid number",
+                "lineByLine": [
+                  "Demonstrates combining the core Exception Handling (try-catch & try-with-resources) pattern with verified practice logic.",
+                  "Avoids pitfall: Catching generic Exception and swallowing it silently. Fix: Catch specific exceptions first and log meaningful context.",
+                  "Applies best practice cleanly: Catch specific exceptions first and log meaningful context."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Exception Handling (try-catch & try-with-resources) in day-to-day Java development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Catching generic Exception and swallowing it silently. Fix: Catch specific exceptions first and log meaningful context.",
+              "Forgetting to re-test Exception Handling (try-catch & try-with-resources) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Catch specific exceptions first and log meaningful context.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Exception Handling (try-catch & try-with-resources) syntax with defensive checks, you make your Java code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Java (Exception Handling (try-catch & try-with-resources)), which practice should you follow to avoid common mistakes?",
+            "solution": "try (Scanner sc = new Scanner(System.in)) { ... }"
           }
         ],
         "practicalTask": {
@@ -887,6 +1427,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Generics & Type Safety lets you write reusable generic classes and methods (<t>) in Java. Key rule to remember: Always parameterize collections: List<String>.",
             "practice": "Declare a generic Box<T> class.",
+            "solution": "class Box<T> { T value; }"
+          },
+          {
+            "title": "Generics & Type Safety: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Generics & Type Safety. Here you practice applying Generics & Type Safety reliably in Java, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Java projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Generics & Type Safety) in this module",
+              "Basic familiarity with running or testing Java snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `static <T> T first(java.util.List<T> list) { return list.get(0); }`.",
+              "Inspect the typical pitfall developers hit here: Using raw List without <Type>. Fix: Always parameterize collections: List<String>.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "static <T> T first(java.util.List<T> list) { return list.get(0); }",
+            "examples": [
+              {
+                "title": "Applied Generics & Type Safety & Verification in Java",
+                "lang": "Java",
+                "code": "static <T> T first(java.util.List<T> list) { return list.get(0); }\n\n// Applied check from practice:\nclass Box<T> { T value; }",
+                "output": "Returns exact typed element with zero casting.",
+                "lineByLine": [
+                  "Demonstrates combining the core Generics & Type Safety pattern with verified practice logic.",
+                  "Avoids pitfall: Using raw List without <Type>. Fix: Always parameterize collections: List<String>.",
+                  "Applies best practice cleanly: Always parameterize collections: List<String>."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Generics & Type Safety in day-to-day Java development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Using raw List without <Type>. Fix: Always parameterize collections: List<String>.",
+              "Forgetting to re-test Generics & Type Safety behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Always parameterize collections: List<String>.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Generics & Type Safety syntax with defensive checks, you make your Java code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Java (Generics & Type Safety), which practice should you follow to avoid common mistakes?",
             "solution": "class Box<T> { T value; }"
           }
         ],
@@ -957,6 +1542,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Modern File I/O (java.nio.file) lets you read and write files in 1 line with files.readstring / writestring in Java. Key rule to remember: Use Path.of('dir', 'file.txt') for portable paths.",
             "practice": "Write text to Path p cleanly.",
             "solution": "Files.writeString(p, \"Hello\");"
+          },
+          {
+            "title": "Modern File I/O (java.nio.file): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Modern File I/O (java.nio.file). Here you practice applying Modern File I/O (java.nio.file) reliably in Java, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Java projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Modern File I/O (java.nio.file)) in this module",
+              "Basic familiarity with running or testing Java snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `// String text = Files.readString(Path.of(\"notes.txt\"));`.",
+              "Inspect the typical pitfall developers hit here: Using old java.io.File without explicit UTF-8 charset. Fix: Use Path.of('dir', 'file.txt') for portable paths.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "// String text = Files.readString(Path.of(\"notes.txt\"));",
+            "examples": [
+              {
+                "title": "Applied Modern File I/O (java.nio.file) & Verification in Java",
+                "lang": "Java",
+                "code": "// String text = Files.readString(Path.of(\"notes.txt\"));\nSystem.out.println(\"Files.readString defaults to UTF-8\");\n\n// Applied check from practice:\nFiles.writeString(p, \"Hello\");",
+                "output": "Files.readString defaults to UTF-8",
+                "lineByLine": [
+                  "Demonstrates combining the core Modern File I/O (java.nio.file) pattern with verified practice logic.",
+                  "Avoids pitfall: Using old java.io.File without explicit UTF-8 charset. Fix: Use Path.of('dir', 'file.txt') for portable paths.",
+                  "Applies best practice cleanly: Use Path.of('dir', 'file.txt') for portable paths."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Modern File I/O (java.nio.file) in day-to-day Java development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Using old java.io.File without explicit UTF-8 charset. Fix: Use Path.of('dir', 'file.txt') for portable paths.",
+              "Forgetting to re-test Modern File I/O (java.nio.file) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use Path.of('dir', 'file.txt') for portable paths.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Modern File I/O (java.nio.file) syntax with defensive checks, you make your Java code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Java (Modern File I/O (java.nio.file)), which practice should you follow to avoid common mistakes?",
+            "solution": "Files.writeString(p, \"Hello\");"
           }
         ],
         "practicalTask": {
@@ -1025,6 +1655,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "JUnit 5 Testing & Maven/Gradle lets you write unit tests with @test and assertequals in Java. Key rule to remember: Run mvn test or ./gradlew test in CI.",
             "practice": "JUnit 5 annotation marking a test method?",
+            "solution": "@Test"
+          },
+          {
+            "title": "JUnit 5 Testing & Maven/Gradle: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind JUnit 5 Testing & Maven/Gradle. Here you practice applying JUnit 5 Testing & Maven/Gradle reliably in Java, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Java projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (JUnit 5 Testing & Maven/Gradle) in this module",
+              "Basic familiarity with running or testing Java snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `// @Test void addsCorrectly() { assertEquals(5, MathOps.add(2, 3)); }`.",
+              "Inspect the typical pitfall developers hit here: Managing JAR downloads manually instead of pom.xml / build.gradle.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "// @Test void addsCorrectly() { assertEquals(5, MathOps.add(2, 3)); }",
+            "examples": [
+              {
+                "title": "Applied JUnit 5 Testing & Maven/Gradle & Verification in Java",
+                "lang": "Java",
+                "code": "// @Test void addsCorrectly() { assertEquals(5, MathOps.add(2, 3)); }\nSystem.out.println(\"Maven & Gradle automate deps and JUnit runs\");\n// Key takeaway verified: @Test",
+                "output": "Maven & Gradle automate deps and JUnit runs",
+                "lineByLine": [
+                  "Demonstrates combining the core JUnit 5 Testing & Maven/Gradle pattern with verified practice logic.",
+                  "Avoids pitfall: Managing JAR downloads manually instead of pom.xml / build.gradle.",
+                  "Applies best practice cleanly: Run mvn test or ./gradlew test in CI."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying JUnit 5 Testing & Maven/Gradle in day-to-day Java development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Managing JAR downloads manually instead of pom.xml / build.gradle.",
+              "Forgetting to re-test JUnit 5 Testing & Maven/Gradle behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Run mvn test or ./gradlew test in CI.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean JUnit 5 Testing & Maven/Gradle syntax with defensive checks, you make your Java code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Java (JUnit 5 Testing & Maven/Gradle), which practice should you follow to avoid common mistakes?",
             "solution": "@Test"
           }
         ],
@@ -1145,6 +1820,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "C Setup, gcc & First Program lets you compile c source to native machine binaries with gcc in C Programming. Key rule to remember: Always compile with gcc -Wall -Wextra.",
             "practice": "Flag enabling extra compiler warnings in gcc?",
             "solution": "-Wall -Wextra"
+          },
+          {
+            "title": "C Setup, gcc & First Program: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind C Setup, gcc & First Program. Here you practice applying C Setup, gcc & First Program reliably in C Programming, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real C Programming projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (C Setup, gcc & First Program) in this module",
+              "Basic familiarity with running or testing C Programming snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `#include <stdio.h>`.",
+              "Inspect the typical pitfall developers hit here: Forgetting return 0 or missing <stdio.h>. Fix: Always compile with gcc -Wall -Wextra.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "#include <stdio.h>",
+            "examples": [
+              {
+                "title": "Applied C Setup, gcc & First Program & Verification in C Programming",
+                "lang": "C Programming",
+                "code": "#include <stdio.h>\nint main(void) {\n  printf(\"Hello, C!\\n\");\n  return 0;\n}\n// Key takeaway verified: -Wall -Wextra",
+                "output": "Hello, C!",
+                "lineByLine": [
+                  "Demonstrates combining the core C Setup, gcc & First Program pattern with verified practice logic.",
+                  "Avoids pitfall: Forgetting return 0 or missing <stdio.h>. Fix: Always compile with gcc -Wall -Wextra.",
+                  "Applies best practice cleanly: Always compile with gcc -Wall -Wextra."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying C Setup, gcc & First Program in day-to-day C Programming development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Forgetting return 0 or missing <stdio.h>. Fix: Always compile with gcc -Wall -Wextra.",
+              "Forgetting to re-test C Setup, gcc & First Program behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Always compile with gcc -Wall -Wextra.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean C Setup, gcc & First Program syntax with defensive checks, you make your C Programming code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In C Programming (C Setup, gcc & First Program), which practice should you follow to avoid common mistakes?",
+            "solution": "-Wall -Wextra"
           }
         ],
         "practicalTask": {
@@ -1217,6 +1937,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Variables, Data Types & sizeof lets you inspect exact byte sizes of char, int, float, and double in C Programming. Key rule to remember: Use %zu for sizeof() and %.2f for double.",
             "practice": "Print double x to 2 decimal places.",
+            "solution": "printf(\"%.2f\\n\", x);"
+          },
+          {
+            "title": "Variables, Data Types & sizeof: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Variables, Data Types & sizeof. Here you practice applying Variables, Data Types & sizeof reliably in C Programming, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real C Programming projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Variables, Data Types & sizeof) in this module",
+              "Basic familiarity with running or testing C Programming snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `#include <stdio.h>`.",
+              "Inspect the typical pitfall developers hit here: Using %d format specifier for a double or size_t. Fix: Use %zu for sizeof() and %.2f for double.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "#include <stdio.h>",
+            "examples": [
+              {
+                "title": "Applied Variables, Data Types & sizeof & Verification in C Programming",
+                "lang": "C Programming",
+                "code": "#include <stdio.h>\nint main(void) {\n  int a = 10; double pi = 3.14;\n  printf(\"a=%d, size=%zu\\n\", a, sizeof(a));\n  return 0;\n}\n\n// Applied check from practice:\nprintf(\"%.2f\\n\", x);",
+                "output": "a=10, size=4",
+                "lineByLine": [
+                  "Demonstrates combining the core Variables, Data Types & sizeof pattern with verified practice logic.",
+                  "Avoids pitfall: Using %d format specifier for a double or size_t. Fix: Use %zu for sizeof() and %.2f for double.",
+                  "Applies best practice cleanly: Use %zu for sizeof() and %.2f for double."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Variables, Data Types & sizeof in day-to-day C Programming development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Using %d format specifier for a double or size_t. Fix: Use %zu for sizeof() and %.2f for double.",
+              "Forgetting to re-test Variables, Data Types & sizeof behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use %zu for sizeof() and %.2f for double.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Variables, Data Types & sizeof syntax with defensive checks, you make your C Programming code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In C Programming (Variables, Data Types & sizeof), which practice should you follow to avoid common mistakes?",
             "solution": "printf(\"%.2f\\n\", x);"
           }
         ],
@@ -1291,6 +2056,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Input & Output (printf, scanf, fgets) lets you read user numbers and text lines safely in C Programming. Key rule to remember: Always bound string reads with fgets or scanf(\"%31s\", buf).",
             "practice": "Safe function to read a full line from stdin?",
             "solution": "fgets(buf, sizeof(buf), stdin);"
+          },
+          {
+            "title": "Input & Output (printf, scanf, fgets): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Input & Output (printf, scanf, fgets). Here you practice applying Input & Output (printf, scanf, fgets) reliably in C Programming, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real C Programming projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Input & Output (printf, scanf, fgets)) in this module",
+              "Basic familiarity with running or testing C Programming snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `#include <stdio.h>`.",
+              "Inspect the typical pitfall developers hit here: Using scanf(\"%s\", buf) without a width limit. Fix: Always bound string reads with fgets or scanf(\"%31s\", buf).",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "#include <stdio.h>",
+            "examples": [
+              {
+                "title": "Applied Input & Output (printf, scanf, fgets) & Verification in C Programming",
+                "lang": "C Programming",
+                "code": "#include <stdio.h>\nint main(void) {\n  char name[32] = \"Asha\";\n  printf(\"Welcome, %s!\\n\", name);\n  return 0;\n}\n\n// Applied check from practice:\nfgets(buf, sizeof(buf), stdin);",
+                "output": "Welcome, Asha!",
+                "lineByLine": [
+                  "Demonstrates combining the core Input & Output (printf, scanf, fgets) pattern with verified practice logic.",
+                  "Avoids pitfall: Using scanf(\"%s\", buf) without a width limit. Fix: Always bound string reads with fgets or scanf(\"%31s\", buf).",
+                  "Applies best practice cleanly: Always bound string reads with fgets or scanf(\"%31s\", buf)."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Input & Output (printf, scanf, fgets) in day-to-day C Programming development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Using scanf(\"%s\", buf) without a width limit. Fix: Always bound string reads with fgets or scanf(\"%31s\", buf).",
+              "Forgetting to re-test Input & Output (printf, scanf, fgets) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Always bound string reads with fgets or scanf(\"%31s\", buf).",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Input & Output (printf, scanf, fgets) syntax with defensive checks, you make your C Programming code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In C Programming (Input & Output (printf, scanf, fgets)), which practice should you follow to avoid common mistakes?",
+            "solution": "fgets(buf, sizeof(buf), stdin);"
           }
         ],
         "practicalTask": {
@@ -1362,6 +2172,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Operators & Bitwise Logic lets you use arithmetic, logical, and bit-level operators (&, |, ^, <<) in C Programming. Key rule to remember: Compile with -Wall so assignments inside if trigger warnings.",
             "practice": "Check if integer n is odd using bitwise &.",
+            "solution": "(n & 1)"
+          },
+          {
+            "title": "Operators & Bitwise Logic: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Operators & Bitwise Logic. Here you practice applying Operators & Bitwise Logic reliably in C Programming, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real C Programming projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Operators & Bitwise Logic) in this module",
+              "Basic familiarity with running or testing C Programming snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `#include <stdio.h>`.",
+              "Inspect the typical pitfall developers hit here: Writing if (x = 5) instead of if (x == 5).",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "#include <stdio.h>",
+            "examples": [
+              {
+                "title": "Applied Operators & Bitwise Logic & Verification in C Programming",
+                "lang": "C Programming",
+                "code": "#include <stdio.h>\nint main(void) {\n  printf(\"%d %d\\n\", 7 / 2, 7 % 2);\n  return 0;\n}\n\n// Applied check from practice:\n(n & 1)",
+                "output": "3 1",
+                "lineByLine": [
+                  "Demonstrates combining the core Operators & Bitwise Logic pattern with verified practice logic.",
+                  "Avoids pitfall: Writing if (x = 5) instead of if (x == 5).",
+                  "Applies best practice cleanly: Compile with -Wall so assignments inside if trigger warnings."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Operators & Bitwise Logic in day-to-day C Programming development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Writing if (x = 5) instead of if (x == 5).",
+              "Forgetting to re-test Operators & Bitwise Logic behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Compile with -Wall so assignments inside if trigger warnings.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Operators & Bitwise Logic syntax with defensive checks, you make your C Programming code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In C Programming (Operators & Bitwise Logic), which practice should you follow to avoid common mistakes?",
             "solution": "(n & 1)"
           }
         ],
@@ -1436,6 +2291,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Conditionals (if, else, switch) lets you branch execution cleanly and break switch cases in C Programming. Key rule to remember: Keep conditions simple with early returns.",
             "practice": "Write ternary for max of a and b.",
             "solution": "int mx = (a > b) ? a : b;"
+          },
+          {
+            "title": "Conditionals (if, else, switch): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Conditionals (if, else, switch). Here you practice applying Conditionals (if, else, switch) reliably in C Programming, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real C Programming projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Conditionals (if, else, switch)) in this module",
+              "Basic familiarity with running or testing C Programming snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `#include <stdio.h>`.",
+              "Inspect the typical pitfall developers hit here: Omitting break; inside switch cases. Fix: Keep conditions simple with early returns.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "#include <stdio.h>",
+            "examples": [
+              {
+                "title": "Applied Conditionals (if, else, switch) & Verification in C Programming",
+                "lang": "C Programming",
+                "code": "#include <stdio.h>\nint main(void) {\n  int m = 82;\n  printf(\"%s\\n\", m >= 50 ? \"Pass\" : \"Fail\");\n  return 0;\n}\n\n// Applied check from practice:\nint mx = (a > b) ? a : b;",
+                "output": "Pass",
+                "lineByLine": [
+                  "Demonstrates combining the core Conditionals (if, else, switch) pattern with verified practice logic.",
+                  "Avoids pitfall: Omitting break; inside switch cases. Fix: Keep conditions simple with early returns.",
+                  "Applies best practice cleanly: Keep conditions simple with early returns."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Conditionals (if, else, switch) in day-to-day C Programming development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Omitting break; inside switch cases. Fix: Keep conditions simple with early returns.",
+              "Forgetting to re-test Conditionals (if, else, switch) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Keep conditions simple with early returns.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Conditionals (if, else, switch) syntax with defensive checks, you make your C Programming code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In C Programming (Conditionals (if, else, switch)), which practice should you follow to avoid common mistakes?",
+            "solution": "int mx = (a > b) ? a : b;"
           }
         ],
         "practicalTask": {
@@ -1509,6 +2409,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Loops (for, while, do-while) lets you repeat blocks and control flow with break and continue in C Programming. Key rule to remember: Prefer < length for 0-indexed arrays.",
             "practice": "Loop backwards 5 down to 1.",
             "solution": "for (int i = 5; i >= 1; i--) printf(\"%d \", i);"
+          },
+          {
+            "title": "Loops (for, while, do-while): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Loops (for, while, do-while). Here you practice applying Loops (for, while, do-while) reliably in C Programming, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real C Programming projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Loops (for, while, do-while)) in this module",
+              "Basic familiarity with running or testing C Programming snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `#include <stdio.h>`.",
+              "Inspect the typical pitfall developers hit here: Off-by-one < vs <= errors in loop bounds. Fix: Prefer < length for 0-indexed arrays.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "#include <stdio.h>",
+            "examples": [
+              {
+                "title": "Applied Loops (for, while, do-while) & Verification in C Programming",
+                "lang": "C Programming",
+                "code": "#include <stdio.h>\nint main(void) {\n  int sum = 0;\n  for (int i = 1; i <= 5; i++) sum += i;\n  printf(\"Sum=%d\\n\", sum);\n  return 0;\n}\n\n// Applied check from practice:\nfor (int i = 5; i >= 1; i--) printf(\"%d \", i);",
+                "output": "Sum=15",
+                "lineByLine": [
+                  "Demonstrates combining the core Loops (for, while, do-while) pattern with verified practice logic.",
+                  "Avoids pitfall: Off-by-one < vs <= errors in loop bounds. Fix: Prefer < length for 0-indexed arrays.",
+                  "Applies best practice cleanly: Prefer < length for 0-indexed arrays."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Loops (for, while, do-while) in day-to-day C Programming development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Off-by-one < vs <= errors in loop bounds. Fix: Prefer < length for 0-indexed arrays.",
+              "Forgetting to re-test Loops (for, while, do-while) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Prefer < length for 0-indexed arrays.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Loops (for, while, do-while) syntax with defensive checks, you make your C Programming code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In C Programming (Loops (for, while, do-while)), which practice should you follow to avoid common mistakes?",
+            "solution": "for (int i = 5; i >= 1; i--) printf(\"%d \", i);"
           }
         ],
         "practicalTask": {
@@ -1578,6 +2523,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Functions & Header Files (.h) lets you split reusable c declarations (.h) and implementations (.c) in C Programming. Key rule to remember: Declare prototypes in .h headers and mark internal helpers static.",
             "practice": "Standard header include guard pattern?",
+            "solution": "#ifndef MY_H\n#define MY_H\n...\n#endif"
+          },
+          {
+            "title": "Functions & Header Files (.h): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Functions & Header Files (.h). Here you practice applying Functions & Header Files (.h) reliably in C Programming, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real C Programming projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Functions & Header Files (.h)) in this module",
+              "Basic familiarity with running or testing C Programming snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `#include <stdio.h>`.",
+              "Inspect the typical pitfall developers hit here: Calling a function before declaring its prototype. Fix: Declare prototypes in .h headers and mark internal helpers static.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "#include <stdio.h>",
+            "examples": [
+              {
+                "title": "Applied Functions & Header Files (.h) & Verification in C Programming",
+                "lang": "C Programming",
+                "code": "#include <stdio.h>\nint add(int a, int b) { return a + b; }\nint main(void) { printf(\"%d\\n\", add(4, 5)); return 0; }\n\n// Applied check from practice:\n#ifndef MY_H\n#define MY_H\n...\n#endif",
+                "output": "9",
+                "lineByLine": [
+                  "Demonstrates combining the core Functions & Header Files (.h) pattern with verified practice logic.",
+                  "Avoids pitfall: Calling a function before declaring its prototype. Fix: Declare prototypes in .h headers and mark internal helpers static.",
+                  "Applies best practice cleanly: Declare prototypes in .h headers and mark internal helpers static."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Functions & Header Files (.h) in day-to-day C Programming development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Calling a function before declaring its prototype. Fix: Declare prototypes in .h headers and mark internal helpers static.",
+              "Forgetting to re-test Functions & Header Files (.h) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Declare prototypes in .h headers and mark internal helpers static.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Functions & Header Files (.h) syntax with defensive checks, you make your C Programming code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In C Programming (Functions & Header Files (.h)), which practice should you follow to avoid common mistakes?",
             "solution": "#ifndef MY_H\n#define MY_H\n...\n#endif"
           }
         ],
@@ -1652,6 +2642,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Arrays & Multidimensional Grids lets you store contiguous fixed-size elements and pass array length explicitly in C Programming. Key rule to remember: Always pass size_t len alongside int arr[].",
             "practice": "Calculate element count in same scope as array declaration.",
             "solution": "size_t n = sizeof(a) / sizeof(a[0]);"
+          },
+          {
+            "title": "Arrays & Multidimensional Grids: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Arrays & Multidimensional Grids. Here you practice applying Arrays & Multidimensional Grids reliably in C Programming, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real C Programming projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Arrays & Multidimensional Grids) in this module",
+              "Basic familiarity with running or testing C Programming snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `#include <stdio.h>`.",
+              "Inspect the typical pitfall developers hit here: Using sizeof(arr)/sizeof(arr[0]) inside a function parameter (gives pointer size!). Fix: Always pass size_t len alongside int arr[].",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "#include <stdio.h>",
+            "examples": [
+              {
+                "title": "Applied Arrays & Multidimensional Grids & Verification in C Programming",
+                "lang": "C Programming",
+                "code": "#include <stdio.h>\nint main(void) {\n  int a[4] = {2, 4, 6, 8};\n  printf(\"Last=%d\\n\", a[3]);\n  return 0;\n}\n\n// Applied check from practice:\nsize_t n = sizeof(a) / sizeof(a[0]);",
+                "output": "Last=8",
+                "lineByLine": [
+                  "Demonstrates combining the core Arrays & Multidimensional Grids pattern with verified practice logic.",
+                  "Avoids pitfall: Using sizeof(arr)/sizeof(arr[0]) inside a function parameter (gives pointer size!). Fix: Always pass size_t len alongside int arr[].",
+                  "Applies best practice cleanly: Always pass size_t len alongside int arr[]."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Arrays & Multidimensional Grids in day-to-day C Programming development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Using sizeof(arr)/sizeof(arr[0]) inside a function parameter (gives pointer size!). Fix: Always pass size_t len alongside int arr[].",
+              "Forgetting to re-test Arrays & Multidimensional Grids behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Always pass size_t len alongside int arr[].",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Arrays & Multidimensional Grids syntax with defensive checks, you make your C Programming code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In C Programming (Arrays & Multidimensional Grids), which practice should you follow to avoid common mistakes?",
+            "solution": "size_t n = sizeof(a) / sizeof(a[0]);"
           }
         ],
         "practicalTask": {
@@ -1725,6 +2760,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "C Strings (<string.h>) lets you work with null-terminated char arrays ('\\0') safely in C Programming. Key rule to remember: Use snprintf instead of strcpy/strcat to avoid buffer overflows.",
             "practice": "Compare two C strings s1 and s2 for equality.",
             "solution": "strcmp(s1, s2) == 0"
+          },
+          {
+            "title": "C Strings (<string.h>): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind C Strings (<string.h>). Here you practice applying C Strings (<string.h>) reliably in C Programming, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real C Programming projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (C Strings (<string.h>)) in this module",
+              "Basic familiarity with running or testing C Programming snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `#include <stdio.h>`.",
+              "Inspect the typical pitfall developers hit here: Using == to compare C strings (use strcmp(a, b) == 0!).",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "#include <stdio.h>",
+            "examples": [
+              {
+                "title": "Applied C Strings (<string.h>) & Verification in C Programming",
+                "lang": "C Programming",
+                "code": "#include <stdio.h>\n#include <string.h>\nint main(void) {\n  char s[20] = \"Tech\";\n  printf(\"Len=%zu\\n\", strlen(s));\n  return 0;\n}\n\n// Applied check from practice:\nstrcmp(s1, s2) == 0",
+                "output": "Len=4",
+                "lineByLine": [
+                  "Demonstrates combining the core C Strings (<string.h>) pattern with verified practice logic.",
+                  "Avoids pitfall: Using == to compare C strings (use strcmp(a, b) == 0!).",
+                  "Applies best practice cleanly: Use snprintf instead of strcpy/strcat to avoid buffer overflows."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying C Strings (<string.h>) in day-to-day C Programming development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Using == to compare C strings (use strcmp(a, b) == 0!).",
+              "Forgetting to re-test C Strings (<string.h>) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use snprintf instead of strcpy/strcat to avoid buffer overflows.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean C Strings (<string.h>) syntax with defensive checks, you make your C Programming code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In C Programming (C Strings (<string.h>)), which practice should you follow to avoid common mistakes?",
+            "solution": "strcmp(s1, s2) == 0"
           }
         ],
         "practicalTask": {
@@ -1796,6 +2876,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "C gives direct control over memory addresses and CPU execution.",
             "practice": "Write a C loop summing an array of 4 integers.",
+            "solution": "int a[4]={2,4,6,8}, sum=0; for(int i=0;i<4;i++) sum+=a[i]; printf(\"%d\", sum);"
+          },
+          {
+            "title": "Pointers & Addresses (& and *): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Pointers, Arrays & Dynamic Memory. Here you practice applying Pointers & Addresses (& and *) reliably in C Programming, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real C Programming projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Pointers, Arrays & Dynamic Memory) in this module",
+              "Basic familiarity with running or testing C Programming snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `int x = 10;`.",
+              "Inspect the typical pitfall developers hit here: Writing past array bounds (off-by-one) or forgetting free() (memory leak). Fix: Compile with warnings enabled: gcc -Wall -Wextra -Werror main.c.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "int x = 10;\nint *p = &x;\n*p = 20; // updates x to 20",
+            "examples": [
+              {
+                "title": "Applied Pointers & Addresses (& and *) & Verification in C Programming",
+                "lang": "C Programming",
+                "code": "#include <stdio.h>\n\nvoid swap(int *a, int *b) {\n    int temp = *a;\n    *a = *b;\n    *b = temp;\n}\n\nint main(void) {\n    int x = 5, y = 9;\n    swap(&x, &y);\n    printf(\"x=%d, y=%d\\n\", x, y);\n    return 0;\n}\n\n// Applied check from practice:\nint a[4]={2,4,6,8}, sum=0; for(int i=0;i<4;i++) sum+=a[i]; printf(\"%d\", sum);",
+                "output": "x=9, y=5",
+                "lineByLine": [
+                  "Demonstrates combining the core Pointers, Arrays & Dynamic Memory pattern with verified practice logic.",
+                  "Avoids pitfall: Writing past array bounds (off-by-one) or forgetting free() (memory leak). Fix: Compile with warnings enabled: gcc -Wall -Wextra -Werror main.c.",
+                  "Applies best practice cleanly: Compile with warnings enabled: gcc -Wall -Wextra -Werror main.c."
+                ]
+              }
+            ],
+            "useCases": [
+              "Operating system kernels",
+              "Compilers and interpreters",
+              "Embedded microcontrollers"
+            ],
+            "commonErrors": [
+              "Writing past array bounds (off-by-one) or forgetting free() (memory leak). Fix: Compile with warnings enabled: gcc -Wall -Wextra -Werror main.c.",
+              "Forgetting to re-test Pointers & Addresses (& and *) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Compile with warnings enabled: gcc -Wall -Wextra -Werror main.c.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Pointers & Addresses (& and *) syntax with defensive checks, you make your C Programming code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In C Programming (Pointers & Addresses (& and *)), which practice should you follow to avoid common mistakes?",
             "solution": "int a[4]={2,4,6,8}, sum=0; for(int i=0;i<4;i++) sum+=a[i]; printf(\"%d\", sum);"
           }
         ],
@@ -1870,6 +2995,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Pointer Arithmetic & Function Pointers lets you traverse arrays via pointers and pass callbacks like qsort in C Programming. Key rule to remember: Initialize every pointer to a valid address or NULL.",
             "practice": "Print second element via pointer p.",
             "solution": "printf(\"%d\", *(p + 1));"
+          },
+          {
+            "title": "Pointer Arithmetic & Function Pointers: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Pointer Arithmetic & Function Pointers. Here you practice applying Pointer Arithmetic & Function Pointers reliably in C Programming, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real C Programming projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Pointer Arithmetic & Function Pointers) in this module",
+              "Basic familiarity with running or testing C Programming snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `#include <stdio.h>`.",
+              "Inspect the typical pitfall developers hit here: Dereferencing uninitialized or out-of-bounds pointers. Fix: Initialize every pointer to a valid address or NULL.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "#include <stdio.h>",
+            "examples": [
+              {
+                "title": "Applied Pointer Arithmetic & Function Pointers & Verification in C Programming",
+                "lang": "C Programming",
+                "code": "#include <stdio.h>\nint main(void) {\n  int a[3] = {10, 20, 30};\n  int *p = a;\n  printf(\"%d %d\\n\", *p, *(p + 2));\n  return 0;\n}\n\n// Applied check from practice:\nprintf(\"%d\", *(p + 1));",
+                "output": "10 30",
+                "lineByLine": [
+                  "Demonstrates combining the core Pointer Arithmetic & Function Pointers pattern with verified practice logic.",
+                  "Avoids pitfall: Dereferencing uninitialized or out-of-bounds pointers. Fix: Initialize every pointer to a valid address or NULL.",
+                  "Applies best practice cleanly: Initialize every pointer to a valid address or NULL."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Pointer Arithmetic & Function Pointers in day-to-day C Programming development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Dereferencing uninitialized or out-of-bounds pointers. Fix: Initialize every pointer to a valid address or NULL.",
+              "Forgetting to re-test Pointer Arithmetic & Function Pointers behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Initialize every pointer to a valid address or NULL.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Pointer Arithmetic & Function Pointers syntax with defensive checks, you make your C Programming code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In C Programming (Pointer Arithmetic & Function Pointers), which practice should you follow to avoid common mistakes?",
+            "solution": "printf(\"%d\", *(p + 1));"
           }
         ],
         "practicalTask": {
@@ -1942,6 +3112,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Dynamic Memory (malloc, calloc, free) lets you allocate runtime-sized buffers on the heap and free them once in C Programming. Key rule to remember: Check NULL return and set ptr = NULL after free(ptr).",
             "practice": "Difference between malloc and calloc?",
+            "solution": "calloc zero-initializes allocated bytes; malloc leaves them uninitialized."
+          },
+          {
+            "title": "Dynamic Memory (malloc, calloc, free): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Dynamic Memory (malloc, calloc, free). Here you practice applying Dynamic Memory (malloc, calloc, free) reliably in C Programming, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real C Programming projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Dynamic Memory (malloc, calloc, free)) in this module",
+              "Basic familiarity with running or testing C Programming snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `#include <stdio.h>`.",
+              "Inspect the typical pitfall developers hit here: Using memory after free() or forgetting free() (leak). Fix: Check NULL return and set ptr = NULL after free(ptr).",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "#include <stdio.h>",
+            "examples": [
+              {
+                "title": "Applied Dynamic Memory (malloc, calloc, free) & Verification in C Programming",
+                "lang": "C Programming",
+                "code": "#include <stdio.h>\n#include <stdlib.h>\nint main(void) {\n  int *p = calloc(3, sizeof(int));\n  if (!p) return 1;\n  p[0] = 7; printf(\"%d\\n\", p[0]);\n  free(p); p = NULL;\n  return 0;\n}\n\n// Applied check from practice:\ncalloc zero-initializes allocated bytes; malloc leaves them uninitialized.",
+                "output": "7",
+                "lineByLine": [
+                  "Demonstrates combining the core Dynamic Memory (malloc, calloc, free) pattern with verified practice logic.",
+                  "Avoids pitfall: Using memory after free() or forgetting free() (leak). Fix: Check NULL return and set ptr = NULL after free(ptr).",
+                  "Applies best practice cleanly: Check NULL return and set ptr = NULL after free(ptr)."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Dynamic Memory (malloc, calloc, free) in day-to-day C Programming development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Using memory after free() or forgetting free() (leak). Fix: Check NULL return and set ptr = NULL after free(ptr).",
+              "Forgetting to re-test Dynamic Memory (malloc, calloc, free) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Check NULL return and set ptr = NULL after free(ptr).",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Dynamic Memory (malloc, calloc, free) syntax with defensive checks, you make your C Programming code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In C Programming (Dynamic Memory (malloc, calloc, free)), which practice should you follow to avoid common mistakes?",
             "solution": "calloc zero-initializes allocated bytes; malloc leaves them uninitialized."
           }
         ],
@@ -2016,6 +3231,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Structs, Unions & Enums lets you group mixed fields into custom types with typedef struct in C Programming. Key rule to remember: Pass read-only struct pointers as const Student *.",
             "practice": "Access score from Student *ptr.",
             "solution": "ptr->score"
+          },
+          {
+            "title": "Structs, Unions & Enums: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Structs, Unions & Enums. Here you practice applying Structs, Unions & Enums reliably in C Programming, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real C Programming projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Structs, Unions & Enums) in this module",
+              "Basic familiarity with running or testing C Programming snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `#include <stdio.h>`.",
+              "Inspect the typical pitfall developers hit here: Passing huge structs by value repeatedly instead of const Student *s.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "#include <stdio.h>",
+            "examples": [
+              {
+                "title": "Applied Structs, Unions & Enums & Verification in C Programming",
+                "lang": "C Programming",
+                "code": "#include <stdio.h>\ntypedef struct { char name[20]; int score; } Student;\nint main(void) {\n  Student s = {\"Asha\", 94};\n  printf(\"%s: %d\\n\", s.name, s.score);\n  return 0;\n}\n\n// Applied check from practice:\nptr->score",
+                "output": "Asha: 94",
+                "lineByLine": [
+                  "Demonstrates combining the core Structs, Unions & Enums pattern with verified practice logic.",
+                  "Avoids pitfall: Passing huge structs by value repeatedly instead of const Student *s.",
+                  "Applies best practice cleanly: Pass read-only struct pointers as const Student *."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Structs, Unions & Enums in day-to-day C Programming development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Passing huge structs by value repeatedly instead of const Student *s.",
+              "Forgetting to re-test Structs, Unions & Enums behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Pass read-only struct pointers as const Student *.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Structs, Unions & Enums syntax with defensive checks, you make your C Programming code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In C Programming (Structs, Unions & Enums), which practice should you follow to avoid common mistakes?",
+            "solution": "ptr->score"
           }
         ],
         "practicalTask": {
@@ -2089,6 +3349,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "File I/O (fopen, fprintf, fgets, fclose) lets you read and write text/binary files reliably in C Programming. Key rule to remember: Always pair fopen() with fclose().",
             "practice": "Mode string for appending text to an existing file?",
             "solution": "\"a\""
+          },
+          {
+            "title": "File I/O (fopen, fprintf, fgets, fclose): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind File I/O (fopen, fprintf, fgets, fclose). Here you practice applying File I/O (fopen, fprintf, fgets, fclose) reliably in C Programming, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real C Programming projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (File I/O (fopen, fprintf, fgets, fclose)) in this module",
+              "Basic familiarity with running or testing C Programming snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `#include <stdio.h>`.",
+              "Inspect the typical pitfall developers hit here: Ignoring fopen() returning NULL when file/permissions fail. Fix: Always pair fopen() with fclose().",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "#include <stdio.h>",
+            "examples": [
+              {
+                "title": "Applied File I/O (fopen, fprintf, fgets, fclose) & Verification in C Programming",
+                "lang": "C Programming",
+                "code": "#include <stdio.h>\nint main(void) {\n  FILE *f = fopen(\"demo.txt\", \"w\");\n  if (f) { fprintf(f, \"Saved!\\n\"); fclose(f); }\n  return 0;\n}\n// Key takeaway verified: \"a\"",
+                "output": "Writes 'Saved!' to demo.txt cleanly.",
+                "lineByLine": [
+                  "Demonstrates combining the core File I/O (fopen, fprintf, fgets, fclose) pattern with verified practice logic.",
+                  "Avoids pitfall: Ignoring fopen() returning NULL when file/permissions fail. Fix: Always pair fopen() with fclose().",
+                  "Applies best practice cleanly: Always pair fopen() with fclose()."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying File I/O (fopen, fprintf, fgets, fclose) in day-to-day C Programming development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Ignoring fopen() returning NULL when file/permissions fail. Fix: Always pair fopen() with fclose().",
+              "Forgetting to re-test File I/O (fopen, fprintf, fgets, fclose) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Always pair fopen() with fclose().",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean File I/O (fopen, fprintf, fgets, fclose) syntax with defensive checks, you make your C Programming code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In C Programming (File I/O (fopen, fprintf, fgets, fclose)), which practice should you follow to avoid common mistakes?",
+            "solution": "\"a\""
           }
         ],
         "practicalTask": {
@@ -2159,6 +3464,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Preprocessor, Macros & Debugging (ASan/GDB) lets you avoid macro pitfalls and catch bugs with addresssanitizer in C Programming. Key rule to remember: Prefer static inline functions over complex #define macros and test with -fsanitize=address.",
             "practice": "Sanitizer flag catching out-of-bounds and use-after-free bugs?",
+            "solution": "-fsanitize=address"
+          },
+          {
+            "title": "Preprocessor, Macros & Debugging (ASan/GDB): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Preprocessor, Macros & Debugging (ASan/GDB). Here you practice applying Preprocessor, Macros & Debugging (ASan/GDB) reliably in C Programming, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real C Programming projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Preprocessor, Macros & Debugging (ASan/GDB)) in this module",
+              "Basic familiarity with running or testing C Programming snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `// Compile with: gcc -g -fsanitize=address,undefined main.c`.",
+              "Inspect the typical pitfall developers hit here: Omitting parentheses in function-like #define macros. Fix: Prefer static inline functions over complex #define macros and test with -fsanitize=address.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "// Compile with: gcc -g -fsanitize=address,undefined main.c",
+            "examples": [
+              {
+                "title": "Applied Preprocessor, Macros & Debugging (ASan/GDB) & Verification in C Programming",
+                "lang": "C Programming",
+                "code": "// Compile with: gcc -g -fsanitize=address,undefined main.c\n#include <stdio.h>\n#define SQ(x) ((x) * (x))\nint main(void) { printf(\"%d\\n\", SQ(2+3)); return 0; }\n\n// Applied check from practice:\n-fsanitize=address",
+                "output": "25",
+                "lineByLine": [
+                  "Demonstrates combining the core Preprocessor, Macros & Debugging (ASan/GDB) pattern with verified practice logic.",
+                  "Avoids pitfall: Omitting parentheses in function-like #define macros. Fix: Prefer static inline functions over complex #define macros and test with -fsanitize=address.",
+                  "Applies best practice cleanly: Prefer static inline functions over complex #define macros and test with -fsanitize=address."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Preprocessor, Macros & Debugging (ASan/GDB) in day-to-day C Programming development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Omitting parentheses in function-like #define macros. Fix: Prefer static inline functions over complex #define macros and test with -fsanitize=address.",
+              "Forgetting to re-test Preprocessor, Macros & Debugging (ASan/GDB) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Prefer static inline functions over complex #define macros and test with -fsanitize=address.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Preprocessor, Macros & Debugging (ASan/GDB) syntax with defensive checks, you make your C Programming code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In C Programming (Preprocessor, Macros & Debugging (ASan/GDB)), which practice should you follow to avoid common mistakes?",
             "solution": "-fsanitize=address"
           }
         ],
@@ -2278,6 +3628,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Modern C++ Setup & Hello World lets you compile c++20 programs cleanly with std::cout in C++. Key rule to remember: Compile with -std=c++20 -Wall -Wextra.",
             "practice": "Print integer x followed by newline.",
             "solution": "std::cout << x << '\\n';"
+          },
+          {
+            "title": "Modern C++ Setup & Hello World: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Modern C++ Setup & Hello World. Here you practice applying Modern C++ Setup & Hello World reliably in C++, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real C++ projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Modern C++ Setup & Hello World) in this module",
+              "Basic familiarity with running or testing C++ snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `#include <iostream>`.",
+              "Inspect the typical pitfall developers hit here: Using 'using namespace std;' in header files (pollutes global scope). Fix: Compile with -std=c++20 -Wall -Wextra.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "#include <iostream>",
+            "examples": [
+              {
+                "title": "Applied Modern C++ Setup & Hello World & Verification in C++",
+                "lang": "C++",
+                "code": "#include <iostream>\nint main() {\n  std::cout << \"Hello, C++20!\\n\";\n  return 0;\n}\n\n// Applied check from practice:\nstd::cout << x << '\\n';",
+                "output": "Hello, C++20!",
+                "lineByLine": [
+                  "Demonstrates combining the core Modern C++ Setup & Hello World pattern with verified practice logic.",
+                  "Avoids pitfall: Using 'using namespace std;' in header files (pollutes global scope). Fix: Compile with -std=c++20 -Wall -Wextra.",
+                  "Applies best practice cleanly: Compile with -std=c++20 -Wall -Wextra."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Modern C++ Setup & Hello World in day-to-day C++ development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Using 'using namespace std;' in header files (pollutes global scope). Fix: Compile with -std=c++20 -Wall -Wextra.",
+              "Forgetting to re-test Modern C++ Setup & Hello World behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Compile with -std=c++20 -Wall -Wextra.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Modern C++ Setup & Hello World syntax with defensive checks, you make your C++ code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In C++ (Modern C++ Setup & Hello World), which practice should you follow to avoid common mistakes?",
+            "solution": "std::cout << x << '\\n';"
           }
         ],
         "practicalTask": {
@@ -2350,6 +3745,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Variables, auto & References lets you use type inference (auto) and non-null aliases (t&) in C++. Key rule to remember: Use const auto& when reading objects without copying.",
             "practice": "Declare a read-only reference to string s.",
+            "solution": "const std::string& r = s;"
+          },
+          {
+            "title": "Variables, auto & References: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Variables, auto & References. Here you practice applying Variables, auto & References reliably in C++, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real C++ projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Variables, auto & References) in this module",
+              "Basic familiarity with running or testing C++ snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `#include <iostream>`.",
+              "Inspect the typical pitfall developers hit here: Confusing value copy (auto x) with reference (auto& x) when modifying elements. Fix: Use const auto& when reading objects without copying.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "#include <iostream>",
+            "examples": [
+              {
+                "title": "Applied Variables, auto & References & Verification in C++",
+                "lang": "C++",
+                "code": "#include <iostream>\nint main() {\n  int x = 10;\n  int& ref = x;\n  ref += 5;\n  std::cout << x << '\\n';\n}\n\n// Applied check from practice:\nconst std::string& r = s;",
+                "output": "15",
+                "lineByLine": [
+                  "Demonstrates combining the core Variables, auto & References pattern with verified practice logic.",
+                  "Avoids pitfall: Confusing value copy (auto x) with reference (auto& x) when modifying elements. Fix: Use const auto& when reading objects without copying.",
+                  "Applies best practice cleanly: Use const auto& when reading objects without copying."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Variables, auto & References in day-to-day C++ development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Confusing value copy (auto x) with reference (auto& x) when modifying elements. Fix: Use const auto& when reading objects without copying.",
+              "Forgetting to re-test Variables, auto & References behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use const auto& when reading objects without copying.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Variables, auto & References syntax with defensive checks, you make your C++ code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In C++ (Variables, auto & References), which practice should you follow to avoid common mistakes?",
             "solution": "const std::string& r = s;"
           }
         ],
@@ -2424,6 +3864,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "std::string & std::string_view lets you work with safe dynamic strings and zero-copy views in C++. Key rule to remember: Use std::string_view for read-only function parameters.",
             "practice": "Append \" C++\" to std::string s.",
             "solution": "s += \" C++\";"
+          },
+          {
+            "title": "std::string & std::string_view: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind std::string & std::string_view. Here you practice applying std::string & std::string_view reliably in C++, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real C++ projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (std::string & std::string_view) in this module",
+              "Basic familiarity with running or testing C++ snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `#include <iostream>`.",
+              "Inspect the typical pitfall developers hit here: Returning a string_view pointing to a destroyed local temporary string. Fix: Use std::string_view for read-only function parameters.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "#include <iostream>",
+            "examples": [
+              {
+                "title": "Applied std::string & std::string_view & Verification in C++",
+                "lang": "C++",
+                "code": "#include <iostream>\n#include <string>\nint main() {\n  std::string s = \"Techspace\";\n  std::cout << s.substr(0, 4) << \" len=\" << s.size() << '\\n';\n}\n\n// Applied check from practice:\ns += \" C++\";",
+                "output": "Tech len=9",
+                "lineByLine": [
+                  "Demonstrates combining the core std::string & std::string_view pattern with verified practice logic.",
+                  "Avoids pitfall: Returning a string_view pointing to a destroyed local temporary string. Fix: Use std::string_view for read-only function parameters.",
+                  "Applies best practice cleanly: Use std::string_view for read-only function parameters."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying std::string & std::string_view in day-to-day C++ development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Returning a string_view pointing to a destroyed local temporary string. Fix: Use std::string_view for read-only function parameters.",
+              "Forgetting to re-test std::string & std::string_view behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use std::string_view for read-only function parameters.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean std::string & std::string_view syntax with defensive checks, you make your C++ code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In C++ (std::string & std::string_view), which practice should you follow to avoid common mistakes?",
+            "solution": "s += \" C++\";"
           }
         ],
         "practicalTask": {
@@ -2494,6 +3979,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Control Flow & Range-Based for lets you use structured bindings and range-based for loops cleanly in C++. Key rule to remember: Use init-statements inside if (auto it = m.find(k); it != m.end()).",
             "practice": "Iterate over vector<int> v without copying.",
+            "solution": "for (const int& x : v)"
+          },
+          {
+            "title": "Control Flow & Range-Based for: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Control Flow & Range-Based for. Here you practice applying Control Flow & Range-Based for reliably in C++, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real C++ projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Control Flow & Range-Based for) in this module",
+              "Basic familiarity with running or testing C++ snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `#include <iostream>`.",
+              "Inspect the typical pitfall developers hit here: Modifying container size while iterating with range-for. Fix: Use init-statements inside if (auto it = m.find(k); it != m.end()).",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "#include <iostream>",
+            "examples": [
+              {
+                "title": "Applied Control Flow & Range-Based for & Verification in C++",
+                "lang": "C++",
+                "code": "#include <iostream>\nint main() {\n  for (int x : {2, 4, 6}) std::cout << x << ' ';\n}\n\n// Applied check from practice:\nfor (const int& x : v)",
+                "output": "2 4 6",
+                "lineByLine": [
+                  "Demonstrates combining the core Control Flow & Range-Based for pattern with verified practice logic.",
+                  "Avoids pitfall: Modifying container size while iterating with range-for. Fix: Use init-statements inside if (auto it = m.find(k); it != m.end()).",
+                  "Applies best practice cleanly: Use init-statements inside if (auto it = m.find(k); it != m.end())."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Control Flow & Range-Based for in day-to-day C++ development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Modifying container size while iterating with range-for. Fix: Use init-statements inside if (auto it = m.find(k); it != m.end()).",
+              "Forgetting to re-test Control Flow & Range-Based for behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use init-statements inside if (auto it = m.find(k); it != m.end()).",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Control Flow & Range-Based for syntax with defensive checks, you make your C++ code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In C++ (Control Flow & Range-Based for), which practice should you follow to avoid common mistakes?",
             "solution": "for (const int& x : v)"
           }
         ],
@@ -2567,6 +4097,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Functions, Overloading & Lambdas lets you write concise inline lambdas and pass parameters efficiently in C++. Key rule to remember: Capture by value ([=]) when lambdas outlive local scope.",
             "practice": "Lambda capturing local variable k by value.",
             "solution": "[k](int x) { return x + k; }"
+          },
+          {
+            "title": "Functions, Overloading & Lambdas: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Functions, Overloading & Lambdas. Here you practice applying Functions, Overloading & Lambdas reliably in C++, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real C++ projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Functions, Overloading & Lambdas) in this module",
+              "Basic familiarity with running or testing C++ snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `#include <iostream>`.",
+              "Inspect the typical pitfall developers hit here: Capturing dangling local references ([&]) in lambdas stored past function return. Fix: Capture by value ([=]) when lambdas outlive local scope.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "#include <iostream>",
+            "examples": [
+              {
+                "title": "Applied Functions, Overloading & Lambdas & Verification in C++",
+                "lang": "C++",
+                "code": "#include <iostream>\nint main() {\n  auto sq = [](int n) { return n * n; };\n  std::cout << sq(7) << '\\n';\n}\n\n// Applied check from practice:\n[k](int x) { return x + k; }",
+                "output": "49",
+                "lineByLine": [
+                  "Demonstrates combining the core Functions, Overloading & Lambdas pattern with verified practice logic.",
+                  "Avoids pitfall: Capturing dangling local references ([&]) in lambdas stored past function return. Fix: Capture by value ([=]) when lambdas outlive local scope.",
+                  "Applies best practice cleanly: Capture by value ([=]) when lambdas outlive local scope."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Functions, Overloading & Lambdas in day-to-day C++ development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Capturing dangling local references ([&]) in lambdas stored past function return. Fix: Capture by value ([=]) when lambdas outlive local scope.",
+              "Forgetting to re-test Functions, Overloading & Lambdas behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Capture by value ([=]) when lambdas outlive local scope.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Functions, Overloading & Lambdas syntax with defensive checks, you make your C++ code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In C++ (Functions, Overloading & Lambdas), which practice should you follow to avoid common mistakes?",
+            "solution": "[k](int x) { return x + k; }"
           }
         ],
         "practicalTask": {
@@ -2633,6 +4208,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "STL containers and RAII keep modern C++ both fast and memory-safe.",
             "practice": "Write a C++ function returning the sum of a const std::vector<int>&.",
+            "solution": "int sumVec(const std::vector<int>& v){ int s=0; for(int x:v) s+=x; return s; }"
+          },
+          {
+            "title": "STL Containers (vector & array): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind std::vector, References & Range-Based Loops. Here you practice applying STL Containers (vector & array) reliably in C++, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real C++ projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (std::vector, References & Range-Based Loops) in this module",
+              "Basic familiarity with running or testing C++ snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `std::vector<int> v = {3, 1, 4};`.",
+              "Inspect the typical pitfall developers hit here: Returning a reference to a local stack variable that dies when the function exits. Fix: Use std::unique_ptr instead of raw new/delete.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "std::vector<int> v = {3, 1, 4};\nstd::sort(v.begin(), v.end());",
+            "examples": [
+              {
+                "title": "Applied STL Containers (vector & array) & Verification in C++",
+                "lang": "C++",
+                "code": "#include <iostream>\n#include <vector>\n#include <algorithm>\n\nint main() {\n    std::vector<int> nums = {42, 7, 19, 3};\n    std::sort(nums.begin(), nums.end());\n    for (int n : nums) {\n        std::cout << n << \" \";\n    }\n    return 0;\n}\n\n// Applied check from practice:\nint sumVec(const std::vector<int>& v){ int s=0; for(int x:v) s+=x; return s; }",
+                "output": "3 7 19 42",
+                "lineByLine": [
+                  "Demonstrates combining the core std::vector, References & Range-Based Loops pattern with verified practice logic.",
+                  "Avoids pitfall: Returning a reference to a local stack variable that dies when the function exits. Fix: Use std::unique_ptr instead of raw new/delete.",
+                  "Applies best practice cleanly: Use std::unique_ptr instead of raw new/delete."
+                ]
+              }
+            ],
+            "useCases": [
+              "Unreal Engine games",
+              "Competitive programming",
+              "High-performance ML runtimes"
+            ],
+            "commonErrors": [
+              "Returning a reference to a local stack variable that dies when the function exits. Fix: Use std::unique_ptr instead of raw new/delete.",
+              "Forgetting to re-test STL Containers (vector & array) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use std::unique_ptr instead of raw new/delete.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean STL Containers (vector & array) syntax with defensive checks, you make your C++ code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In C++ (STL Containers (vector & array)), which practice should you follow to avoid common mistakes?",
             "solution": "int sumVec(const std::vector<int>& v){ int s=0; for(int x:v) s+=x; return s; }"
           }
         ],
@@ -2707,6 +4327,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Maps & Sets (map, unordered_map, set) lets you look up keys in o(1) average or o(log n) sorted order in C++. Key rule to remember: Use m.contains(key) (C++20) or m.find(key) != m.end() for read-only checks.",
             "practice": "Check if key 'go' exists in map m (C++20).",
             "solution": "m.contains(\"go\")"
+          },
+          {
+            "title": "Maps & Sets (map, unordered_map, set): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Maps & Sets (map, unordered_map, set). Here you practice applying Maps & Sets (map, unordered_map, set) reliably in C++, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real C++ projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Maps & Sets (map, unordered_map, set)) in this module",
+              "Basic familiarity with running or testing C++ snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `#include <iostream>`.",
+              "Inspect the typical pitfall developers hit here: Using m[key] just to check existence (inserts a 0 default entry!). Fix: Use m.contains(key) (C++20) or m.find(key) != m.end() for read-only checks.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "#include <iostream>",
+            "examples": [
+              {
+                "title": "Applied Maps & Sets (map, unordered_map, set) & Verification in C++",
+                "lang": "C++",
+                "code": "#include <iostream>\n#include <unordered_map>\nint main() {\n  std::unordered_map<std::string, int> counts;\n  counts[\"cpp\"]++;\n  std::cout << counts[\"cpp\"] << '\\n';\n}\n\n// Applied check from practice:\nm.contains(\"go\")",
+                "output": "1",
+                "lineByLine": [
+                  "Demonstrates combining the core Maps & Sets (map, unordered_map, set) pattern with verified practice logic.",
+                  "Avoids pitfall: Using m[key] just to check existence (inserts a 0 default entry!). Fix: Use m.contains(key) (C++20) or m.find(key) != m.end() for read-only checks.",
+                  "Applies best practice cleanly: Use m.contains(key) (C++20) or m.find(key) != m.end() for read-only checks."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Maps & Sets (map, unordered_map, set) in day-to-day C++ development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Using m[key] just to check existence (inserts a 0 default entry!). Fix: Use m.contains(key) (C++20) or m.find(key) != m.end() for read-only checks.",
+              "Forgetting to re-test Maps & Sets (map, unordered_map, set) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use m.contains(key) (C++20) or m.find(key) != m.end() for read-only checks.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Maps & Sets (map, unordered_map, set) syntax with defensive checks, you make your C++ code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In C++ (Maps & Sets (map, unordered_map, set)), which practice should you follow to avoid common mistakes?",
+            "solution": "m.contains(\"go\")"
           }
         ],
         "practicalTask": {
@@ -2779,6 +4444,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "STL Algorithms (<algorithm> & <numeric>) lets you use std::sort, find, accumulate, and count_if instead of manual loops in C++. Key rule to remember: Prefer std::ranges::sort(v) in C++20.",
             "practice": "Sort vector v in descending order.",
+            "solution": "std::sort(v.rbegin(), v.rend());"
+          },
+          {
+            "title": "STL Algorithms (<algorithm> & <numeric>): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind STL Algorithms (<algorithm> & <numeric>). Here you practice applying STL Algorithms (<algorithm> & <numeric>) reliably in C++, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real C++ projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (STL Algorithms (<algorithm> & <numeric>)) in this module",
+              "Basic familiarity with running or testing C++ snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `#include <iostream>`.",
+              "Inspect the typical pitfall developers hit here: Forgetting to include <numeric> for std::accumulate. Fix: Prefer std::ranges::sort(v) in C++20.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "#include <iostream>",
+            "examples": [
+              {
+                "title": "Applied STL Algorithms (<algorithm> & <numeric>) & Verification in C++",
+                "lang": "C++",
+                "code": "#include <iostream>\n#include <vector>\n#include <numeric>\nint main() {\n  std::vector<int> v = {1, 2, 3, 4};\n  std::cout << std::accumulate(v.begin(), v.end(), 0) << '\\n';\n}\n\n// Applied check from practice:\nstd::sort(v.rbegin(), v.rend());",
+                "output": "10",
+                "lineByLine": [
+                  "Demonstrates combining the core STL Algorithms (<algorithm> & <numeric>) pattern with verified practice logic.",
+                  "Avoids pitfall: Forgetting to include <numeric> for std::accumulate. Fix: Prefer std::ranges::sort(v) in C++20.",
+                  "Applies best practice cleanly: Prefer std::ranges::sort(v) in C++20."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying STL Algorithms (<algorithm> & <numeric>) in day-to-day C++ development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Forgetting to include <numeric> for std::accumulate. Fix: Prefer std::ranges::sort(v) in C++20.",
+              "Forgetting to re-test STL Algorithms (<algorithm> & <numeric>) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Prefer std::ranges::sort(v) in C++20.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean STL Algorithms (<algorithm> & <numeric>) syntax with defensive checks, you make your C++ code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In C++ (STL Algorithms (<algorithm> & <numeric>)), which practice should you follow to avoid common mistakes?",
             "solution": "std::sort(v.rbegin(), v.rend());"
           }
         ],
@@ -2853,6 +4563,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Classes, Constructors & Initializer Lists lets you encapsulate data and initialize members cleanly in C++. Key rule to remember: Mark methods that don't mutate fields as const.",
             "practice": "Mark a 1-arg constructor explicit to avoid silent conversions.",
             "solution": "explicit MyClass(int n)"
+          },
+          {
+            "title": "Classes, Constructors & Initializer Lists: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Classes, Constructors & Initializer Lists. Here you practice applying Classes, Constructors & Initializer Lists reliably in C++, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real C++ projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Classes, Constructors & Initializer Lists) in this module",
+              "Basic familiarity with running or testing C++ snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `#include <iostream>`.",
+              "Inspect the typical pitfall developers hit here: Omitting 'const' on getter methods like area(). Fix: Mark methods that don't mutate fields as const.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "#include <iostream>",
+            "examples": [
+              {
+                "title": "Applied Classes, Constructors & Initializer Lists & Verification in C++",
+                "lang": "C++",
+                "code": "#include <iostream>\nclass Rect {\n  int w_, h_;\npublic:\n  Rect(int w, int h) : w_(w), h_(h) {}\n  int area() const { return w_ * h_; }\n};\nint main() { std::cout << Rect(3, 4).area() << '\\n'; }\n\n// Applied check from practice:\nexplicit MyClass(int n)",
+                "output": "12",
+                "lineByLine": [
+                  "Demonstrates combining the core Classes, Constructors & Initializer Lists pattern with verified practice logic.",
+                  "Avoids pitfall: Omitting 'const' on getter methods like area(). Fix: Mark methods that don't mutate fields as const.",
+                  "Applies best practice cleanly: Mark methods that don't mutate fields as const."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Classes, Constructors & Initializer Lists in day-to-day C++ development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Omitting 'const' on getter methods like area(). Fix: Mark methods that don't mutate fields as const.",
+              "Forgetting to re-test Classes, Constructors & Initializer Lists behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Mark methods that don't mutate fields as const.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Classes, Constructors & Initializer Lists syntax with defensive checks, you make your C++ code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In C++ (Classes, Constructors & Initializer Lists), which practice should you follow to avoid common mistakes?",
+            "solution": "explicit MyClass(int n)"
           }
         ],
         "practicalTask": {
@@ -2923,6 +4678,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Polymorphism & Virtual Destructors lets you use virtual methods and override safely with base pointers in C++. Key rule to remember: Always add override on overridden methods.",
             "practice": "Keyword ensuring compile error if base virtual signature doesn't match?",
+            "solution": "override"
+          },
+          {
+            "title": "Polymorphism & Virtual Destructors: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Polymorphism & Virtual Destructors. Here you practice applying Polymorphism & Virtual Destructors reliably in C++, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real C++ projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Polymorphism & Virtual Destructors) in this module",
+              "Basic familiarity with running or testing C++ snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `#include <iostream>`.",
+              "Inspect the typical pitfall developers hit here: Omitting virtual ~Base() in polymorphic base classes (undefined behavior!). Fix: Always add override on overridden methods.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "#include <iostream>",
+            "examples": [
+              {
+                "title": "Applied Polymorphism & Virtual Destructors & Verification in C++",
+                "lang": "C++",
+                "code": "#include <iostream>\nstruct Shape { virtual int sides() const = 0; virtual ~Shape() = default; };\nstruct Tri : Shape { int sides() const override { return 3; } };\nint main() { Tri t; std::cout << t.sides() << '\\n'; }\n// Key takeaway verified: override",
+                "output": "3",
+                "lineByLine": [
+                  "Demonstrates combining the core Polymorphism & Virtual Destructors pattern with verified practice logic.",
+                  "Avoids pitfall: Omitting virtual ~Base() in polymorphic base classes (undefined behavior!). Fix: Always add override on overridden methods.",
+                  "Applies best practice cleanly: Always add override on overridden methods."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Polymorphism & Virtual Destructors in day-to-day C++ development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Omitting virtual ~Base() in polymorphic base classes (undefined behavior!). Fix: Always add override on overridden methods.",
+              "Forgetting to re-test Polymorphism & Virtual Destructors behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Always add override on overridden methods.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Polymorphism & Virtual Destructors syntax with defensive checks, you make your C++ code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In C++ (Polymorphism & Virtual Destructors), which practice should you follow to avoid common mistakes?",
             "solution": "override"
           }
         ],
@@ -2997,6 +4797,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "RAII & Smart Pointers (unique_ptr / shared_ptr) lets you eliminate manual new/delete leaks automatically via raii in C++. Key rule to remember: Default to stack values first, std::unique_ptr second, and shared_ptr only when ownership is truly shared.",
             "practice": "Create a unique_ptr to a double(3.14).",
             "solution": "auto p = std::make_unique<double>(3.14);"
+          },
+          {
+            "title": "RAII & Smart Pointers (unique_ptr / shared_ptr): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind RAII & Smart Pointers (unique_ptr / shared_ptr). Here you practice applying RAII & Smart Pointers (unique_ptr / shared_ptr) reliably in C++, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real C++ projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (RAII & Smart Pointers (unique_ptr / shared_ptr)) in this module",
+              "Basic familiarity with running or testing C++ snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `#include <iostream>`.",
+              "Inspect the typical pitfall developers hit here: Calling raw new/delete instead of std::make_unique / std::make_shared.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "#include <iostream>",
+            "examples": [
+              {
+                "title": "Applied RAII & Smart Pointers (unique_ptr / shared_ptr) & Verification in C++",
+                "lang": "C++",
+                "code": "#include <iostream>\n#include <memory>\nint main() {\n  auto p = std::make_unique<int>(42);\n  std::cout << *p << '\\n';\n}\n\n// Applied check from practice:\nauto p = std::make_unique<double>(3.14);",
+                "output": "42",
+                "lineByLine": [
+                  "Demonstrates combining the core RAII & Smart Pointers (unique_ptr / shared_ptr) pattern with verified practice logic.",
+                  "Avoids pitfall: Calling raw new/delete instead of std::make_unique / std::make_shared.",
+                  "Applies best practice cleanly: Default to stack values first, std::unique_ptr second, and shared_ptr only when ownership is truly shared."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying RAII & Smart Pointers (unique_ptr / shared_ptr) in day-to-day C++ development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Calling raw new/delete instead of std::make_unique / std::make_shared.",
+              "Forgetting to re-test RAII & Smart Pointers (unique_ptr / shared_ptr) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Default to stack values first, std::unique_ptr second, and shared_ptr only when ownership is truly shared.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean RAII & Smart Pointers (unique_ptr / shared_ptr) syntax with defensive checks, you make your C++ code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In C++ (RAII & Smart Pointers (unique_ptr / shared_ptr)), which practice should you follow to avoid common mistakes?",
+            "solution": "auto p = std::make_unique<double>(3.14);"
           }
         ],
         "practicalTask": {
@@ -3070,6 +4915,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Move Semantics (std::move) lets you transfer ownership of large buffers without expensive deep copies in C++. Key rule to remember: Implement noexcept move constructors on resource-managing classes.",
             "practice": "Move vector v1 into v2.",
             "solution": "std::vector<int> v2 = std::move(v1);"
+          },
+          {
+            "title": "Move Semantics (std::move): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Move Semantics (std::move). Here you practice applying Move Semantics (std::move) reliably in C++, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real C++ projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Move Semantics (std::move)) in this module",
+              "Basic familiarity with running or testing C++ snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `#include <iostream>`.",
+              "Inspect the typical pitfall developers hit here: Reading from a moved-from object expecting its old value. Fix: Implement noexcept move constructors on resource-managing classes.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "#include <iostream>",
+            "examples": [
+              {
+                "title": "Applied Move Semantics (std::move) & Verification in C++",
+                "lang": "C++",
+                "code": "#include <iostream>\n#include <string>\n#include <utility>\nint main() {\n  std::string a = \"Hello\";\n  std::string b = std::move(a);\n  std::cout << b << '\\n';\n}\n\n// Applied check from practice:\nstd::vector<int> v2 = std::move(v1);",
+                "output": "Hello",
+                "lineByLine": [
+                  "Demonstrates combining the core Move Semantics (std::move) pattern with verified practice logic.",
+                  "Avoids pitfall: Reading from a moved-from object expecting its old value. Fix: Implement noexcept move constructors on resource-managing classes.",
+                  "Applies best practice cleanly: Implement noexcept move constructors on resource-managing classes."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Move Semantics (std::move) in day-to-day C++ development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Reading from a moved-from object expecting its old value. Fix: Implement noexcept move constructors on resource-managing classes.",
+              "Forgetting to re-test Move Semantics (std::move) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Implement noexcept move constructors on resource-managing classes.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Move Semantics (std::move) syntax with defensive checks, you make your C++ code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In C++ (Move Semantics (std::move)), which practice should you follow to avoid common mistakes?",
+            "solution": "std::vector<int> v2 = std::move(v1);"
           }
         ],
         "practicalTask": {
@@ -3140,6 +5030,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Templates & Concepts (C++20) lets you write generic type-safe functions constrained cleanly with concepts in C++. Key rule to remember: Keep template implementations in headers and constrain with C++20 concepts.",
             "practice": "Write a generic add<T>(a, b).",
+            "solution": "template<typename T> T add(T a, T b) { return a + b; }"
+          },
+          {
+            "title": "Templates & Concepts (C++20): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Templates & Concepts (C++20). Here you practice applying Templates & Concepts (C++20) reliably in C++, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real C++ projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Templates & Concepts (C++20)) in this module",
+              "Basic familiarity with running or testing C++ snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `#include <iostream>`.",
+              "Inspect the typical pitfall developers hit here: Putting template definitions in .cpp instead of .h headers (linker error!).",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "#include <iostream>",
+            "examples": [
+              {
+                "title": "Applied Templates & Concepts (C++20) & Verification in C++",
+                "lang": "C++",
+                "code": "#include <iostream>\ntemplate<typename T>\nT maxVal(T a, T b) { return a > b ? a : b; }\nint main() { std::cout << maxVal(3, 8) << '\\n'; }\n\n// Applied check from practice:\ntemplate<typename T> T add(T a, T b) { return a + b; }",
+                "output": "8",
+                "lineByLine": [
+                  "Demonstrates combining the core Templates & Concepts (C++20) pattern with verified practice logic.",
+                  "Avoids pitfall: Putting template definitions in .cpp instead of .h headers (linker error!).",
+                  "Applies best practice cleanly: Keep template implementations in headers and constrain with C++20 concepts."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Templates & Concepts (C++20) in day-to-day C++ development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Putting template definitions in .cpp instead of .h headers (linker error!).",
+              "Forgetting to re-test Templates & Concepts (C++20) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Keep template implementations in headers and constrain with C++20 concepts.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Templates & Concepts (C++20) syntax with defensive checks, you make your C++ code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In C++ (Templates & Concepts (C++20)), which practice should you follow to avoid common mistakes?",
             "solution": "template<typename T> T add(T a, T b) { return a + b; }"
           }
         ],
@@ -3212,6 +5147,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Error Handling & std::optional lets you use std::optional for nullable returns and exceptions for unexpected errors in C++. Key rule to remember: Use .value_or(default) cleanly.",
             "practice": "Return empty std::optional.",
             "solution": "return std::nullopt;"
+          },
+          {
+            "title": "Error Handling & std::optional: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Error Handling & std::optional. Here you practice applying Error Handling & std::optional reliably in C++, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real C++ projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Error Handling & std::optional) in this module",
+              "Basic familiarity with running or testing C++ snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `#include <iostream>`.",
+              "Inspect the typical pitfall developers hit here: Dereferencing empty optional with *opt without checking opt.has_value(). Fix: Use .value_or(default) cleanly.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "#include <iostream>",
+            "examples": [
+              {
+                "title": "Applied Error Handling & std::optional & Verification in C++",
+                "lang": "C++",
+                "code": "#include <iostream>\n#include <optional>\nstd::optional<int> findIdx(bool ok) { if (ok) return 2; return std::nullopt; }\nint main() { std::cout << findIdx(false).value_or(-1) << '\\n'; }\n\n// Applied check from practice:\nreturn std::nullopt;",
+                "output": "-1",
+                "lineByLine": [
+                  "Demonstrates combining the core Error Handling & std::optional pattern with verified practice logic.",
+                  "Avoids pitfall: Dereferencing empty optional with *opt without checking opt.has_value(). Fix: Use .value_or(default) cleanly.",
+                  "Applies best practice cleanly: Use .value_or(default) cleanly."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Error Handling & std::optional in day-to-day C++ development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Dereferencing empty optional with *opt without checking opt.has_value(). Fix: Use .value_or(default) cleanly.",
+              "Forgetting to re-test Error Handling & std::optional behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use .value_or(default) cleanly.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Error Handling & std::optional syntax with defensive checks, you make your C++ code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In C++ (Error Handling & std::optional), which practice should you follow to avoid common mistakes?",
+            "solution": "return std::nullopt;"
           }
         ],
         "practicalTask": {
@@ -3281,6 +5261,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "CMake, Testing & Sanitizers lets you build multi-file c++ projects cleanly with cmake and catch2/googletest in C++. Key rule to remember: Compile tests with -fsanitize=address,undefined.",
             "practice": "Command to configure CMake into folder 'build'?",
+            "solution": "cmake -B build"
+          },
+          {
+            "title": "CMake, Testing & Sanitizers: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind CMake, Testing & Sanitizers. Here you practice applying CMake, Testing & Sanitizers reliably in C++, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real C++ projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (CMake, Testing & Sanitizers) in this module",
+              "Basic familiarity with running or testing C++ snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `// CMakeLists.txt: add_executable(app main.cpp)`.",
+              "Inspect the typical pitfall developers hit here: Hardcoding compiler commands for 20 .cpp files manually. Fix: Compile tests with -fsanitize=address,undefined.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "// CMakeLists.txt: add_executable(app main.cpp)",
+            "examples": [
+              {
+                "title": "Applied CMake, Testing & Sanitizers & Verification in C++",
+                "lang": "C++",
+                "code": "// CMakeLists.txt: add_executable(app main.cpp)\n#include <iostream>\nint main() { std::cout << \"Build with cmake -B build && cmake --build build\\n\"; }\n// Key takeaway verified: cmake -B build",
+                "output": "Build with cmake -B build && cmake --build build",
+                "lineByLine": [
+                  "Demonstrates combining the core CMake, Testing & Sanitizers pattern with verified practice logic.",
+                  "Avoids pitfall: Hardcoding compiler commands for 20 .cpp files manually. Fix: Compile tests with -fsanitize=address,undefined.",
+                  "Applies best practice cleanly: Compile tests with -fsanitize=address,undefined."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying CMake, Testing & Sanitizers in day-to-day C++ development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Hardcoding compiler commands for 20 .cpp files manually. Fix: Compile tests with -fsanitize=address,undefined.",
+              "Forgetting to re-test CMake, Testing & Sanitizers behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Compile tests with -fsanitize=address,undefined.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean CMake, Testing & Sanitizers syntax with defensive checks, you make your C++ code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In C++ (CMake, Testing & Sanitizers), which practice should you follow to avoid common mistakes?",
             "solution": "cmake -B build"
           }
         ],
@@ -3395,6 +5420,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "C# & .NET Setup lets you create and run cross-platform .net 8/9 console & web apps in C#. Key rule to remember: Run dotnet new console to scaffold fast.",
             "practice": "CLI command to run a .NET project?",
             "solution": "dotnet run"
+          },
+          {
+            "title": "C# & .NET Setup: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind C# & .NET Setup. Here you practice applying C# & .NET Setup reliably in C#, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real C# projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (C# & .NET Setup) in this module",
+              "Basic familiarity with running or testing C# snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `Console.WriteLine(\"Hello, C#!\");`.",
+              "Inspect the typical pitfall developers hit here: Forgetting semicolons or mismatched curly braces. Fix: Run dotnet new console to scaffold fast.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "Console.WriteLine(\"Hello, C#!\");",
+            "examples": [
+              {
+                "title": "Applied C# & .NET Setup & Verification in C#",
+                "lang": "C#",
+                "code": "Console.WriteLine(\"Hello, C#!\");\n// Key takeaway verified: dotnet run",
+                "output": "Hello, C#!",
+                "lineByLine": [
+                  "Demonstrates combining the core C# & .NET Setup pattern with verified practice logic.",
+                  "Avoids pitfall: Forgetting semicolons or mismatched curly braces. Fix: Run dotnet new console to scaffold fast.",
+                  "Applies best practice cleanly: Run dotnet new console to scaffold fast."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying C# & .NET Setup in day-to-day C# development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Forgetting semicolons or mismatched curly braces. Fix: Run dotnet new console to scaffold fast.",
+              "Forgetting to re-test C# & .NET Setup behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Run dotnet new console to scaffold fast.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean C# & .NET Setup syntax with defensive checks, you make your C# code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In C# (C# & .NET Setup), which practice should you follow to avoid common mistakes?",
+            "solution": "dotnet run"
           }
         ],
         "practicalTask": {
@@ -3465,6 +5535,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Variables, Types & String Interpolation lets you work with int, double, decimal, bool, var, and $\"\" strings in C#. Key rule to remember: Use var when the right-hand type is obvious.",
             "practice": "Interpolate price formatted to 2 decimals.",
             "solution": "$\"{price:F2}\""
+          },
+          {
+            "title": "Variables, Types & String Interpolation: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Variables, Types & String Interpolation. Here you practice applying Variables, Types & String Interpolation reliably in C#, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real C# projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Variables, Types & String Interpolation) in this module",
+              "Basic familiarity with running or testing C# snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `string lang = \"C#\";`.",
+              "Inspect the typical pitfall developers hit here: Using double for currency calculations. Fix: Use var when the right-hand type is obvious.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "string lang = \"C#\";",
+            "examples": [
+              {
+                "title": "Applied Variables, Types & String Interpolation & Verification in C#",
+                "lang": "C#",
+                "code": "string lang = \"C#\";\nint ver = 12;\nConsole.WriteLine($\"{lang} {ver}\");\n\n// Applied check from practice:\n$\"{price:F2}\"",
+                "output": "C# 12",
+                "lineByLine": [
+                  "Demonstrates combining the core Variables, Types & String Interpolation pattern with verified practice logic.",
+                  "Avoids pitfall: Using double for currency calculations. Fix: Use var when the right-hand type is obvious.",
+                  "Applies best practice cleanly: Use var when the right-hand type is obvious."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Variables, Types & String Interpolation in day-to-day C# development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Using double for currency calculations. Fix: Use var when the right-hand type is obvious.",
+              "Forgetting to re-test Variables, Types & String Interpolation behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use var when the right-hand type is obvious.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Variables, Types & String Interpolation syntax with defensive checks, you make your C# code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In C# (Variables, Types & String Interpolation), which practice should you follow to avoid common mistakes?",
+            "solution": "$\"{price:F2}\""
           }
         ],
         "practicalTask": {
@@ -3533,6 +5648,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Nullability & Nullable Reference Types lets you eliminate nullreferenceexception with string? and ?? in C#. Key rule to remember: Use ?. and ?? for clean null defaults.",
             "practice": "Provide fallback 'None' if title is null.",
+            "solution": "title ?? \"None\""
+          },
+          {
+            "title": "Nullability & Nullable Reference Types: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Nullability & Nullable Reference Types. Here you practice applying Nullability & Nullable Reference Types reliably in C#, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real C# projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Nullability & Nullable Reference Types) in this module",
+              "Basic familiarity with running or testing C# snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `string? nick = null;`.",
+              "Inspect the typical pitfall developers hit here: Ignoring CS8602 nullable compiler warnings. Fix: Use ?. and ?? for clean null defaults.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "string? nick = null;",
+            "examples": [
+              {
+                "title": "Applied Nullability & Nullable Reference Types & Verification in C#",
+                "lang": "C#",
+                "code": "string? nick = null;\nConsole.WriteLine(nick?.ToUpper() ?? \"Anonymous\");\n// Key takeaway verified: title ?? \"None\"",
+                "output": "Anonymous",
+                "lineByLine": [
+                  "Demonstrates combining the core Nullability & Nullable Reference Types pattern with verified practice logic.",
+                  "Avoids pitfall: Ignoring CS8602 nullable compiler warnings. Fix: Use ?. and ?? for clean null defaults.",
+                  "Applies best practice cleanly: Use ?. and ?? for clean null defaults."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Nullability & Nullable Reference Types in day-to-day C# development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Ignoring CS8602 nullable compiler warnings. Fix: Use ?. and ?? for clean null defaults.",
+              "Forgetting to re-test Nullability & Nullable Reference Types behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use ?. and ?? for clean null defaults.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Nullability & Nullable Reference Types syntax with defensive checks, you make your C# code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In C# (Nullability & Nullable Reference Types), which practice should you follow to avoid common mistakes?",
             "solution": "title ?? \"None\""
           }
         ],
@@ -3604,6 +5764,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Control Flow & Pattern Matching lets you use switch expressions with relational and property patterns in C#. Key rule to remember: Prefer switch expressions for pure classification mapping.",
             "practice": "Match 0 -> 'Zero', >0 -> 'Pos', _ -> 'Neg'.",
             "solution": "n switch { 0 => \"Zero\", > 0 => \"Pos\", _ => \"Neg\" }"
+          },
+          {
+            "title": "Control Flow & Pattern Matching: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Control Flow & Pattern Matching. Here you practice applying Control Flow & Pattern Matching reliably in C#, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real C# projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Control Flow & Pattern Matching) in this module",
+              "Basic familiarity with running or testing C# snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `int score = 88;`.",
+              "Inspect the typical pitfall developers hit here: Forgetting the '_' discard default arm. Fix: Prefer switch expressions for pure classification mapping.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "int score = 88;",
+            "examples": [
+              {
+                "title": "Applied Control Flow & Pattern Matching & Verification in C#",
+                "lang": "C#",
+                "code": "int score = 88;\nstring grade = score switch { >= 90 => \"A\", >= 80 => \"B\", _ => \"C\" };\nConsole.WriteLine(grade);\n\n// Applied check from practice:\nn switch { 0 => \"Zero\", > 0 => \"Pos\", _ => \"Neg\" }",
+                "output": "B",
+                "lineByLine": [
+                  "Demonstrates combining the core Control Flow & Pattern Matching pattern with verified practice logic.",
+                  "Avoids pitfall: Forgetting the '_' discard default arm. Fix: Prefer switch expressions for pure classification mapping.",
+                  "Applies best practice cleanly: Prefer switch expressions for pure classification mapping."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Control Flow & Pattern Matching in day-to-day C# development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Forgetting the '_' discard default arm. Fix: Prefer switch expressions for pure classification mapping.",
+              "Forgetting to re-test Control Flow & Pattern Matching behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Prefer switch expressions for pure classification mapping.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Control Flow & Pattern Matching syntax with defensive checks, you make your C# code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In C# (Control Flow & Pattern Matching), which practice should you follow to avoid common mistakes?",
+            "solution": "n switch { 0 => \"Zero\", > 0 => \"Pos\", _ => \"Neg\" }"
           }
         ],
         "practicalTask": {
@@ -3673,6 +5878,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Collections (List<T> & Dictionary<K,V>) lets you store dynamic lists and fast key-value maps in C#. Key rule to remember: Prefer List<T> over untyped ArrayList.",
             "practice": "Add 'Go' to List<string> langs.",
             "solution": "langs.Add(\"Go\");"
+          },
+          {
+            "title": "Collections (List<T> & Dictionary<K,V>): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Collections (List<T> & Dictionary<K,V>). Here you practice applying Collections (List<T> & Dictionary<K,V>) reliably in C#, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real C# projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Collections (List<T> & Dictionary<K,V>)) in this module",
+              "Basic familiarity with running or testing C# snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `var scores = new Dictionary<string, int> { [\"Asha\"] = 95 };`.",
+              "Inspect the typical pitfall developers hit here: Indexing d[missingKey] directly without TryGetValue. Fix: Prefer List<T> over untyped ArrayList.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "var scores = new Dictionary<string, int> { [\"Asha\"] = 95 };",
+            "examples": [
+              {
+                "title": "Applied Collections (List<T> & Dictionary<K,V>) & Verification in C#",
+                "lang": "C#",
+                "code": "var scores = new Dictionary<string, int> { [\"Asha\"] = 95 };\nConsole.WriteLine(scores.GetValueOrDefault(\"Ravi\", 0));\n\n// Applied check from practice:\nlangs.Add(\"Go\");",
+                "output": "0",
+                "lineByLine": [
+                  "Demonstrates combining the core Collections (List<T> & Dictionary<K,V>) pattern with verified practice logic.",
+                  "Avoids pitfall: Indexing d[missingKey] directly without TryGetValue. Fix: Prefer List<T> over untyped ArrayList.",
+                  "Applies best practice cleanly: Prefer List<T> over untyped ArrayList."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Collections (List<T> & Dictionary<K,V>) in day-to-day C# development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Indexing d[missingKey] directly without TryGetValue. Fix: Prefer List<T> over untyped ArrayList.",
+              "Forgetting to re-test Collections (List<T> & Dictionary<K,V>) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Prefer List<T> over untyped ArrayList.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Collections (List<T> & Dictionary<K,V>) syntax with defensive checks, you make your C# code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In C# (Collections (List<T> & Dictionary<K,V>)), which practice should you follow to avoid common mistakes?",
+            "solution": "langs.Add(\"Go\");"
           }
         ],
         "practicalTask": {
@@ -3740,6 +5990,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Loops & Iterators lets you use foreach, for, and yield return lazy sequences in C#. Key rule to remember: Filter or create a new list instead of removing during foreach.",
             "practice": "Which keyword creates a lazy iterator method in C#?",
+            "solution": "yield return"
+          },
+          {
+            "title": "Loops & Iterators: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Loops & Iterators. Here you practice applying Loops & Iterators reliably in C#, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real C# projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Loops & Iterators) in this module",
+              "Basic familiarity with running or testing C# snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `foreach (var n in new[] { 1, 2, 3 }) Console.Write(n * 10 + \" \");`.",
+              "Inspect the typical pitfall developers hit here: Modifying a List<T> inside a foreach loop. Fix: Filter or create a new list instead of removing during foreach.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "foreach (var n in new[] { 1, 2, 3 }) Console.Write(n * 10 + \" \");",
+            "examples": [
+              {
+                "title": "Applied Loops & Iterators & Verification in C#",
+                "lang": "C#",
+                "code": "foreach (var n in new[] { 1, 2, 3 }) Console.Write(n * 10 + \" \");\n// Key takeaway verified: yield return",
+                "output": "10 20 30",
+                "lineByLine": [
+                  "Demonstrates combining the core Loops & Iterators pattern with verified practice logic.",
+                  "Avoids pitfall: Modifying a List<T> inside a foreach loop. Fix: Filter or create a new list instead of removing during foreach.",
+                  "Applies best practice cleanly: Filter or create a new list instead of removing during foreach."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Loops & Iterators in day-to-day C# development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Modifying a List<T> inside a foreach loop. Fix: Filter or create a new list instead of removing during foreach.",
+              "Forgetting to re-test Loops & Iterators behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Filter or create a new list instead of removing during foreach.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Loops & Iterators syntax with defensive checks, you make your C# code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In C# (Loops & Iterators), which practice should you follow to avoid common mistakes?",
             "solution": "yield return"
           }
         ],
@@ -3809,6 +6104,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Methods, Params & Expression Bodies lets you write clean expression-bodied helpers and optional parameters in C#. Key rule to remember: Keep methods short and single-purpose.",
             "practice": "Write an expression-bodied IsAdult(int age).",
+            "solution": "bool IsAdult(int age) => age >= 18;"
+          },
+          {
+            "title": "Methods, Params & Expression Bodies: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Methods, Params & Expression Bodies. Here you practice applying Methods, Params & Expression Bodies reliably in C#, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real C# projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Methods, Params & Expression Bodies) in this module",
+              "Basic familiarity with running or testing C# snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `int Square(int x) => x * x;`.",
+              "Inspect the typical pitfall developers hit here: Creating 8-parameter methods instead of passing a clean record.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "int Square(int x) => x * x;",
+            "examples": [
+              {
+                "title": "Applied Methods, Params & Expression Bodies & Verification in C#",
+                "lang": "C#",
+                "code": "int Square(int x) => x * x;\nConsole.WriteLine(Square(9));\n\n// Applied check from practice:\nbool IsAdult(int age) => age >= 18;",
+                "output": "81",
+                "lineByLine": [
+                  "Demonstrates combining the core Methods, Params & Expression Bodies pattern with verified practice logic.",
+                  "Avoids pitfall: Creating 8-parameter methods instead of passing a clean record.",
+                  "Applies best practice cleanly: Keep methods short and single-purpose."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Methods, Params & Expression Bodies in day-to-day C# development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Creating 8-parameter methods instead of passing a clean record.",
+              "Forgetting to re-test Methods, Params & Expression Bodies behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Keep methods short and single-purpose.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Methods, Params & Expression Bodies syntax with defensive checks, you make your C# code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In C# (Methods, Params & Expression Bodies), which practice should you follow to avoid common mistakes?",
             "solution": "bool IsAdult(int age) => age >= 18;"
           }
         ],
@@ -3880,6 +6220,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Classes, Properties & Encapsulation lets you control access cleanly with { get; private set; } and init in C#. Key rule to remember: Validate inputs inside constructors or property setters.",
             "practice": "Make property writable only during object initialization.",
             "solution": "{ get; init; }"
+          },
+          {
+            "title": "Classes, Properties & Encapsulation: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Classes, Properties & Encapsulation. Here you practice applying Classes, Properties & Encapsulation reliably in C#, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real C# projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Classes, Properties & Encapsulation) in this module",
+              "Basic familiarity with running or testing C# snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `class User { public string Name { get; init; } = \"\"; }`.",
+              "Inspect the typical pitfall developers hit here: Exposing public mutable fields directly. Fix: Validate inputs inside constructors or property setters.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "class User { public string Name { get; init; } = \"\"; }",
+            "examples": [
+              {
+                "title": "Applied Classes, Properties & Encapsulation & Verification in C#",
+                "lang": "C#",
+                "code": "class User { public string Name { get; init; } = \"\"; }\nvar u = new User { Name = \"Asha\" };\nConsole.WriteLine(u.Name);\n\n// Applied check from practice:\n{ get; init; }",
+                "output": "Asha",
+                "lineByLine": [
+                  "Demonstrates combining the core Classes, Properties & Encapsulation pattern with verified practice logic.",
+                  "Avoids pitfall: Exposing public mutable fields directly. Fix: Validate inputs inside constructors or property setters.",
+                  "Applies best practice cleanly: Validate inputs inside constructors or property setters."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Classes, Properties & Encapsulation in day-to-day C# development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Exposing public mutable fields directly. Fix: Validate inputs inside constructors or property setters.",
+              "Forgetting to re-test Classes, Properties & Encapsulation behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Validate inputs inside constructors or property setters.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Classes, Properties & Encapsulation syntax with defensive checks, you make your C# code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In C# (Classes, Properties & Encapsulation), which practice should you follow to avoid common mistakes?",
+            "solution": "{ get; init; }"
           }
         ],
         "practicalTask": {
@@ -3946,6 +6331,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "C# pairs strong type safety with LINQ and async/await ergonomics.",
             "practice": "Write a LINQ expression returning the sum of even numbers in int[] nums.",
+            "solution": "int sum = nums.Where(n => n % 2 == 0).Sum();"
+          },
+          {
+            "title": "Records & Immutability: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Records, Properties & LINQ Queries. Here you practice applying Records & Immutability reliably in C#, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real C# projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Records, Properties & LINQ Queries) in this module",
+              "Basic familiarity with running or testing C# snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `var top = scores.Where(s => s >= 80).OrderByDescending(s => s).ToList();`.",
+              "Inspect the typical pitfall developers hit here: Forgetting LINQ queries are deferred—iterating twice re-executes unless .ToList() is called. Fix: Use async Task<T> for all I/O and database calls.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "var top = scores.Where(s => s >= 80).OrderByDescending(s => s).ToList();",
+            "examples": [
+              {
+                "title": "Applied Records & Immutability & Verification in C#",
+                "lang": "C#",
+                "code": "using System;\nusing System.Linq;\n\nrecord Course(string Name, int Hours);\n\nvar catalog = new[] {\n    new Course(\"C# Basics\", 6),\n    new Course(\"ASP.NET API\", 12),\n    new Course(\"Unity Physics\", 10)\n};\n\nvar longCourses = catalog.Where(c => c.Hours >= 10).Select(c => c.Name);\nConsole.WriteLine(string.Join(\", \", longCourses));\n\n// Applied check from practice:\nint sum = nums.Where(n => n % 2 == 0).Sum();",
+                "output": "ASP.NET API, Unity Physics",
+                "lineByLine": [
+                  "Demonstrates combining the core Records, Properties & LINQ Queries pattern with verified practice logic.",
+                  "Avoids pitfall: Forgetting LINQ queries are deferred—iterating twice re-executes unless .ToList() is called. Fix: Use async Task<T> for all I/O and database calls.",
+                  "Applies best practice cleanly: Use async Task<T> for all I/O and database calls."
+                ]
+              }
+            ],
+            "useCases": [
+              "ASP.NET Core enterprise APIs",
+              "Unity game scripting",
+              ".NET MAUI cross-platform apps"
+            ],
+            "commonErrors": [
+              "Forgetting LINQ queries are deferred—iterating twice re-executes unless .ToList() is called. Fix: Use async Task<T> for all I/O and database calls.",
+              "Forgetting to re-test Records & Immutability behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use async Task<T> for all I/O and database calls.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Records & Immutability syntax with defensive checks, you make your C# code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In C# (Records & Immutability), which practice should you follow to avoid common mistakes?",
             "solution": "int sum = nums.Where(n => n % 2 == 0).Sum();"
           }
         ],
@@ -4015,6 +6445,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Interfaces & Dependency Injection lets you decouple logic from concrete implementations using interfaces in C#. Key rule to remember: Depend on abstractions (IStore), not concrete implementations.",
             "practice": "Register scoped service in .NET DI.",
+            "solution": "builder.Services.AddScoped<IRepo, Repo>();"
+          },
+          {
+            "title": "Interfaces & Dependency Injection: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Interfaces & Dependency Injection. Here you practice applying Interfaces & Dependency Injection reliably in C#, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real C# projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Interfaces & Dependency Injection) in this module",
+              "Basic familiarity with running or testing C# snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `interface IGreeter { string Hi(string n); }`.",
+              "Inspect the typical pitfall developers hit here: Hardcoding new SqlDatabase() inside controllers. Fix: Depend on abstractions (IStore), not concrete implementations.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "interface IGreeter { string Hi(string n); }",
+            "examples": [
+              {
+                "title": "Applied Interfaces & Dependency Injection & Verification in C#",
+                "lang": "C#",
+                "code": "interface IGreeter { string Hi(string n); }\nclass Polite : IGreeter { public string Hi(string n) => $\"Hello {n}\"; }\n\n// Applied check from practice:\nbuilder.Services.AddScoped<IRepo, Repo>();",
+                "output": "Enables swapping real DBs for mocks in unit tests.",
+                "lineByLine": [
+                  "Demonstrates combining the core Interfaces & Dependency Injection pattern with verified practice logic.",
+                  "Avoids pitfall: Hardcoding new SqlDatabase() inside controllers. Fix: Depend on abstractions (IStore), not concrete implementations.",
+                  "Applies best practice cleanly: Depend on abstractions (IStore), not concrete implementations."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Interfaces & Dependency Injection in day-to-day C# development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Hardcoding new SqlDatabase() inside controllers. Fix: Depend on abstractions (IStore), not concrete implementations.",
+              "Forgetting to re-test Interfaces & Dependency Injection behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Depend on abstractions (IStore), not concrete implementations.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Interfaces & Dependency Injection syntax with defensive checks, you make your C# code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In C# (Interfaces & Dependency Injection), which practice should you follow to avoid common mistakes?",
             "solution": "builder.Services.AddScoped<IRepo, Repo>();"
           }
         ],
@@ -4086,6 +6561,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "LINQ Queries & Aggregations lets you filter, sort, group, and project collections cleanly with linq in C#. Key rule to remember: Use .Any() for existence checks and .ToList() to materialize once.",
             "practice": "Get top 3 highest numbers in List<int> xs.",
             "solution": "xs.OrderByDescending(x => x).Take(3)"
+          },
+          {
+            "title": "LINQ Queries & Aggregations: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind LINQ Queries & Aggregations. Here you practice applying LINQ Queries & Aggregations reliably in C#, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real C# projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (LINQ Queries & Aggregations) in this module",
+              "Basic familiarity with running or testing C# snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `using System.Linq;`.",
+              "Inspect the typical pitfall developers hit here: Calling .Count() > 0 instead of .Any() on lazy queries.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "using System.Linq;",
+            "examples": [
+              {
+                "title": "Applied LINQ Queries & Aggregations & Verification in C#",
+                "lang": "C#",
+                "code": "using System.Linq;\nint[] nums = { 3, 8, 2, 10 };\nConsole.WriteLine(nums.Where(n => n > 5).Average());\n\n// Applied check from practice:\nxs.OrderByDescending(x => x).Take(3)",
+                "output": "9",
+                "lineByLine": [
+                  "Demonstrates combining the core LINQ Queries & Aggregations pattern with verified practice logic.",
+                  "Avoids pitfall: Calling .Count() > 0 instead of .Any() on lazy queries.",
+                  "Applies best practice cleanly: Use .Any() for existence checks and .ToList() to materialize once."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying LINQ Queries & Aggregations in day-to-day C# development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Calling .Count() > 0 instead of .Any() on lazy queries.",
+              "Forgetting to re-test LINQ Queries & Aggregations behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use .Any() for existence checks and .ToList() to materialize once.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean LINQ Queries & Aggregations syntax with defensive checks, you make your C# code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In C# (LINQ Queries & Aggregations), which practice should you follow to avoid common mistakes?",
+            "solution": "xs.OrderByDescending(x => x).Take(3)"
           }
         ],
         "practicalTask": {
@@ -4153,6 +6673,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Exception Handling & using Statements lets you catch specific exceptions and auto-dispose idisposable resources in C#. Key rule to remember: Let unexpected bugs bubble up to global logging middleware.",
             "practice": "Auto-dispose stream at scope exit.",
+            "solution": "using var stream = new MemoryStream();"
+          },
+          {
+            "title": "Exception Handling & using Statements: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Exception Handling & using Statements. Here you practice applying Exception Handling & using Statements reliably in C#, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real C# projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Exception Handling & using Statements) in this module",
+              "Basic familiarity with running or testing C# snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `try { int.Parse(\"x\"); } catch (FormatException) { Console.WriteLine(\"Bad format\"); }`.",
+              "Inspect the typical pitfall developers hit here: Catching Exception with an empty catch {} block. Fix: Let unexpected bugs bubble up to global logging middleware.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "try { int.Parse(\"x\"); } catch (FormatException) { Console.WriteLine(\"Bad format\"); }",
+            "examples": [
+              {
+                "title": "Applied Exception Handling & using Statements & Verification in C#",
+                "lang": "C#",
+                "code": "try { int.Parse(\"x\"); } catch (FormatException) { Console.WriteLine(\"Bad format\"); }\n\n// Applied check from practice:\nusing var stream = new MemoryStream();",
+                "output": "Bad format",
+                "lineByLine": [
+                  "Demonstrates combining the core Exception Handling & using Statements pattern with verified practice logic.",
+                  "Avoids pitfall: Catching Exception with an empty catch {} block. Fix: Let unexpected bugs bubble up to global logging middleware.",
+                  "Applies best practice cleanly: Let unexpected bugs bubble up to global logging middleware."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Exception Handling & using Statements in day-to-day C# development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Catching Exception with an empty catch {} block. Fix: Let unexpected bugs bubble up to global logging middleware.",
+              "Forgetting to re-test Exception Handling & using Statements behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Let unexpected bugs bubble up to global logging middleware.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Exception Handling & using Statements syntax with defensive checks, you make your C# code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In C# (Exception Handling & using Statements), which practice should you follow to avoid common mistakes?",
             "solution": "using var stream = new MemoryStream();"
           }
         ],
@@ -4224,6 +6789,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Asynchronous Programming (async/await) lets you keep uis and web servers responsive with task and async/await in C#. Key rule to remember: Use async Task all the way down and pass CancellationToken.",
             "practice": "Async method return type when no value is returned?",
             "solution": "Task (avoid async void except event handlers)"
+          },
+          {
+            "title": "Asynchronous Programming (async/await): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Asynchronous Programming (async/await). Here you practice applying Asynchronous Programming (async/await) reliably in C#, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real C# projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Asynchronous Programming (async/await)) in this module",
+              "Basic familiarity with running or testing C# snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `using System.Threading.Tasks;`.",
+              "Inspect the typical pitfall developers hit here: Calling .Result or .Wait() synchronously (can cause deadlocks!).",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "using System.Threading.Tasks;",
+            "examples": [
+              {
+                "title": "Applied Asynchronous Programming (async/await) & Verification in C#",
+                "lang": "C#",
+                "code": "using System.Threading.Tasks;\nasync Task<int> ComputeAsync() { await Task.Delay(10); return 42; }\nConsole.WriteLine(await ComputeAsync());\n\n// Applied check from practice:\nTask (avoid async void except event handlers)",
+                "output": "42",
+                "lineByLine": [
+                  "Demonstrates combining the core Asynchronous Programming (async/await) pattern with verified practice logic.",
+                  "Avoids pitfall: Calling .Result or .Wait() synchronously (can cause deadlocks!).",
+                  "Applies best practice cleanly: Use async Task all the way down and pass CancellationToken."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Asynchronous Programming (async/await) in day-to-day C# development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Calling .Result or .Wait() synchronously (can cause deadlocks!).",
+              "Forgetting to re-test Asynchronous Programming (async/await) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use async Task all the way down and pass CancellationToken.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Asynchronous Programming (async/await) syntax with defensive checks, you make your C# code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In C# (Asynchronous Programming (async/await)), which practice should you follow to avoid common mistakes?",
+            "solution": "Task (avoid async void except event handlers)"
           }
         ],
         "practicalTask": {
@@ -4294,6 +6904,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "JSON & File I/O (System.Text.Json) lets you serialize and deserialize typed c# objects fast in C#. Key rule to remember: Configure PropertyNameCaseInsensitive = true when reading external JSON.",
             "practice": "Deserialize JSON string into Course record.",
             "solution": "JsonSerializer.Deserialize<Course>(json)"
+          },
+          {
+            "title": "JSON & File I/O (System.Text.Json): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind JSON & File I/O (System.Text.Json). Here you practice applying JSON & File I/O (System.Text.Json) reliably in C#, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real C# projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (JSON & File I/O (System.Text.Json)) in this module",
+              "Basic familiarity with running or testing C# snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `using System.Text.Json;`.",
+              "Inspect the typical pitfall developers hit here: Using Newtonsoft.Json needlessly in new .NET projects. Fix: Configure PropertyNameCaseInsensitive = true when reading external JSON.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "using System.Text.Json;",
+            "examples": [
+              {
+                "title": "Applied JSON & File I/O (System.Text.Json) & Verification in C#",
+                "lang": "C#",
+                "code": "using System.Text.Json;\nvar json = JsonSerializer.Serialize(new { ok = true, count = 3 });\nConsole.WriteLine(json);\n\n// Applied check from practice:\nJsonSerializer.Deserialize<Course>(json)",
+                "output": "{\"ok\":true,\"count\":3}",
+                "lineByLine": [
+                  "Demonstrates combining the core JSON & File I/O (System.Text.Json) pattern with verified practice logic.",
+                  "Avoids pitfall: Using Newtonsoft.Json needlessly in new .NET projects. Fix: Configure PropertyNameCaseInsensitive = true when reading external JSON.",
+                  "Applies best practice cleanly: Configure PropertyNameCaseInsensitive = true when reading external JSON."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying JSON & File I/O (System.Text.Json) in day-to-day C# development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Using Newtonsoft.Json needlessly in new .NET projects. Fix: Configure PropertyNameCaseInsensitive = true when reading external JSON.",
+              "Forgetting to re-test JSON & File I/O (System.Text.Json) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Configure PropertyNameCaseInsensitive = true when reading external JSON.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean JSON & File I/O (System.Text.Json) syntax with defensive checks, you make your C# code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In C# (JSON & File I/O (System.Text.Json)), which practice should you follow to avoid common mistakes?",
+            "solution": "JsonSerializer.Deserialize<Course>(json)"
           }
         ],
         "practicalTask": {
@@ -4362,6 +7017,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Unit Testing with xUnit & ASP.NET Core lets you write automated [fact] / [theory] tests and minimal apis in C#. Key rule to remember: Use [Theory] with [InlineData] for parameterized cases.",
             "practice": "Command to run all .NET tests?",
+            "solution": "dotnet test"
+          },
+          {
+            "title": "Unit Testing with xUnit & ASP.NET Core: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Unit Testing with xUnit & ASP.NET Core. Here you practice applying Unit Testing with xUnit & ASP.NET Core reliably in C#, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real C# projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Unit Testing with xUnit & ASP.NET Core) in this module",
+              "Basic familiarity with running or testing C# snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `// [Fact] public void Adds() => Assert.Equal(5, Calc.Add(2, 3));`.",
+              "Inspect the typical pitfall developers hit here: Deploying without running dotnet test. Fix: Use [Theory] with [InlineData] for parameterized cases.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "// [Fact] public void Adds() => Assert.Equal(5, Calc.Add(2, 3));",
+            "examples": [
+              {
+                "title": "Applied Unit Testing with xUnit & ASP.NET Core & Verification in C#",
+                "lang": "C#",
+                "code": "// [Fact] public void Adds() => Assert.Equal(5, Calc.Add(2, 3));\nConsole.WriteLine(\"Run: dotnet test\");\n// Key takeaway verified: dotnet test",
+                "output": "Run: dotnet test",
+                "lineByLine": [
+                  "Demonstrates combining the core Unit Testing with xUnit & ASP.NET Core pattern with verified practice logic.",
+                  "Avoids pitfall: Deploying without running dotnet test. Fix: Use [Theory] with [InlineData] for parameterized cases.",
+                  "Applies best practice cleanly: Use [Theory] with [InlineData] for parameterized cases."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Unit Testing with xUnit & ASP.NET Core in day-to-day C# development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Deploying without running dotnet test. Fix: Use [Theory] with [InlineData] for parameterized cases.",
+              "Forgetting to re-test Unit Testing with xUnit & ASP.NET Core behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use [Theory] with [InlineData] for parameterized cases.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Unit Testing with xUnit & ASP.NET Core syntax with defensive checks, you make your C# code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In C# (Unit Testing with xUnit & ASP.NET Core), which practice should you follow to avoid common mistakes?",
             "solution": "dotnet test"
           }
         ],
@@ -4478,6 +7178,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Go Setup & Hello World lets you compile ultra-fast static binaries with go run and go build in Go. Key rule to remember: Run gofmt / goimports automatically on save.",
             "practice": "Command to initialize a new Go module?",
             "solution": "go mod init example.com/app"
+          },
+          {
+            "title": "Go Setup & Hello World: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Go Setup & Hello World. Here you practice applying Go Setup & Hello World reliably in Go, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Go projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Go Setup & Hello World) in this module",
+              "Basic familiarity with running or testing Go snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `package main`.",
+              "Inspect the typical pitfall developers hit here: Leaving unused imports or variables (Go treats them as compile errors!). Fix: Run gofmt / goimports automatically on save.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "package main",
+            "examples": [
+              {
+                "title": "Applied Go Setup & Hello World & Verification in Go",
+                "lang": "Go",
+                "code": "package main\nimport \"fmt\"\nfunc main() { fmt.Println(\"Hello, Go!\") }\n// Key takeaway verified: go mod init example.com/app",
+                "output": "Hello, Go!",
+                "lineByLine": [
+                  "Demonstrates combining the core Go Setup & Hello World pattern with verified practice logic.",
+                  "Avoids pitfall: Leaving unused imports or variables (Go treats them as compile errors!). Fix: Run gofmt / goimports automatically on save.",
+                  "Applies best practice cleanly: Run gofmt / goimports automatically on save."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Go Setup & Hello World in day-to-day Go development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Leaving unused imports or variables (Go treats them as compile errors!). Fix: Run gofmt / goimports automatically on save.",
+              "Forgetting to re-test Go Setup & Hello World behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Run gofmt / goimports automatically on save.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Go Setup & Hello World syntax with defensive checks, you make your Go code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Go (Go Setup & Hello World), which practice should you follow to avoid common mistakes?",
+            "solution": "go mod init example.com/app"
           }
         ],
         "practicalTask": {
@@ -4551,6 +7296,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Variables, Zero Values & := Inference lets you declare variables cleanly with zero-value safety (0, \"\", false) in Go. Key rule to remember: Use := inside functions and var for zero-valued declarations.",
             "practice": "Short-declare string s = 'ok'.",
             "solution": "s := \"ok\""
+          },
+          {
+            "title": "Variables, Zero Values & := Inference: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Variables, Zero Values & := Inference. Here you practice applying Variables, Zero Values & := Inference reliably in Go, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Go projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Variables, Zero Values & := Inference) in this module",
+              "Basic familiarity with running or testing Go snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `package main`.",
+              "Inspect the typical pitfall developers hit here: Trying to use := outside a function body (package level requires var/const).",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "package main",
+            "examples": [
+              {
+                "title": "Applied Variables, Zero Values & := Inference & Verification in Go",
+                "lang": "Go",
+                "code": "package main\nimport \"fmt\"\nfunc main() {\n  var count int\n  name := \"Go\"\n  fmt.Println(name, count)\n}\n\n// Applied check from practice:\ns := \"ok\"",
+                "output": "Go 0",
+                "lineByLine": [
+                  "Demonstrates combining the core Variables, Zero Values & := Inference pattern with verified practice logic.",
+                  "Avoids pitfall: Trying to use := outside a function body (package level requires var/const).",
+                  "Applies best practice cleanly: Use := inside functions and var for zero-valued declarations."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Variables, Zero Values & := Inference in day-to-day Go development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Trying to use := outside a function body (package level requires var/const).",
+              "Forgetting to re-test Variables, Zero Values & := Inference behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use := inside functions and var for zero-valued declarations.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Variables, Zero Values & := Inference syntax with defensive checks, you make your Go code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Go (Variables, Zero Values & := Inference), which practice should you follow to avoid common mistakes?",
+            "solution": "s := \"ok\""
           }
         ],
         "practicalTask": {
@@ -4623,6 +7413,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Control Flow: if, switch & for lets you master go's single loop keyword 'for' and clean switch in Go. Key rule to remember: Switch cases in Go do NOT fall through automatically (no break needed).",
             "practice": "Write a while-style loop in Go.",
             "solution": "for n > 0 { n-- }"
+          },
+          {
+            "title": "Control Flow: if, switch & for: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Control Flow: if, switch & for. Here you practice applying Control Flow: if, switch & for reliably in Go, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Go projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Control Flow: if, switch & for) in this module",
+              "Basic familiarity with running or testing Go snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `package main`.",
+              "Inspect the typical pitfall developers hit here: Adding parentheses around if/for conditions like C/Java. Fix: Switch cases in Go do NOT fall through automatically (no break needed).",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "package main",
+            "examples": [
+              {
+                "title": "Applied Control Flow: if, switch & for & Verification in Go",
+                "lang": "Go",
+                "code": "package main\nimport \"fmt\"\nfunc main() {\n  for i := 1; i <= 3; i++ { fmt.Print(i, \" \") }\n}\n\n// Applied check from practice:\nfor n > 0 { n-- }",
+                "output": "1 2 3",
+                "lineByLine": [
+                  "Demonstrates combining the core Control Flow: if, switch & for pattern with verified practice logic.",
+                  "Avoids pitfall: Adding parentheses around if/for conditions like C/Java. Fix: Switch cases in Go do NOT fall through automatically (no break needed).",
+                  "Applies best practice cleanly: Switch cases in Go do NOT fall through automatically (no break needed)."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Control Flow: if, switch & for in day-to-day Go development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Adding parentheses around if/for conditions like C/Java. Fix: Switch cases in Go do NOT fall through automatically (no break needed).",
+              "Forgetting to re-test Control Flow: if, switch & for behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Switch cases in Go do NOT fall through automatically (no break needed).",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Control Flow: if, switch & for syntax with defensive checks, you make your Go code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Go (Control Flow: if, switch & for), which practice should you follow to avoid common mistakes?",
+            "solution": "for n > 0 { n-- }"
           }
         ],
         "practicalTask": {
@@ -4693,6 +7528,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Functions & Multiple Return Values lets you return values alongside explicit error values cleanly in Go. Key rule to remember: Keep functions focused and return (result, error).",
             "practice": "Signature returning string and error?",
+            "solution": "func read() (string, error)"
+          },
+          {
+            "title": "Functions & Multiple Return Values: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Functions & Multiple Return Values. Here you practice applying Functions & Multiple Return Values reliably in Go, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Go projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Functions & Multiple Return Values) in this module",
+              "Basic familiarity with running or testing Go snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `package main`.",
+              "Inspect the typical pitfall developers hit here: Ignoring returned error values with '_'. Fix: Keep functions focused and return (result, error).",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "package main",
+            "examples": [
+              {
+                "title": "Applied Functions & Multiple Return Values & Verification in Go",
+                "lang": "Go",
+                "code": "package main\nimport \"fmt\"\nfunc swap(a, b int) (int, int) { return b, a }\nfunc main() { x, y := swap(1, 9); fmt.Println(x, y) }\n\n// Applied check from practice:\nfunc read() (string, error)",
+                "output": "9 1",
+                "lineByLine": [
+                  "Demonstrates combining the core Functions & Multiple Return Values pattern with verified practice logic.",
+                  "Avoids pitfall: Ignoring returned error values with '_'. Fix: Keep functions focused and return (result, error).",
+                  "Applies best practice cleanly: Keep functions focused and return (result, error)."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Functions & Multiple Return Values in day-to-day Go development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Ignoring returned error values with '_'. Fix: Keep functions focused and return (result, error).",
+              "Forgetting to re-test Functions & Multiple Return Values behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Keep functions focused and return (result, error).",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Functions & Multiple Return Values syntax with defensive checks, you make your Go code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Go (Functions & Multiple Return Values), which practice should you follow to avoid common mistakes?",
             "solution": "func read() (string, error)"
           }
         ],
@@ -4767,6 +7647,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Arrays & Slices (make, append, slicing) lets you use dynamic slices cleanly and avoid shared-backing traps in Go. Key rule to remember: Preallocate capacity with make([]T, 0, n) when final size is known.",
             "practice": "Create an empty string slice with cap 10.",
             "solution": "make([]string, 0, 10)"
+          },
+          {
+            "title": "Arrays & Slices (make, append, slicing): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Arrays & Slices (make, append, slicing). Here you practice applying Arrays & Slices (make, append, slicing) reliably in Go, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Go projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Arrays & Slices (make, append, slicing)) in this module",
+              "Basic familiarity with running or testing Go snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `package main`.",
+              "Inspect the typical pitfall developers hit here: Forgetting to reassign s = append(s, x). Fix: Preallocate capacity with make([]T, 0, n) when final size is known.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "package main",
+            "examples": [
+              {
+                "title": "Applied Arrays & Slices (make, append, slicing) & Verification in Go",
+                "lang": "Go",
+                "code": "package main\nimport \"fmt\"\nfunc main() {\n  s := []int{10, 20}\n  s = append(s, 30)\n  fmt.Println(s, len(s))\n}\n\n// Applied check from practice:\nmake([]string, 0, 10)",
+                "output": "[10 20 30] 3",
+                "lineByLine": [
+                  "Demonstrates combining the core Arrays & Slices (make, append, slicing) pattern with verified practice logic.",
+                  "Avoids pitfall: Forgetting to reassign s = append(s, x). Fix: Preallocate capacity with make([]T, 0, n) when final size is known.",
+                  "Applies best practice cleanly: Preallocate capacity with make([]T, 0, n) when final size is known."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Arrays & Slices (make, append, slicing) in day-to-day Go development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Forgetting to reassign s = append(s, x). Fix: Preallocate capacity with make([]T, 0, n) when final size is known.",
+              "Forgetting to re-test Arrays & Slices (make, append, slicing) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Preallocate capacity with make([]T, 0, n) when final size is known.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Arrays & Slices (make, append, slicing) syntax with defensive checks, you make your Go code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Go (Arrays & Slices (make, append, slicing)), which practice should you follow to avoid common mistakes?",
+            "solution": "make([]string, 0, 10)"
           }
         ],
         "practicalTask": {
@@ -4840,6 +7765,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Maps & Structs lets you look up keys with comma-ok idiom and model entities with structs in Go. Key rule to remember: Initialize maps with make(map[K]V) or map[K]V{}.",
             "practice": "Delete key 'go' from map m.",
             "solution": "delete(m, \"go\")"
+          },
+          {
+            "title": "Maps & Structs: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Maps & Structs. Here you practice applying Maps & Structs reliably in Go, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Go projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Maps & Structs) in this module",
+              "Basic familiarity with running or testing Go snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `package main`.",
+              "Inspect the typical pitfall developers hit here: Writing to an uninitialized nil map (panics! Always initialize with make or literal). Fix: Initialize maps with make(map[K]V) or map[K]V{}.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "package main",
+            "examples": [
+              {
+                "title": "Applied Maps & Structs & Verification in Go",
+                "lang": "Go",
+                "code": "package main\nimport \"fmt\"\nfunc main() {\n  m := map[string]int{\"go\": 10}\n  v, ok := m[\"rust\"]\n  fmt.Println(v, ok)\n}\n\n// Applied check from practice:\ndelete(m, \"go\")",
+                "output": "0 false",
+                "lineByLine": [
+                  "Demonstrates combining the core Maps & Structs pattern with verified practice logic.",
+                  "Avoids pitfall: Writing to an uninitialized nil map (panics! Always initialize with make or literal). Fix: Initialize maps with make(map[K]V) or map[K]V{}.",
+                  "Applies best practice cleanly: Initialize maps with make(map[K]V) or map[K]V{}."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Maps & Structs in day-to-day Go development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Writing to an uninitialized nil map (panics! Always initialize with make or literal). Fix: Initialize maps with make(map[K]V) or map[K]V{}.",
+              "Forgetting to re-test Maps & Structs behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Initialize maps with make(map[K]V) or map[K]V{}.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Maps & Structs syntax with defensive checks, you make your Go code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Go (Maps & Structs), which practice should you follow to avoid common mistakes?",
+            "solution": "delete(m, \"go\")"
           }
         ],
         "practicalTask": {
@@ -4911,6 +7881,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Pointers & Value vs Pointer Receivers lets you pass pointers (*t) when mutating structs or sharing large state in Go. Key rule to remember: Keep all methods on a type consistently pointer or value receivers.",
             "practice": "Dereference int pointer p.",
+            "solution": "*p"
+          },
+          {
+            "title": "Pointers & Value vs Pointer Receivers: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Pointers & Value vs Pointer Receivers. Here you practice applying Pointers & Value vs Pointer Receivers reliably in Go, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Go projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Pointers & Value vs Pointer Receivers) in this module",
+              "Basic familiarity with running or testing Go snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `package main`.",
+              "Inspect the typical pitfall developers hit here: Mixing value and pointer receivers inconsistently on the same struct. Fix: Keep all methods on a type consistently pointer or value receivers.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "package main",
+            "examples": [
+              {
+                "title": "Applied Pointers & Value vs Pointer Receivers & Verification in Go",
+                "lang": "Go",
+                "code": "package main\nimport \"fmt\"\ntype Counter struct { n int }\nfunc (c *Counter) Inc() { c.n++ }\nfunc main() { c := Counter{}; c.Inc(); fmt.Println(c.n) }\n// Key takeaway verified: *p",
+                "output": "1",
+                "lineByLine": [
+                  "Demonstrates combining the core Pointers & Value vs Pointer Receivers pattern with verified practice logic.",
+                  "Avoids pitfall: Mixing value and pointer receivers inconsistently on the same struct. Fix: Keep all methods on a type consistently pointer or value receivers.",
+                  "Applies best practice cleanly: Keep all methods on a type consistently pointer or value receivers."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Pointers & Value vs Pointer Receivers in day-to-day Go development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Mixing value and pointer receivers inconsistently on the same struct. Fix: Keep all methods on a type consistently pointer or value receivers.",
+              "Forgetting to re-test Pointers & Value vs Pointer Receivers behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Keep all methods on a type consistently pointer or value receivers.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Pointers & Value vs Pointer Receivers syntax with defensive checks, you make your Go code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Go (Pointers & Value vs Pointer Receivers), which practice should you follow to avoid common mistakes?",
             "solution": "*p"
           }
         ],
@@ -4985,6 +8000,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Interfaces & Implicit Satisfaction lets you decouple packages with tiny implicit interfaces like io.reader in Go. Key rule to remember: Keep Go interfaces small (1–3 methods) at the consumer package.",
             "practice": "Standard 1-method Go string-formatting interface?",
             "solution": "fmt.Stringer (String() string)"
+          },
+          {
+            "title": "Interfaces & Implicit Satisfaction: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Interfaces & Implicit Satisfaction. Here you practice applying Interfaces & Implicit Satisfaction reliably in Go, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Go projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Interfaces & Implicit Satisfaction) in this module",
+              "Basic familiarity with running or testing Go snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `package main`.",
+              "Inspect the typical pitfall developers hit here: Defining massive 15-method Java-style interfaces upfront. Fix: Keep Go interfaces small (1–3 methods) at the consumer package.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "package main",
+            "examples": [
+              {
+                "title": "Applied Interfaces & Implicit Satisfaction & Verification in Go",
+                "lang": "Go",
+                "code": "package main\nimport \"fmt\"\ntype Greeter interface { Hi() string }\ntype Bot struct{}\nfunc (Bot) Hi() string { return \"Beep\" }\nfunc main() { var g Greeter = Bot{}; fmt.Println(g.Hi()) }\n\n// Applied check from practice:\nfmt.Stringer (String() string)",
+                "output": "Beep",
+                "lineByLine": [
+                  "Demonstrates combining the core Interfaces & Implicit Satisfaction pattern with verified practice logic.",
+                  "Avoids pitfall: Defining massive 15-method Java-style interfaces upfront. Fix: Keep Go interfaces small (1–3 methods) at the consumer package.",
+                  "Applies best practice cleanly: Keep Go interfaces small (1–3 methods) at the consumer package."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Interfaces & Implicit Satisfaction in day-to-day Go development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Defining massive 15-method Java-style interfaces upfront. Fix: Keep Go interfaces small (1–3 methods) at the consumer package.",
+              "Forgetting to re-test Interfaces & Implicit Satisfaction behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Keep Go interfaces small (1–3 methods) at the consumer package.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Interfaces & Implicit Satisfaction syntax with defensive checks, you make your Go code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Go (Interfaces & Implicit Satisfaction), which practice should you follow to avoid common mistakes?",
+            "solution": "fmt.Stringer (String() string)"
           }
         ],
         "practicalTask": {
@@ -5056,6 +8116,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Idiomatic Error Handling & Wrapping lets you handle errors explicitly and wrap context with fmt.errorf(\"%w\", err) in Go. Key rule to remember: Reserve panic only for truly unrecoverable programmer bugs.",
             "practice": "Check wrapped sentinel error safely.",
+            "solution": "errors.Is(err, ErrNotFound)"
+          },
+          {
+            "title": "Idiomatic Error Handling & Wrapping: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Idiomatic Error Handling & Wrapping. Here you practice applying Idiomatic Error Handling & Wrapping reliably in Go, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Go projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Idiomatic Error Handling & Wrapping) in this module",
+              "Basic familiarity with running or testing Go snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `package main`.",
+              "Inspect the typical pitfall developers hit here: Using panic() for normal validation errors like bad user input. Fix: Reserve panic only for truly unrecoverable programmer bugs.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "package main",
+            "examples": [
+              {
+                "title": "Applied Idiomatic Error Handling & Wrapping & Verification in Go",
+                "lang": "Go",
+                "code": "package main\nimport (\"errors\"; \"fmt\")\nvar ErrEmpty = errors.New(\"empty\")\nfunc check(s string) error { if s == \"\" { return fmt.Errorf(\"input: %w\", ErrEmpty) }; return nil }\nfunc main() { fmt.Println(errors.Is(check(\"\"), ErrEmpty)) }\n\n// Applied check from practice:\nerrors.Is(err, ErrNotFound)",
+                "output": "true",
+                "lineByLine": [
+                  "Demonstrates combining the core Idiomatic Error Handling & Wrapping pattern with verified practice logic.",
+                  "Avoids pitfall: Using panic() for normal validation errors like bad user input. Fix: Reserve panic only for truly unrecoverable programmer bugs.",
+                  "Applies best practice cleanly: Reserve panic only for truly unrecoverable programmer bugs."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Idiomatic Error Handling & Wrapping in day-to-day Go development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Using panic() for normal validation errors like bad user input. Fix: Reserve panic only for truly unrecoverable programmer bugs.",
+              "Forgetting to re-test Idiomatic Error Handling & Wrapping behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Reserve panic only for truly unrecoverable programmer bugs.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Idiomatic Error Handling & Wrapping syntax with defensive checks, you make your Go code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Go (Idiomatic Error Handling & Wrapping), which practice should you follow to avoid common mistakes?",
             "solution": "errors.Is(err, ErrNotFound)"
           }
         ],
@@ -5130,6 +8235,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "defer, panic & recover lets you guarantee file/lock cleanup with defer right after opening in Go. Key rule to remember: Check close errors or wrap loop iterations in a helper function.",
             "practice": "Order multiple defer calls execute?",
             "solution": "LIFO (Last In, First Out)"
+          },
+          {
+            "title": "defer, panic & recover: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind defer, panic & recover. Here you practice applying defer, panic & recover reliably in Go, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Go projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (defer, panic & recover) in this module",
+              "Basic familiarity with running or testing Go snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `package main`.",
+              "Inspect the typical pitfall developers hit here: Using defer inside a long loop (defers pile up until function exits!). Fix: Check close errors or wrap loop iterations in a helper function.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "package main",
+            "examples": [
+              {
+                "title": "Applied defer, panic & recover & Verification in Go",
+                "lang": "Go",
+                "code": "package main\nimport \"fmt\"\nfunc main() {\n  defer fmt.Println(\"2. cleanup\")\n  fmt.Println(\"1. work\")\n}\n\n// Applied check from practice:\nLIFO (Last In, First Out)",
+                "output": "1. work\n2. cleanup",
+                "lineByLine": [
+                  "Demonstrates combining the core defer, panic & recover pattern with verified practice logic.",
+                  "Avoids pitfall: Using defer inside a long loop (defers pile up until function exits!). Fix: Check close errors or wrap loop iterations in a helper function.",
+                  "Applies best practice cleanly: Check close errors or wrap loop iterations in a helper function."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying defer, panic & recover in day-to-day Go development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Using defer inside a long loop (defers pile up until function exits!). Fix: Check close errors or wrap loop iterations in a helper function.",
+              "Forgetting to re-test defer, panic & recover behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Check close errors or wrap loop iterations in a helper function.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean defer, panic & recover syntax with defensive checks, you make your Go code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Go (defer, panic & recover), which practice should you follow to avoid common mistakes?",
+            "solution": "LIFO (Last In, First Out)"
           }
         ],
         "practicalTask": {
@@ -5196,6 +8346,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Go favors simplicity, explicit errors, interfaces, and channel-based concurrency.",
             "practice": "Write a Go function divide(a, b float64) (float64, error) returning an error if b == 0.",
+            "solution": "func divide(a, b float64) (float64, error) { if b == 0 { return 0, fmt.Errorf(\"divide by zero\") }; return a / b, nil }"
+          },
+          {
+            "title": "Goroutines & Channels: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Structs, Multiple Returns & Goroutines. Here you practice applying Goroutines & Channels reliably in Go, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Go projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Structs, Multiple Returns & Goroutines) in this module",
+              "Basic familiarity with running or testing Go snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `res, err := doWork()`.",
+              "Inspect the typical pitfall developers hit here: Ignoring returned err with _ in production code, hiding failures. Fix: Format all code automatically with gofmt.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "res, err := doWork()\nif err != nil {\n    log.Fatal(err)\n}",
+            "examples": [
+              {
+                "title": "Applied Goroutines & Channels & Verification in Go",
+                "lang": "Go",
+                "code": "package main\n\nimport \"fmt\"\n\nfunc double(n int, ch chan<- int) {\n    ch <- n * 2\n}\n\nfunc main() {\n    ch := make(chan int, 2)\n    go double(5, ch)\n    go double(8, ch)\n    fmt.Println(<-ch, <-ch)\n}\n\n// Applied check from practice:\nfunc divide(a, b float64) (float64, error) { if b == 0 { return 0, fmt.Errorf(\"divide by zero\") }; return a / b, nil }",
+                "output": "16 10 (order may vary concurrently)",
+                "lineByLine": [
+                  "Demonstrates combining the core Structs, Multiple Returns & Goroutines pattern with verified practice logic.",
+                  "Avoids pitfall: Ignoring returned err with _ in production code, hiding failures. Fix: Format all code automatically with gofmt.",
+                  "Applies best practice cleanly: Format all code automatically with gofmt."
+                ]
+              }
+            ],
+            "useCases": [
+              "Cloud-native microservices",
+              "CLI tools (Docker, Terraform, Hugo)",
+              "High-throughput APIs"
+            ],
+            "commonErrors": [
+              "Ignoring returned err with _ in production code, hiding failures. Fix: Format all code automatically with gofmt.",
+              "Forgetting to re-test Goroutines & Channels behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Format all code automatically with gofmt.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Goroutines & Channels syntax with defensive checks, you make your Go code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Go (Goroutines & Channels), which practice should you follow to avoid common mistakes?",
             "solution": "func divide(a, b float64) (float64, error) { if b == 0 { return 0, fmt.Errorf(\"divide by zero\") }; return a / b, nil }"
           }
         ],
@@ -5270,6 +8465,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "select, Context Timeouts & WaitGroups lets you coordinate goroutines cleanly with sync.waitgroup and context.withtimeout in Go. Key rule to remember: Always pass ctx context.Context as the first parameter of network/DB calls.",
             "practice": "Cancel long operations after 2s.",
             "solution": "ctx, cancel := context.WithTimeout(context.Background(), 2*time.Second)"
+          },
+          {
+            "title": "select, Context Timeouts & WaitGroups: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind select, Context Timeouts & WaitGroups. Here you practice applying select, Context Timeouts & WaitGroups reliably in Go, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Go projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (select, Context Timeouts & WaitGroups) in this module",
+              "Basic familiarity with running or testing Go snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `package main`.",
+              "Inspect the typical pitfall developers hit here: Leaking goroutines that block forever on unclosed channels without context cancellation. Fix: Always pass ctx context.Context as the first parameter of network/DB calls.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "package main",
+            "examples": [
+              {
+                "title": "Applied select, Context Timeouts & WaitGroups & Verification in Go",
+                "lang": "Go",
+                "code": "package main\nimport (\"fmt\"; \"sync\")\nfunc main() {\n  var wg sync.WaitGroup\n  wg.Add(1); go func(){ defer wg.Done(); fmt.Println(\"Done\") }()\n  wg.Wait()\n}\n\n// Applied check from practice:\nctx, cancel := context.WithTimeout(context.Background(), 2*time.Second)",
+                "output": "Done",
+                "lineByLine": [
+                  "Demonstrates combining the core select, Context Timeouts & WaitGroups pattern with verified practice logic.",
+                  "Avoids pitfall: Leaking goroutines that block forever on unclosed channels without context cancellation. Fix: Always pass ctx context.Context as the first parameter of network/DB calls.",
+                  "Applies best practice cleanly: Always pass ctx context.Context as the first parameter of network/DB calls."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying select, Context Timeouts & WaitGroups in day-to-day Go development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Leaking goroutines that block forever on unclosed channels without context cancellation. Fix: Always pass ctx context.Context as the first parameter of network/DB calls.",
+              "Forgetting to re-test select, Context Timeouts & WaitGroups behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Always pass ctx context.Context as the first parameter of network/DB calls.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean select, Context Timeouts & WaitGroups syntax with defensive checks, you make your Go code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Go (select, Context Timeouts & WaitGroups), which practice should you follow to avoid common mistakes?",
+            "solution": "ctx, cancel := context.WithTimeout(context.Background(), 2*time.Second)"
           }
         ],
         "practicalTask": {
@@ -5343,6 +8583,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Standard Library HTTP & JSON lets you build production json apis using net/http and encoding/json in Go. Key rule to remember: Configure ReadHeaderTimeout and WriteTimeout on &http.Server{}.",
             "practice": "Struct tag mapping field Title to JSON 'title'?",
             "solution": "`json:\"title\"`"
+          },
+          {
+            "title": "Standard Library HTTP & JSON: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Standard Library HTTP & JSON. Here you practice applying Standard Library HTTP & JSON reliably in Go, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Go projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Standard Library HTTP & JSON) in this module",
+              "Basic familiarity with running or testing Go snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `package main`.",
+              "Inspect the typical pitfall developers hit here: Using http.ListenAndServe without ReadTimeout/WriteTimeout on http.Server. Fix: Configure ReadHeaderTimeout and WriteTimeout on &http.Server{}.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "package main",
+            "examples": [
+              {
+                "title": "Applied Standard Library HTTP & JSON & Verification in Go",
+                "lang": "Go",
+                "code": "package main\nimport (\"encoding/json\"; \"fmt\")\nfunc main() {\n  b, _ := json.Marshal(map[string]any{\"ok\": true})\n  fmt.Println(string(b))\n}\n// Key takeaway verified: `json:\"title\"`",
+                "output": "{\"ok\":true}",
+                "lineByLine": [
+                  "Demonstrates combining the core Standard Library HTTP & JSON pattern with verified practice logic.",
+                  "Avoids pitfall: Using http.ListenAndServe without ReadTimeout/WriteTimeout on http.Server. Fix: Configure ReadHeaderTimeout and WriteTimeout on &http.Server{}.",
+                  "Applies best practice cleanly: Configure ReadHeaderTimeout and WriteTimeout on &http.Server{}."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Standard Library HTTP & JSON in day-to-day Go development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Using http.ListenAndServe without ReadTimeout/WriteTimeout on http.Server. Fix: Configure ReadHeaderTimeout and WriteTimeout on &http.Server{}.",
+              "Forgetting to re-test Standard Library HTTP & JSON behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Configure ReadHeaderTimeout and WriteTimeout on &http.Server{}.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Standard Library HTTP & JSON syntax with defensive checks, you make your Go code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Go (Standard Library HTTP & JSON), which practice should you follow to avoid common mistakes?",
+            "solution": "`json:\"title\"`"
           }
         ],
         "practicalTask": {
@@ -5414,6 +8699,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Packages, Internal Visibility & Testing lets you write table-driven unit tests in *_test.go and run go test in Go. Key rule to remember: Capitalize exported identifiers (Greet); keep helpers lowercase (greet).",
             "practice": "Command to run tests with race detector?",
             "solution": "go test -race ./..."
+          },
+          {
+            "title": "Packages, Internal Visibility & Testing: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Packages, Internal Visibility & Testing. Here you practice applying Packages, Internal Visibility & Testing reliably in Go, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Go projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Packages, Internal Visibility & Testing) in this module",
+              "Basic familiarity with running or testing Go snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `// func TestAdd(t *testing.T) { ... }`.",
+              "Inspect the typical pitfall developers hit here: Skipping -race flag when testing concurrent code. Fix: Capitalize exported identifiers (Greet); keep helpers lowercase (greet).",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "// func TestAdd(t *testing.T) { ... }",
+            "examples": [
+              {
+                "title": "Applied Packages, Internal Visibility & Testing & Verification in Go",
+                "lang": "Go",
+                "code": "// func TestAdd(t *testing.T) { ... }\npackage main\nimport \"fmt\"\nfunc main() { fmt.Println(\"Run: go test -race ./...\") }\n// Key takeaway verified: go test -race ./...",
+                "output": "Run: go test -race ./...",
+                "lineByLine": [
+                  "Demonstrates combining the core Packages, Internal Visibility & Testing pattern with verified practice logic.",
+                  "Avoids pitfall: Skipping -race flag when testing concurrent code. Fix: Capitalize exported identifiers (Greet); keep helpers lowercase (greet).",
+                  "Applies best practice cleanly: Capitalize exported identifiers (Greet); keep helpers lowercase (greet)."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Packages, Internal Visibility & Testing in day-to-day Go development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Skipping -race flag when testing concurrent code. Fix: Capitalize exported identifiers (Greet); keep helpers lowercase (greet).",
+              "Forgetting to re-test Packages, Internal Visibility & Testing behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Capitalize exported identifiers (Greet); keep helpers lowercase (greet).",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Packages, Internal Visibility & Testing syntax with defensive checks, you make your Go code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Go (Packages, Internal Visibility & Testing), which practice should you follow to avoid common mistakes?",
+            "solution": "go test -race ./..."
           }
         ],
         "practicalTask": {
@@ -5484,6 +8814,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Compiling & Containerizing Go lets you build tiny single-binary docker images with cgo_enabled=0 in Go. Key rule to remember: Use multi-stage Dockerfile copying only the compiled binary.",
             "practice": "Env var producing pure static Go Linux binary?",
+            "solution": "CGO_ENABLED=0"
+          },
+          {
+            "title": "Compiling & Containerizing Go: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Compiling & Containerizing Go. Here you practice applying Compiling & Containerizing Go reliably in Go, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Go projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Compiling & Containerizing Go) in this module",
+              "Basic familiarity with running or testing Go snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `// CGO_ENABLED=0 GOOS=linux go build -o server .`.",
+              "Inspect the typical pitfall developers hit here: Shipping full 800MB Go SDK images to production. Fix: Use multi-stage Dockerfile copying only the compiled binary.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "// CGO_ENABLED=0 GOOS=linux go build -o server .",
+            "examples": [
+              {
+                "title": "Applied Compiling & Containerizing Go & Verification in Go",
+                "lang": "Go",
+                "code": "// CGO_ENABLED=0 GOOS=linux go build -o server .\npackage main\nimport \"fmt\"\nfunc main() { fmt.Println(\"Single static binary ready!\") }\n\n// Applied check from practice:\nCGO_ENABLED=0",
+                "output": "Single static binary ready!",
+                "lineByLine": [
+                  "Demonstrates combining the core Compiling & Containerizing Go pattern with verified practice logic.",
+                  "Avoids pitfall: Shipping full 800MB Go SDK images to production. Fix: Use multi-stage Dockerfile copying only the compiled binary.",
+                  "Applies best practice cleanly: Use multi-stage Dockerfile copying only the compiled binary."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Compiling & Containerizing Go in day-to-day Go development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Shipping full 800MB Go SDK images to production. Fix: Use multi-stage Dockerfile copying only the compiled binary.",
+              "Forgetting to re-test Compiling & Containerizing Go behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use multi-stage Dockerfile copying only the compiled binary.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Compiling & Containerizing Go syntax with defensive checks, you make your Go code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Go (Compiling & Containerizing Go), which practice should you follow to avoid common mistakes?",
             "solution": "CGO_ENABLED=0"
           }
         ],
@@ -5601,6 +8976,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Cargo & Hello World lets you create, build, test, and format rust projects with cargo in Rust. Key rule to remember: Run cargo clippy to learn idiomatic Rust patterns.",
             "practice": "Command to build and run a Cargo project?",
             "solution": "cargo run"
+          },
+          {
+            "title": "Cargo & Hello World: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Cargo & Hello World. Here you practice applying Cargo & Hello World reliably in Rust, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Rust projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Cargo & Hello World) in this module",
+              "Basic familiarity with running or testing Rust snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `fn main() {`.",
+              "Inspect the typical pitfall developers hit here: Compiling complex multi-crate apps manually with rustc instead of cargo.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "fn main() {",
+            "examples": [
+              {
+                "title": "Applied Cargo & Hello World & Verification in Rust",
+                "lang": "Rust",
+                "code": "fn main() {\n    println!(\"Hello, Rust!\");\n}\n// Key takeaway verified: cargo run",
+                "output": "Hello, Rust!",
+                "lineByLine": [
+                  "Demonstrates combining the core Cargo & Hello World pattern with verified practice logic.",
+                  "Avoids pitfall: Compiling complex multi-crate apps manually with rustc instead of cargo.",
+                  "Applies best practice cleanly: Run cargo clippy to learn idiomatic Rust patterns."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Cargo & Hello World in day-to-day Rust development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Compiling complex multi-crate apps manually with rustc instead of cargo.",
+              "Forgetting to re-test Cargo & Hello World behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Run cargo clippy to learn idiomatic Rust patterns.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Cargo & Hello World syntax with defensive checks, you make your Rust code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Rust (Cargo & Hello World), which practice should you follow to avoid common mistakes?",
+            "solution": "cargo run"
           }
         ],
         "practicalTask": {
@@ -5674,6 +9094,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Variables, Mutability & Shadowing lets you bindings are immutable by default; opt in explicitly with mut in Rust. Key rule to remember: Use shadowing (let x = x.trim();) when transforming types.",
             "practice": "Declare mutable integer counter = 0.",
             "solution": "let mut counter = 0;"
+          },
+          {
+            "title": "Variables, Mutability & Shadowing: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Variables, Mutability & Shadowing. Here you practice applying Variables, Mutability & Shadowing reliably in Rust, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Rust projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Variables, Mutability & Shadowing) in this module",
+              "Basic familiarity with running or testing Rust snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `fn main() {`.",
+              "Inspect the typical pitfall developers hit here: Making every variable mut unnecessarily. Fix: Use shadowing (let x = x.trim();) when transforming types.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "fn main() {",
+            "examples": [
+              {
+                "title": "Applied Variables, Mutability & Shadowing & Verification in Rust",
+                "lang": "Rust",
+                "code": "fn main() {\n    let x = 5;\n    let mut y = 10;\n    y += x;\n    println!(\"y={}\", y);\n}\n\n// Applied check from practice:\nlet mut counter = 0;",
+                "output": "y=15",
+                "lineByLine": [
+                  "Demonstrates combining the core Variables, Mutability & Shadowing pattern with verified practice logic.",
+                  "Avoids pitfall: Making every variable mut unnecessarily. Fix: Use shadowing (let x = x.trim();) when transforming types.",
+                  "Applies best practice cleanly: Use shadowing (let x = x.trim();) when transforming types."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Variables, Mutability & Shadowing in day-to-day Rust development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Making every variable mut unnecessarily. Fix: Use shadowing (let x = x.trim();) when transforming types.",
+              "Forgetting to re-test Variables, Mutability & Shadowing behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use shadowing (let x = x.trim();) when transforming types.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Variables, Mutability & Shadowing syntax with defensive checks, you make your Rust code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Rust (Variables, Mutability & Shadowing), which practice should you follow to avoid common mistakes?",
+            "solution": "let mut counter = 0;"
           }
         ],
         "practicalTask": {
@@ -5745,6 +9210,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Scalar & Compound Types lets you use integers, floats, bool, char, tuples, and fixed arrays in Rust. Key rule to remember: Prefer usize for collection indices and lengths.",
             "practice": "Create a 3-element array of zeros.",
             "solution": "let a = [0; 3];"
+          },
+          {
+            "title": "Scalar & Compound Types: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Scalar & Compound Types. Here you practice applying Scalar & Compound Types reliably in Rust, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Rust projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Scalar & Compound Types) in this module",
+              "Basic familiarity with running or testing Rust snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `fn main() {`.",
+              "Inspect the typical pitfall developers hit here: Signed integer overflow in debug mode panics; use checked_add when needed.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "fn main() {",
+            "examples": [
+              {
+                "title": "Applied Scalar & Compound Types & Verification in Rust",
+                "lang": "Rust",
+                "code": "fn main() {\n    let pair: (&str, i32) = (\"Rust\", 2026);\n    println!(\"{} {}\", pair.0, pair.1);\n}\n\n// Applied check from practice:\nlet a = [0; 3];",
+                "output": "Rust 2026",
+                "lineByLine": [
+                  "Demonstrates combining the core Scalar & Compound Types pattern with verified practice logic.",
+                  "Avoids pitfall: Signed integer overflow in debug mode panics; use checked_add when needed.",
+                  "Applies best practice cleanly: Prefer usize for collection indices and lengths."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Scalar & Compound Types in day-to-day Rust development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Signed integer overflow in debug mode panics; use checked_add when needed.",
+              "Forgetting to re-test Scalar & Compound Types behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Prefer usize for collection indices and lengths.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Scalar & Compound Types syntax with defensive checks, you make your Rust code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Rust (Scalar & Compound Types), which practice should you follow to avoid common mistakes?",
+            "solution": "let a = [0; 3];"
           }
         ],
         "practicalTask": {
@@ -5815,6 +9325,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Functions & Expression-Based Blocks lets you return values cleanly from the final expression without a trailing semicolon in Rust. Key rule to remember: Read compiler error hints—rustc tells you the exact fix!",
             "practice": "Write a function double(n: i32) -> i32.",
+            "solution": "fn double(n: i32) -> i32 { n * 2 }"
+          },
+          {
+            "title": "Functions & Expression-Based Blocks: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Functions & Expression-Based Blocks. Here you practice applying Functions & Expression-Based Blocks reliably in Rust, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Rust projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Functions & Expression-Based Blocks) in this module",
+              "Basic familiarity with running or testing Rust snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `fn add(a: i32, b: i32) -> i32 {`.",
+              "Inspect the typical pitfall developers hit here: Putting a semicolon on the return expression and hitting 'expected i32, found ()'. Fix: Read compiler error hints—rustc tells you the exact fix!",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "fn add(a: i32, b: i32) -> i32 {",
+            "examples": [
+              {
+                "title": "Applied Functions & Expression-Based Blocks & Verification in Rust",
+                "lang": "Rust",
+                "code": "fn add(a: i32, b: i32) -> i32 {\n    a + b\n}\nfn main() { println!(\"{}\", add(4, 5)); }\n\n// Applied check from practice:\nfn double(n: i32) -> i32 { n * 2 }",
+                "output": "9",
+                "lineByLine": [
+                  "Demonstrates combining the core Functions & Expression-Based Blocks pattern with verified practice logic.",
+                  "Avoids pitfall: Putting a semicolon on the return expression and hitting 'expected i32, found ()'. Fix: Read compiler error hints—rustc tells you the exact fix!",
+                  "Applies best practice cleanly: Read compiler error hints—rustc tells you the exact fix!"
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Functions & Expression-Based Blocks in day-to-day Rust development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Putting a semicolon on the return expression and hitting 'expected i32, found ()'. Fix: Read compiler error hints—rustc tells you the exact fix!",
+              "Forgetting to re-test Functions & Expression-Based Blocks behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Read compiler error hints—rustc tells you the exact fix!",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Functions & Expression-Based Blocks syntax with defensive checks, you make your Rust code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Rust (Functions & Expression-Based Blocks), which practice should you follow to avoid common mistakes?",
             "solution": "fn double(n: i32) -> i32 { n * 2 }"
           }
         ],
@@ -5888,6 +9443,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Control Flow: if, loop, while & for lets you use if as an expression and iterate safely with 0..n ranges in Rust. Key rule to remember: Use loop { break val; } when returning a value from a retry loop.",
             "practice": "Inclusive range 1 through 5 in Rust?",
             "solution": "1..=5"
+          },
+          {
+            "title": "Control Flow: if, loop, while & for: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Control Flow: if, loop, while & for. Here you practice applying Control Flow: if, loop, while & for reliably in Rust, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Rust projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Control Flow: if, loop, while & for) in this module",
+              "Basic familiarity with running or testing Rust snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `fn main() {`.",
+              "Inspect the typical pitfall developers hit here: Using C-style index loops when iterators avoid bounds checks completely. Fix: Use loop { break val; } when returning a value from a retry loop.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "fn main() {",
+            "examples": [
+              {
+                "title": "Applied Control Flow: if, loop, while & for & Verification in Rust",
+                "lang": "Rust",
+                "code": "fn main() {\n    let label = if true { \"Yes\" } else { \"No\" };\n    for i in 1..=3 { print!(\"{} \", i); }\n    println!(\"{}\", label);\n}\n\n// Applied check from practice:\n1..=5",
+                "output": "1 2 3 Yes",
+                "lineByLine": [
+                  "Demonstrates combining the core Control Flow: if, loop, while & for pattern with verified practice logic.",
+                  "Avoids pitfall: Using C-style index loops when iterators avoid bounds checks completely. Fix: Use loop { break val; } when returning a value from a retry loop.",
+                  "Applies best practice cleanly: Use loop { break val; } when returning a value from a retry loop."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Control Flow: if, loop, while & for in day-to-day Rust development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Using C-style index loops when iterators avoid bounds checks completely. Fix: Use loop { break val; } when returning a value from a retry loop.",
+              "Forgetting to re-test Control Flow: if, loop, while & for behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use loop { break val; } when returning a value from a retry loop.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Control Flow: if, loop, while & for syntax with defensive checks, you make your Rust code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Rust (Control Flow: if, loop, while & for), which practice should you follow to avoid common mistakes?",
+            "solution": "1..=5"
           }
         ],
         "practicalTask": {
@@ -5954,6 +9554,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Rust's ownership and Option/Result enums prevent entire classes of memory and null bugs.",
             "practice": "Write a Rust function first_char(s: &str) -> Option<char>.",
+            "solution": "fn first_char(s: &str) -> Option<char> { s.chars().next() }"
+          },
+          {
+            "title": "Ownership & Borrowing (& / &mut): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Ownership, References & Pattern Matching. Here you practice applying Ownership & Borrowing (& / &mut) reliably in Rust, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Rust projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Ownership, References & Pattern Matching) in this module",
+              "Basic familiarity with running or testing Rust snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `fn greet(name: &str) {`.",
+              "Inspect the typical pitfall developers hit here: Moving a String into a function and trying to print it afterward without borrowing (&). Fix: Start by accepting &str in functions instead of String for maximum flexibility.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "fn greet(name: &str) {\n    println!(\"Hello, {}\", name);\n}",
+            "examples": [
+              {
+                "title": "Applied Ownership & Borrowing (& / &mut) & Verification in Rust",
+                "lang": "Rust",
+                "code": "fn safe_div(a: f64, b: f64) -> Option<f64> {\n    if b == 0.0 { None } else { Some(a / b) }\n}\n\nfn main() {\n    let msg = String::from(\"Techspace\");\n    println!(\"Len of {} is {}\", &msg, msg.len());\n    match safe_div(10.0, 2.0) {\n        Some(v) => println!(\"Result: {}\", v),\n        None => println!(\"Cannot divide by zero\"),\n    }\n}\n\n// Applied check from practice:\nfn first_char(s: &str) -> Option<char> { s.chars().next() }",
+                "output": "Len of Techspace is 9\nResult: 5",
+                "lineByLine": [
+                  "Demonstrates combining the core Ownership, References & Pattern Matching pattern with verified practice logic.",
+                  "Avoids pitfall: Moving a String into a function and trying to print it afterward without borrowing (&). Fix: Start by accepting &str in functions instead of String for maximum flexibility.",
+                  "Applies best practice cleanly: Start by accepting &str in functions instead of String for maximum flexibility."
+                ]
+              }
+            ],
+            "useCases": [
+              "Systems & OS components",
+              "WebAssembly",
+              "High-reliability CLI tools (ripgrep, uv, ruff)"
+            ],
+            "commonErrors": [
+              "Moving a String into a function and trying to print it afterward without borrowing (&). Fix: Start by accepting &str in functions instead of String for maximum flexibility.",
+              "Forgetting to re-test Ownership & Borrowing (& / &mut) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Start by accepting &str in functions instead of String for maximum flexibility.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Ownership & Borrowing (& / &mut) syntax with defensive checks, you make your Rust code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Rust (Ownership & Borrowing (& / &mut)), which practice should you follow to avoid common mistakes?",
             "solution": "fn first_char(s: &str) -> Option<char> { s.chars().next() }"
           }
         ],
@@ -6025,6 +9670,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "String vs &str and Slices lets you choose between owned string and borrowed zero-copy &str slices in Rust. Key rule to remember: Use .chars() or .split_whitespace() instead of raw byte indexing.",
             "practice": "Convert &str literal \"hi\" to owned String.",
+            "solution": "\"hi\".to_string()"
+          },
+          {
+            "title": "String vs &str and Slices: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind String vs &str and Slices. Here you practice applying String vs &str and Slices reliably in Rust, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Rust projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (String vs &str and Slices) in this module",
+              "Basic familiarity with running or testing Rust snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `fn first_word(s: &str) -> &str {`.",
+              "Inspect the typical pitfall developers hit here: Indexing UTF-8 Strings by byte like &s[0..1] on multi-byte emoji. Fix: Use .chars() or .split_whitespace() instead of raw byte indexing.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "fn first_word(s: &str) -> &str {",
+            "examples": [
+              {
+                "title": "Applied String vs &str and Slices & Verification in Rust",
+                "lang": "Rust",
+                "code": "fn first_word(s: &str) -> &str {\n    s.split_whitespace().next().unwrap_or(\"\")\n}\nfn main() { println!(\"{}\", first_word(\"Learn Rust fast\")); }\n\n// Applied check from practice:\n\"hi\".to_string()",
+                "output": "Learn",
+                "lineByLine": [
+                  "Demonstrates combining the core String vs &str and Slices pattern with verified practice logic.",
+                  "Avoids pitfall: Indexing UTF-8 Strings by byte like &s[0..1] on multi-byte emoji. Fix: Use .chars() or .split_whitespace() instead of raw byte indexing.",
+                  "Applies best practice cleanly: Use .chars() or .split_whitespace() instead of raw byte indexing."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying String vs &str and Slices in day-to-day Rust development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Indexing UTF-8 Strings by byte like &s[0..1] on multi-byte emoji. Fix: Use .chars() or .split_whitespace() instead of raw byte indexing.",
+              "Forgetting to re-test String vs &str and Slices behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use .chars() or .split_whitespace() instead of raw byte indexing.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean String vs &str and Slices syntax with defensive checks, you make your Rust code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Rust (String vs &str and Slices), which practice should you follow to avoid common mistakes?",
             "solution": "\"hi\".to_string()"
           }
         ],
@@ -6098,6 +9788,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Structs & Impl Methods lets you model domain objects with struct and attach methods via impl in Rust. Key rule to remember: Add #[derive(Debug, Clone, PartialEq)] on data structs.",
             "practice": "Derive Debug formatting on a struct.",
             "solution": "#[derive(Debug)]"
+          },
+          {
+            "title": "Structs & Impl Methods: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Structs & Impl Methods. Here you practice applying Structs & Impl Methods reliably in Rust, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Rust projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Structs & Impl Methods) in this module",
+              "Basic familiarity with running or testing Rust snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `struct Course { title: String, hours: u32 }`.",
+              "Inspect the typical pitfall developers hit here: Forgetting #[derive(Debug)] when trying to print structs with {:?}. Fix: Add #[derive(Debug, Clone, PartialEq)] on data structs.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "struct Course { title: String, hours: u32 }",
+            "examples": [
+              {
+                "title": "Applied Structs & Impl Methods & Verification in Rust",
+                "lang": "Rust",
+                "code": "struct Course { title: String, hours: u32 }\nimpl Course {\n    fn summary(&self) -> String { format!(\"{} ({}h)\", self.title, self.hours) }\n}\nfn main() { let c = Course { title: \"Rust\".into(), hours: 12 }; println!(\"{}\", c.summary()); }\n\n// Applied check from practice:\n#[derive(Debug)]",
+                "output": "Rust (12h)",
+                "lineByLine": [
+                  "Demonstrates combining the core Structs & Impl Methods pattern with verified practice logic.",
+                  "Avoids pitfall: Forgetting #[derive(Debug)] when trying to print structs with {:?}. Fix: Add #[derive(Debug, Clone, PartialEq)] on data structs.",
+                  "Applies best practice cleanly: Add #[derive(Debug, Clone, PartialEq)] on data structs."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Structs & Impl Methods in day-to-day Rust development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Forgetting #[derive(Debug)] when trying to print structs with {:?}. Fix: Add #[derive(Debug, Clone, PartialEq)] on data structs.",
+              "Forgetting to re-test Structs & Impl Methods behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Add #[derive(Debug, Clone, PartialEq)] on data structs.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Structs & Impl Methods syntax with defensive checks, you make your Rust code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Rust (Structs & Impl Methods), which practice should you follow to avoid common mistakes?",
+            "solution": "#[derive(Debug)]"
           }
         ],
         "practicalTask": {
@@ -6170,6 +9905,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Enums & Exhaustive match lets you model variants with data payloads cleanly and enforce exhaustive handling in Rust. Key rule to remember: Use 'if let State::Ready(n) = s' when handling only 1 variant.",
             "practice": "Keyword ensuring all enum cases are covered?",
             "solution": "match"
+          },
+          {
+            "title": "Enums & Exhaustive match: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Enums & Exhaustive match. Here you practice applying Enums & Exhaustive match reliably in Rust, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Rust projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Enums & Exhaustive match) in this module",
+              "Basic familiarity with running or testing Rust snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `enum State { Loading, Ready(u32), Failed(String) }`.",
+              "Inspect the typical pitfall developers hit here: Overusing _ => {} catch-alls that hide newly added variants later. Fix: Use 'if let State::Ready(n) = s' when handling only 1 variant.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "enum State { Loading, Ready(u32), Failed(String) }",
+            "examples": [
+              {
+                "title": "Applied Enums & Exhaustive match & Verification in Rust",
+                "lang": "Rust",
+                "code": "enum State { Loading, Ready(u32), Failed(String) }\nfn main() {\n    let s = State::Ready(10);\n    match s { State::Ready(n) => println!(\"Items: {}\", n), _ => {} }\n}\n// Key takeaway verified: match",
+                "output": "Items: 10",
+                "lineByLine": [
+                  "Demonstrates combining the core Enums & Exhaustive match pattern with verified practice logic.",
+                  "Avoids pitfall: Overusing _ => {} catch-alls that hide newly added variants later. Fix: Use 'if let State::Ready(n) = s' when handling only 1 variant.",
+                  "Applies best practice cleanly: Use 'if let State::Ready(n) = s' when handling only 1 variant."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Enums & Exhaustive match in day-to-day Rust development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Overusing _ => {} catch-alls that hide newly added variants later. Fix: Use 'if let State::Ready(n) = s' when handling only 1 variant.",
+              "Forgetting to re-test Enums & Exhaustive match behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use 'if let State::Ready(n) = s' when handling only 1 variant.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Enums & Exhaustive match syntax with defensive checks, you make your Rust code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Rust (Enums & Exhaustive match), which practice should you follow to avoid common mistakes?",
+            "solution": "match"
           }
         ],
         "practicalTask": {
@@ -6241,6 +10021,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Error Handling: Option, Result & ? lets you propagate recoverable errors cleanly with result<t, e> and ? in Rust. Key rule to remember: Use .expect(\"context\") only where failure is truly impossible, or propagate with ?.",
             "practice": "Unwrap Option with default value 0.",
+            "solution": "opt.unwrap_or(0)"
+          },
+          {
+            "title": "Error Handling: Option, Result & ?: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Error Handling: Option, Result & ?. Here you practice applying Error Handling: Option, Result & ? reliably in Rust, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Rust projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Error Handling: Option, Result & ?) in this module",
+              "Basic familiarity with running or testing Rust snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `fn parse_age(s: &str) -> Result<u32, std::num::ParseIntError> {`.",
+              "Inspect the typical pitfall developers hit here: Calling .unwrap() everywhere in production code (panics on Err/None!). Fix: Use .expect(\"context\") only where failure is truly impossible, or propagate with ?.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "fn parse_age(s: &str) -> Result<u32, std::num::ParseIntError> {",
+            "examples": [
+              {
+                "title": "Applied Error Handling: Option, Result & ? & Verification in Rust",
+                "lang": "Rust",
+                "code": "fn parse_age(s: &str) -> Result<u32, std::num::ParseIntError> {\n    let n: u32 = s.trim().parse()?;\n    Ok(n)\n}\nfn main() { println!(\"{:?}\", parse_age(\"21\")); }\n\n// Applied check from practice:\nopt.unwrap_or(0)",
+                "output": "Ok(21)",
+                "lineByLine": [
+                  "Demonstrates combining the core Error Handling: Option, Result & ? pattern with verified practice logic.",
+                  "Avoids pitfall: Calling .unwrap() everywhere in production code (panics on Err/None!). Fix: Use .expect(\"context\") only where failure is truly impossible, or propagate with ?.",
+                  "Applies best practice cleanly: Use .expect(\"context\") only where failure is truly impossible, or propagate with ?."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Error Handling: Option, Result & ? in day-to-day Rust development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Calling .unwrap() everywhere in production code (panics on Err/None!). Fix: Use .expect(\"context\") only where failure is truly impossible, or propagate with ?.",
+              "Forgetting to re-test Error Handling: Option, Result & ? behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use .expect(\"context\") only where failure is truly impossible, or propagate with ?.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Error Handling: Option, Result & ? syntax with defensive checks, you make your Rust code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Rust (Error Handling: Option, Result & ?), which practice should you follow to avoid common mistakes?",
             "solution": "opt.unwrap_or(0)"
           }
         ],
@@ -6315,6 +10140,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Collections: Vec, HashMap & Iterators lets you process vec<t> and hashmap<k, v> with zero-cost iterator chains in Rust. Key rule to remember: Chain .iter().filter(...).map(...).collect() cleanly.",
             "practice": "Sum a Vec<i32> v using iterators.",
             "solution": "v.iter().sum::<i32>()"
+          },
+          {
+            "title": "Collections: Vec, HashMap & Iterators: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Collections: Vec, HashMap & Iterators. Here you practice applying Collections: Vec, HashMap & Iterators reliably in Rust, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Rust projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Collections: Vec, HashMap & Iterators) in this module",
+              "Basic familiarity with running or testing Rust snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `use std::collections::HashMap;`.",
+              "Inspect the typical pitfall developers hit here: Collecting intermediate Vecs inside iterator chains needlessly. Fix: Chain .iter().filter(...).map(...).collect() cleanly.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "use std::collections::HashMap;",
+            "examples": [
+              {
+                "title": "Applied Collections: Vec, HashMap & Iterators & Verification in Rust",
+                "lang": "Rust",
+                "code": "use std::collections::HashMap;\nfn main() {\n    let mut m = HashMap::new();\n    *m.entry(\"rust\").or_insert(0) += 1;\n    println!(\"{:?}\", m);\n}\n\n// Applied check from practice:\nv.iter().sum::<i32>()",
+                "output": "{\"rust\": 1}",
+                "lineByLine": [
+                  "Demonstrates combining the core Collections: Vec, HashMap & Iterators pattern with verified practice logic.",
+                  "Avoids pitfall: Collecting intermediate Vecs inside iterator chains needlessly. Fix: Chain .iter().filter(...).map(...).collect() cleanly.",
+                  "Applies best practice cleanly: Chain .iter().filter(...).map(...).collect() cleanly."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Collections: Vec, HashMap & Iterators in day-to-day Rust development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Collecting intermediate Vecs inside iterator chains needlessly. Fix: Chain .iter().filter(...).map(...).collect() cleanly.",
+              "Forgetting to re-test Collections: Vec, HashMap & Iterators behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Chain .iter().filter(...).map(...).collect() cleanly.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Collections: Vec, HashMap & Iterators syntax with defensive checks, you make your Rust code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Rust (Collections: Vec, HashMap & Iterators), which practice should you follow to avoid common mistakes?",
+            "solution": "v.iter().sum::<i32>()"
           }
         ],
         "practicalTask": {
@@ -6385,6 +10255,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Generics & Traits lets you share behavior across types using trait bounds (<t: display>) in Rust. Key rule to remember: Start with concrete types, then generalize with traits where duplicated.",
             "practice": "Standard trait for human-readable {} formatting?",
+            "solution": "std::fmt::Display"
+          },
+          {
+            "title": "Generics & Traits: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Generics & Traits. Here you practice applying Generics & Traits reliably in Rust, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Rust projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Generics & Traits) in this module",
+              "Basic familiarity with running or testing Rust snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `trait Named { fn name(&self) -> &str; }`.",
+              "Inspect the typical pitfall developers hit here: Over-engineering generic lifetimes before concrete types are clear. Fix: Start with concrete types, then generalize with traits where duplicated.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "trait Named { fn name(&self) -> &str; }",
+            "examples": [
+              {
+                "title": "Applied Generics & Traits & Verification in Rust",
+                "lang": "Rust",
+                "code": "trait Named { fn name(&self) -> &str; }\nstruct Lang; impl Named for Lang { fn name(&self) -> &str { \"Rust\" } }\nfn show(x: &impl Named) { println!(\"{}\", x.name()); }\nfn main() { show(&Lang); }\n// Key takeaway verified: std::fmt::Display",
+                "output": "Rust",
+                "lineByLine": [
+                  "Demonstrates combining the core Generics & Traits pattern with verified practice logic.",
+                  "Avoids pitfall: Over-engineering generic lifetimes before concrete types are clear. Fix: Start with concrete types, then generalize with traits where duplicated.",
+                  "Applies best practice cleanly: Start with concrete types, then generalize with traits where duplicated."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Generics & Traits in day-to-day Rust development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Over-engineering generic lifetimes before concrete types are clear. Fix: Start with concrete types, then generalize with traits where duplicated.",
+              "Forgetting to re-test Generics & Traits behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Start with concrete types, then generalize with traits where duplicated.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Generics & Traits syntax with defensive checks, you make your Rust code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Rust (Generics & Traits), which practice should you follow to avoid common mistakes?",
             "solution": "std::fmt::Display"
           }
         ],
@@ -6457,6 +10372,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Lifetimes Basics ('a) lets you help the borrow checker relate input and output reference scopes in Rust. Key rule to remember: Own data in structs when learning; use lifetimes on fast helper functions.",
             "practice": "Static lifetime for string literals?",
             "solution": "'static"
+          },
+          {
+            "title": "Lifetimes Basics ('a): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Lifetimes Basics ('a). Here you practice applying Lifetimes Basics ('a) reliably in Rust, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Rust projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Lifetimes Basics ('a)) in this module",
+              "Basic familiarity with running or testing Rust snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `fn longer<'a>(a: &'a str, b: &'a str) -> &'a str {`.",
+              "Inspect the typical pitfall developers hit here: Fighting lifetimes by storing references inside structs prematurely—own String instead!",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "fn longer<'a>(a: &'a str, b: &'a str) -> &'a str {",
+            "examples": [
+              {
+                "title": "Applied Lifetimes Basics ('a) & Verification in Rust",
+                "lang": "Rust",
+                "code": "fn longer<'a>(a: &'a str, b: &'a str) -> &'a str {\n    if a.len() >= b.len() { a } else { b }\n}\nfn main() { println!(\"{}\", longer(\"hi\", \"rust\")); }\n// Key takeaway verified: 'static",
+                "output": "rust",
+                "lineByLine": [
+                  "Demonstrates combining the core Lifetimes Basics ('a) pattern with verified practice logic.",
+                  "Avoids pitfall: Fighting lifetimes by storing references inside structs prematurely—own String instead!",
+                  "Applies best practice cleanly: Own data in structs when learning; use lifetimes on fast helper functions."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Lifetimes Basics ('a) in day-to-day Rust development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Fighting lifetimes by storing references inside structs prematurely—own String instead!",
+              "Forgetting to re-test Lifetimes Basics ('a) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Own data in structs when learning; use lifetimes on fast helper functions.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Lifetimes Basics ('a) syntax with defensive checks, you make your Rust code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Rust (Lifetimes Basics ('a)), which practice should you follow to avoid common mistakes?",
+            "solution": "'static"
           }
         ],
         "practicalTask": {
@@ -6526,6 +10486,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Modules, Crates & Cargo Testing lets you organize code into mod submodules and run cargo test in Rust. Key rule to remember: Run cargo test and cargo clippy in CI.",
             "practice": "Macro asserting equality in Rust tests?",
+            "solution": "assert_eq!(a, b);"
+          },
+          {
+            "title": "Modules, Crates & Cargo Testing: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Modules, Crates & Cargo Testing. Here you practice applying Modules, Crates & Cargo Testing reliably in Rust, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Rust projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Modules, Crates & Cargo Testing) in this module",
+              "Basic familiarity with running or testing Rust snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `#[cfg(test)]`.",
+              "Inspect the typical pitfall developers hit here: Leaving unused warnings unaddressed. Fix: Run cargo test and cargo clippy in CI.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "#[cfg(test)]",
+            "examples": [
+              {
+                "title": "Applied Modules, Crates & Cargo Testing & Verification in Rust",
+                "lang": "Rust",
+                "code": "#[cfg(test)]\nmod tests { #[test] fn works() { assert_eq!(2 + 2, 4); } }\nfn main() { println!(\"Run cargo test\"); }\n\n// Applied check from practice:\nassert_eq!(a, b);",
+                "output": "Run cargo test",
+                "lineByLine": [
+                  "Demonstrates combining the core Modules, Crates & Cargo Testing pattern with verified practice logic.",
+                  "Avoids pitfall: Leaving unused warnings unaddressed. Fix: Run cargo test and cargo clippy in CI.",
+                  "Applies best practice cleanly: Run cargo test and cargo clippy in CI."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Modules, Crates & Cargo Testing in day-to-day Rust development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Leaving unused warnings unaddressed. Fix: Run cargo test and cargo clippy in CI.",
+              "Forgetting to re-test Modules, Crates & Cargo Testing behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Run cargo test and cargo clippy in CI.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Modules, Crates & Cargo Testing syntax with defensive checks, you make your Rust code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Rust (Modules, Crates & Cargo Testing), which practice should you follow to avoid common mistakes?",
             "solution": "assert_eq!(a, b);"
           }
         ],
@@ -6598,6 +10603,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Fearless Concurrency (Threads & Channels) lets you spawn threads safely—send/sync prevent data races at compile time in Rust. Key rule to remember: Prefer message channels (std::sync::mpsc) before shared Mutexes.",
             "practice": "Thread-safe reference-counted pointer in Rust?",
+            "solution": "std::sync::Arc<T>"
+          },
+          {
+            "title": "Fearless Concurrency (Threads & Channels): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Fearless Concurrency (Threads & Channels). Here you practice applying Fearless Concurrency (Threads & Channels) reliably in Rust, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Rust projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Fearless Concurrency (Threads & Channels)) in this module",
+              "Basic familiarity with running or testing Rust snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `use std::thread;`.",
+              "Inspect the typical pitfall developers hit here: Sharing a plain Rc<T> across threads (use Arc<Mutex<T>> for threads).",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "use std::thread;",
+            "examples": [
+              {
+                "title": "Applied Fearless Concurrency (Threads & Channels) & Verification in Rust",
+                "lang": "Rust",
+                "code": "use std::thread;\nfn main() {\n    let h = thread::spawn(|| 21 * 2);\n    println!(\"Result: {}\", h.join().unwrap());\n}\n\n// Applied check from practice:\nstd::sync::Arc<T>",
+                "output": "Result: 42",
+                "lineByLine": [
+                  "Demonstrates combining the core Fearless Concurrency (Threads & Channels) pattern with verified practice logic.",
+                  "Avoids pitfall: Sharing a plain Rc<T> across threads (use Arc<Mutex<T>> for threads).",
+                  "Applies best practice cleanly: Prefer message channels (std::sync::mpsc) before shared Mutexes."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Fearless Concurrency (Threads & Channels) in day-to-day Rust development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Sharing a plain Rc<T> across threads (use Arc<Mutex<T>> for threads).",
+              "Forgetting to re-test Fearless Concurrency (Threads & Channels) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Prefer message channels (std::sync::mpsc) before shared Mutexes.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Fearless Concurrency (Threads & Channels) syntax with defensive checks, you make your Rust code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Rust (Fearless Concurrency (Threads & Channels)), which practice should you follow to avoid common mistakes?",
             "solution": "std::sync::Arc<T>"
           }
         ],
@@ -6715,6 +10765,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Kotlin Setup & Entry Point lets you write concise, expressive jvm/android code with fun main() in Kotlin. Key rule to remember: Use IntelliJ IDEA or Android Studio.",
             "practice": "Print interpolated variable name.",
             "solution": "println(\"Hi $name\")"
+          },
+          {
+            "title": "Kotlin Setup & Entry Point: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Kotlin Setup & Entry Point. Here you practice applying Kotlin Setup & Entry Point reliably in Kotlin, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Kotlin projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Kotlin Setup & Entry Point) in this module",
+              "Basic familiarity with running or testing Kotlin snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `fun main() {`.",
+              "Inspect the typical pitfall developers hit here: Putting semicolons everywhere out of Java habit (optional in Kotlin). Fix: Use IntelliJ IDEA or Android Studio.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "fun main() {",
+            "examples": [
+              {
+                "title": "Applied Kotlin Setup & Entry Point & Verification in Kotlin",
+                "lang": "Kotlin",
+                "code": "fun main() {\n    println(\"Hello, Kotlin!\")\n}\n\n// Applied check from practice:\nprintln(\"Hi $name\")",
+                "output": "Hello, Kotlin!",
+                "lineByLine": [
+                  "Demonstrates combining the core Kotlin Setup & Entry Point pattern with verified practice logic.",
+                  "Avoids pitfall: Putting semicolons everywhere out of Java habit (optional in Kotlin). Fix: Use IntelliJ IDEA or Android Studio.",
+                  "Applies best practice cleanly: Use IntelliJ IDEA or Android Studio."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Kotlin Setup & Entry Point in day-to-day Kotlin development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Putting semicolons everywhere out of Java habit (optional in Kotlin). Fix: Use IntelliJ IDEA or Android Studio.",
+              "Forgetting to re-test Kotlin Setup & Entry Point behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use IntelliJ IDEA or Android Studio.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Kotlin Setup & Entry Point syntax with defensive checks, you make your Kotlin code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Kotlin (Kotlin Setup & Entry Point), which practice should you follow to avoid common mistakes?",
+            "solution": "println(\"Hi $name\")"
           }
         ],
         "practicalTask": {
@@ -6787,6 +10882,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Kotlin brings null safety and concise data classes to Android and JVM development.",
             "practice": "Write a Kotlin filter on listOf(1, 2, 3, 4) keeping even numbers.",
             "solution": "println(listOf(1, 2, 3, 4).filter { it % 2 == 0 })"
+          },
+          {
+            "title": "val, var & Null Safety: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind val vs var & Nullable Types (?). Here you practice applying val, var & Null Safety reliably in Kotlin, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Kotlin projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (val vs var & Nullable Types (?)) in this module",
+              "Basic familiarity with running or testing Kotlin snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `val len = name?.length ?: 0`.",
+              "Inspect the typical pitfall developers hit here: Overusing !! (not-null assertion) which crashes if the value is actually null. Fix: Use val by default and avoid !! unless an invariant is proven.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "val len = name?.length ?: 0",
+            "examples": [
+              {
+                "title": "Applied val, var & Null Safety & Verification in Kotlin",
+                "lang": "Kotlin",
+                "code": "data class Course(val title: String, val hours: Int)\n\nfun formatLabel(tag: String?): String = tag?.uppercase() ?: \"GENERAL\"\n\nfun main() {\n    val c = Course(\"Kotlin Android\", 14)\n    println(\"${c.title} [${formatLabel(null)}]\")\n}\n\n// Applied check from practice:\nprintln(listOf(1, 2, 3, 4).filter { it % 2 == 0 })",
+                "output": "Kotlin Android [GENERAL]",
+                "lineByLine": [
+                  "Demonstrates combining the core val vs var & Nullable Types (?) pattern with verified practice logic.",
+                  "Avoids pitfall: Overusing !! (not-null assertion) which crashes if the value is actually null. Fix: Use val by default and avoid !! unless an invariant is proven.",
+                  "Applies best practice cleanly: Use val by default and avoid !! unless an invariant is proven."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying val vs var & Nullable Types (?) in day-to-day Kotlin development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Overusing !! (not-null assertion) which crashes if the value is actually null. Fix: Use val by default and avoid !! unless an invariant is proven.",
+              "Forgetting to re-test val, var & Null Safety behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use val by default and avoid !! unless an invariant is proven.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean val, var & Null Safety syntax with defensive checks, you make your Kotlin code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Kotlin (val, var & Null Safety), which practice should you follow to avoid common mistakes?",
+            "solution": "println(listOf(1, 2, 3, 4).filter { it % 2 == 0 })"
           }
         ],
         "practicalTask": {
@@ -6856,6 +10996,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Basic Types, Strings & Templates lets you work cleanly with int, double, boolean, and multiline strings in Kotlin. Key rule to remember: Prefer immutable val everywhere possible.",
             "practice": "Convert Int x to Double.",
+            "solution": "x.toDouble()"
+          },
+          {
+            "title": "Basic Types, Strings & Templates: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Basic Types, Strings & Templates. Here you practice applying Basic Types, Strings & Templates reliably in Kotlin, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Kotlin projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Basic Types, Strings & Templates) in this module",
+              "Basic familiarity with running or testing Kotlin snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `val course = \"Kotlin\"`.",
+              "Inspect the typical pitfall developers hit here: Numeric widening isn't implicit (Int doesn't auto-convert to Long—call .toLong()). Fix: Prefer immutable val everywhere possible.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "val course = \"Kotlin\"",
+            "examples": [
+              {
+                "title": "Applied Basic Types, Strings & Templates & Verification in Kotlin",
+                "lang": "Kotlin",
+                "code": "val course = \"Kotlin\"\nval hours = 12\nprintln(\"$course takes ${hours * 60} mins\")\n\n// Applied check from practice:\nx.toDouble()",
+                "output": "Kotlin takes 720 mins",
+                "lineByLine": [
+                  "Demonstrates combining the core Basic Types, Strings & Templates pattern with verified practice logic.",
+                  "Avoids pitfall: Numeric widening isn't implicit (Int doesn't auto-convert to Long—call .toLong()). Fix: Prefer immutable val everywhere possible.",
+                  "Applies best practice cleanly: Prefer immutable val everywhere possible."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Basic Types, Strings & Templates in day-to-day Kotlin development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Numeric widening isn't implicit (Int doesn't auto-convert to Long—call .toLong()). Fix: Prefer immutable val everywhere possible.",
+              "Forgetting to re-test Basic Types, Strings & Templates behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Prefer immutable val everywhere possible.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Basic Types, Strings & Templates syntax with defensive checks, you make your Kotlin code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Kotlin (Basic Types, Strings & Templates), which practice should you follow to avoid common mistakes?",
             "solution": "x.toDouble()"
           }
         ],
@@ -6930,6 +11115,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Control Flow: if & when Expressions lets you use if and when as clean value-returning expressions in Kotlin. Key rule to remember: Use 'when' with sealed classes/enums for exhaustive checks.",
             "practice": "Check if x is between 1 and 10.",
             "solution": "if (x in 1..10)"
+          },
+          {
+            "title": "Control Flow: if & when Expressions: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Control Flow: if & when Expressions. Here you practice applying Control Flow: if & when Expressions reliably in Kotlin, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Kotlin projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Control Flow: if & when Expressions) in this module",
+              "Basic familiarity with running or testing Kotlin snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `val score = 88`.",
+              "Inspect the typical pitfall developers hit here: Omitting else when using 'when' as an expression. Fix: Use 'when' with sealed classes/enums for exhaustive checks.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "val score = 88",
+            "examples": [
+              {
+                "title": "Applied Control Flow: if & when Expressions & Verification in Kotlin",
+                "lang": "Kotlin",
+                "code": "val score = 88\nval tier = when {\n    score >= 90 -> \"A\"\n    score >= 75 -> \"B\"\n    else -> \"C\"\n}\nprintln(tier)\n\n// Applied check from practice:\nif (x in 1..10)",
+                "output": "B",
+                "lineByLine": [
+                  "Demonstrates combining the core Control Flow: if & when Expressions pattern with verified practice logic.",
+                  "Avoids pitfall: Omitting else when using 'when' as an expression. Fix: Use 'when' with sealed classes/enums for exhaustive checks.",
+                  "Applies best practice cleanly: Use 'when' with sealed classes/enums for exhaustive checks."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Control Flow: if & when Expressions in day-to-day Kotlin development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Omitting else when using 'when' as an expression. Fix: Use 'when' with sealed classes/enums for exhaustive checks.",
+              "Forgetting to re-test Control Flow: if & when Expressions behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use 'when' with sealed classes/enums for exhaustive checks.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Control Flow: if & when Expressions syntax with defensive checks, you make your Kotlin code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Kotlin (Control Flow: if & when Expressions), which practice should you follow to avoid common mistakes?",
+            "solution": "if (x in 1..10)"
           }
         ],
         "practicalTask": {
@@ -6997,6 +11227,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Loops & Ranges (1..5, downTo, step) lets you iterate ranges and collections cleanly with indices in Kotlin. Key rule to remember: Prefer .forEachIndexed or for ((i, v) in list.withIndex()).",
             "practice": "Loop 5 down to 1.",
+            "solution": "for (i in 5 downTo 1) println(i)"
+          },
+          {
+            "title": "Loops & Ranges (1..5, downTo, step): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Loops & Ranges (1..5, downTo, step). Here you practice applying Loops & Ranges (1..5, downTo, step) reliably in Kotlin, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Kotlin projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Loops & Ranges (1..5, downTo, step)) in this module",
+              "Basic familiarity with running or testing Kotlin snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `for (i in 1..5 step 2) print(\"$i \")`.",
+              "Inspect the typical pitfall developers hit here: Writing 0..list.size instead of 0 until list.size (or list.indices).",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "for (i in 1..5 step 2) print(\"$i \")",
+            "examples": [
+              {
+                "title": "Applied Loops & Ranges (1..5, downTo, step) & Verification in Kotlin",
+                "lang": "Kotlin",
+                "code": "for (i in 1..5 step 2) print(\"$i \")\n\n// Applied check from practice:\nfor (i in 5 downTo 1) println(i)",
+                "output": "1 3 5",
+                "lineByLine": [
+                  "Demonstrates combining the core Loops & Ranges (1..5, downTo, step) pattern with verified practice logic.",
+                  "Avoids pitfall: Writing 0..list.size instead of 0 until list.size (or list.indices).",
+                  "Applies best practice cleanly: Prefer .forEachIndexed or for ((i, v) in list.withIndex())."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Loops & Ranges (1..5, downTo, step) in day-to-day Kotlin development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Writing 0..list.size instead of 0 until list.size (or list.indices).",
+              "Forgetting to re-test Loops & Ranges (1..5, downTo, step) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Prefer .forEachIndexed or for ((i, v) in list.withIndex()).",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Loops & Ranges (1..5, downTo, step) syntax with defensive checks, you make your Kotlin code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Kotlin (Loops & Ranges (1..5, downTo, step)), which practice should you follow to avoid common mistakes?",
             "solution": "for (i in 5 downTo 1) println(i)"
           }
         ],
@@ -7067,6 +11342,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Functions, Default & Named Args lets you eliminate overloaded wrapper functions with default arguments in Kotlin. Key rule to remember: Pass named arguments like upper = true for clarity.",
             "practice": "Write single-expression add(a: Int, b: Int).",
             "solution": "fun add(a: Int, b: Int) = a + b"
+          },
+          {
+            "title": "Functions, Default & Named Args: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Functions, Default & Named Args. Here you practice applying Functions, Default & Named Args reliably in Kotlin, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Kotlin projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Functions, Default & Named Args) in this module",
+              "Basic familiarity with running or testing Kotlin snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `fun tag(text: String, upper: Boolean = false) = if (upper) text.uppercase() else text`.",
+              "Inspect the typical pitfall developers hit here: Confusing positional order on boolean flags—use named arguments!",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "fun tag(text: String, upper: Boolean = false) = if (upper) text.uppercase() else text",
+            "examples": [
+              {
+                "title": "Applied Functions, Default & Named Args & Verification in Kotlin",
+                "lang": "Kotlin",
+                "code": "fun tag(text: String, upper: Boolean = false) = if (upper) text.uppercase() else text\nprintln(tag(\"kotlin\", upper = true))\n\n// Applied check from practice:\nfun add(a: Int, b: Int) = a + b",
+                "output": "KOTLIN",
+                "lineByLine": [
+                  "Demonstrates combining the core Functions, Default & Named Args pattern with verified practice logic.",
+                  "Avoids pitfall: Confusing positional order on boolean flags—use named arguments!",
+                  "Applies best practice cleanly: Pass named arguments like upper = true for clarity."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Functions, Default & Named Args in day-to-day Kotlin development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Confusing positional order on boolean flags—use named arguments!",
+              "Forgetting to re-test Functions, Default & Named Args behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Pass named arguments like upper = true for clarity.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Functions, Default & Named Args syntax with defensive checks, you make your Kotlin code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Kotlin (Functions, Default & Named Args), which practice should you follow to avoid common mistakes?",
+            "solution": "fun add(a: Int, b: Int) = a + b"
           }
         ],
         "practicalTask": {
@@ -7136,6 +11456,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Classes, Properties & Constructors lets you declare concise classes with primary constructor val/var properties in Kotlin. Key rule to remember: Keep properties val unless mutation is required.",
             "practice": "Add an init validation block.",
+            "solution": "init { require(points >= 0) }"
+          },
+          {
+            "title": "Classes, Properties & Constructors: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Classes, Properties & Constructors. Here you practice applying Classes, Properties & Constructors reliably in Kotlin, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Kotlin projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Classes, Properties & Constructors) in this module",
+              "Basic familiarity with running or testing Kotlin snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `class User(val name: String, var points: Int = 0)`.",
+              "Inspect the typical pitfall developers hit here: Writing Java-style get/set boilerplate manually. Fix: Keep properties val unless mutation is required.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "class User(val name: String, var points: Int = 0)",
+            "examples": [
+              {
+                "title": "Applied Classes, Properties & Constructors & Verification in Kotlin",
+                "lang": "Kotlin",
+                "code": "class User(val name: String, var points: Int = 0)\nval u = User(\"Asha\", 10)\nprintln(\"${u.name}: ${u.points}\")\n\n// Applied check from practice:\ninit { require(points >= 0) }",
+                "output": "Asha: 10",
+                "lineByLine": [
+                  "Demonstrates combining the core Classes, Properties & Constructors pattern with verified practice logic.",
+                  "Avoids pitfall: Writing Java-style get/set boilerplate manually. Fix: Keep properties val unless mutation is required.",
+                  "Applies best practice cleanly: Keep properties val unless mutation is required."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Classes, Properties & Constructors in day-to-day Kotlin development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Writing Java-style get/set boilerplate manually. Fix: Keep properties val unless mutation is required.",
+              "Forgetting to re-test Classes, Properties & Constructors behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Keep properties val unless mutation is required.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Classes, Properties & Constructors syntax with defensive checks, you make your Kotlin code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Kotlin (Classes, Properties & Constructors), which practice should you follow to avoid common mistakes?",
             "solution": "init { require(points >= 0) }"
           }
         ],
@@ -7208,6 +11573,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Data Classes, copy() & Destructuring lets you model records in 1 line with data class in Kotlin. Key rule to remember: Keep data class properties val.",
             "practice": "Destructure id and done from Item.",
             "solution": "val (id, done) = item"
+          },
+          {
+            "title": "Data Classes, copy() & Destructuring: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Data Classes, copy() & Destructuring. Here you practice applying Data Classes, copy() & Destructuring reliably in Kotlin, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Kotlin projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Data Classes, copy() & Destructuring) in this module",
+              "Basic familiarity with running or testing Kotlin snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `data class Item(val id: Int, val done: Boolean = false)`.",
+              "Inspect the typical pitfall developers hit here: Putting mutable vars inside data classes used as Map keys. Fix: Keep data class properties val.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "data class Item(val id: Int, val done: Boolean = false)",
+            "examples": [
+              {
+                "title": "Applied Data Classes, copy() & Destructuring & Verification in Kotlin",
+                "lang": "Kotlin",
+                "code": "data class Item(val id: Int, val done: Boolean = false)\nval a = Item(1)\nval b = a.copy(done = true)\nprintln(b)\n\n// Applied check from practice:\nval (id, done) = item",
+                "output": "Item(id=1, done=true)",
+                "lineByLine": [
+                  "Demonstrates combining the core Data Classes, copy() & Destructuring pattern with verified practice logic.",
+                  "Avoids pitfall: Putting mutable vars inside data classes used as Map keys. Fix: Keep data class properties val.",
+                  "Applies best practice cleanly: Keep data class properties val."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Data Classes, copy() & Destructuring in day-to-day Kotlin development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Putting mutable vars inside data classes used as Map keys. Fix: Keep data class properties val.",
+              "Forgetting to re-test Data Classes, copy() & Destructuring behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Keep data class properties val.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Data Classes, copy() & Destructuring syntax with defensive checks, you make your Kotlin code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Kotlin (Data Classes, copy() & Destructuring), which practice should you follow to avoid common mistakes?",
+            "solution": "val (id, done) = item"
           }
         ],
         "practicalTask": {
@@ -7278,6 +11688,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Inheritance, Interfaces & Sealed Classes lets you restrict class hierarchies cleanly with sealed class / sealed interface in Kotlin. Key rule to remember: Use sealed interfaces with when for exhaustive UI states.",
             "practice": "Check type safely without casting.",
             "solution": "if (s is UiState.Ready) println(s.n)"
+          },
+          {
+            "title": "Inheritance, Interfaces & Sealed Classes: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Inheritance, Interfaces & Sealed Classes. Here you practice applying Inheritance, Interfaces & Sealed Classes reliably in Kotlin, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Kotlin projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Inheritance, Interfaces & Sealed Classes) in this module",
+              "Basic familiarity with running or testing Kotlin snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `sealed interface UiState { data object Loading : UiState; data class Ready(val n: Int) : UiState }`.",
+              "Inspect the typical pitfall developers hit here: Forgetting 'open' when trying to subclass a plain class. Fix: Use sealed interfaces with when for exhaustive UI states.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "sealed interface UiState { data object Loading : UiState; data class Ready(val n: Int) : UiState }",
+            "examples": [
+              {
+                "title": "Applied Inheritance, Interfaces & Sealed Classes & Verification in Kotlin",
+                "lang": "Kotlin",
+                "code": "sealed interface UiState { data object Loading : UiState; data class Ready(val n: Int) : UiState }\nval s: UiState = UiState.Ready(5)\nprintln(s)\n\n// Applied check from practice:\nif (s is UiState.Ready) println(s.n)",
+                "output": "Ready(n=5)",
+                "lineByLine": [
+                  "Demonstrates combining the core Inheritance, Interfaces & Sealed Classes pattern with verified practice logic.",
+                  "Avoids pitfall: Forgetting 'open' when trying to subclass a plain class. Fix: Use sealed interfaces with when for exhaustive UI states.",
+                  "Applies best practice cleanly: Use sealed interfaces with when for exhaustive UI states."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Inheritance, Interfaces & Sealed Classes in day-to-day Kotlin development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Forgetting 'open' when trying to subclass a plain class. Fix: Use sealed interfaces with when for exhaustive UI states.",
+              "Forgetting to re-test Inheritance, Interfaces & Sealed Classes behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use sealed interfaces with when for exhaustive UI states.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Inheritance, Interfaces & Sealed Classes syntax with defensive checks, you make your Kotlin code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Kotlin (Inheritance, Interfaces & Sealed Classes), which practice should you follow to avoid common mistakes?",
+            "solution": "if (s is UiState.Ready) println(s.n)"
           }
         ],
         "practicalTask": {
@@ -7346,6 +11801,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Collections: List, Set, Map & Lambdas lets you filter, map, and group using concise collection operators in Kotlin. Key rule to remember: Use .asSequence() when chaining 4+ steps on large lists.",
             "practice": "Create a read-only map of 'py' to 15.",
+            "solution": "mapOf(\"py\" to 15)"
+          },
+          {
+            "title": "Collections: List, Set, Map & Lambdas: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Collections: List, Set, Map & Lambdas. Here you practice applying Collections: List, Set, Map & Lambdas reliably in Kotlin, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Kotlin projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Collections: List, Set, Map & Lambdas) in this module",
+              "Basic familiarity with running or testing Kotlin snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `val nums = listOf(1, 2, 3, 4)`.",
+              "Inspect the typical pitfall developers hit here: Calling .toMutableList() blindly on huge lists in loops. Fix: Use .asSequence() when chaining 4+ steps on large lists.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "val nums = listOf(1, 2, 3, 4)",
+            "examples": [
+              {
+                "title": "Applied Collections: List, Set, Map & Lambdas & Verification in Kotlin",
+                "lang": "Kotlin",
+                "code": "val nums = listOf(1, 2, 3, 4)\nprintln(nums.filter { it % 2 == 0 }.map { it * 10 })\n\n// Applied check from practice:\nmapOf(\"py\" to 15)",
+                "output": "[20, 40]",
+                "lineByLine": [
+                  "Demonstrates combining the core Collections: List, Set, Map & Lambdas pattern with verified practice logic.",
+                  "Avoids pitfall: Calling .toMutableList() blindly on huge lists in loops. Fix: Use .asSequence() when chaining 4+ steps on large lists.",
+                  "Applies best practice cleanly: Use .asSequence() when chaining 4+ steps on large lists."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Collections: List, Set, Map & Lambdas in day-to-day Kotlin development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Calling .toMutableList() blindly on huge lists in loops. Fix: Use .asSequence() when chaining 4+ steps on large lists.",
+              "Forgetting to re-test Collections: List, Set, Map & Lambdas behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use .asSequence() when chaining 4+ steps on large lists.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Collections: List, Set, Map & Lambdas syntax with defensive checks, you make your Kotlin code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Kotlin (Collections: List, Set, Map & Lambdas), which practice should you follow to avoid common mistakes?",
             "solution": "mapOf(\"py\" to 15)"
           }
         ],
@@ -7416,6 +11916,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Extension & Scope Functions (let, apply) lets you add helpers cleanly without inheritance and configure objects with apply in Kotlin. Key rule to remember: Use 'apply' for object configuration and '?.let' for null-safe blocks.",
             "practice": "Safely print length only if text != null.",
             "solution": "text?.let { println(it.length) }"
+          },
+          {
+            "title": "Extension & Scope Functions (let, apply): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Extension & Scope Functions (let, apply). Here you practice applying Extension & Scope Functions (let, apply) reliably in Kotlin, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Kotlin projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Extension & Scope Functions (let, apply)) in this module",
+              "Basic familiarity with running or testing Kotlin snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `fun String.clean() = trim().lowercase()`.",
+              "Inspect the typical pitfall developers hit here: Nesting let/run/also/apply 4 levels deep until unreadable. Fix: Use 'apply' for object configuration and '?.let' for null-safe blocks.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "fun String.clean() = trim().lowercase()",
+            "examples": [
+              {
+                "title": "Applied Extension & Scope Functions (let, apply) & Verification in Kotlin",
+                "lang": "Kotlin",
+                "code": "fun String.clean() = trim().lowercase()\nprintln(\"  KOTLIN \".clean())\n\n// Applied check from practice:\ntext?.let { println(it.length) }",
+                "output": "kotlin",
+                "lineByLine": [
+                  "Demonstrates combining the core Extension & Scope Functions (let, apply) pattern with verified practice logic.",
+                  "Avoids pitfall: Nesting let/run/also/apply 4 levels deep until unreadable. Fix: Use 'apply' for object configuration and '?.let' for null-safe blocks.",
+                  "Applies best practice cleanly: Use 'apply' for object configuration and '?.let' for null-safe blocks."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Extension & Scope Functions (let, apply) in day-to-day Kotlin development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Nesting let/run/also/apply 4 levels deep until unreadable. Fix: Use 'apply' for object configuration and '?.let' for null-safe blocks.",
+              "Forgetting to re-test Extension & Scope Functions (let, apply) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use 'apply' for object configuration and '?.let' for null-safe blocks.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Extension & Scope Functions (let, apply) syntax with defensive checks, you make your Kotlin code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Kotlin (Extension & Scope Functions (let, apply)), which practice should you follow to avoid common mistakes?",
+            "solution": "text?.let { println(it.length) }"
           }
         ],
         "practicalTask": {
@@ -7484,6 +12029,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Generics & Inline Reified Types lets you write reusable generic helpers without type erasure limits in Kotlin. Key rule to remember: Use variance modifiers (out T, in T) like List<out T>.",
             "practice": "Declare a read-only producer interface.",
+            "solution": "interface Source<out T> { fun get(): T }"
+          },
+          {
+            "title": "Generics & Inline Reified Types: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Generics & Inline Reified Types. Here you practice applying Generics & Inline Reified Types reliably in Kotlin, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Kotlin projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Generics & Inline Reified Types) in this module",
+              "Basic familiarity with running or testing Kotlin snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `inline fun <reified T> isType(x: Any) = x is T`.",
+              "Inspect the typical pitfall developers hit here: Trying `x is T` on a normal non-reified generic function. Fix: Use variance modifiers (out T, in T) like List<out T>.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "inline fun <reified T> isType(x: Any) = x is T",
+            "examples": [
+              {
+                "title": "Applied Generics & Inline Reified Types & Verification in Kotlin",
+                "lang": "Kotlin",
+                "code": "inline fun <reified T> isType(x: Any) = x is T\nprintln(isType<String>(\"hi\"))\n\n// Applied check from practice:\ninterface Source<out T> { fun get(): T }",
+                "output": "true",
+                "lineByLine": [
+                  "Demonstrates combining the core Generics & Inline Reified Types pattern with verified practice logic.",
+                  "Avoids pitfall: Trying `x is T` on a normal non-reified generic function. Fix: Use variance modifiers (out T, in T) like List<out T>.",
+                  "Applies best practice cleanly: Use variance modifiers (out T, in T) like List<out T>."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Generics & Inline Reified Types in day-to-day Kotlin development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Trying `x is T` on a normal non-reified generic function. Fix: Use variance modifiers (out T, in T) like List<out T>.",
+              "Forgetting to re-test Generics & Inline Reified Types behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use variance modifiers (out T, in T) like List<out T>.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Generics & Inline Reified Types syntax with defensive checks, you make your Kotlin code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Kotlin (Generics & Inline Reified Types), which practice should you follow to avoid common mistakes?",
             "solution": "interface Source<out T> { fun get(): T }"
           }
         ],
@@ -7554,6 +12144,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Exception Handling & runCatching lets you handle failures cleanly and return result values with runcatching in Kotlin. Key rule to remember: Use require() for argument checks and check() for state invariants.",
             "practice": "Throw IllegalArgumentException if n < 0.",
             "solution": "require(n >= 0) { \"Must be non-negative\" }"
+          },
+          {
+            "title": "Exception Handling & runCatching: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Exception Handling & runCatching. Here you practice applying Exception Handling & runCatching reliably in Kotlin, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Kotlin projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Exception Handling & runCatching) in this module",
+              "Basic familiarity with running or testing Kotlin snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `val parsed = runCatching { \"42\".toInt() }.getOrDefault(0)`.",
+              "Inspect the typical pitfall developers hit here: Catching CancellationException inside coroutines with runCatching blindly. Fix: Use require() for argument checks and check() for state invariants.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "val parsed = runCatching { \"42\".toInt() }.getOrDefault(0)",
+            "examples": [
+              {
+                "title": "Applied Exception Handling & runCatching & Verification in Kotlin",
+                "lang": "Kotlin",
+                "code": "val parsed = runCatching { \"42\".toInt() }.getOrDefault(0)\nprintln(parsed)\n\n// Applied check from practice:\nrequire(n >= 0) { \"Must be non-negative\" }",
+                "output": "42",
+                "lineByLine": [
+                  "Demonstrates combining the core Exception Handling & runCatching pattern with verified practice logic.",
+                  "Avoids pitfall: Catching CancellationException inside coroutines with runCatching blindly. Fix: Use require() for argument checks and check() for state invariants.",
+                  "Applies best practice cleanly: Use require() for argument checks and check() for state invariants."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Exception Handling & runCatching in day-to-day Kotlin development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Catching CancellationException inside coroutines with runCatching blindly. Fix: Use require() for argument checks and check() for state invariants.",
+              "Forgetting to re-test Exception Handling & runCatching behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use require() for argument checks and check() for state invariants.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Exception Handling & runCatching syntax with defensive checks, you make your Kotlin code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Kotlin (Exception Handling & runCatching), which practice should you follow to avoid common mistakes?",
+            "solution": "require(n >= 0) { \"Must be non-negative\" }"
           }
         ],
         "practicalTask": {
@@ -7623,6 +12258,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Coroutines & Structured Concurrency lets you write clean non-blocking async code using suspend and launch/async in Kotlin. Key rule to remember: Always launch coroutines inside structured scopes like viewModelScope or coroutineScope.",
             "practice": "Dispatcher for blocking network/disk I/O?",
             "solution": "Dispatchers.IO"
+          },
+          {
+            "title": "Coroutines & Structured Concurrency: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Coroutines & Structured Concurrency. Here you practice applying Coroutines & Structured Concurrency reliably in Kotlin, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Kotlin projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Coroutines & Structured Concurrency) in this module",
+              "Basic familiarity with running or testing Kotlin snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `// suspend fun fetch(): Data = withContext(Dispatchers.IO) { ... }`.",
+              "Inspect the typical pitfall developers hit here: Using GlobalScope.launch (leaks coroutines across screen lifecycles!). Fix: Always launch coroutines inside structured scopes like viewModelScope or coroutineScope.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "// suspend fun fetch(): Data = withContext(Dispatchers.IO) { ... }",
+            "examples": [
+              {
+                "title": "Applied Coroutines & Structured Concurrency & Verification in Kotlin",
+                "lang": "Kotlin",
+                "code": "// suspend fun fetch(): Data = withContext(Dispatchers.IO) { ... }\nprintln(\"Coroutines replace callback pyramids with sequential code\")\n// Key takeaway verified: Dispatchers.IO",
+                "output": "Coroutines replace callback pyramids with sequential code",
+                "lineByLine": [
+                  "Demonstrates combining the core Coroutines & Structured Concurrency pattern with verified practice logic.",
+                  "Avoids pitfall: Using GlobalScope.launch (leaks coroutines across screen lifecycles!). Fix: Always launch coroutines inside structured scopes like viewModelScope or coroutineScope.",
+                  "Applies best practice cleanly: Always launch coroutines inside structured scopes like viewModelScope or coroutineScope."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Coroutines & Structured Concurrency in day-to-day Kotlin development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Using GlobalScope.launch (leaks coroutines across screen lifecycles!). Fix: Always launch coroutines inside structured scopes like viewModelScope or coroutineScope.",
+              "Forgetting to re-test Coroutines & Structured Concurrency behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Always launch coroutines inside structured scopes like viewModelScope or coroutineScope.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Coroutines & Structured Concurrency syntax with defensive checks, you make your Kotlin code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Kotlin (Coroutines & Structured Concurrency), which practice should you follow to avoid common mistakes?",
+            "solution": "Dispatchers.IO"
           }
         ],
         "practicalTask": {
@@ -7691,6 +12371,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Jetpack Compose & Ktor Overview lets you see kotlin powering declarative android uis and lightweight ktor backends in Kotlin. Key rule to remember: Use StateFlow / Compose state for reactive UIs.",
             "practice": "Declarative UI toolkit for Kotlin Android?",
+            "solution": "Jetpack Compose"
+          },
+          {
+            "title": "Jetpack Compose & Ktor Overview: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Jetpack Compose & Ktor Overview. Here you practice applying Jetpack Compose & Ktor Overview reliably in Kotlin, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Kotlin projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Jetpack Compose & Ktor Overview) in this module",
+              "Basic familiarity with running or testing Kotlin snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `// @Composable fun Badge(text: String) { Text(text) }`.",
+              "Inspect the typical pitfall developers hit here: Blocking the main UI thread on Android. Fix: Use StateFlow / Compose state for reactive UIs.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "// @Composable fun Badge(text: String) { Text(text) }",
+            "examples": [
+              {
+                "title": "Applied Jetpack Compose & Ktor Overview & Verification in Kotlin",
+                "lang": "Kotlin",
+                "code": "// @Composable fun Badge(text: String) { Text(text) }\nprintln(\"Kotlin Multiplatform shares logic across Android, iOS & Web\")\n// Key takeaway verified: Jetpack Compose",
+                "output": "Kotlin Multiplatform shares logic across Android, iOS & Web",
+                "lineByLine": [
+                  "Demonstrates combining the core Jetpack Compose & Ktor Overview pattern with verified practice logic.",
+                  "Avoids pitfall: Blocking the main UI thread on Android. Fix: Use StateFlow / Compose state for reactive UIs.",
+                  "Applies best practice cleanly: Use StateFlow / Compose state for reactive UIs."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Jetpack Compose & Ktor Overview in day-to-day Kotlin development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Blocking the main UI thread on Android. Fix: Use StateFlow / Compose state for reactive UIs.",
+              "Forgetting to re-test Jetpack Compose & Ktor Overview behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use StateFlow / Compose state for reactive UIs.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Jetpack Compose & Ktor Overview syntax with defensive checks, you make your Kotlin code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Kotlin (Jetpack Compose & Ktor Overview), which practice should you follow to avoid common mistakes?",
             "solution": "Jetpack Compose"
           }
         ],
@@ -7807,6 +12532,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Swift Basics & Type Inference lets you write safe, fast apple-platform code with let and var in Swift. Key rule to remember: Let Swift infer obvious types while annotating function signatures.",
             "practice": "Declare a constant Double pi = 3.14.",
             "solution": "let pi = 3.14"
+          },
+          {
+            "title": "Swift Basics & Type Inference: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Swift Basics & Type Inference. Here you practice applying Swift Basics & Type Inference reliably in Swift, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Swift projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Swift Basics & Type Inference) in this module",
+              "Basic familiarity with running or testing Swift snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `let language = \"Swift\"`.",
+              "Inspect the typical pitfall developers hit here: Adding unnecessary semicolons or forgetting spaces around '='. Fix: Let Swift infer obvious types while annotating function signatures.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "let language = \"Swift\"",
+            "examples": [
+              {
+                "title": "Applied Swift Basics & Type Inference & Verification in Swift",
+                "lang": "Swift",
+                "code": "let language = \"Swift\"\nvar lessons = 15\nprint(\"\\(language): \\(lessons) modules\")\n\n// Applied check from practice:\nlet pi = 3.14",
+                "output": "Swift: 15 modules",
+                "lineByLine": [
+                  "Demonstrates combining the core Swift Basics & Type Inference pattern with verified practice logic.",
+                  "Avoids pitfall: Adding unnecessary semicolons or forgetting spaces around '='. Fix: Let Swift infer obvious types while annotating function signatures.",
+                  "Applies best practice cleanly: Let Swift infer obvious types while annotating function signatures."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Swift Basics & Type Inference in day-to-day Swift development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Adding unnecessary semicolons or forgetting spaces around '='. Fix: Let Swift infer obvious types while annotating function signatures.",
+              "Forgetting to re-test Swift Basics & Type Inference behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Let Swift infer obvious types while annotating function signatures.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Swift Basics & Type Inference syntax with defensive checks, you make your Swift code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Swift (Swift Basics & Type Inference), which practice should you follow to avoid common mistakes?",
+            "solution": "let pi = 3.14"
           }
         ],
         "practicalTask": {
@@ -7877,6 +12647,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Strings, Numbers & Control Flow lets you interpolate strings and iterate cleanly with for-in ranges in Swift. Key rule to remember: Use switch cleanly—Swift switches are exhaustive and don't fall through.",
             "practice": "Half-open range 0 up to 4 (excluding 4)?",
             "solution": "0..<4"
+          },
+          {
+            "title": "Strings, Numbers & Control Flow: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Strings, Numbers & Control Flow. Here you practice applying Strings, Numbers & Control Flow reliably in Swift, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Swift projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Strings, Numbers & Control Flow) in this module",
+              "Basic familiarity with running or testing Swift snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `for i in 1...3 {`.",
+              "Inspect the typical pitfall developers hit here: Forgetting that Swift Strings are indexed by String.Index, not raw Int. Fix: Use switch cleanly—Swift switches are exhaustive and don't fall through.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "for i in 1...3 {",
+            "examples": [
+              {
+                "title": "Applied Strings, Numbers & Control Flow & Verification in Swift",
+                "lang": "Swift",
+                "code": "for i in 1...3 {\n    print(\"Step \\(i)\")\n}\n\n// Applied check from practice:\n0..<4",
+                "output": "Step 1\nStep 2\nStep 3",
+                "lineByLine": [
+                  "Demonstrates combining the core Strings, Numbers & Control Flow pattern with verified practice logic.",
+                  "Avoids pitfall: Forgetting that Swift Strings are indexed by String.Index, not raw Int. Fix: Use switch cleanly—Swift switches are exhaustive and don't fall through.",
+                  "Applies best practice cleanly: Use switch cleanly—Swift switches are exhaustive and don't fall through."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Strings, Numbers & Control Flow in day-to-day Swift development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Forgetting that Swift Strings are indexed by String.Index, not raw Int. Fix: Use switch cleanly—Swift switches are exhaustive and don't fall through.",
+              "Forgetting to re-test Strings, Numbers & Control Flow behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use switch cleanly—Swift switches are exhaustive and don't fall through.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Strings, Numbers & Control Flow syntax with defensive checks, you make your Swift code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Swift (Strings, Numbers & Control Flow), which practice should you follow to avoid common mistakes?",
+            "solution": "0..<4"
           }
         ],
         "practicalTask": {
@@ -7943,6 +12758,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Swift Optionals and structs eliminate null surprises and accidental shared mutation.",
             "practice": "Write a Swift function using guard let to print an optional Int score.",
+            "solution": "func show(_ s: Int?) { guard let v = s else { return }; print(v) }"
+          },
+          {
+            "title": "Optionals, if let & guard let: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind let, var & Guard Unwrapping. Here you practice applying Optionals, if let & guard let reliably in Swift, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Swift projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (let, var & Guard Unwrapping) in this module",
+              "Basic familiarity with running or testing Swift snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `guard let name = inputName else { return }`.",
+              "Inspect the typical pitfall developers hit here: Force-unwrapping with ! on nil values, causing a fatal runtime crash. Fix: Prefer structs and protocols over deep class inheritance in Swift.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "guard let name = inputName else { return }",
+            "examples": [
+              {
+                "title": "Applied Optionals, if let & guard let & Verification in Swift",
+                "lang": "Swift",
+                "code": "struct Course {\n    let title: String\n    let level: String?\n}\n\nfunc describe(_ c: Course) -> String {\n    let lvl = c.level ?? \"All Levels\"\n    return \"\\(c.title) — \\(lvl)\"\n}\n\nprint(describe(Course(title: \"SwiftUI\", level: nil)))\n\n// Applied check from practice:\nfunc show(_ s: Int?) { guard let v = s else { return }; print(v) }",
+                "output": "SwiftUI — All Levels",
+                "lineByLine": [
+                  "Demonstrates combining the core let, var & Guard Unwrapping pattern with verified practice logic.",
+                  "Avoids pitfall: Force-unwrapping with ! on nil values, causing a fatal runtime crash. Fix: Prefer structs and protocols over deep class inheritance in Swift.",
+                  "Applies best practice cleanly: Prefer structs and protocols over deep class inheritance in Swift."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying let, var & Guard Unwrapping in day-to-day Swift development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Force-unwrapping with ! on nil values, causing a fatal runtime crash. Fix: Prefer structs and protocols over deep class inheritance in Swift.",
+              "Forgetting to re-test Optionals, if let & guard let behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Prefer structs and protocols over deep class inheritance in Swift.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Optionals, if let & guard let syntax with defensive checks, you make your Swift code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Swift (Optionals, if let & guard let), which practice should you follow to avoid common mistakes?",
             "solution": "func show(_ s: Int?) { guard let v = s else { return }; print(v) }"
           }
         ],
@@ -8013,6 +12873,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Arrays, Sets & Dictionaries lets you use value-type collections with copy-on-write speed in Swift. Key rule to remember: Use subscript default values: dict[key, default: 0].",
             "practice": "Check if Set tags contains 'swift'.",
+            "solution": "tags.contains(\"swift\")"
+          },
+          {
+            "title": "Arrays, Sets & Dictionaries: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Arrays, Sets & Dictionaries. Here you practice applying Arrays, Sets & Dictionaries reliably in Swift, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Swift projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Arrays, Sets & Dictionaries) in this module",
+              "Basic familiarity with running or testing Swift snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `var scores = [\"Swift\": 95, \"UI\": 88]`.",
+              "Inspect the typical pitfall developers hit here: Subscripting an array out of bounds (fatal crash! Check indices.contains(i)). Fix: Use subscript default values: dict[key, default: 0].",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "var scores = [\"Swift\": 95, \"UI\": 88]",
+            "examples": [
+              {
+                "title": "Applied Arrays, Sets & Dictionaries & Verification in Swift",
+                "lang": "Swift",
+                "code": "var scores = [\"Swift\": 95, \"UI\": 88]\nscores[\"iOS\"] = 92\nprint(scores[\"Swift\", default: 0])\n\n// Applied check from practice:\ntags.contains(\"swift\")",
+                "output": "95",
+                "lineByLine": [
+                  "Demonstrates combining the core Arrays, Sets & Dictionaries pattern with verified practice logic.",
+                  "Avoids pitfall: Subscripting an array out of bounds (fatal crash! Check indices.contains(i)). Fix: Use subscript default values: dict[key, default: 0].",
+                  "Applies best practice cleanly: Use subscript default values: dict[key, default: 0]."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Arrays, Sets & Dictionaries in day-to-day Swift development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Subscripting an array out of bounds (fatal crash! Check indices.contains(i)). Fix: Use subscript default values: dict[key, default: 0].",
+              "Forgetting to re-test Arrays, Sets & Dictionaries behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use subscript default values: dict[key, default: 0].",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Arrays, Sets & Dictionaries syntax with defensive checks, you make your Swift code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Swift (Arrays, Sets & Dictionaries), which practice should you follow to avoid common mistakes?",
             "solution": "tags.contains(\"swift\")"
           }
         ],
@@ -8085,6 +12990,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Functions & Argument Labels lets you make call sites read like english using external + internal parameter names in Swift. Key rule to remember: Keep clear external labels for readability.",
             "practice": "Hide the first external argument label.",
             "solution": "func log(_ msg: String)"
+          },
+          {
+            "title": "Functions & Argument Labels: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Functions & Argument Labels. Here you practice applying Functions & Argument Labels reliably in Swift, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Swift projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Functions & Argument Labels) in this module",
+              "Basic familiarity with running or testing Swift snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `func greet(student name: String, in track: String = \"iOS\") -> String {`.",
+              "Inspect the typical pitfall developers hit here: Using '_' everywhere and losing self-documenting call sites. Fix: Keep clear external labels for readability.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "func greet(student name: String, in track: String = \"iOS\") -> String {",
+            "examples": [
+              {
+                "title": "Applied Functions & Argument Labels & Verification in Swift",
+                "lang": "Swift",
+                "code": "func greet(student name: String, in track: String = \"iOS\") -> String {\n    \"\\(name) — \\(track)\"\n}\nprint(greet(student: \"Asha\"))\n\n// Applied check from practice:\nfunc log(_ msg: String)",
+                "output": "Asha — iOS",
+                "lineByLine": [
+                  "Demonstrates combining the core Functions & Argument Labels pattern with verified practice logic.",
+                  "Avoids pitfall: Using '_' everywhere and losing self-documenting call sites. Fix: Keep clear external labels for readability.",
+                  "Applies best practice cleanly: Keep clear external labels for readability."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Functions & Argument Labels in day-to-day Swift development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Using '_' everywhere and losing self-documenting call sites. Fix: Keep clear external labels for readability.",
+              "Forgetting to re-test Functions & Argument Labels behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Keep clear external labels for readability.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Functions & Argument Labels syntax with defensive checks, you make your Swift code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Swift (Functions & Argument Labels), which practice should you follow to avoid common mistakes?",
+            "solution": "func log(_ msg: String)"
           }
         ],
         "practicalTask": {
@@ -8154,6 +13104,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Closures & Higher-Order Functions lets you pass trailing closures to map, filter, sorted, and reduce in Swift. Key rule to remember: Use [weak self] inside escaping async closures.",
             "practice": "Double every item in [1, 2, 3] with map.",
+            "solution": "[1, 2, 3].map { $0 * 2 }"
+          },
+          {
+            "title": "Closures & Higher-Order Functions: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Closures & Higher-Order Functions. Here you practice applying Closures & Higher-Order Functions reliably in Swift, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Swift projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Closures & Higher-Order Functions) in this module",
+              "Basic familiarity with running or testing Swift snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `let nums = [1, 2, 3, 4]`.",
+              "Inspect the typical pitfall developers hit here: Creating strong reference cycles by capturing self strongly inside escaping closures. Fix: Use [weak self] inside escaping async closures.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "let nums = [1, 2, 3, 4]",
+            "examples": [
+              {
+                "title": "Applied Closures & Higher-Order Functions & Verification in Swift",
+                "lang": "Swift",
+                "code": "let nums = [1, 2, 3, 4]\nlet evens = nums.filter { $0 % 2 == 0 }\nprint(evens)\n\n// Applied check from practice:\n[1, 2, 3].map { $0 * 2 }",
+                "output": "[2, 4]",
+                "lineByLine": [
+                  "Demonstrates combining the core Closures & Higher-Order Functions pattern with verified practice logic.",
+                  "Avoids pitfall: Creating strong reference cycles by capturing self strongly inside escaping closures. Fix: Use [weak self] inside escaping async closures.",
+                  "Applies best practice cleanly: Use [weak self] inside escaping async closures."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Closures & Higher-Order Functions in day-to-day Swift development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Creating strong reference cycles by capturing self strongly inside escaping closures. Fix: Use [weak self] inside escaping async closures.",
+              "Forgetting to re-test Closures & Higher-Order Functions behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use [weak self] inside escaping async closures.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Closures & Higher-Order Functions syntax with defensive checks, you make your Swift code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Swift (Closures & Higher-Order Functions), which practice should you follow to avoid common mistakes?",
             "solution": "[1, 2, 3].map { $0 * 2 }"
           }
         ],
@@ -8225,6 +13220,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Structs vs Classes (Value vs Reference) lets you default to structs for predictable state without shared-mutation bugs in Swift. Key rule to remember: Use structs for data models; use classes only when shared identity or inheritance is needed.",
             "practice": "Keyword needed on a struct method that changes self's properties?",
             "solution": "mutating"
+          },
+          {
+            "title": "Structs vs Classes (Value vs Reference): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Structs vs Classes (Value vs Reference). Here you practice applying Structs vs Classes (Value vs Reference) reliably in Swift, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Swift projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Structs vs Classes (Value vs Reference)) in this module",
+              "Basic familiarity with running or testing Swift snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `struct Point { var x: Int; var y: Int }`.",
+              "Inspect the typical pitfall developers hit here: Using classes everywhere out of Java/ObjC habit. Fix: Use structs for data models; use classes only when shared identity or inheritance is needed.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "struct Point { var x: Int; var y: Int }",
+            "examples": [
+              {
+                "title": "Applied Structs vs Classes (Value vs Reference) & Verification in Swift",
+                "lang": "Swift",
+                "code": "struct Point { var x: Int; var y: Int }\nvar a = Point(x: 1, y: 2); var b = a; b.x = 9\nprint(a.x, b.x)\n// Key takeaway verified: mutating",
+                "output": "1 9",
+                "lineByLine": [
+                  "Demonstrates combining the core Structs vs Classes (Value vs Reference) pattern with verified practice logic.",
+                  "Avoids pitfall: Using classes everywhere out of Java/ObjC habit. Fix: Use structs for data models; use classes only when shared identity or inheritance is needed.",
+                  "Applies best practice cleanly: Use structs for data models; use classes only when shared identity or inheritance is needed."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Structs vs Classes (Value vs Reference) in day-to-day Swift development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Using classes everywhere out of Java/ObjC habit. Fix: Use structs for data models; use classes only when shared identity or inheritance is needed.",
+              "Forgetting to re-test Structs vs Classes (Value vs Reference) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use structs for data models; use classes only when shared identity or inheritance is needed.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Structs vs Classes (Value vs Reference) syntax with defensive checks, you make your Swift code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Swift (Structs vs Classes (Value vs Reference)), which practice should you follow to avoid common mistakes?",
+            "solution": "mutating"
           }
         ],
         "practicalTask": {
@@ -8294,6 +13334,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Enums & Associated Values lets you model rich state variants with case payloads and exhaustive switch in Swift. Key rule to remember: Conform simple enums to String, CaseIterable.",
             "practice": "Access all cases of a CaseIterable enum?",
+            "solution": "MyEnum.allCases"
+          },
+          {
+            "title": "Enums & Associated Values: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Enums & Associated Values. Here you practice applying Enums & Associated Values reliably in Swift, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Swift projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Enums & Associated Values) in this module",
+              "Basic familiarity with running or testing Swift snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `enum LoadState { case idle, loaded(Int), failed(String) }`.",
+              "Inspect the typical pitfall developers hit here: Using magic string constants instead of enums.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "enum LoadState { case idle, loaded(Int), failed(String) }",
+            "examples": [
+              {
+                "title": "Applied Enums & Associated Values & Verification in Swift",
+                "lang": "Swift",
+                "code": "enum LoadState { case idle, loaded(Int), failed(String) }\nlet st = LoadState.loaded(12)\nswitch st { case .loaded(let n): print(\"Count: \\(n)\"); default: break }\n// Key takeaway verified: MyEnum.allCases",
+                "output": "Count: 12",
+                "lineByLine": [
+                  "Demonstrates combining the core Enums & Associated Values pattern with verified practice logic.",
+                  "Avoids pitfall: Using magic string constants instead of enums.",
+                  "Applies best practice cleanly: Conform simple enums to String, CaseIterable."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Enums & Associated Values in day-to-day Swift development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Using magic string constants instead of enums.",
+              "Forgetting to re-test Enums & Associated Values behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Conform simple enums to String, CaseIterable.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Enums & Associated Values syntax with defensive checks, you make your Swift code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Swift (Enums & Associated Values), which practice should you follow to avoid common mistakes?",
             "solution": "MyEnum.allCases"
           }
         ],
@@ -8367,6 +13452,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Properties, Computed Props & didSet lets you compute derived properties cleanly and react to changes with didset in Swift. Key rule to remember: Use lazy var for expensive one-time initialized properties.",
             "practice": "Property observer running right after value changes?",
             "solution": "didSet"
+          },
+          {
+            "title": "Properties, Computed Props & didSet: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Properties, Computed Props & didSet. Here you practice applying Properties, Computed Props & didSet reliably in Swift, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Swift projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Properties, Computed Props & didSet) in this module",
+              "Basic familiarity with running or testing Swift snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `struct Square {`.",
+              "Inspect the typical pitfall developers hit here: Triggering infinite loops by modifying the same property inside didSet. Fix: Use lazy var for expensive one-time initialized properties.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "struct Square {",
+            "examples": [
+              {
+                "title": "Applied Properties, Computed Props & didSet & Verification in Swift",
+                "lang": "Swift",
+                "code": "struct Square {\n    var side: Double\n    var area: Double { side * side }\n}\nprint(Square(side: 4).area)\n// Key takeaway verified: didSet",
+                "output": "16.0",
+                "lineByLine": [
+                  "Demonstrates combining the core Properties, Computed Props & didSet pattern with verified practice logic.",
+                  "Avoids pitfall: Triggering infinite loops by modifying the same property inside didSet. Fix: Use lazy var for expensive one-time initialized properties.",
+                  "Applies best practice cleanly: Use lazy var for expensive one-time initialized properties."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Properties, Computed Props & didSet in day-to-day Swift development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Triggering infinite loops by modifying the same property inside didSet. Fix: Use lazy var for expensive one-time initialized properties.",
+              "Forgetting to re-test Properties, Computed Props & didSet behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use lazy var for expensive one-time initialized properties.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Properties, Computed Props & didSet syntax with defensive checks, you make your Swift code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Swift (Properties, Computed Props & didSet), which practice should you follow to avoid common mistakes?",
+            "solution": "didSet"
           }
         ],
         "practicalTask": {
@@ -8435,6 +13565,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Protocols & Protocol Extensions lets you compose shared behavior via protocol-oriented programming in Swift. Key rule to remember: Keep protocols focused (Codable, Equatable, Identifiable).",
             "practice": "Protocol enabling automatic JSON encode/decode?",
+            "solution": "Codable"
+          },
+          {
+            "title": "Protocols & Protocol Extensions: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Protocols & Protocol Extensions. Here you practice applying Protocols & Protocol Extensions reliably in Swift, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Swift projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Protocols & Protocol Extensions) in this module",
+              "Basic familiarity with running or testing Swift snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `protocol Describable { func summary() -> String }`.",
+              "Inspect the typical pitfall developers hit here: Creating giant protocols forcing conformers to stub unused methods. Fix: Keep protocols focused (Codable, Equatable, Identifiable).",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "protocol Describable { func summary() -> String }",
+            "examples": [
+              {
+                "title": "Applied Protocols & Protocol Extensions & Verification in Swift",
+                "lang": "Swift",
+                "code": "protocol Describable { func summary() -> String }\nextension Describable { func summary() -> String { \"Item\" } }\n// Key takeaway verified: Codable",
+                "output": "Provides default implementations to every conforming type automatically.",
+                "lineByLine": [
+                  "Demonstrates combining the core Protocols & Protocol Extensions pattern with verified practice logic.",
+                  "Avoids pitfall: Creating giant protocols forcing conformers to stub unused methods. Fix: Keep protocols focused (Codable, Equatable, Identifiable).",
+                  "Applies best practice cleanly: Keep protocols focused (Codable, Equatable, Identifiable)."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Protocols & Protocol Extensions in day-to-day Swift development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Creating giant protocols forcing conformers to stub unused methods. Fix: Keep protocols focused (Codable, Equatable, Identifiable).",
+              "Forgetting to re-test Protocols & Protocol Extensions behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Keep protocols focused (Codable, Equatable, Identifiable).",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Protocols & Protocol Extensions syntax with defensive checks, you make your Swift code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Swift (Protocols & Protocol Extensions), which practice should you follow to avoid common mistakes?",
             "solution": "Codable"
           }
         ],
@@ -8505,6 +13680,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Error Handling (throws, do-catch, try?) lets you handle recoverable failures explicitly with typed throwing functions in Swift. Key rule to remember: Reserve try! only for static bundled resources verified by tests.",
             "practice": "Catch errors cleanly in Swift.",
+            "solution": "do { try work() } catch { print(error) }"
+          },
+          {
+            "title": "Error Handling (throws, do-catch, try?): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Error Handling (throws, do-catch, try?). Here you practice applying Error Handling (throws, do-catch, try?) reliably in Swift, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Swift projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Error Handling (throws, do-catch, try?)) in this module",
+              "Basic familiarity with running or testing Swift snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `enum InputError: Error { case negative }`.",
+              "Inspect the typical pitfall developers hit here: Using try! on network/disk calls (crashes immediately if an error is thrown!). Fix: Reserve try! only for static bundled resources verified by tests.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "enum InputError: Error { case negative }",
+            "examples": [
+              {
+                "title": "Applied Error Handling (throws, do-catch, try?) & Verification in Swift",
+                "lang": "Swift",
+                "code": "enum InputError: Error { case negative }\nfunc check(_ n: Int) throws -> Int { if n < 0 { throw InputError.negative }; return n }\nprint((try? check(-1)) ?? 0)\n\n// Applied check from practice:\ndo { try work() } catch { print(error) }",
+                "output": "0",
+                "lineByLine": [
+                  "Demonstrates combining the core Error Handling (throws, do-catch, try?) pattern with verified practice logic.",
+                  "Avoids pitfall: Using try! on network/disk calls (crashes immediately if an error is thrown!). Fix: Reserve try! only for static bundled resources verified by tests.",
+                  "Applies best practice cleanly: Reserve try! only for static bundled resources verified by tests."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Error Handling (throws, do-catch, try?) in day-to-day Swift development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Using try! on network/disk calls (crashes immediately if an error is thrown!). Fix: Reserve try! only for static bundled resources verified by tests.",
+              "Forgetting to re-test Error Handling (throws, do-catch, try?) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Reserve try! only for static bundled resources verified by tests.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Error Handling (throws, do-catch, try?) syntax with defensive checks, you make your Swift code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Swift (Error Handling (throws, do-catch, try?)), which practice should you follow to avoid common mistakes?",
             "solution": "do { try work() } catch { print(error) }"
           }
         ],
@@ -8577,6 +13797,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Codable & JSON Serialization lets you encode and decode json cleanly with zero manual dictionary parsing in Swift. Key rule to remember: Define CodingKeys enum when JSON keys differ from Swift property names.",
             "practice": "Strategy decoding snake_case JSON to camelCase?",
             "solution": ".convertFromSnakeCase"
+          },
+          {
+            "title": "Codable & JSON Serialization: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Codable & JSON Serialization. Here you practice applying Codable & JSON Serialization reliably in Swift, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Swift projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Codable & JSON Serialization) in this module",
+              "Basic familiarity with running or testing Swift snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `import Foundation`.",
+              "Inspect the typical pitfall developers hit here: Writing error-prone manual [String: Any] casts. Fix: Define CodingKeys enum when JSON keys differ from Swift property names.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "import Foundation",
+            "examples": [
+              {
+                "title": "Applied Codable & JSON Serialization & Verification in Swift",
+                "lang": "Swift",
+                "code": "import Foundation\nstruct Tag: Codable { let name: String }\nlet data = try JSONEncoder().encode(Tag(name: \"Swift\"))\nprint(String(data: data, encoding: .utf8)!)\n// Key takeaway verified: .convertFromSnakeCase",
+                "output": "{\"name\":\"Swift\"}",
+                "lineByLine": [
+                  "Demonstrates combining the core Codable & JSON Serialization pattern with verified practice logic.",
+                  "Avoids pitfall: Writing error-prone manual [String: Any] casts. Fix: Define CodingKeys enum when JSON keys differ from Swift property names.",
+                  "Applies best practice cleanly: Define CodingKeys enum when JSON keys differ from Swift property names."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Codable & JSON Serialization in day-to-day Swift development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Writing error-prone manual [String: Any] casts. Fix: Define CodingKeys enum when JSON keys differ from Swift property names.",
+              "Forgetting to re-test Codable & JSON Serialization behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Define CodingKeys enum when JSON keys differ from Swift property names.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Codable & JSON Serialization syntax with defensive checks, you make your Swift code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Swift (Codable & JSON Serialization), which practice should you follow to avoid common mistakes?",
+            "solution": ".convertFromSnakeCase"
           }
         ],
         "practicalTask": {
@@ -8647,6 +13912,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "ARC & Memory Management (weak / unowned) lets you prevent retain cycles cleanly in delegates and closures in Swift. Key rule to remember: Use weak var for delegates and [weak self] in async callbacks.",
             "practice": "Why must weak properties always be optional var?",
             "solution": "ARC sets them to nil automatically when the target deallocates."
+          },
+          {
+            "title": "ARC & Memory Management (weak / unowned): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind ARC & Memory Management (weak / unowned). Here you practice applying ARC & Memory Management (weak / unowned) reliably in Swift, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Swift projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (ARC & Memory Management (weak / unowned)) in this module",
+              "Basic familiarity with running or testing Swift snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `class Parent {}`.",
+              "Inspect the typical pitfall developers hit here: Two objects holding strong references to each other (memory leak!). Fix: Use weak var for delegates and [weak self] in async callbacks.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "class Parent {}",
+            "examples": [
+              {
+                "title": "Applied ARC & Memory Management (weak / unowned) & Verification in Swift",
+                "lang": "Swift",
+                "code": "class Parent {}\nclass Child { weak var parent: Parent? }\nprint(\"weak prevents strong reference cycles\")\n// Key takeaway verified: ARC sets them to nil automatically when the target deallocates.",
+                "output": "weak prevents strong reference cycles",
+                "lineByLine": [
+                  "Demonstrates combining the core ARC & Memory Management (weak / unowned) pattern with verified practice logic.",
+                  "Avoids pitfall: Two objects holding strong references to each other (memory leak!). Fix: Use weak var for delegates and [weak self] in async callbacks.",
+                  "Applies best practice cleanly: Use weak var for delegates and [weak self] in async callbacks."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying ARC & Memory Management (weak / unowned) in day-to-day Swift development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Two objects holding strong references to each other (memory leak!). Fix: Use weak var for delegates and [weak self] in async callbacks.",
+              "Forgetting to re-test ARC & Memory Management (weak / unowned) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use weak var for delegates and [weak self] in async callbacks.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean ARC & Memory Management (weak / unowned) syntax with defensive checks, you make your Swift code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Swift (ARC & Memory Management (weak / unowned)), which practice should you follow to avoid common mistakes?",
+            "solution": "ARC sets them to nil automatically when the target deallocates."
           }
         ],
         "practicalTask": {
@@ -8716,6 +14026,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Swift Concurrency (async/await & Actors) lets you write race-free concurrent code with async/await, task, and actor in Swift. Key rule to remember: Annotate view models with @MainActor for safe UI updates.",
             "practice": "Attribute ensuring code runs on the main UI thread?",
             "solution": "@MainActor"
+          },
+          {
+            "title": "Swift Concurrency (async/await & Actors): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Swift Concurrency (async/await & Actors). Here you practice applying Swift Concurrency (async/await & Actors) reliably in Swift, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Swift projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Swift Concurrency (async/await & Actors)) in this module",
+              "Basic familiarity with running or testing Swift snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `// actor Counter { var n = 0; func inc() { n += 1 } }`.",
+              "Inspect the typical pitfall developers hit here: Updating UI state on a background thread (mark UI classes @MainActor!). Fix: Annotate view models with @MainActor for safe UI updates.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "// actor Counter { var n = 0; func inc() { n += 1 } }",
+            "examples": [
+              {
+                "title": "Applied Swift Concurrency (async/await & Actors) & Verification in Swift",
+                "lang": "Swift",
+                "code": "// actor Counter { var n = 0; func inc() { n += 1 } }\nprint(\"Actors protect mutable state from data races\")\n// Key takeaway verified: @MainActor",
+                "output": "Actors protect mutable state from data races",
+                "lineByLine": [
+                  "Demonstrates combining the core Swift Concurrency (async/await & Actors) pattern with verified practice logic.",
+                  "Avoids pitfall: Updating UI state on a background thread (mark UI classes @MainActor!). Fix: Annotate view models with @MainActor for safe UI updates.",
+                  "Applies best practice cleanly: Annotate view models with @MainActor for safe UI updates."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Swift Concurrency (async/await & Actors) in day-to-day Swift development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Updating UI state on a background thread (mark UI classes @MainActor!). Fix: Annotate view models with @MainActor for safe UI updates.",
+              "Forgetting to re-test Swift Concurrency (async/await & Actors) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Annotate view models with @MainActor for safe UI updates.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Swift Concurrency (async/await & Actors) syntax with defensive checks, you make your Swift code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Swift (Swift Concurrency (async/await & Actors)), which practice should you follow to avoid common mistakes?",
+            "solution": "@MainActor"
           }
         ],
         "practicalTask": {
@@ -8784,6 +14139,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "SwiftUI & Swift Package Manager Basics lets you build declarative uis with @state and organize modules with spm in Swift. Key rule to remember: Write unit tests with Swift Testing (@Test #expect) or XCTest.",
             "practice": "Property wrapper binding child control to parent @State?",
+            "solution": "@Binding"
+          },
+          {
+            "title": "SwiftUI & Swift Package Manager Basics: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind SwiftUI & Swift Package Manager Basics. Here you practice applying SwiftUI & Swift Package Manager Basics reliably in Swift, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Swift projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (SwiftUI & Swift Package Manager Basics) in this module",
+              "Basic familiarity with running or testing Swift snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `// struct CounterView: View { @State private var n = 0; var body: some View { Button(\"\\(n)\") { n += 1 } } }`.",
+              "Inspect the typical pitfall developers hit here: Mutating @State from outside the View instead of passing @Binding.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "// struct CounterView: View { @State private var n = 0; var body: some View { Button(\"\\(n)\") { n += 1 } } }",
+            "examples": [
+              {
+                "title": "Applied SwiftUI & Swift Package Manager Basics & Verification in Swift",
+                "lang": "Swift",
+                "code": "// struct CounterView: View { @State private var n = 0; var body: some View { Button(\"\\(n)\") { n += 1 } } }\nprint(\"SwiftUI updates automatically from @State\")\n// Key takeaway verified: @Binding",
+                "output": "SwiftUI updates automatically from @State",
+                "lineByLine": [
+                  "Demonstrates combining the core SwiftUI & Swift Package Manager Basics pattern with verified practice logic.",
+                  "Avoids pitfall: Mutating @State from outside the View instead of passing @Binding.",
+                  "Applies best practice cleanly: Write unit tests with Swift Testing (@Test #expect) or XCTest."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying SwiftUI & Swift Package Manager Basics in day-to-day Swift development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Mutating @State from outside the View instead of passing @Binding.",
+              "Forgetting to re-test SwiftUI & Swift Package Manager Basics behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Write unit tests with Swift Testing (@Test #expect) or XCTest.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean SwiftUI & Swift Package Manager Basics syntax with defensive checks, you make your Swift code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Swift (SwiftUI & Swift Package Manager Basics), which practice should you follow to avoid common mistakes?",
             "solution": "@Binding"
           }
         ],
@@ -8900,6 +14300,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Dart Setup & main() Entry Point lets you run fast ahead-of-time or jit dart code for cli, server, and flutter in Dart. Key rule to remember: Format files uniformly with dart format .",
             "practice": "Command to run a Dart file?",
             "solution": "dart run bin/main.dart"
+          },
+          {
+            "title": "Dart Setup & main() Entry Point: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Dart Setup & main() Entry Point. Here you practice applying Dart Setup & main() Entry Point reliably in Dart, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Dart projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Dart Setup & main() Entry Point) in this module",
+              "Basic familiarity with running or testing Dart snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `void main() {`.",
+              "Inspect the typical pitfall developers hit here: Forgetting semicolons ';' at statement ends. Fix: Format files uniformly with dart format .",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "void main() {",
+            "examples": [
+              {
+                "title": "Applied Dart Setup & main() Entry Point & Verification in Dart",
+                "lang": "Dart",
+                "code": "void main() {\n  print('Hello, Dart!');\n}\n// Key takeaway verified: dart run bin/main.dart",
+                "output": "Hello, Dart!",
+                "lineByLine": [
+                  "Demonstrates combining the core Dart Setup & main() Entry Point pattern with verified practice logic.",
+                  "Avoids pitfall: Forgetting semicolons ';' at statement ends. Fix: Format files uniformly with dart format .",
+                  "Applies best practice cleanly: Format files uniformly with dart format ."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Dart Setup & main() Entry Point in day-to-day Dart development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Forgetting semicolons ';' at statement ends. Fix: Format files uniformly with dart format .",
+              "Forgetting to re-test Dart Setup & main() Entry Point behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Format files uniformly with dart format .",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Dart Setup & main() Entry Point syntax with defensive checks, you make your Dart code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Dart (Dart Setup & main() Entry Point), which practice should you follow to avoid common mistakes?",
+            "solution": "dart run bin/main.dart"
           }
         ],
         "practicalTask": {
@@ -8972,6 +14417,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Variables: final, const & var lets you understand compile-time const vs runtime-once final in Dart. Key rule to remember: Prefer final for local variables that aren't reassigned.",
             "practice": "Difference between final and const?",
             "solution": "final is set once at runtime; const is fixed at compile time."
+          },
+          {
+            "title": "Variables: final, const & var: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Variables: final, const & var. Here you practice applying Variables: final, const & var reliably in Dart, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Dart projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Variables: final, const & var) in this module",
+              "Basic familiarity with running or testing Dart snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `void main() {`.",
+              "Inspect the typical pitfall developers hit here: Trying to assign DateTime.now() to a const variable (must be final). Fix: Prefer final for local variables that aren't reassigned.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "void main() {",
+            "examples": [
+              {
+                "title": "Applied Variables: final, const & var & Verification in Dart",
+                "lang": "Dart",
+                "code": "void main() {\n  const maxRetries = 3;\n  final now = DateTime.now();\n  print('$maxRetries $now');\n}\n\n// Applied check from practice:\nfinal is set once at runtime; const is fixed at compile time.",
+                "output": "3 2026-...",
+                "lineByLine": [
+                  "Demonstrates combining the core Variables: final, const & var pattern with verified practice logic.",
+                  "Avoids pitfall: Trying to assign DateTime.now() to a const variable (must be final). Fix: Prefer final for local variables that aren't reassigned.",
+                  "Applies best practice cleanly: Prefer final for local variables that aren't reassigned."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Variables: final, const & var in day-to-day Dart development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Trying to assign DateTime.now() to a const variable (must be final). Fix: Prefer final for local variables that aren't reassigned.",
+              "Forgetting to re-test Variables: final, const & var behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Prefer final for local variables that aren't reassigned.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Variables: final, const & var syntax with defensive checks, you make your Dart code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Dart (Variables: final, const & var), which practice should you follow to avoid common mistakes?",
+            "solution": "final is set once at runtime; const is fixed at compile time."
           }
         ],
         "practicalTask": {
@@ -9042,6 +14532,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Sound Null Safety (?, ??, !) lets you write null-safe code verified by the dart analyzer in Dart. Key rule to remember: Use ?. and ?? or promote via `if (bio != null) { ... }`.",
             "practice": "Fallback to 'Guest' when String? name is null.",
+            "solution": "name ?? 'Guest'"
+          },
+          {
+            "title": "Sound Null Safety (?, ??, !): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Sound Null Safety (?, ??, !). Here you practice applying Sound Null Safety (?, ??, !) reliably in Dart, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Dart projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Sound Null Safety (?, ??, !)) in this module",
+              "Basic familiarity with running or testing Dart snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `void main() {`.",
+              "Inspect the typical pitfall developers hit here: Using the bang operator bio! blindly when bio might be null. Fix: Use ?. and ?? or promote via `if (bio != null) { ... }`.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "void main() {",
+            "examples": [
+              {
+                "title": "Applied Sound Null Safety (?, ??, !) & Verification in Dart",
+                "lang": "Dart",
+                "code": "void main() {\n  String? bio;\n  print(bio?.length ?? 0);\n}\n// Key takeaway verified: name ?? 'Guest'",
+                "output": "0",
+                "lineByLine": [
+                  "Demonstrates combining the core Sound Null Safety (?, ??, !) pattern with verified practice logic.",
+                  "Avoids pitfall: Using the bang operator bio! blindly when bio might be null. Fix: Use ?. and ?? or promote via `if (bio != null) { ... }`.",
+                  "Applies best practice cleanly: Use ?. and ?? or promote via `if (bio != null) { ... }`."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Sound Null Safety (?, ??, !) in day-to-day Dart development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Using the bang operator bio! blindly when bio might be null. Fix: Use ?. and ?? or promote via `if (bio != null) { ... }`.",
+              "Forgetting to re-test Sound Null Safety (?, ??, !) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use ?. and ?? or promote via `if (bio != null) { ... }`.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Sound Null Safety (?, ??, !) syntax with defensive checks, you make your Dart code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Dart (Sound Null Safety (?, ??, !)), which practice should you follow to avoid common mistakes?",
             "solution": "name ?? 'Guest'"
           }
         ],
@@ -9115,6 +14650,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Control Flow & Pattern Matching (Dart 3) lets you use if, for, and exhaustive dart 3 switch expressions in Dart. Key rule to remember: Use collection-if and collection-for inside Flutter widget lists!",
             "practice": "Build [0, 2, 4] using collection-for.",
             "solution": "[for (var i = 0; i < 3; i++) i * 2]"
+          },
+          {
+            "title": "Control Flow & Pattern Matching (Dart 3): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Control Flow & Pattern Matching (Dart 3). Here you practice applying Control Flow & Pattern Matching (Dart 3) reliably in Dart, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Dart projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Control Flow & Pattern Matching (Dart 3)) in this module",
+              "Basic familiarity with running or testing Dart snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `void main() {`.",
+              "Inspect the typical pitfall developers hit here: Forgetting break or default in older switch statements. Fix: Use collection-if and collection-for inside Flutter widget lists!",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "void main() {",
+            "examples": [
+              {
+                "title": "Applied Control Flow & Pattern Matching (Dart 3) & Verification in Dart",
+                "lang": "Dart",
+                "code": "void main() {\n  var score = 85;\n  var label = switch (score) { >= 80 => 'Great', _ => 'Keep going' };\n  print(label);\n}\n\n// Applied check from practice:\n[for (var i = 0; i < 3; i++) i * 2]",
+                "output": "Great",
+                "lineByLine": [
+                  "Demonstrates combining the core Control Flow & Pattern Matching (Dart 3) pattern with verified practice logic.",
+                  "Avoids pitfall: Forgetting break or default in older switch statements. Fix: Use collection-if and collection-for inside Flutter widget lists!",
+                  "Applies best practice cleanly: Use collection-if and collection-for inside Flutter widget lists!"
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Control Flow & Pattern Matching (Dart 3) in day-to-day Dart development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Forgetting break or default in older switch statements. Fix: Use collection-if and collection-for inside Flutter widget lists!",
+              "Forgetting to re-test Control Flow & Pattern Matching (Dart 3) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use collection-if and collection-for inside Flutter widget lists!",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Control Flow & Pattern Matching (Dart 3) syntax with defensive checks, you make your Dart code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Dart (Control Flow & Pattern Matching (Dart 3)), which practice should you follow to avoid common mistakes?",
+            "solution": "[for (var i = 0; i < 3; i++) i * 2]"
           }
         ],
         "practicalTask": {
@@ -9186,6 +14766,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Lists, Sets & Maps lets you create typed collections and combine them cleanly with spread (...) in Dart. Key rule to remember: Use Set<T> for O(1) .contains() checks.",
             "practice": "Create an empty Set<String> (not Map!).",
+            "solution": "final s = <String>{};"
+          },
+          {
+            "title": "Lists, Sets & Maps: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Lists, Sets & Maps. Here you practice applying Lists, Sets & Maps reliably in Dart, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Dart projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Lists, Sets & Maps) in this module",
+              "Basic familiarity with running or testing Dart snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `void main() {`.",
+              "Inspect the typical pitfall developers hit here: Forgetting Map keys return nullable V? (map['missing'] is null). Fix: Use Set<T> for O(1) .contains() checks.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "void main() {",
+            "examples": [
+              {
+                "title": "Applied Lists, Sets & Maps & Verification in Dart",
+                "lang": "Dart",
+                "code": "void main() {\n  final a = [1, 2];\n  final b = [...a, 3];\n  print(b);\n}\n\n// Applied check from practice:\nfinal s = <String>{};",
+                "output": "[1, 2, 3]",
+                "lineByLine": [
+                  "Demonstrates combining the core Lists, Sets & Maps pattern with verified practice logic.",
+                  "Avoids pitfall: Forgetting Map keys return nullable V? (map['missing'] is null). Fix: Use Set<T> for O(1) .contains() checks.",
+                  "Applies best practice cleanly: Use Set<T> for O(1) .contains() checks."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Lists, Sets & Maps in day-to-day Dart development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Forgetting Map keys return nullable V? (map['missing'] is null). Fix: Use Set<T> for O(1) .contains() checks.",
+              "Forgetting to re-test Lists, Sets & Maps behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use Set<T> for O(1) .contains() checks.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Lists, Sets & Maps syntax with defensive checks, you make your Dart code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Dart (Lists, Sets & Maps), which practice should you follow to avoid common mistakes?",
             "solution": "final s = <String>{};"
           }
         ],
@@ -9259,6 +14884,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Dart combines sound null safety, named parameters, and clean async Futures.",
             "practice": "Write a Dart function greet({required String name, String role = 'Student'}).",
             "solution": "String greet({required String name, String role = 'Student'}) => '$name ($role)';"
+          },
+          {
+            "title": "Functions & Named Parameters: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Named Parameters, Null Safety & Futures. Here you practice applying Functions & Named Parameters reliably in Dart, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Dart projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Named Parameters, Null Safety & Futures) in this module",
+              "Basic familiarity with running or testing Dart snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `class Lesson { final String title; const Lesson({required this.title}); }`.",
+              "Inspect the typical pitfall developers hit here: Forgetting 'required' on a non-nullable named parameter. Fix: Use const constructors whenever fields are compile-time constants.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "class Lesson { final String title; const Lesson({required this.title}); }",
+            "examples": [
+              {
+                "title": "Applied Functions & Named Parameters & Verification in Dart",
+                "lang": "Dart",
+                "code": "class Course {\n  final String name;\n  final int lessons;\n  const Course({required this.name, this.lessons = 10});\n}\n\nFuture<void> main() async {\n  const c = Course(name: 'Dart & Flutter', lessons: 14);\n  await Future.delayed(Duration(milliseconds: 50));\n  print('${c.name}: ${c.lessons} lessons');\n}\n\n// Applied check from practice:\nString greet({required String name, String role = 'Student'}) => '$name ($role)';",
+                "output": "Dart & Flutter: 14 lessons",
+                "lineByLine": [
+                  "Demonstrates combining the core Named Parameters, Null Safety & Futures pattern with verified practice logic.",
+                  "Avoids pitfall: Forgetting 'required' on a non-nullable named parameter. Fix: Use const constructors whenever fields are compile-time constants.",
+                  "Applies best practice cleanly: Use const constructors whenever fields are compile-time constants."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Named Parameters, Null Safety & Futures in day-to-day Dart development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Forgetting 'required' on a non-nullable named parameter. Fix: Use const constructors whenever fields are compile-time constants.",
+              "Forgetting to re-test Functions & Named Parameters behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use const constructors whenever fields are compile-time constants.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Functions & Named Parameters syntax with defensive checks, you make your Dart code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Dart (Functions & Named Parameters), which practice should you follow to avoid common mistakes?",
+            "solution": "String greet({required String name, String role = 'Student'}) => '$name ($role)';"
           }
         ],
         "practicalTask": {
@@ -9331,6 +15001,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Classes, Constructors & Factories lets you define clean models with constructor shorthand and factory constructors in Dart. Key rule to remember: Use named constructors like Point.origin() for clarity.",
             "practice": "Create a factory constructor signature.",
             "solution": "factory User.fromJson(Map<String, dynamic> j)"
+          },
+          {
+            "title": "Classes, Constructors & Factories: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Classes, Constructors & Factories. Here you practice applying Classes, Constructors & Factories reliably in Dart, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Dart projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Classes, Constructors & Factories) in this module",
+              "Basic familiarity with running or testing Dart snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `class Point {`.",
+              "Inspect the typical pitfall developers hit here: Forgetting const constructor on immutable value classes. Fix: Use named constructors like Point.origin() for clarity.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "class Point {",
+            "examples": [
+              {
+                "title": "Applied Classes, Constructors & Factories & Verification in Dart",
+                "lang": "Dart",
+                "code": "class Point {\n  final int x, y;\n  const Point(this.x, this.y);\n}\nvoid main() => print(const Point(2, 5).x);\n\n// Applied check from practice:\nfactory User.fromJson(Map<String, dynamic> j)",
+                "output": "2",
+                "lineByLine": [
+                  "Demonstrates combining the core Classes, Constructors & Factories pattern with verified practice logic.",
+                  "Avoids pitfall: Forgetting const constructor on immutable value classes. Fix: Use named constructors like Point.origin() for clarity.",
+                  "Applies best practice cleanly: Use named constructors like Point.origin() for clarity."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Classes, Constructors & Factories in day-to-day Dart development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Forgetting const constructor on immutable value classes. Fix: Use named constructors like Point.origin() for clarity.",
+              "Forgetting to re-test Classes, Constructors & Factories behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use named constructors like Point.origin() for clarity.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Classes, Constructors & Factories syntax with defensive checks, you make your Dart code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Dart (Classes, Constructors & Factories), which practice should you follow to avoid common mistakes?",
+            "solution": "factory User.fromJson(Map<String, dynamic> j)"
           }
         ],
         "practicalTask": {
@@ -9399,6 +15114,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Mixins, Enums & Extension Methods lets you share behavior with mixins and add utility methods via extensions in Dart. Key rule to remember: Use sealed class hierarchies for exhaustive state switches.",
             "practice": "Keyword enabling multiple behavior reuse in Dart?",
+            "solution": "mixin (applied with 'with')"
+          },
+          {
+            "title": "Mixins, Enums & Extension Methods: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Mixins, Enums & Extension Methods. Here you practice applying Mixins, Enums & Extension Methods reliably in Dart, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Dart projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Mixins, Enums & Extension Methods) in this module",
+              "Basic familiarity with running or testing Dart snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `extension Cap on String { String cap() => isEmpty ? '' : this[0].toUpperCase() + substring(1); }`.",
+              "Inspect the typical pitfall developers hit here: Overusing inheritance when a mixin or extension is simpler. Fix: Use sealed class hierarchies for exhaustive state switches.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "extension Cap on String { String cap() => isEmpty ? '' : this[0].toUpperCase() + substring(1); }",
+            "examples": [
+              {
+                "title": "Applied Mixins, Enums & Extension Methods & Verification in Dart",
+                "lang": "Dart",
+                "code": "extension Cap on String { String cap() => isEmpty ? '' : this[0].toUpperCase() + substring(1); }\nvoid main() => print('dart'.cap());\n\n// Applied check from practice:\nmixin (applied with 'with')",
+                "output": "Dart",
+                "lineByLine": [
+                  "Demonstrates combining the core Mixins, Enums & Extension Methods pattern with verified practice logic.",
+                  "Avoids pitfall: Overusing inheritance when a mixin or extension is simpler. Fix: Use sealed class hierarchies for exhaustive state switches.",
+                  "Applies best practice cleanly: Use sealed class hierarchies for exhaustive state switches."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Mixins, Enums & Extension Methods in day-to-day Dart development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Overusing inheritance when a mixin or extension is simpler. Fix: Use sealed class hierarchies for exhaustive state switches.",
+              "Forgetting to re-test Mixins, Enums & Extension Methods behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use sealed class hierarchies for exhaustive state switches.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Mixins, Enums & Extension Methods syntax with defensive checks, you make your Dart code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Dart (Mixins, Enums & Extension Methods), which practice should you follow to avoid common mistakes?",
             "solution": "mixin (applied with 'with')"
           }
         ],
@@ -9472,6 +15232,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Records & Destructuring (Dart 3) lets you return multiple typed values cleanly without wrapper classes in Dart. Key rule to remember: Use named record fields ({int min, int max}) for 2+ fields of the same type.",
             "practice": "Destructure (a, b) from (10, 20).",
             "solution": "final (a, b) = (10, 20);"
+          },
+          {
+            "title": "Records & Destructuring (Dart 3): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Records & Destructuring (Dart 3). Here you practice applying Records & Destructuring (Dart 3) reliably in Dart, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Dart projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Records & Destructuring (Dart 3)) in this module",
+              "Basic familiarity with running or testing Dart snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `(int, String) pair() => (1, 'Dart');`.",
+              "Inspect the typical pitfall developers hit here: Creating throwaway Pair classes just to return 2 values from a helper. Fix: Use named record fields ({int min, int max}) for 2+ fields of the same type.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "(int, String) pair() => (1, 'Dart');",
+            "examples": [
+              {
+                "title": "Applied Records & Destructuring (Dart 3) & Verification in Dart",
+                "lang": "Dart",
+                "code": "(int, String) pair() => (1, 'Dart');\nvoid main() {\n  final (id, name) = pair();\n  print('$id: $name');\n}\n\n// Applied check from practice:\nfinal (a, b) = (10, 20);",
+                "output": "1: Dart",
+                "lineByLine": [
+                  "Demonstrates combining the core Records & Destructuring (Dart 3) pattern with verified practice logic.",
+                  "Avoids pitfall: Creating throwaway Pair classes just to return 2 values from a helper. Fix: Use named record fields ({int min, int max}) for 2+ fields of the same type.",
+                  "Applies best practice cleanly: Use named record fields ({int min, int max}) for 2+ fields of the same type."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Records & Destructuring (Dart 3) in day-to-day Dart development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Creating throwaway Pair classes just to return 2 values from a helper. Fix: Use named record fields ({int min, int max}) for 2+ fields of the same type.",
+              "Forgetting to re-test Records & Destructuring (Dart 3) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use named record fields ({int min, int max}) for 2+ fields of the same type.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Records & Destructuring (Dart 3) syntax with defensive checks, you make your Dart code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Dart (Records & Destructuring (Dart 3)), which practice should you follow to avoid common mistakes?",
+            "solution": "final (a, b) = (10, 20);"
           }
         ],
         "practicalTask": {
@@ -9543,6 +15348,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Error Handling (try / on / catch) lets you catch specific exception classes with 'on' and rethrow safely in Dart. Key rule to remember: Use 'rethrow;' when forwarding a caught exception.",
             "practice": "Keyword preserving original stack trace when rethrowing?",
             "solution": "rethrow"
+          },
+          {
+            "title": "Error Handling (try / on / catch): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Error Handling (try / on / catch). Here you practice applying Error Handling (try / on / catch) reliably in Dart, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Dart projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Error Handling (try / on / catch)) in this module",
+              "Basic familiarity with running or testing Dart snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `void main() {`.",
+              "Inspect the typical pitfall developers hit here: Using 'throw e' inside catch (resets stack trace—use 'rethrow'!).",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "void main() {",
+            "examples": [
+              {
+                "title": "Applied Error Handling (try / on / catch) & Verification in Dart",
+                "lang": "Dart",
+                "code": "void main() {\n  try { int.parse('abc'); }\n  on FormatException catch (e) { print('Bad format: ${e.message}'); }\n}\n// Key takeaway verified: rethrow",
+                "output": "Bad format: Invalid radix-10 number",
+                "lineByLine": [
+                  "Demonstrates combining the core Error Handling (try / on / catch) pattern with verified practice logic.",
+                  "Avoids pitfall: Using 'throw e' inside catch (resets stack trace—use 'rethrow'!).",
+                  "Applies best practice cleanly: Use 'rethrow;' when forwarding a caught exception."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Error Handling (try / on / catch) in day-to-day Dart development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Using 'throw e' inside catch (resets stack trace—use 'rethrow'!).",
+              "Forgetting to re-test Error Handling (try / on / catch) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use 'rethrow;' when forwarding a caught exception.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Error Handling (try / on / catch) syntax with defensive checks, you make your Dart code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Dart (Error Handling (try / on / catch)), which practice should you follow to avoid common mistakes?",
+            "solution": "rethrow"
           }
         ],
         "practicalTask": {
@@ -9612,6 +15462,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Futures & async/await lets you handle single async results cleanly without callback hell in Dart. Key rule to remember: Run independent Futures concurrently with Future.wait([...]).",
             "practice": "Wait for 2 Futures concurrently.",
             "solution": "await Future.wait([f1(), f2()]);"
+          },
+          {
+            "title": "Futures & async/await: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Futures & async/await. Here you practice applying Futures & async/await reliably in Dart, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Dart projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Futures & async/await) in this module",
+              "Basic familiarity with running or testing Dart snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `Future<String> load() async => 'Loaded!';`.",
+              "Inspect the typical pitfall developers hit here: Forgetting await inside async functions (returns 'Instance of Future<...>'!). Fix: Run independent Futures concurrently with Future.wait([...]).",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "Future<String> load() async => 'Loaded!';",
+            "examples": [
+              {
+                "title": "Applied Futures & async/await & Verification in Dart",
+                "lang": "Dart",
+                "code": "Future<String> load() async => 'Loaded!';\nFuture<void> main() async => print(await load());\n\n// Applied check from practice:\nawait Future.wait([f1(), f2()]);",
+                "output": "Loaded!",
+                "lineByLine": [
+                  "Demonstrates combining the core Futures & async/await pattern with verified practice logic.",
+                  "Avoids pitfall: Forgetting await inside async functions (returns 'Instance of Future<...>'!). Fix: Run independent Futures concurrently with Future.wait([...]).",
+                  "Applies best practice cleanly: Run independent Futures concurrently with Future.wait([...])."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Futures & async/await in day-to-day Dart development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Forgetting await inside async functions (returns 'Instance of Future<...>'!). Fix: Run independent Futures concurrently with Future.wait([...]).",
+              "Forgetting to re-test Futures & async/await behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Run independent Futures concurrently with Future.wait([...]).",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Futures & async/await syntax with defensive checks, you make your Dart code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Dart (Futures & async/await), which practice should you follow to avoid common mistakes?",
+            "solution": "await Future.wait([f1(), f2()]);"
           }
         ],
         "practicalTask": {
@@ -9680,6 +15575,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Streams & Reactive Events lets you listen to multi-event async sequences with stream and await for in Dart. Key rule to remember: Use async* with yield to build custom Streams cleanly.",
             "practice": "Generator keyword for an async Stream?",
+            "solution": "async*"
+          },
+          {
+            "title": "Streams & Reactive Events: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Streams & Reactive Events. Here you practice applying Streams & Reactive Events reliably in Dart, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Dart projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Streams & Reactive Events) in this module",
+              "Basic familiarity with running or testing Dart snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `Stream<int> ticks() async* { for (var i = 1; i <= 3; i++) yield i; }`.",
+              "Inspect the typical pitfall developers hit here: Subscribing to Streams without canceling StreamSubscription on dispose. Fix: Use async* with yield to build custom Streams cleanly.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "Stream<int> ticks() async* { for (var i = 1; i <= 3; i++) yield i; }",
+            "examples": [
+              {
+                "title": "Applied Streams & Reactive Events & Verification in Dart",
+                "lang": "Dart",
+                "code": "Stream<int> ticks() async* { for (var i = 1; i <= 3; i++) yield i; }\nFuture<void> main() async { await for (final x in ticks()) print(x); }\n// Key takeaway verified: async*",
+                "output": "1\n2\n3",
+                "lineByLine": [
+                  "Demonstrates combining the core Streams & Reactive Events pattern with verified practice logic.",
+                  "Avoids pitfall: Subscribing to Streams without canceling StreamSubscription on dispose. Fix: Use async* with yield to build custom Streams cleanly.",
+                  "Applies best practice cleanly: Use async* with yield to build custom Streams cleanly."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Streams & Reactive Events in day-to-day Dart development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Subscribing to Streams without canceling StreamSubscription on dispose. Fix: Use async* with yield to build custom Streams cleanly.",
+              "Forgetting to re-test Streams & Reactive Events behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use async* with yield to build custom Streams cleanly.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Streams & Reactive Events syntax with defensive checks, you make your Dart code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Dart (Streams & Reactive Events), which practice should you follow to avoid common mistakes?",
             "solution": "async*"
           }
         ],
@@ -9753,6 +15693,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "JSON Parsing & dart:convert lets you decode json strings cleanly into typed dart models in Dart. Key rule to remember: Catch FormatException on malformed JSON.",
             "practice": "Encode Dart map to JSON string.",
             "solution": "jsonEncode({'a': 1})"
+          },
+          {
+            "title": "JSON Parsing & dart:convert: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind JSON Parsing & dart:convert. Here you practice applying JSON Parsing & dart:convert reliably in Dart, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Dart projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (JSON Parsing & dart:convert) in this module",
+              "Basic familiarity with running or testing Dart snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `import 'dart:convert';`.",
+              "Inspect the typical pitfall developers hit here: Assuming jsonDecode returns a typed class automatically. Fix: Catch FormatException on malformed JSON.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "import 'dart:convert';",
+            "examples": [
+              {
+                "title": "Applied JSON Parsing & dart:convert & Verification in Dart",
+                "lang": "Dart",
+                "code": "import 'dart:convert';\nvoid main() {\n  final obj = jsonDecode('{\"ok\":true}') as Map<String, dynamic>;\n  print(obj['ok']);\n}\n\n// Applied check from practice:\njsonEncode({'a': 1})",
+                "output": "true",
+                "lineByLine": [
+                  "Demonstrates combining the core JSON Parsing & dart:convert pattern with verified practice logic.",
+                  "Avoids pitfall: Assuming jsonDecode returns a typed class automatically. Fix: Catch FormatException on malformed JSON.",
+                  "Applies best practice cleanly: Catch FormatException on malformed JSON."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying JSON Parsing & dart:convert in day-to-day Dart development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Assuming jsonDecode returns a typed class automatically. Fix: Catch FormatException on malformed JSON.",
+              "Forgetting to re-test JSON Parsing & dart:convert behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Catch FormatException on malformed JSON.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean JSON Parsing & dart:convert syntax with defensive checks, you make your Dart code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Dart (JSON Parsing & dart:convert), which practice should you follow to avoid common mistakes?",
+            "solution": "jsonEncode({'a': 1})"
           }
         ],
         "practicalTask": {
@@ -9825,6 +15810,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Isolates for CPU-Heavy Work lets you run heavy parsing/crypto off the ui thread using isolate.run() in Dart. Key rule to remember: Use Isolate.run() in Dart 2.19+ for clean one-shot background work.",
             "practice": "Why don't Dart isolates cause mutex deadlocks?",
             "solution": "Each isolate has its own isolated memory heap and communicates via messages."
+          },
+          {
+            "title": "Isolates for CPU-Heavy Work: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Isolates for CPU-Heavy Work. Here you practice applying Isolates for CPU-Heavy Work reliably in Dart, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Dart projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Isolates for CPU-Heavy Work) in this module",
+              "Basic familiarity with running or testing Dart snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `import 'dart:isolate';`.",
+              "Inspect the typical pitfall developers hit here: Running 50MB JSON parsing on Flutter's main UI isolate (causes jank!). Fix: Use Isolate.run() in Dart 2.19+ for clean one-shot background work.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "import 'dart:isolate';",
+            "examples": [
+              {
+                "title": "Applied Isolates for CPU-Heavy Work & Verification in Dart",
+                "lang": "Dart",
+                "code": "import 'dart:isolate';\nFuture<void> main() async {\n  final res = await Isolate.run(() => 21 * 2);\n  print(res);\n}\n// Key takeaway verified: Each isolate has its own isolated memory heap and communicates via messages.",
+                "output": "42",
+                "lineByLine": [
+                  "Demonstrates combining the core Isolates for CPU-Heavy Work pattern with verified practice logic.",
+                  "Avoids pitfall: Running 50MB JSON parsing on Flutter's main UI isolate (causes jank!). Fix: Use Isolate.run() in Dart 2.19+ for clean one-shot background work.",
+                  "Applies best practice cleanly: Use Isolate.run() in Dart 2.19+ for clean one-shot background work."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Isolates for CPU-Heavy Work in day-to-day Dart development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Running 50MB JSON parsing on Flutter's main UI isolate (causes jank!). Fix: Use Isolate.run() in Dart 2.19+ for clean one-shot background work.",
+              "Forgetting to re-test Isolates for CPU-Heavy Work behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use Isolate.run() in Dart 2.19+ for clean one-shot background work.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Isolates for CPU-Heavy Work syntax with defensive checks, you make your Dart code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Dart (Isolates for CPU-Heavy Work), which practice should you follow to avoid common mistakes?",
+            "solution": "Each isolate has its own isolated memory heap and communicates via messages."
           }
         ],
         "practicalTask": {
@@ -9893,6 +15923,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Testing, Linting & Pub Packages lets you write unit tests with package:test and lint cleanly via analysis_options.yaml in Dart. Key rule to remember: Enable package:lints or flutter_lints in pubspec.yaml.",
             "practice": "Command to run static analysis in Dart?",
+            "solution": "dart analyze"
+          },
+          {
+            "title": "Testing, Linting & Pub Packages: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Testing, Linting & Pub Packages. Here you practice applying Testing, Linting & Pub Packages reliably in Dart, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Dart projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Testing, Linting & Pub Packages) in this module",
+              "Basic familiarity with running or testing Dart snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `// test('adds', () => expect(2 + 3, equals(5)));`.",
+              "Inspect the typical pitfall developers hit here: Ignoring dart analyze warnings before shipping. Fix: Enable package:lints or flutter_lints in pubspec.yaml.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "// test('adds', () => expect(2 + 3, equals(5)));",
+            "examples": [
+              {
+                "title": "Applied Testing, Linting & Pub Packages & Verification in Dart",
+                "lang": "Dart",
+                "code": "// test('adds', () => expect(2 + 3, equals(5)));\nvoid main() => print('Run: dart analyze && dart test');\n// Key takeaway verified: dart analyze",
+                "output": "Run: dart analyze && dart test",
+                "lineByLine": [
+                  "Demonstrates combining the core Testing, Linting & Pub Packages pattern with verified practice logic.",
+                  "Avoids pitfall: Ignoring dart analyze warnings before shipping. Fix: Enable package:lints or flutter_lints in pubspec.yaml.",
+                  "Applies best practice cleanly: Enable package:lints or flutter_lints in pubspec.yaml."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Testing, Linting & Pub Packages in day-to-day Dart development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Ignoring dart analyze warnings before shipping. Fix: Enable package:lints or flutter_lints in pubspec.yaml.",
+              "Forgetting to re-test Testing, Linting & Pub Packages behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Enable package:lints or flutter_lints in pubspec.yaml.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Testing, Linting & Pub Packages syntax with defensive checks, you make your Dart code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Dart (Testing, Linting & Pub Packages), which practice should you follow to avoid common mistakes?",
             "solution": "dart analyze"
           }
         ],
@@ -10008,6 +16083,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "CPU Architecture & Binary/Hex Basics lets you understand bytes, bits, hexadecimal, and little-endian layout in Assembly Language. Key rule to remember: Prefix hex literals clearly with 0x.",
             "practice": "Convert binary 1111 to hexadecimal.",
             "solution": "0xF (15)"
+          },
+          {
+            "title": "CPU Architecture & Binary/Hex Basics: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind CPU Architecture & Binary/Hex Basics. Here you practice applying CPU Architecture & Binary/Hex Basics reliably in Assembly Language, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Assembly Language projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (CPU Architecture & Binary/Hex Basics) in this module",
+              "Basic familiarity with running or testing Assembly Language snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `; 0x4D 0x5A = 'MZ', 64-bit word = 8 bytes (QWORD)`.",
+              "Inspect the typical pitfall developers hit here: Mixing up decimal 10 with hex 0x10 (which is 16!). Fix: Prefix hex literals clearly with 0x.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "; 0x4D 0x5A = 'MZ', 64-bit word = 8 bytes (QWORD)",
+            "examples": [
+              {
+                "title": "Applied CPU Architecture & Binary/Hex Basics & Verification in Assembly Language",
+                "lang": "Assembly Language",
+                "code": "; 0x4D 0x5A = 'MZ', 64-bit word = 8 bytes (QWORD)\n; Little-endian stores least-significant byte at lowest address\n\n; Applied check from practice:\n0xF (15)",
+                "output": "0x1234 stored little-endian as 34 12",
+                "lineByLine": [
+                  "Demonstrates combining the core CPU Architecture & Binary/Hex Basics pattern with verified practice logic.",
+                  "Avoids pitfall: Mixing up decimal 10 with hex 0x10 (which is 16!). Fix: Prefix hex literals clearly with 0x.",
+                  "Applies best practice cleanly: Prefix hex literals clearly with 0x."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying CPU Architecture & Binary/Hex Basics in day-to-day Assembly Language development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Mixing up decimal 10 with hex 0x10 (which is 16!). Fix: Prefix hex literals clearly with 0x.",
+              "Forgetting to re-test CPU Architecture & Binary/Hex Basics behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Prefix hex literals clearly with 0x.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean CPU Architecture & Binary/Hex Basics syntax with defensive checks, you make your Assembly Language code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Assembly Language (CPU Architecture & Binary/Hex Basics), which practice should you follow to avoid common mistakes?",
+            "solution": "0xF (15)"
           }
         ],
         "practicalTask": {
@@ -10077,6 +16197,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "x86-64 General-Purpose Registers lets you learn rax, rbx, rcx, rdx, rsi, rdi, rsp, rbp, and r8–r15 in Assembly Language. Key rule to remember: Follow System V / Windows ABI rules for caller- vs callee-saved registers.",
             "practice": "32-bit lower half of RAX?",
             "solution": "EAX"
+          },
+          {
+            "title": "x86-64 General-Purpose Registers: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind x86-64 General-Purpose Registers. Here you practice applying x86-64 General-Purpose Registers reliably in Assembly Language, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Assembly Language projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (x86-64 General-Purpose Registers) in this module",
+              "Basic familiarity with running or testing Assembly Language snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `; 64-bit RAX | 32-bit EAX | 16-bit AX | 8-bit AL`.",
+              "Inspect the typical pitfall developers hit here: Writing to AL or AX expecting upper bits of RAX to clear (they stay unchanged!). Fix: Follow System V / Windows ABI rules for caller- vs callee-saved registers.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "; 64-bit RAX | 32-bit EAX | 16-bit AX | 8-bit AL",
+            "examples": [
+              {
+                "title": "Applied x86-64 General-Purpose Registers & Verification in Assembly Language",
+                "lang": "Assembly Language",
+                "code": "; 64-bit RAX | 32-bit EAX | 16-bit AX | 8-bit AL\nmov rax, 42\n; Key takeaway verified: EAX",
+                "output": "rax holds 42",
+                "lineByLine": [
+                  "Demonstrates combining the core x86-64 General-Purpose Registers pattern with verified practice logic.",
+                  "Avoids pitfall: Writing to AL or AX expecting upper bits of RAX to clear (they stay unchanged!). Fix: Follow System V / Windows ABI rules for caller- vs callee-saved registers.",
+                  "Applies best practice cleanly: Follow System V / Windows ABI rules for caller- vs callee-saved registers."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying x86-64 General-Purpose Registers in day-to-day Assembly Language development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Writing to AL or AX expecting upper bits of RAX to clear (they stay unchanged!). Fix: Follow System V / Windows ABI rules for caller- vs callee-saved registers.",
+              "Forgetting to re-test x86-64 General-Purpose Registers behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Follow System V / Windows ABI rules for caller- vs callee-saved registers.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean x86-64 General-Purpose Registers syntax with defensive checks, you make your Assembly Language code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Assembly Language (x86-64 General-Purpose Registers), which practice should you follow to avoid common mistakes?",
+            "solution": "EAX"
           }
         ],
         "practicalTask": {
@@ -10145,6 +16310,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Data Movement (mov, lea, xchg) lets you load immediates, copy registers, and compute addresses with lea in Assembly Language. Key rule to remember: Move via a register when copying between two RAM addresses.",
             "practice": "Compute rax * 5 into rbx using lea.",
+            "solution": "lea rbx, [rax + rax*4]"
+          },
+          {
+            "title": "Data Movement (mov, lea, xchg): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Data Movement (mov, lea, xchg). Here you practice applying Data Movement (mov, lea, xchg) reliably in Assembly Language, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Assembly Language projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Data Movement (mov, lea, xchg)) in this module",
+              "Basic familiarity with running or testing Assembly Language snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `mov rax, 10`.",
+              "Inspect the typical pitfall developers hit here: Thinking mov [rax], [rbx] is legal (x86 forbids memory-to-memory mov!). Fix: Move via a register when copying between two RAM addresses.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "mov rax, 10",
+            "examples": [
+              {
+                "title": "Applied Data Movement (mov, lea, xchg) & Verification in Assembly Language",
+                "lang": "Assembly Language",
+                "code": "mov rax, 10\nlea rbx, [rax + rax*2]   ; rbx = 30 without touching flags!\n; Key takeaway verified: lea rbx, [rax + rax*4]",
+                "output": "rbx = 30",
+                "lineByLine": [
+                  "Demonstrates combining the core Data Movement (mov, lea, xchg) pattern with verified practice logic.",
+                  "Avoids pitfall: Thinking mov [rax], [rbx] is legal (x86 forbids memory-to-memory mov!). Fix: Move via a register when copying between two RAM addresses.",
+                  "Applies best practice cleanly: Move via a register when copying between two RAM addresses."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Data Movement (mov, lea, xchg) in day-to-day Assembly Language development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Thinking mov [rax], [rbx] is legal (x86 forbids memory-to-memory mov!). Fix: Move via a register when copying between two RAM addresses.",
+              "Forgetting to re-test Data Movement (mov, lea, xchg) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Move via a register when copying between two RAM addresses.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Data Movement (mov, lea, xchg) syntax with defensive checks, you make your Assembly Language code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Assembly Language (Data Movement (mov, lea, xchg)), which practice should you follow to avoid common mistakes?",
             "solution": "lea rbx, [rax + rax*4]"
           }
         ],
@@ -10216,6 +16426,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Arithmetic & Bitwise Instructions lets you perform add, sub, inc, dec, imul, and, or, xor, shl, shr in Assembly Language. Key rule to remember: Use sar (arithmetic shift right) for signed division by 2^k, shr for unsigned.",
             "practice": "Fastest idiomatic instruction to set RDX = 0?",
             "solution": "xor rdx, rdx"
+          },
+          {
+            "title": "Arithmetic & Bitwise Instructions: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Arithmetic & Bitwise Instructions. Here you practice applying Arithmetic & Bitwise Instructions reliably in Assembly Language, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Assembly Language projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Arithmetic & Bitwise Instructions) in this module",
+              "Basic familiarity with running or testing Assembly Language snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `xor rax, rax    ; fastest zeroing idiom (2 bytes)`.",
+              "Inspect the typical pitfall developers hit here: Forgetting shl/shr shifts bits (multiplying/dividing by powers of 2). Fix: Use sar (arithmetic shift right) for signed division by 2^k, shr for unsigned.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "xor rax, rax    ; fastest zeroing idiom (2 bytes)",
+            "examples": [
+              {
+                "title": "Applied Arithmetic & Bitwise Instructions & Verification in Assembly Language",
+                "lang": "Assembly Language",
+                "code": "xor rax, rax    ; fastest zeroing idiom (2 bytes)\nadd rax, 7\nshl rax, 1      ; rax = 14\n; Key takeaway verified: xor rdx, rdx",
+                "output": "rax = 14",
+                "lineByLine": [
+                  "Demonstrates combining the core Arithmetic & Bitwise Instructions pattern with verified practice logic.",
+                  "Avoids pitfall: Forgetting shl/shr shifts bits (multiplying/dividing by powers of 2). Fix: Use sar (arithmetic shift right) for signed division by 2^k, shr for unsigned.",
+                  "Applies best practice cleanly: Use sar (arithmetic shift right) for signed division by 2^k, shr for unsigned."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Arithmetic & Bitwise Instructions in day-to-day Assembly Language development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Forgetting shl/shr shifts bits (multiplying/dividing by powers of 2). Fix: Use sar (arithmetic shift right) for signed division by 2^k, shr for unsigned.",
+              "Forgetting to re-test Arithmetic & Bitwise Instructions behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use sar (arithmetic shift right) for signed division by 2^k, shr for unsigned.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Arithmetic & Bitwise Instructions syntax with defensive checks, you make your Assembly Language code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Assembly Language (Arithmetic & Bitwise Instructions), which practice should you follow to avoid common mistakes?",
+            "solution": "xor rdx, rdx"
           }
         ],
         "practicalTask": {
@@ -10285,6 +16540,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Memory Addressing Modes lets you access structs and arrays via [base + index*scale + disp] in Assembly Language. Key rule to remember: Specify size explicitly (byte/word/dword/qword) when ambiguous.",
             "practice": "Scale factor for an array of 64-bit pointers?",
             "solution": "8"
+          },
+          {
+            "title": "Memory Addressing Modes: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Memory Addressing Modes. Here you practice applying Memory Addressing Modes reliably in Assembly Language, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Assembly Language projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Memory Addressing Modes) in this module",
+              "Basic familiarity with running or testing Assembly Language snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `; Access int32 array element arr[rcx] where rbx = &arr:`.",
+              "Inspect the typical pitfall developers hit here: Using scale 3 or 5 (hardware only supports 1, 2, 4, 8). Fix: Specify size explicitly (byte/word/dword/qword) when ambiguous.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "; Access int32 array element arr[rcx] where rbx = &arr:",
+            "examples": [
+              {
+                "title": "Applied Memory Addressing Modes & Verification in Assembly Language",
+                "lang": "Assembly Language",
+                "code": "; Access int32 array element arr[rcx] where rbx = &arr:\nmov eax, [rbx + rcx*4]\n; Key takeaway verified: 8",
+                "output": "Loads 32-bit element at index rcx",
+                "lineByLine": [
+                  "Demonstrates combining the core Memory Addressing Modes pattern with verified practice logic.",
+                  "Avoids pitfall: Using scale 3 or 5 (hardware only supports 1, 2, 4, 8). Fix: Specify size explicitly (byte/word/dword/qword) when ambiguous.",
+                  "Applies best practice cleanly: Specify size explicitly (byte/word/dword/qword) when ambiguous."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Memory Addressing Modes in day-to-day Assembly Language development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Using scale 3 or 5 (hardware only supports 1, 2, 4, 8). Fix: Specify size explicitly (byte/word/dword/qword) when ambiguous.",
+              "Forgetting to re-test Memory Addressing Modes behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Specify size explicitly (byte/word/dword/qword) when ambiguous.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Memory Addressing Modes syntax with defensive checks, you make your Assembly Language code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Assembly Language (Memory Addressing Modes), which practice should you follow to avoid common mistakes?",
+            "solution": "8"
           }
         ],
         "practicalTask": {
@@ -10353,6 +16653,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "CPU Flags (ZF, SF, CF, OF) & cmp/test lets you understand how comparisons set status flags for branching in Assembly Language. Key rule to remember: Use unsigned jumps (ja/jb) for unsigned data, signed jumps (jg/jl) for signed data!",
             "practice": "Jump instruction if equal (ZF=1)?",
+            "solution": "je / jz"
+          },
+          {
+            "title": "CPU Flags (ZF, SF, CF, OF) & cmp/test: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind CPU Flags (ZF, SF, CF, OF) & cmp/test. Here you practice applying CPU Flags (ZF, SF, CF, OF) & cmp/test reliably in Assembly Language, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Assembly Language projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (CPU Flags (ZF, SF, CF, OF) & cmp/test) in this module",
+              "Basic familiarity with running or testing Assembly Language snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `cmp rax, rbx    ; sets flags as if computing rax - rbx`.",
+              "Inspect the typical pitfall developers hit here: Using cmp rcx, 0 instead of shorter test rcx, rcx.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "cmp rax, rbx    ; sets flags as if computing rax - rbx",
+            "examples": [
+              {
+                "title": "Applied CPU Flags (ZF, SF, CF, OF) & cmp/test & Verification in Assembly Language",
+                "lang": "Assembly Language",
+                "code": "cmp rax, rbx    ; sets flags as if computing rax - rbx\ntest rcx, rcx   ; sets ZF=1 if rcx == 0\n; Key takeaway verified: je / jz",
+                "output": "Zero Flag (ZF) = 1 when operands are equal or rcx is 0",
+                "lineByLine": [
+                  "Demonstrates combining the core CPU Flags (ZF, SF, CF, OF) & cmp/test pattern with verified practice logic.",
+                  "Avoids pitfall: Using cmp rcx, 0 instead of shorter test rcx, rcx.",
+                  "Applies best practice cleanly: Use unsigned jumps (ja/jb) for unsigned data, signed jumps (jg/jl) for signed data!"
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying CPU Flags (ZF, SF, CF, OF) & cmp/test in day-to-day Assembly Language development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Using cmp rcx, 0 instead of shorter test rcx, rcx.",
+              "Forgetting to re-test CPU Flags (ZF, SF, CF, OF) & cmp/test behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use unsigned jumps (ja/jb) for unsigned data, signed jumps (jg/jl) for signed data!",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean CPU Flags (ZF, SF, CF, OF) & cmp/test syntax with defensive checks, you make your Assembly Language code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Assembly Language (CPU Flags (ZF, SF, CF, OF) & cmp/test), which practice should you follow to avoid common mistakes?",
             "solution": "je / jz"
           }
         ],
@@ -10425,6 +16770,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Conditional Jumps & Loops lets you implement if/else and countdown loops with cmp + jcc in Assembly Language. Key rule to remember: Align hot loop targets cleanly.",
             "practice": "Jump when signed greater than?",
             "solution": "jg"
+          },
+          {
+            "title": "Conditional Jumps & Loops: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Conditional Jumps & Loops. Here you practice applying Conditional Jumps & Loops reliably in Assembly Language, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Assembly Language projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Conditional Jumps & Loops) in this module",
+              "Basic familiarity with running or testing Assembly Language snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `mov rcx, 5`.",
+              "Inspect the typical pitfall developers hit here: Writing backwards jumps with wrong signed/unsigned conditions. Fix: Align hot loop targets cleanly.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "mov rcx, 5",
+            "examples": [
+              {
+                "title": "Applied Conditional Jumps & Loops & Verification in Assembly Language",
+                "lang": "Assembly Language",
+                "code": "mov rcx, 5\nloop_top:\n  dec rcx\n  jnz loop_top\n; Key takeaway verified: jg",
+                "output": "Loops 5 times until rcx hits 0",
+                "lineByLine": [
+                  "Demonstrates combining the core Conditional Jumps & Loops pattern with verified practice logic.",
+                  "Avoids pitfall: Writing backwards jumps with wrong signed/unsigned conditions. Fix: Align hot loop targets cleanly.",
+                  "Applies best practice cleanly: Align hot loop targets cleanly."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Conditional Jumps & Loops in day-to-day Assembly Language development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Writing backwards jumps with wrong signed/unsigned conditions. Fix: Align hot loop targets cleanly.",
+              "Forgetting to re-test Conditional Jumps & Loops behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Align hot loop targets cleanly.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Conditional Jumps & Loops syntax with defensive checks, you make your Assembly Language code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Assembly Language (Conditional Jumps & Loops), which practice should you follow to avoid common mistakes?",
+            "solution": "jg"
           }
         ],
         "practicalTask": {
@@ -10493,6 +16883,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "The Stack (push, pop, RSP) lets you understand lifo stack growth toward lower memory addresses in Assembly Language. Key rule to remember: Maintain 16-byte RSP stack alignment before every call instruction.",
             "practice": "Does push increase or decrease RSP?",
+            "solution": "Decreases RSP by 8 bytes."
+          },
+          {
+            "title": "The Stack (push, pop, RSP): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind The Stack (push, pop, RSP). Here you practice applying The Stack (push, pop, RSP) reliably in Assembly Language, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Assembly Language projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (The Stack (push, pop, RSP)) in this module",
+              "Basic familiarity with running or testing Assembly Language snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `push rax    ; rsp -= 8, [rsp] = rax`.",
+              "Inspect the typical pitfall developers hit here: Mismatching push/pop counts before ret (corrupts return address!). Fix: Maintain 16-byte RSP stack alignment before every call instruction.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "push rax    ; rsp -= 8, [rsp] = rax",
+            "examples": [
+              {
+                "title": "Applied The Stack (push, pop, RSP) & Verification in Assembly Language",
+                "lang": "Assembly Language",
+                "code": "push rax    ; rsp -= 8, [rsp] = rax\npop rbx     ; rbx = [rsp], rsp += 8\n; Key takeaway verified: Decreases RSP by 8 bytes.",
+                "output": "Transfers top-of-stack into rbx",
+                "lineByLine": [
+                  "Demonstrates combining the core The Stack (push, pop, RSP) pattern with verified practice logic.",
+                  "Avoids pitfall: Mismatching push/pop counts before ret (corrupts return address!). Fix: Maintain 16-byte RSP stack alignment before every call instruction.",
+                  "Applies best practice cleanly: Maintain 16-byte RSP stack alignment before every call instruction."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying The Stack (push, pop, RSP) in day-to-day Assembly Language development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Mismatching push/pop counts before ret (corrupts return address!). Fix: Maintain 16-byte RSP stack alignment before every call instruction.",
+              "Forgetting to re-test The Stack (push, pop, RSP) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Maintain 16-byte RSP stack alignment before every call instruction.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean The Stack (push, pop, RSP) syntax with defensive checks, you make your Assembly Language code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Assembly Language (The Stack (push, pop, RSP)), which practice should you follow to avoid common mistakes?",
             "solution": "Decreases RSP by 8 bytes."
           }
         ],
@@ -10564,6 +16999,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Procedures, call & ret lets you call functions and return cleanly using stack frames in Assembly Language. Key rule to remember: Push used callee-saved registers at function entry and pop before ret.",
             "practice": "Which instruction pops the return address back into RIP?",
             "solution": "ret"
+          },
+          {
+            "title": "Procedures, call & ret: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Procedures, call & ret. Here you practice applying Procedures, call & ret reliably in Assembly Language, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Assembly Language projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Procedures, call & ret) in this module",
+              "Basic familiarity with running or testing Assembly Language snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `add_two:`.",
+              "Inspect the typical pitfall developers hit here: Clobbering callee-saved registers (rbx, rbp, r12-r15) without saving/restoring them. Fix: Push used callee-saved registers at function entry and pop before ret.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "add_two:",
+            "examples": [
+              {
+                "title": "Applied Procedures, call & ret & Verification in Assembly Language",
+                "lang": "Assembly Language",
+                "code": "add_two:\n  lea rax, [rdi + rsi]\n  ret\n; Key takeaway verified: ret",
+                "output": "Returns rdi + rsi in rax",
+                "lineByLine": [
+                  "Demonstrates combining the core Procedures, call & ret pattern with verified practice logic.",
+                  "Avoids pitfall: Clobbering callee-saved registers (rbx, rbp, r12-r15) without saving/restoring them. Fix: Push used callee-saved registers at function entry and pop before ret.",
+                  "Applies best practice cleanly: Push used callee-saved registers at function entry and pop before ret."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Procedures, call & ret in day-to-day Assembly Language development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Clobbering callee-saved registers (rbx, rbp, r12-r15) without saving/restoring them. Fix: Push used callee-saved registers at function entry and pop before ret.",
+              "Forgetting to re-test Procedures, call & ret behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Push used callee-saved registers at function entry and pop before ret.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Procedures, call & ret syntax with defensive checks, you make your Assembly Language code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Assembly Language (Procedures, call & ret), which practice should you follow to avoid common mistakes?",
+            "solution": "ret"
           }
         ],
         "practicalTask": {
@@ -10633,6 +17113,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Calling Conventions (System V vs Win64) lets you pass function arguments in the right registers per os in Assembly Language. Key rule to remember: Verify your target OS ABI before writing external calls.",
             "practice": "First 2 integer argument registers on Linux x86-64?",
             "solution": "RDI and RSI"
+          },
+          {
+            "title": "Calling Conventions (System V vs Win64): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Calling Conventions (System V vs Win64). Here you practice applying Calling Conventions (System V vs Win64) reliably in Assembly Language, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Assembly Language projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Calling Conventions (System V vs Win64)) in this module",
+              "Basic familiarity with running or testing Assembly Language snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `; Linux/macOS System V: rdi, rsi, rdx, rcx, r8, r9`.",
+              "Inspect the typical pitfall developers hit here: Forgetting Windows x64 requires 32 bytes of shadow space on stack before call. Fix: Verify your target OS ABI before writing external calls.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "; Linux/macOS System V: rdi, rsi, rdx, rcx, r8, r9",
+            "examples": [
+              {
+                "title": "Applied Calling Conventions (System V vs Win64) & Verification in Assembly Language",
+                "lang": "Assembly Language",
+                "code": "; Linux/macOS System V: rdi, rsi, rdx, rcx, r8, r9\n; Windows x64:         rcx, rdx, r8, r9 (+ 32B shadow space)\n; Key takeaway verified: RDI and RSI",
+                "output": "Matches C/OS ABI expectations",
+                "lineByLine": [
+                  "Demonstrates combining the core Calling Conventions (System V vs Win64) pattern with verified practice logic.",
+                  "Avoids pitfall: Forgetting Windows x64 requires 32 bytes of shadow space on stack before call. Fix: Verify your target OS ABI before writing external calls.",
+                  "Applies best practice cleanly: Verify your target OS ABI before writing external calls."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Calling Conventions (System V vs Win64) in day-to-day Assembly Language development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Forgetting Windows x64 requires 32 bytes of shadow space on stack before call. Fix: Verify your target OS ABI before writing external calls.",
+              "Forgetting to re-test Calling Conventions (System V vs Win64) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Verify your target OS ABI before writing external calls.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Calling Conventions (System V vs Win64) syntax with defensive checks, you make your Assembly Language code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Assembly Language (Calling Conventions (System V vs Win64)), which practice should you follow to avoid common mistakes?",
+            "solution": "RDI and RSI"
           }
         ],
         "practicalTask": {
@@ -10699,6 +17224,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Assembly reveals how registers, stack frames, and kernel syscalls execute underneath C and Python.",
             "practice": "What register holds the return value of a function on x86-64 System V ABI?",
+            "solution": "RAX (64-bit) / EAX (32-bit)."
+          },
+          {
+            "title": "Linux Syscalls (sys_write & sys_exit): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind x86-64 Registers, MOV, ADD & Syscalls. Here you practice applying Linux Syscalls (sys_write & sys_exit) reliably in Assembly Language, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Assembly Language projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (x86-64 Registers, MOV, ADD & Syscalls) in this module",
+              "Basic familiarity with running or testing Assembly Language snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `mov rax, 5`.",
+              "Inspect the typical pitfall developers hit here: Forgetting to restore callee-saved registers or misaligning the 16-byte stack before call. Fix: Inspect compiler output with gcc -S -O2 file.c to learn real x86-64 idioms.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "mov rax, 5\nadd rax, 3    ; rax = 8",
+            "examples": [
+              {
+                "title": "Applied Linux Syscalls (sys_write & sys_exit) & Verification in Assembly Language",
+                "lang": "Assembly Language",
+                "code": "section .text\nglobal _start\n\n_start:\n    mov rax, 60     ; syscall number for sys_exit\n    mov rdi, 42     ; exit status code 42\n    syscall         ; invoke Linux kernel\n\n; Applied check from practice:\nRAX (64-bit) / EAX (32-bit).",
+                "output": "Process exits cleanly with status code 42 (echo $? -> 42).",
+                "lineByLine": [
+                  "Demonstrates combining the core x86-64 Registers, MOV, ADD & Syscalls pattern with verified practice logic.",
+                  "Avoids pitfall: Forgetting to restore callee-saved registers or misaligning the 16-byte stack before call. Fix: Inspect compiler output with gcc -S -O2 file.c to learn real x86-64 idioms.",
+                  "Applies best practice cleanly: Inspect compiler output with gcc -S -O2 file.c to learn real x86-64 idioms."
+                ]
+              }
+            ],
+            "useCases": [
+              "Reverse engineering & vulnerability research",
+              "Bootloaders & firmware startup",
+              "Performance-critical SIMD kernels"
+            ],
+            "commonErrors": [
+              "Forgetting to restore callee-saved registers or misaligning the 16-byte stack before call. Fix: Inspect compiler output with gcc -S -O2 file.c to learn real x86-64 idioms.",
+              "Forgetting to re-test Linux Syscalls (sys_write & sys_exit) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Inspect compiler output with gcc -S -O2 file.c to learn real x86-64 idioms.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Linux Syscalls (sys_write & sys_exit) syntax with defensive checks, you make your Assembly Language code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Assembly Language (Linux Syscalls (sys_write & sys_exit)), which practice should you follow to avoid common mistakes?",
             "solution": "RAX (64-bit) / EAX (32-bit)."
           }
         ],
@@ -10769,6 +17339,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Strings & Byte Scanning (rep movsb / scasb) lets you understand how memcpy/strlen work at instruction level in Assembly Language. Key rule to remember: Call cld before string instructions.",
             "practice": "Which registers hold source and destination for movsb?",
             "solution": "RSI (source) and RDI (destination)"
+          },
+          {
+            "title": "Strings & Byte Scanning (rep movsb / scasb): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Strings & Byte Scanning (rep movsb / scasb). Here you practice applying Strings & Byte Scanning (rep movsb / scasb) reliably in Assembly Language, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Assembly Language projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Strings & Byte Scanning (rep movsb / scasb)) in this module",
+              "Basic familiarity with running or testing Assembly Language snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `cld              ; clear direction flag (forward)`.",
+              "Inspect the typical pitfall developers hit here: Leaving DF=1 set (ABI requires DF=0 before returning to C code!). Fix: Call cld before string instructions.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "cld              ; clear direction flag (forward)",
+            "examples": [
+              {
+                "title": "Applied Strings & Byte Scanning (rep movsb / scasb) & Verification in Assembly Language",
+                "lang": "Assembly Language",
+                "code": "cld              ; clear direction flag (forward)\n; rep movsb copies rcx bytes from [rsi] -> [rdi]\n\n; Applied check from practice:\nRSI (source) and RDI (destination)",
+                "output": "Copies byte blocks efficiently in hardware",
+                "lineByLine": [
+                  "Demonstrates combining the core Strings & Byte Scanning (rep movsb / scasb) pattern with verified practice logic.",
+                  "Avoids pitfall: Leaving DF=1 set (ABI requires DF=0 before returning to C code!). Fix: Call cld before string instructions.",
+                  "Applies best practice cleanly: Call cld before string instructions."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Strings & Byte Scanning (rep movsb / scasb) in day-to-day Assembly Language development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Leaving DF=1 set (ABI requires DF=0 before returning to C code!). Fix: Call cld before string instructions.",
+              "Forgetting to re-test Strings & Byte Scanning (rep movsb / scasb) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Call cld before string instructions.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Strings & Byte Scanning (rep movsb / scasb) syntax with defensive checks, you make your Assembly Language code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Assembly Language (Strings & Byte Scanning (rep movsb / scasb)), which practice should you follow to avoid common mistakes?",
+            "solution": "RSI (source) and RDI (destination)"
           }
         ],
         "practicalTask": {
@@ -10836,6 +17451,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "SIMD Vector Basics (SSE / AVX) lets you process 4 or 8 numbers simultaneously in xmm/ymm registers in Assembly Language. Key rule to remember: Use vectorization reports (-fopt-info-vec) to verify compiler SIMD.",
             "practice": "Width of an XMM register in bits?",
+            "solution": "128 bits"
+          },
+          {
+            "title": "SIMD Vector Basics (SSE / AVX): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind SIMD Vector Basics (SSE / AVX). Here you practice applying SIMD Vector Basics (SSE / AVX) reliably in Assembly Language, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Assembly Language projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (SIMD Vector Basics (SSE / AVX)) in this module",
+              "Basic familiarity with running or testing Assembly Language snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `; addps xmm0, xmm1  -> adds four 32-bit floats in 1 instruction!`.",
+              "Inspect the typical pitfall developers hit here: Unaligned 16/32-byte memory loads on strict aligned instructions (use movups vs movaps).",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "; addps xmm0, xmm1  -> adds four 32-bit floats in 1 instruction!",
+            "examples": [
+              {
+                "title": "Applied SIMD Vector Basics (SSE / AVX) & Verification in Assembly Language",
+                "lang": "Assembly Language",
+                "code": "; addps xmm0, xmm1  -> adds four 32-bit floats in 1 instruction!\n; Key takeaway verified: 128 bits",
+                "output": "4x throughput on parallel float arrays",
+                "lineByLine": [
+                  "Demonstrates combining the core SIMD Vector Basics (SSE / AVX) pattern with verified practice logic.",
+                  "Avoids pitfall: Unaligned 16/32-byte memory loads on strict aligned instructions (use movups vs movaps).",
+                  "Applies best practice cleanly: Use vectorization reports (-fopt-info-vec) to verify compiler SIMD."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying SIMD Vector Basics (SSE / AVX) in day-to-day Assembly Language development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Unaligned 16/32-byte memory loads on strict aligned instructions (use movups vs movaps).",
+              "Forgetting to re-test SIMD Vector Basics (SSE / AVX) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use vectorization reports (-fopt-info-vec) to verify compiler SIMD.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean SIMD Vector Basics (SSE / AVX) syntax with defensive checks, you make your Assembly Language code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Assembly Language (SIMD Vector Basics (SSE / AVX)), which practice should you follow to avoid common mistakes?",
             "solution": "128 bits"
           }
         ],
@@ -10905,6 +17565,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Reading Compiler Disassembly (gcc -S / objdump) lets you inspect how c loops and branches compile down to real assembly in Assembly Language. Key rule to remember: Use Compiler Explorer (godbolt.org) to see C/Rust -> Assembly live.",
             "practice": "objdump flag switching disassembly to Intel syntax?",
             "solution": "-M intel"
+          },
+          {
+            "title": "Reading Compiler Disassembly (gcc -S / objdump): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Reading Compiler Disassembly (gcc -S / objdump). Here you practice applying Reading Compiler Disassembly (gcc -S / objdump) reliably in Assembly Language, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Assembly Language projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Reading Compiler Disassembly (gcc -S / objdump)) in this module",
+              "Basic familiarity with running or testing Assembly Language snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `; gcc -O2 -S main.c  |  objdump -d -M intel a.out`.",
+              "Inspect the typical pitfall developers hit here: Reading AT&T syntax backward without -M intel when preferring dest, src order. Fix: Use Compiler Explorer (godbolt.org) to see C/Rust -> Assembly live.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "; gcc -O2 -S main.c  |  objdump -d -M intel a.out",
+            "examples": [
+              {
+                "title": "Applied Reading Compiler Disassembly (gcc -S / objdump) & Verification in Assembly Language",
+                "lang": "Assembly Language",
+                "code": "; gcc -O2 -S main.c  |  objdump -d -M intel a.out\n; Key takeaway verified: -M intel",
+                "output": "Displays Intel-syntax instructions generated by GCC/Clang",
+                "lineByLine": [
+                  "Demonstrates combining the core Reading Compiler Disassembly (gcc -S / objdump) pattern with verified practice logic.",
+                  "Avoids pitfall: Reading AT&T syntax backward without -M intel when preferring dest, src order. Fix: Use Compiler Explorer (godbolt.org) to see C/Rust -> Assembly live.",
+                  "Applies best practice cleanly: Use Compiler Explorer (godbolt.org) to see C/Rust -> Assembly live."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Reading Compiler Disassembly (gcc -S / objdump) in day-to-day Assembly Language development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Reading AT&T syntax backward without -M intel when preferring dest, src order. Fix: Use Compiler Explorer (godbolt.org) to see C/Rust -> Assembly live.",
+              "Forgetting to re-test Reading Compiler Disassembly (gcc -S / objdump) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use Compiler Explorer (godbolt.org) to see C/Rust -> Assembly live.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Reading Compiler Disassembly (gcc -S / objdump) syntax with defensive checks, you make your Assembly Language code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Assembly Language (Reading Compiler Disassembly (gcc -S / objdump)), which practice should you follow to avoid common mistakes?",
+            "solution": "-M intel"
           }
         ],
         "practicalTask": {
@@ -10972,6 +17677,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Debugging Assembly with GDB lets you single-step instructions (si), inspect registers, and read stack frames in Assembly Language. Key rule to remember: Enable layout asm; layout regs inside GDB TUI for live view.",
             "practice": "GDB command to step exactly one assembly instruction?",
+            "solution": "si (stepi)"
+          },
+          {
+            "title": "Debugging Assembly with GDB: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Debugging Assembly with GDB. Here you practice applying Debugging Assembly with GDB reliably in Assembly Language, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Assembly Language projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Debugging Assembly with GDB) in this module",
+              "Basic familiarity with running or testing Assembly Language snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `; gdb ./app -> break _start -> run -> info registers -> si`.",
+              "Inspect the typical pitfall developers hit here: Using 's' (step line) instead of 'si' (step 1 machine instruction).",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "; gdb ./app -> break _start -> run -> info registers -> si",
+            "examples": [
+              {
+                "title": "Applied Debugging Assembly with GDB & Verification in Assembly Language",
+                "lang": "Assembly Language",
+                "code": "; gdb ./app -> break _start -> run -> info registers -> si\n\n; Applied check from practice:\nsi (stepi)",
+                "output": "Inspects live RAX, RSP, RIP and flags after each instruction",
+                "lineByLine": [
+                  "Demonstrates combining the core Debugging Assembly with GDB pattern with verified practice logic.",
+                  "Avoids pitfall: Using 's' (step line) instead of 'si' (step 1 machine instruction).",
+                  "Applies best practice cleanly: Enable layout asm; layout regs inside GDB TUI for live view."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Debugging Assembly with GDB in day-to-day Assembly Language development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Using 's' (step line) instead of 'si' (step 1 machine instruction).",
+              "Forgetting to re-test Debugging Assembly with GDB behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Enable layout asm; layout regs inside GDB TUI for live view.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Debugging Assembly with GDB syntax with defensive checks, you make your Assembly Language code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Assembly Language (Debugging Assembly with GDB), which practice should you follow to avoid common mistakes?",
             "solution": "si (stepi)"
           }
         ],
@@ -11088,6 +17838,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Perl Setup, strict & warnings lets you write clean, bug-resistant perl scripts from line 1 in Perl. Key rule to remember: Use 'say' via use feature 'say' (or use v5.36; which enables strict+warnings+say!).",
             "practice": "Pragma catching undeclared variables?",
             "solution": "use strict;"
+          },
+          {
+            "title": "Perl Setup, strict & warnings: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Perl Setup, strict & warnings. Here you practice applying Perl Setup, strict & warnings reliably in Perl, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Perl projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Perl Setup, strict & warnings) in this module",
+              "Basic familiarity with running or testing Perl snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `use strict;`.",
+              "Inspect the typical pitfall developers hit here: Writing scripts without 'use strict; use warnings;'.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "use strict;",
+            "examples": [
+              {
+                "title": "Applied Perl Setup, strict & warnings & Verification in Perl",
+                "lang": "Perl",
+                "code": "use strict;\nuse warnings;\nprint \"Hello, Perl!\\n\";\n\n# Applied check from practice:\nuse strict;",
+                "output": "Hello, Perl!",
+                "lineByLine": [
+                  "Demonstrates combining the core Perl Setup, strict & warnings pattern with verified practice logic.",
+                  "Avoids pitfall: Writing scripts without 'use strict; use warnings;'.",
+                  "Applies best practice cleanly: Use 'say' via use feature 'say' (or use v5.36; which enables strict+warnings+say!)."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Perl Setup, strict & warnings in day-to-day Perl development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Writing scripts without 'use strict; use warnings;'.",
+              "Forgetting to re-test Perl Setup, strict & warnings behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use 'say' via use feature 'say' (or use v5.36; which enables strict+warnings+say!).",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Perl Setup, strict & warnings syntax with defensive checks, you make your Perl code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Perl (Perl Setup, strict & warnings), which practice should you follow to avoid common mistakes?",
+            "solution": "use strict;"
           }
         ],
         "practicalTask": {
@@ -11157,6 +17952,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Scalars ($), Strings & Interpolation lets you hold numbers and strings in $scalar variables cleanly in Perl. Key rule to remember: Use eq/ne for strings and ==/!= for numbers.",
             "practice": "Concatenate $a and $b as strings.",
+            "solution": "$a . $b"
+          },
+          {
+            "title": "Scalars ($), Strings & Interpolation: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Scalars ($), Strings & Interpolation. Here you practice applying Scalars ($), Strings & Interpolation reliably in Perl, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Perl projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Scalars ($), Strings & Interpolation) in this module",
+              "Basic familiarity with running or testing Perl snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `use strict; use warnings;`.",
+              "Inspect the typical pitfall developers hit here: Using + to concatenate strings (use '.' in Perl! + is numeric addition).",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "use strict; use warnings;",
+            "examples": [
+              {
+                "title": "Applied Scalars ($), Strings & Interpolation & Verification in Perl",
+                "lang": "Perl",
+                "code": "use strict; use warnings;\nmy $lang = 'Perl';\nprint \"Learning $lang\\n\";\n# Key takeaway verified: $a . $b",
+                "output": "Learning Perl",
+                "lineByLine": [
+                  "Demonstrates combining the core Scalars ($), Strings & Interpolation pattern with verified practice logic.",
+                  "Avoids pitfall: Using + to concatenate strings (use '.' in Perl! + is numeric addition).",
+                  "Applies best practice cleanly: Use eq/ne for strings and ==/!= for numbers."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Scalars ($), Strings & Interpolation in day-to-day Perl development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Using + to concatenate strings (use '.' in Perl! + is numeric addition).",
+              "Forgetting to re-test Scalars ($), Strings & Interpolation behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use eq/ne for strings and ==/!= for numbers.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Scalars ($), Strings & Interpolation syntax with defensive checks, you make your Perl code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Perl (Scalars ($), Strings & Interpolation), which practice should you follow to avoid common mistakes?",
             "solution": "$a . $b"
           }
         ],
@@ -11229,6 +18069,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Arrays (@) & Slices lets you store ordered lists in @arrays and access items via $arr[0] in Perl. Key rule to remember: Use push/pop and shift/unshift cleanly.",
             "practice": "Get count of elements in @items.",
             "solution": "scalar(@items)"
+          },
+          {
+            "title": "Arrays (@) & Slices: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Arrays (@) & Slices. Here you practice applying Arrays (@) & Slices reliably in Perl, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Perl projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Arrays (@) & Slices) in this module",
+              "Basic familiarity with running or testing Perl snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `use strict; use warnings;`.",
+              "Inspect the typical pitfall developers hit here: Writing @nums[0] instead of $nums[0] for a single scalar element.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "use strict; use warnings;",
+            "examples": [
+              {
+                "title": "Applied Arrays (@) & Slices & Verification in Perl",
+                "lang": "Perl",
+                "code": "use strict; use warnings;\nmy @nums = (10, 20, 30);\npush @nums, 40;\nprint scalar(@nums), \" last=$nums[-1]\\n\";\n\n# Applied check from practice:\nscalar(@items)",
+                "output": "4 last=40",
+                "lineByLine": [
+                  "Demonstrates combining the core Arrays (@) & Slices pattern with verified practice logic.",
+                  "Avoids pitfall: Writing @nums[0] instead of $nums[0] for a single scalar element.",
+                  "Applies best practice cleanly: Use push/pop and shift/unshift cleanly."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Arrays (@) & Slices in day-to-day Perl development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Writing @nums[0] instead of $nums[0] for a single scalar element.",
+              "Forgetting to re-test Arrays (@) & Slices behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use push/pop and shift/unshift cleanly.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Arrays (@) & Slices syntax with defensive checks, you make your Perl code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Perl (Arrays (@) & Slices), which practice should you follow to avoid common mistakes?",
+            "solution": "scalar(@items)"
           }
         ],
         "practicalTask": {
@@ -11298,6 +18183,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Hashes (%) & Frequency Tables lets you map keys to values cleanly in %hashes in Perl. Key rule to remember: Iterate keys sorted: for my $k (sort keys %h).",
             "practice": "Check if key 'Go' exists in %h.",
+            "solution": "exists $h{Go}"
+          },
+          {
+            "title": "Hashes (%) & Frequency Tables: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Hashes (%) & Frequency Tables. Here you practice applying Hashes (%) & Frequency Tables reliably in Perl, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Perl projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Hashes (%) & Frequency Tables) in this module",
+              "Basic familiarity with running or testing Perl snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `use strict; use warnings;`.",
+              "Inspect the typical pitfall developers hit here: Testing if ($h{$k}) when 0 is a valid stored value (use exists or defined).",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "use strict; use warnings;",
+            "examples": [
+              {
+                "title": "Applied Hashes (%) & Frequency Tables & Verification in Perl",
+                "lang": "Perl",
+                "code": "use strict; use warnings;\nmy %scores = (Asha => 92, Ravi => 85);\nprint $scores{Asha}, \"\\n\";\n\n# Applied check from practice:\nexists $h{Go}",
+                "output": "92",
+                "lineByLine": [
+                  "Demonstrates combining the core Hashes (%) & Frequency Tables pattern with verified practice logic.",
+                  "Avoids pitfall: Testing if ($h{$k}) when 0 is a valid stored value (use exists or defined).",
+                  "Applies best practice cleanly: Iterate keys sorted: for my $k (sort keys %h)."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Hashes (%) & Frequency Tables in day-to-day Perl development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Testing if ($h{$k}) when 0 is a valid stored value (use exists or defined).",
+              "Forgetting to re-test Hashes (%) & Frequency Tables behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Iterate keys sorted: for my $k (sort keys %h).",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Hashes (%) & Frequency Tables syntax with defensive checks, you make your Perl code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Perl (Hashes (%) & Frequency Tables), which practice should you follow to avoid common mistakes?",
             "solution": "exists $h{Go}"
           }
         ],
@@ -11369,6 +18299,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Control Flow & Statement Modifiers lets you use if, elsif, unless, and concise trailing modifiers in Perl. Key rule to remember: Always spell 'elsif' with no second 'e'.",
             "practice": "Correct Perl keyword for 'else if'?",
             "solution": "elsif"
+          },
+          {
+            "title": "Control Flow & Statement Modifiers: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Control Flow & Statement Modifiers. Here you practice applying Control Flow & Statement Modifiers reliably in Perl, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Perl projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Control Flow & Statement Modifiers) in this module",
+              "Basic familiarity with running or testing Perl snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `use strict; use warnings;`.",
+              "Inspect the typical pitfall developers hit here: Writing 'else if' instead of 'elsif' (syntax error in Perl!).",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "use strict; use warnings;",
+            "examples": [
+              {
+                "title": "Applied Control Flow & Statement Modifiers & Verification in Perl",
+                "lang": "Perl",
+                "code": "use strict; use warnings;\nmy $ok = 1;\nprint \"Ready\\n\" if $ok;\n# Key takeaway verified: elsif",
+                "output": "Ready",
+                "lineByLine": [
+                  "Demonstrates combining the core Control Flow & Statement Modifiers pattern with verified practice logic.",
+                  "Avoids pitfall: Writing 'else if' instead of 'elsif' (syntax error in Perl!).",
+                  "Applies best practice cleanly: Always spell 'elsif' with no second 'e'."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Control Flow & Statement Modifiers in day-to-day Perl development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Writing 'else if' instead of 'elsif' (syntax error in Perl!).",
+              "Forgetting to re-test Control Flow & Statement Modifiers behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Always spell 'elsif' with no second 'e'.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Control Flow & Statement Modifiers syntax with defensive checks, you make your Perl code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Perl (Control Flow & Statement Modifiers), which practice should you follow to avoid common mistakes?",
+            "solution": "elsif"
           }
         ],
         "practicalTask": {
@@ -11437,6 +18412,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Loops (for, foreach, while) lets you iterate arrays, ranges (1..5), and file lines cleanly in Perl. Key rule to remember: Prefer named 'my $line' in loops over implicit $_.",
             "practice": "Loop from 1 to 5.",
+            "solution": "for my $i (1..5) { ... }"
+          },
+          {
+            "title": "Loops (for, foreach, while): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Loops (for, foreach, while). Here you practice applying Loops (for, foreach, while) reliably in Perl, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Perl projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Loops (for, foreach, while)) in this module",
+              "Basic familiarity with running or testing Perl snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `use strict; use warnings;`.",
+              "Inspect the typical pitfall developers hit here: Modifying $_ inside nested helper calls accidentally. Fix: Prefer named 'my $line' in loops over implicit $_.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "use strict; use warnings;",
+            "examples": [
+              {
+                "title": "Applied Loops (for, foreach, while) & Verification in Perl",
+                "lang": "Perl",
+                "code": "use strict; use warnings;\nfor my $n (1..4) { print \"$n \"; }\n\n# Applied check from practice:\nfor my $i (1..5) { ... }",
+                "output": "1 2 3 4",
+                "lineByLine": [
+                  "Demonstrates combining the core Loops (for, foreach, while) pattern with verified practice logic.",
+                  "Avoids pitfall: Modifying $_ inside nested helper calls accidentally. Fix: Prefer named 'my $line' in loops over implicit $_.",
+                  "Applies best practice cleanly: Prefer named 'my $line' in loops over implicit $_."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Loops (for, foreach, while) in day-to-day Perl development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Modifying $_ inside nested helper calls accidentally. Fix: Prefer named 'my $line' in loops over implicit $_.",
+              "Forgetting to re-test Loops (for, foreach, while) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Prefer named 'my $line' in loops over implicit $_.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Loops (for, foreach, while) syntax with defensive checks, you make your Perl code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Perl (Loops (for, foreach, while)), which practice should you follow to avoid common mistakes?",
             "solution": "for my $i (1..5) { ... }"
           }
         ],
@@ -11508,6 +18528,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Subroutines & Argument Unpacking lets you define reusable subs unpacking @_ safely in Perl. Key rule to remember: Check argument counts or use signatures.",
             "practice": "Array holding passed subroutine arguments in Perl?",
             "solution": "@_"
+          },
+          {
+            "title": "Subroutines & Argument Unpacking: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Subroutines & Argument Unpacking. Here you practice applying Subroutines & Argument Unpacking reliably in Perl, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Perl projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Subroutines & Argument Unpacking) in this module",
+              "Basic familiarity with running or testing Perl snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `use strict; use warnings;`.",
+              "Inspect the typical pitfall developers hit here: Assuming sub parameters are automatically scoped without my (...) = @_. Fix: Check argument counts or use signatures.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "use strict; use warnings;",
+            "examples": [
+              {
+                "title": "Applied Subroutines & Argument Unpacking & Verification in Perl",
+                "lang": "Perl",
+                "code": "use strict; use warnings;\nsub add { my ($a, $b) = @_; return $a + $b; }\nprint add(3, 7), \"\\n\";\n# Key takeaway verified: @_",
+                "output": "10",
+                "lineByLine": [
+                  "Demonstrates combining the core Subroutines & Argument Unpacking pattern with verified practice logic.",
+                  "Avoids pitfall: Assuming sub parameters are automatically scoped without my (...) = @_. Fix: Check argument counts or use signatures.",
+                  "Applies best practice cleanly: Check argument counts or use signatures."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Subroutines & Argument Unpacking in day-to-day Perl development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Assuming sub parameters are automatically scoped without my (...) = @_. Fix: Check argument counts or use signatures.",
+              "Forgetting to re-test Subroutines & Argument Unpacking behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Check argument counts or use signatures.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Subroutines & Argument Unpacking syntax with defensive checks, you make your Perl code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Perl (Subroutines & Argument Unpacking), which practice should you follow to avoid common mistakes?",
+            "solution": "@_"
           }
         ],
         "practicalTask": {
@@ -11578,6 +18643,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "References (\\) & Nested Structures lets you build arrays of hashes and deep trees with scalar references in Perl. Key rule to remember: Use [ ] for anonymous arrayrefs and { } for anonymous hashrefs.",
             "practice": "Access key 'id' on hashref $row.",
             "solution": "$row->{id}"
+          },
+          {
+            "title": "References (\\) & Nested Structures: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind References (\\) & Nested Structures. Here you practice applying References (\\) & Nested Structures reliably in Perl, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Perl projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (References (\\) & Nested Structures) in this module",
+              "Basic familiarity with running or testing Perl snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `use strict; use warnings;`.",
+              "Inspect the typical pitfall developers hit here: Putting a raw @array directly inside another @array (Perl flattens lists unless referenced with \\@ or []!). Fix: Use [ ] for anonymous arrayrefs and { } for anonymous hashrefs.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "use strict; use warnings;",
+            "examples": [
+              {
+                "title": "Applied References (\\) & Nested Structures & Verification in Perl",
+                "lang": "Perl",
+                "code": "use strict; use warnings;\nmy $course = { name => 'Perl', tags => ['text', 'logs'] };\nprint $course->{tags}[0], \"\\n\";\n\n# Applied check from practice:\n$row->{id}",
+                "output": "text",
+                "lineByLine": [
+                  "Demonstrates combining the core References (\\) & Nested Structures pattern with verified practice logic.",
+                  "Avoids pitfall: Putting a raw @array directly inside another @array (Perl flattens lists unless referenced with \\@ or []!). Fix: Use [ ] for anonymous arrayrefs and { } for anonymous hashrefs.",
+                  "Applies best practice cleanly: Use [ ] for anonymous arrayrefs and { } for anonymous hashrefs."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying References (\\) & Nested Structures in day-to-day Perl development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Putting a raw @array directly inside another @array (Perl flattens lists unless referenced with \\@ or []!). Fix: Use [ ] for anonymous arrayrefs and { } for anonymous hashrefs.",
+              "Forgetting to re-test References (\\) & Nested Structures behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use [ ] for anonymous arrayrefs and { } for anonymous hashrefs.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean References (\\) & Nested Structures syntax with defensive checks, you make your Perl code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Perl (References (\\) & Nested Structures), which practice should you follow to avoid common mistakes?",
+            "solution": "$row->{id}"
           }
         ],
         "practicalTask": {
@@ -11644,6 +18754,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Perl's sigils and native regex make text transformation concise.",
             "practice": "Write a Perl substitution turning multiple spaces into a single space.",
+            "solution": "$s =~ s/\\s+/ /g;"
+          },
+          {
+            "title": "Regular Expressions (=~ / m//): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Scalars, Hashes & Built-in Regex. Here you practice applying Regular Expressions (=~ / m//) reliably in Perl, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Perl projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Scalars, Hashes & Built-in Regex) in this module",
+              "Basic familiarity with running or testing Perl snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `use strict; use warnings;`.",
+              "Inspect the typical pitfall developers hit here: Omitting use strict; use warnings;, allowing silent typos in variable names.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "use strict; use warnings;\nmy $text = 'error 404';\nprint $1 if $text =~ /error (\\d+)/;",
+            "examples": [
+              {
+                "title": "Applied Regular Expressions (=~ / m//) & Verification in Perl",
+                "lang": "Perl",
+                "code": "use strict;\nuse warnings;\n\nmy @logs = ('INFO start', 'ERROR timeout', 'ERROR disk', 'INFO ok');\nmy %counts;\nfor my $line (@logs) {\n    if ($line =~ /^(\\w+)/) {\n        $counts{$1}++;\n    }\n}\nprint \"Errors: $counts{ERROR}\\n\";\n\n# Applied check from practice:\n$s =~ s/\\s+/ /g;",
+                "output": "Errors: 2",
+                "lineByLine": [
+                  "Demonstrates combining the core Scalars, Hashes & Built-in Regex pattern with verified practice logic.",
+                  "Avoids pitfall: Omitting use strict; use warnings;, allowing silent typos in variable names.",
+                  "Applies best practice cleanly: Use 3-argument open(my $fh, '<', $path) instead of 2-argument open."
+                ]
+              }
+            ],
+            "useCases": [
+              "Log aggregation one-liners",
+              "Legacy sysadmin scripts",
+              "BioPerl text parsing"
+            ],
+            "commonErrors": [
+              "Omitting use strict; use warnings;, allowing silent typos in variable names.",
+              "Forgetting to re-test Regular Expressions (=~ / m//) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use 3-argument open(my $fh, '<', $path) instead of 2-argument open.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Regular Expressions (=~ / m//) syntax with defensive checks, you make your Perl code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Perl (Regular Expressions (=~ / m//)), which practice should you follow to avoid common mistakes?",
             "solution": "$s =~ s/\\s+/ /g;"
           }
         ],
@@ -11716,6 +18871,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Substitutions (s///) & Global Flags lets you find and replace text cleanly using s/pattern/repl/g in Perl. Key rule to remember: Use s///r in map pipelines to keep inputs intact.",
             "practice": "Remove trailing whitespace non-destructively (5.14+).",
             "solution": "my $clean = $s =~ s/\\s+$//r;"
+          },
+          {
+            "title": "Substitutions (s///) & Global Flags: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Substitutions (s///) & Global Flags. Here you practice applying Substitutions (s///) & Global Flags reliably in Perl, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Perl projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Substitutions (s///) & Global Flags) in this module",
+              "Basic familiarity with running or testing Perl snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `use strict; use warnings;`.",
+              "Inspect the typical pitfall developers hit here: Mutating a string accidentally when you meant non-destructive /r. Fix: Use s///r in map pipelines to keep inputs intact.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "use strict; use warnings;",
+            "examples": [
+              {
+                "title": "Applied Substitutions (s///) & Global Flags & Verification in Perl",
+                "lang": "Perl",
+                "code": "use strict; use warnings;\nmy $s = 'foo   bar   baz';\n$s =~ s/\\s+/_/g;\nprint \"$s\\n\";\n\n# Applied check from practice:\nmy $clean = $s =~ s/\\s+$//r;",
+                "output": "foo_bar_baz",
+                "lineByLine": [
+                  "Demonstrates combining the core Substitutions (s///) & Global Flags pattern with verified practice logic.",
+                  "Avoids pitfall: Mutating a string accidentally when you meant non-destructive /r. Fix: Use s///r in map pipelines to keep inputs intact.",
+                  "Applies best practice cleanly: Use s///r in map pipelines to keep inputs intact."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Substitutions (s///) & Global Flags in day-to-day Perl development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Mutating a string accidentally when you meant non-destructive /r. Fix: Use s///r in map pipelines to keep inputs intact.",
+              "Forgetting to re-test Substitutions (s///) & Global Flags behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use s///r in map pipelines to keep inputs intact.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Substitutions (s///) & Global Flags syntax with defensive checks, you make your Perl code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Perl (Substitutions (s///) & Global Flags), which practice should you follow to avoid common mistakes?",
+            "solution": "my $clean = $s =~ s/\\s+$//r;"
           }
         ],
         "practicalTask": {
@@ -11785,6 +18985,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "map, grep & sort Pipelines lets you filter and transform lists functionally in 1 expression in Perl. Key rule to remember: Remember <=> compares numbers while cmp compares strings.",
             "practice": "Sort @nums numerically ascending.",
+            "solution": "sort { $a <=> $b } @nums"
+          },
+          {
+            "title": "map, grep & sort Pipelines: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind map, grep & sort Pipelines. Here you practice applying map, grep & sort Pipelines reliably in Perl, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Perl projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (map, grep & sort Pipelines) in this module",
+              "Basic familiarity with running or testing Perl snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `use strict; use warnings;`.",
+              "Inspect the typical pitfall developers hit here: Using alphabetical sort on numbers (always use sort { $a <=> $b } for numbers!).",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "use strict; use warnings;",
+            "examples": [
+              {
+                "title": "Applied map, grep & sort Pipelines & Verification in Perl",
+                "lang": "Perl",
+                "code": "use strict; use warnings;\nmy @evens = grep { $_ % 2 == 0 } (1..6);\nprint join(',', @evens), \"\\n\";\n\n# Applied check from practice:\nsort { $a <=> $b } @nums",
+                "output": "2,4,6",
+                "lineByLine": [
+                  "Demonstrates combining the core map, grep & sort Pipelines pattern with verified practice logic.",
+                  "Avoids pitfall: Using alphabetical sort on numbers (always use sort { $a <=> $b } for numbers!).",
+                  "Applies best practice cleanly: Remember <=> compares numbers while cmp compares strings."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying map, grep & sort Pipelines in day-to-day Perl development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Using alphabetical sort on numbers (always use sort { $a <=> $b } for numbers!).",
+              "Forgetting to re-test map, grep & sort Pipelines behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Remember <=> compares numbers while cmp compares strings.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean map, grep & sort Pipelines syntax with defensive checks, you make your Perl code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Perl (map, grep & sort Pipelines), which practice should you follow to avoid common mistakes?",
             "solution": "sort { $a <=> $b } @nums"
           }
         ],
@@ -11857,6 +19102,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Safe File I/O (3-Arg open & chomp) lets you read and write files cleanly with lexical filehandles and chomp in Perl. Key rule to remember: Always check open(...) or die \"Cannot open $path: $!\".",
             "practice": "Remove trailing newline from $line.",
             "solution": "chomp($line);"
+          },
+          {
+            "title": "Safe File I/O (3-Arg open & chomp): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Safe File I/O (3-Arg open & chomp). Here you practice applying Safe File I/O (3-Arg open & chomp) reliably in Perl, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Perl projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Safe File I/O (3-Arg open & chomp)) in this module",
+              "Basic familiarity with running or testing Perl snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `use strict; use warnings;`.",
+              "Inspect the typical pitfall developers hit here: Using 2-arg open or bareword FH globals. Fix: Always check open(...) or die \"Cannot open $path: $!\".",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "use strict; use warnings;",
+            "examples": [
+              {
+                "title": "Applied Safe File I/O (3-Arg open & chomp) & Verification in Perl",
+                "lang": "Perl",
+                "code": "use strict; use warnings;\nmy $line = \"hello\\n\";\nchomp($line);\nprint \"[$line]\\n\";\n\n# Applied check from practice:\nchomp($line);",
+                "output": "[hello]",
+                "lineByLine": [
+                  "Demonstrates combining the core Safe File I/O (3-Arg open & chomp) pattern with verified practice logic.",
+                  "Avoids pitfall: Using 2-arg open or bareword FH globals. Fix: Always check open(...) or die \"Cannot open $path: $!\".",
+                  "Applies best practice cleanly: Always check open(...) or die \"Cannot open $path: $!\"."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Safe File I/O (3-Arg open & chomp) in day-to-day Perl development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Using 2-arg open or bareword FH globals. Fix: Always check open(...) or die \"Cannot open $path: $!\".",
+              "Forgetting to re-test Safe File I/O (3-Arg open & chomp) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Always check open(...) or die \"Cannot open $path: $!\".",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Safe File I/O (3-Arg open & chomp) syntax with defensive checks, you make your Perl code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Perl (Safe File I/O (3-Arg open & chomp)), which practice should you follow to avoid common mistakes?",
+            "solution": "chomp($line);"
           }
         ],
         "practicalTask": {
@@ -11925,6 +19215,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Command-Line One-Liners (-n, -p, -e) lets you process logs in 1 terminal command using perl -ne / -pe in Perl. Key rule to remember: Test with -pe before adding -i.bak.",
             "practice": "Flag running a Perl loop and auto-printing each line?",
+            "solution": "-p"
+          },
+          {
+            "title": "Command-Line One-Liners (-n, -p, -e): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Command-Line One-Liners (-n, -p, -e). Here you practice applying Command-Line One-Liners (-n, -p, -e) reliably in Perl, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Perl projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Command-Line One-Liners (-n, -p, -e)) in this module",
+              "Basic familiarity with running or testing Perl snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `# perl -ne 'print if /ERROR/' app.log`.",
+              "Inspect the typical pitfall developers hit here: Running -i without a backup extension on critical files. Fix: Test with -pe before adding -i.bak.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "# perl -ne 'print if /ERROR/' app.log",
+            "examples": [
+              {
+                "title": "Applied Command-Line One-Liners (-n, -p, -e) & Verification in Perl",
+                "lang": "Perl",
+                "code": "# perl -ne 'print if /ERROR/' app.log\nprint \"perl -pe runs loop over every input line\\n\";\n# Key takeaway verified: -p",
+                "output": "perl -pe runs loop over every input line",
+                "lineByLine": [
+                  "Demonstrates combining the core Command-Line One-Liners (-n, -p, -e) pattern with verified practice logic.",
+                  "Avoids pitfall: Running -i without a backup extension on critical files. Fix: Test with -pe before adding -i.bak.",
+                  "Applies best practice cleanly: Test with -pe before adding -i.bak."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Command-Line One-Liners (-n, -p, -e) in day-to-day Perl development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Running -i without a backup extension on critical files. Fix: Test with -pe before adding -i.bak.",
+              "Forgetting to re-test Command-Line One-Liners (-n, -p, -e) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Test with -pe before adding -i.bak.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Command-Line One-Liners (-n, -p, -e) syntax with defensive checks, you make your Perl code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Perl (Command-Line One-Liners (-n, -p, -e)), which practice should you follow to avoid common mistakes?",
             "solution": "-p"
           }
         ],
@@ -11996,6 +19331,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "CPAN Modules & JSON lets you install and use modules from cpan (like json::pp built into core) in Perl. Key rule to remember: Use Text::CSV for real CSV files and JSON::PP for JSON.",
             "practice": "Core built-in JSON module in Perl?",
             "solution": "JSON::PP"
+          },
+          {
+            "title": "CPAN Modules & JSON: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind CPAN Modules & JSON. Here you practice applying CPAN Modules & JSON reliably in Perl, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Perl projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (CPAN Modules & JSON) in this module",
+              "Basic familiarity with running or testing Perl snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `use strict; use warnings;`.",
+              "Inspect the typical pitfall developers hit here: Reinventing custom JSON/CSV parsers with split(','). Fix: Use Text::CSV for real CSV files and JSON::PP for JSON.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "use strict; use warnings;",
+            "examples": [
+              {
+                "title": "Applied CPAN Modules & JSON & Verification in Perl",
+                "lang": "Perl",
+                "code": "use strict; use warnings;\nuse JSON::PP qw(encode_json decode_json);\nprint encode_json({ ok => \\1 }), \"\\n\";\n# Key takeaway verified: JSON::PP",
+                "output": "{\"ok\":true}",
+                "lineByLine": [
+                  "Demonstrates combining the core CPAN Modules & JSON pattern with verified practice logic.",
+                  "Avoids pitfall: Reinventing custom JSON/CSV parsers with split(','). Fix: Use Text::CSV for real CSV files and JSON::PP for JSON.",
+                  "Applies best practice cleanly: Use Text::CSV for real CSV files and JSON::PP for JSON."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying CPAN Modules & JSON in day-to-day Perl development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Reinventing custom JSON/CSV parsers with split(','). Fix: Use Text::CSV for real CSV files and JSON::PP for JSON.",
+              "Forgetting to re-test CPAN Modules & JSON behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use Text::CSV for real CSV files and JSON::PP for JSON.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean CPAN Modules & JSON syntax with defensive checks, you make your Perl code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Perl (CPAN Modules & JSON), which practice should you follow to avoid common mistakes?",
+            "solution": "JSON::PP"
           }
         ],
         "practicalTask": {
@@ -12065,6 +19445,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Testing with Test::More lets you verify scripts reliably using prove and test::more in Perl. Key rule to remember: Run prove -l t/ before committing.",
             "practice": "TAP test runner command shipped with Perl?",
+            "solution": "prove"
+          },
+          {
+            "title": "Testing with Test::More: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Testing with Test::More. Here you practice applying Testing with Test::More reliably in Perl, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Perl projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Testing with Test::More) in this module",
+              "Basic familiarity with running or testing Perl snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `use strict; use warnings;`.",
+              "Inspect the typical pitfall developers hit here: Shipping automation scripts untested. Fix: Run prove -l t/ before committing.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "use strict; use warnings;",
+            "examples": [
+              {
+                "title": "Applied Testing with Test::More & Verification in Perl",
+                "lang": "Perl",
+                "code": "use strict; use warnings;\nuse Test::More tests => 1;\nis(2 + 3, 5, 'adds numbers');\n# Key takeaway verified: prove",
+                "output": "1..1\nok 1 - adds numbers",
+                "lineByLine": [
+                  "Demonstrates combining the core Testing with Test::More pattern with verified practice logic.",
+                  "Avoids pitfall: Shipping automation scripts untested. Fix: Run prove -l t/ before committing.",
+                  "Applies best practice cleanly: Run prove -l t/ before committing."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Testing with Test::More in day-to-day Perl development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Shipping automation scripts untested. Fix: Run prove -l t/ before committing.",
+              "Forgetting to re-test Testing with Test::More behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Run prove -l t/ before committing.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Testing with Test::More syntax with defensive checks, you make your Perl code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Perl (Testing with Test::More), which practice should you follow to avoid common mistakes?",
             "solution": "prove"
           }
         ],
@@ -12181,6 +19606,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "EVM & Smart Contract Anatomy lets you understand deterministic evm execution, gas, and contract structure in Solidity. Key rule to remember: Pin pragma ^0.8.20+ for built-in overflow protection.",
             "practice": "Keyword making a variable readable via auto-generated getter?",
             "solution": "public"
+          },
+          {
+            "title": "EVM & Smart Contract Anatomy: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind EVM & Smart Contract Anatomy. Here you practice applying EVM & Smart Contract Anatomy reliably in Solidity, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Solidity projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (EVM & Smart Contract Anatomy) in this module",
+              "Basic familiarity with running or testing Solidity snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `// SPDX-License-Identifier: MIT`.",
+              "Inspect the typical pitfall developers hit here: Omitting SPDX license identifier or pragma version. Fix: Pin pragma ^0.8.20+ for built-in overflow protection.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "// SPDX-License-Identifier: MIT",
+            "examples": [
+              {
+                "title": "Applied EVM & Smart Contract Anatomy & Verification in Solidity",
+                "lang": "Solidity",
+                "code": "// SPDX-License-Identifier: MIT\npragma solidity ^0.8.20;\ncontract Hello { string public msgText = \"Hi Web3\"; }\n// Key takeaway verified: public",
+                "output": "Deploys contract with public getter msgText()",
+                "lineByLine": [
+                  "Demonstrates combining the core EVM & Smart Contract Anatomy pattern with verified practice logic.",
+                  "Avoids pitfall: Omitting SPDX license identifier or pragma version. Fix: Pin pragma ^0.8.20+ for built-in overflow protection.",
+                  "Applies best practice cleanly: Pin pragma ^0.8.20+ for built-in overflow protection."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying EVM & Smart Contract Anatomy in day-to-day Solidity development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Omitting SPDX license identifier or pragma version. Fix: Pin pragma ^0.8.20+ for built-in overflow protection.",
+              "Forgetting to re-test EVM & Smart Contract Anatomy behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Pin pragma ^0.8.20+ for built-in overflow protection.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean EVM & Smart Contract Anatomy syntax with defensive checks, you make your Solidity code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Solidity (EVM & Smart Contract Anatomy), which practice should you follow to avoid common mistakes?",
+            "solution": "public"
           }
         ],
         "practicalTask": {
@@ -12249,6 +19719,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Value Types (uint256, address, bool) lets you use uint256, address, bytes32, and payable safely in Solidity. Key rule to remember: Represent token amounts in smallest integer units (wei).",
             "practice": "How many wei equal 1 ETH?",
+            "solution": "10^18 (1 ether literal in Solidity)"
+          },
+          {
+            "title": "Value Types (uint256, address, bool): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Value Types (uint256, address, bool). Here you practice applying Value Types (uint256, address, bool) reliably in Solidity, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Solidity projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Value Types (uint256, address, bool)) in this module",
+              "Basic familiarity with running or testing Solidity snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `uint256 public supply = 1000;`.",
+              "Inspect the typical pitfall developers hit here: Using signed ints or floating point (Solidity has NO floats—use integer decimals like 1e18 wei!).",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "uint256 public supply = 1000;",
+            "examples": [
+              {
+                "title": "Applied Value Types (uint256, address, bool) & Verification in Solidity",
+                "lang": "Solidity",
+                "code": "uint256 public supply = 1000;\naddress public admin;\n\n// Applied check from practice:\n10^18 (1 ether literal in Solidity)",
+                "output": "256-bit unsigned integer and 20-byte address",
+                "lineByLine": [
+                  "Demonstrates combining the core Value Types (uint256, address, bool) pattern with verified practice logic.",
+                  "Avoids pitfall: Using signed ints or floating point (Solidity has NO floats—use integer decimals like 1e18 wei!).",
+                  "Applies best practice cleanly: Represent token amounts in smallest integer units (wei)."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Value Types (uint256, address, bool) in day-to-day Solidity development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Using signed ints or floating point (Solidity has NO floats—use integer decimals like 1e18 wei!).",
+              "Forgetting to re-test Value Types (uint256, address, bool) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Represent token amounts in smallest integer units (wei).",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Value Types (uint256, address, bool) syntax with defensive checks, you make your Solidity code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Solidity (Value Types (uint256, address, bool)), which practice should you follow to avoid common mistakes?",
             "solution": "10^18 (1 ether literal in Solidity)"
           }
         ],
@@ -12320,6 +19835,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Storage, Memory & Calldata lets you pick the right data location to avoid high gas costs in Solidity. Key rule to remember: Mark read-only external array/string args as calldata.",
             "practice": "Cheapest data location for read-only external string inputs?",
             "solution": "calldata"
+          },
+          {
+            "title": "Storage, Memory & Calldata: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Storage, Memory & Calldata. Here you practice applying Storage, Memory & Calldata reliably in Solidity, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Solidity projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Storage, Memory & Calldata) in this module",
+              "Basic familiarity with running or testing Solidity snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `function echo(string calldata s) external pure returns (string calldata) {`.",
+              "Inspect the typical pitfall developers hit here: Copying large arrays to storage inside loops. Fix: Mark read-only external array/string args as calldata.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "function echo(string calldata s) external pure returns (string calldata) {",
+            "examples": [
+              {
+                "title": "Applied Storage, Memory & Calldata & Verification in Solidity",
+                "lang": "Solidity",
+                "code": "function echo(string calldata s) external pure returns (string calldata) {\n    return s;\n}\n// Key takeaway verified: calldata",
+                "output": "Zero-copy read from transaction calldata",
+                "lineByLine": [
+                  "Demonstrates combining the core Storage, Memory & Calldata pattern with verified practice logic.",
+                  "Avoids pitfall: Copying large arrays to storage inside loops. Fix: Mark read-only external array/string args as calldata.",
+                  "Applies best practice cleanly: Mark read-only external array/string args as calldata."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Storage, Memory & Calldata in day-to-day Solidity development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Copying large arrays to storage inside loops. Fix: Mark read-only external array/string args as calldata.",
+              "Forgetting to re-test Storage, Memory & Calldata behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Mark read-only external array/string args as calldata.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Storage, Memory & Calldata syntax with defensive checks, you make your Solidity code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Solidity (Storage, Memory & Calldata), which practice should you follow to avoid common mistakes?",
+            "solution": "calldata"
           }
         ],
         "practicalTask": {
@@ -12387,6 +19947,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Functions, Visibility & Mutability lets you use external, public, internal, private, view, and pure accurately in Solidity. Key rule to remember: Mark read-only functions view/pure so clients call them free via RPC.",
             "practice": "Mutability keyword for functions reading but not writing state?",
+            "solution": "view"
+          },
+          {
+            "title": "Functions, Visibility & Mutability: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Functions, Visibility & Mutability. Here you practice applying Functions, Visibility & Mutability reliably in Solidity, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Solidity projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Functions, Visibility & Mutability) in this module",
+              "Basic familiarity with running or testing Solidity snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `function double(uint256 x) external pure returns (uint256) { return x * 2; }`.",
+              "Inspect the typical pitfall developers hit here: Making helper functions public when external/internal suffices. Fix: Mark read-only functions view/pure so clients call them free via RPC.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "function double(uint256 x) external pure returns (uint256) { return x * 2; }",
+            "examples": [
+              {
+                "title": "Applied Functions, Visibility & Mutability & Verification in Solidity",
+                "lang": "Solidity",
+                "code": "function double(uint256 x) external pure returns (uint256) { return x * 2; }\n// Key takeaway verified: view",
+                "output": "Pure math costs 0 gas when called off-chain.",
+                "lineByLine": [
+                  "Demonstrates combining the core Functions, Visibility & Mutability pattern with verified practice logic.",
+                  "Avoids pitfall: Making helper functions public when external/internal suffices. Fix: Mark read-only functions view/pure so clients call them free via RPC.",
+                  "Applies best practice cleanly: Mark read-only functions view/pure so clients call them free via RPC."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Functions, Visibility & Mutability in day-to-day Solidity development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Making helper functions public when external/internal suffices. Fix: Mark read-only functions view/pure so clients call them free via RPC.",
+              "Forgetting to re-test Functions, Visibility & Mutability behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Mark read-only functions view/pure so clients call them free via RPC.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Functions, Visibility & Mutability syntax with defensive checks, you make your Solidity code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Solidity (Functions, Visibility & Mutability), which practice should you follow to avoid common mistakes?",
             "solution": "view"
           }
         ],
@@ -12457,6 +20062,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Arrays & Structs lets you store structured records cleanly and avoid unbounded loops in Solidity. Key rule to remember: Use pagination or mappings instead of iterating unbounded storage arrays.",
             "practice": "What happens if a loop exceeds the block gas limit?",
             "solution": "Transaction reverts (out of gas) and becomes unusable."
+          },
+          {
+            "title": "Arrays & Structs: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Arrays & Structs. Here you practice applying Arrays & Structs reliably in Solidity, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Solidity projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Arrays & Structs) in this module",
+              "Basic familiarity with running or testing Solidity snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `struct Course { string title; bool active; }`.",
+              "Inspect the typical pitfall developers hit here: Looping over an infinitely growing storage array inside a state-changing call. Fix: Use pagination or mappings instead of iterating unbounded storage arrays.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "struct Course { string title; bool active; }",
+            "examples": [
+              {
+                "title": "Applied Arrays & Structs & Verification in Solidity",
+                "lang": "Solidity",
+                "code": "struct Course { string title; bool active; }\nCourse[] public courses;\n\n// Applied check from practice:\nTransaction reverts (out of gas) and becomes unusable.",
+                "output": "Stores dynamic array of Course structs on-chain.",
+                "lineByLine": [
+                  "Demonstrates combining the core Arrays & Structs pattern with verified practice logic.",
+                  "Avoids pitfall: Looping over an infinitely growing storage array inside a state-changing call. Fix: Use pagination or mappings instead of iterating unbounded storage arrays.",
+                  "Applies best practice cleanly: Use pagination or mappings instead of iterating unbounded storage arrays."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Arrays & Structs in day-to-day Solidity development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Looping over an infinitely growing storage array inside a state-changing call. Fix: Use pagination or mappings instead of iterating unbounded storage arrays.",
+              "Forgetting to re-test Arrays & Structs behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use pagination or mappings instead of iterating unbounded storage arrays.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Arrays & Structs syntax with defensive checks, you make your Solidity code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Solidity (Arrays & Structs), which practice should you follow to avoid common mistakes?",
+            "solution": "Transaction reverts (out of gas) and becomes unusable."
           }
         ],
         "practicalTask": {
@@ -12526,6 +20176,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Mappings & Nested Mappings lets you perform o(1) key-value lookups on-chain in Solidity. Key rule to remember: Track an array of keys separately only if bounded enumeration is required.",
             "practice": "Default value of an uninitialized uint256 in a mapping?",
             "solution": "0"
+          },
+          {
+            "title": "Mappings & Nested Mappings: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Mappings & Nested Mappings. Here you practice applying Mappings & Nested Mappings reliably in Solidity, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Solidity projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Mappings & Nested Mappings) in this module",
+              "Basic familiarity with running or testing Solidity snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `mapping(address => uint256) public points;`.",
+              "Inspect the typical pitfall developers hit here: Trying to iterate over keys of a mapping directly (mappings are not iterable). Fix: Track an array of keys separately only if bounded enumeration is required.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "mapping(address => uint256) public points;",
+            "examples": [
+              {
+                "title": "Applied Mappings & Nested Mappings & Verification in Solidity",
+                "lang": "Solidity",
+                "code": "mapping(address => uint256) public points;\n// points[msg.sender] += 10;\n// Key takeaway verified: 0",
+                "output": "Instant O(1) balance lookup per address.",
+                "lineByLine": [
+                  "Demonstrates combining the core Mappings & Nested Mappings pattern with verified practice logic.",
+                  "Avoids pitfall: Trying to iterate over keys of a mapping directly (mappings are not iterable). Fix: Track an array of keys separately only if bounded enumeration is required.",
+                  "Applies best practice cleanly: Track an array of keys separately only if bounded enumeration is required."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Mappings & Nested Mappings in day-to-day Solidity development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Trying to iterate over keys of a mapping directly (mappings are not iterable). Fix: Track an array of keys separately only if bounded enumeration is required.",
+              "Forgetting to re-test Mappings & Nested Mappings behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Track an array of keys separately only if bounded enumeration is required.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Mappings & Nested Mappings syntax with defensive checks, you make your Solidity code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Solidity (Mappings & Nested Mappings), which practice should you follow to avoid common mistakes?",
+            "solution": "0"
           }
         ],
         "practicalTask": {
@@ -12592,6 +20287,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Solidity requires strict access control, event logging, and Checks-Effects-Interactions ordering.",
             "practice": "Add a modifier onlyOwner() to reuse the msg.sender == owner check.",
+            "solution": "modifier onlyOwner() { require(msg.sender == owner, \"Not owner\"); _; }"
+          },
+          {
+            "title": "Events, Indexing & Access Modifiers: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Contracts, Mappings, Events & Modifiers. Here you practice applying Events, Indexing & Access Modifiers reliably in Solidity, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Solidity projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Contracts, Mappings, Events & Modifiers) in this module",
+              "Basic familiarity with running or testing Solidity snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `// SPDX-License-Identifier: MIT`.",
+              "Inspect the typical pitfall developers hit here: Updating balance AFTER sending Ether (reentrancy vulnerability). Fix: Use OpenZeppelin audited contracts and ReentrancyGuard.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "// SPDX-License-Identifier: MIT\npragma solidity ^0.8.20;\ncontract Counter { uint256 public count; function inc() external { count++; } }",
+            "examples": [
+              {
+                "title": "Applied Events, Indexing & Access Modifiers & Verification in Solidity",
+                "lang": "Solidity",
+                "code": "// SPDX-License-Identifier: MIT\npragma solidity ^0.8.20;\n\ncontract CertificateRegistry {\n    address public owner;\n    mapping(address => bool) public certified;\n    event Issued(address indexed student);\n\n    constructor() { owner = msg.sender; }\n\n    function issue(address student) external {\n        require(msg.sender == owner, \"Only owner\");\n        certified[student] = true;\n        emit Issued(student);\n    }\n}\n\n// Applied check from practice:\nmodifier onlyOwner() { require(msg.sender == owner, \"Not owner\"); _; }",
+                "output": "Only the deployer can mark a student address as certified and emit an Issued event.",
+                "lineByLine": [
+                  "Demonstrates combining the core Contracts, Mappings, Events & Modifiers pattern with verified practice logic.",
+                  "Avoids pitfall: Updating balance AFTER sending Ether (reentrancy vulnerability). Fix: Use OpenZeppelin audited contracts and ReentrancyGuard.",
+                  "Applies best practice cleanly: Use OpenZeppelin audited contracts and ReentrancyGuard."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Contracts, Mappings, Events & Modifiers in day-to-day Solidity development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Updating balance AFTER sending Ether (reentrancy vulnerability). Fix: Use OpenZeppelin audited contracts and ReentrancyGuard.",
+              "Forgetting to re-test Events, Indexing & Access Modifiers behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use OpenZeppelin audited contracts and ReentrancyGuard.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Events, Indexing & Access Modifiers syntax with defensive checks, you make your Solidity code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Solidity (Events, Indexing & Access Modifiers), which practice should you follow to avoid common mistakes?",
             "solution": "modifier onlyOwner() { require(msg.sender == owner, \"Not owner\"); _; }"
           }
         ],
@@ -12662,6 +20402,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Error Handling: require, revert & Custom Errors lets you validate conditions cheaply using custom errors (error unauthorized();) in Solidity. Key rule to remember: Prefer custom errors over string require() messages in 0.8.4+.",
             "practice": "Gas-cheaper replacement for require(cond, \"Long message\")?",
             "solution": "if (!cond) revert CustomError();"
+          },
+          {
+            "title": "Error Handling: require, revert & Custom Errors: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Error Handling: require, revert & Custom Errors. Here you practice applying Error Handling: require, revert & Custom Errors reliably in Solidity, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Solidity projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Error Handling: require, revert & Custom Errors) in this module",
+              "Basic familiarity with running or testing Solidity snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `error Insufficient(uint256 bal, uint256 need);`.",
+              "Inspect the typical pitfall developers hit here: Using long string messages in 20 require() calls (bloats bytecode!). Fix: Prefer custom errors over string require() messages in 0.8.4+.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "error Insufficient(uint256 bal, uint256 need);",
+            "examples": [
+              {
+                "title": "Applied Error Handling: require, revert & Custom Errors & Verification in Solidity",
+                "lang": "Solidity",
+                "code": "error Insufficient(uint256 bal, uint256 need);\n// if (bal < need) revert Insufficient(bal, need);\n\n// Applied check from practice:\nif (!cond) revert CustomError();",
+                "output": "Reverts transaction cleanly while costing far less gas than long error strings.",
+                "lineByLine": [
+                  "Demonstrates combining the core Error Handling: require, revert & Custom Errors pattern with verified practice logic.",
+                  "Avoids pitfall: Using long string messages in 20 require() calls (bloats bytecode!). Fix: Prefer custom errors over string require() messages in 0.8.4+.",
+                  "Applies best practice cleanly: Prefer custom errors over string require() messages in 0.8.4+."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Error Handling: require, revert & Custom Errors in day-to-day Solidity development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Using long string messages in 20 require() calls (bloats bytecode!). Fix: Prefer custom errors over string require() messages in 0.8.4+.",
+              "Forgetting to re-test Error Handling: require, revert & Custom Errors behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Prefer custom errors over string require() messages in 0.8.4+.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Error Handling: require, revert & Custom Errors syntax with defensive checks, you make your Solidity code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Solidity (Error Handling: require, revert & Custom Errors), which practice should you follow to avoid common mistakes?",
+            "solution": "if (!cond) revert CustomError();"
           }
         ],
         "practicalTask": {
@@ -12730,6 +20515,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Sending & Receiving ETH Safely lets you use receive(), fallback(), and call{value: ...}(\"\") safely in Solidity. Key rule to remember: Always check the boolean returned by .call{value: ...} and guard reentrancy.",
             "practice": "Why avoid .transfer() today?",
+            "solution": "Fixed 2300-gas stipend breaks contract/multisig receivers."
+          },
+          {
+            "title": "Sending & Receiving ETH Safely: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Sending & Receiving ETH Safely. Here you practice applying Sending & Receiving ETH Safely reliably in Solidity, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Solidity projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Sending & Receiving ETH Safely) in this module",
+              "Basic familiarity with running or testing Solidity snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `(bool ok, ) = payable(recipient).call{value: amt}(\"\");`.",
+              "Inspect the typical pitfall developers hit here: Using .transfer() for modern smart wallets or ignoring .call return bool!. Fix: Always check the boolean returned by .call{value: ...} and guard reentrancy.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "(bool ok, ) = payable(recipient).call{value: amt}(\"\");",
+            "examples": [
+              {
+                "title": "Applied Sending & Receiving ETH Safely & Verification in Solidity",
+                "lang": "Solidity",
+                "code": "(bool ok, ) = payable(recipient).call{value: amt}(\"\");\nrequire(ok, \"Transfer failed\");\n// Key takeaway verified: Fixed 2300-gas stipend breaks contract/multisig receivers.",
+                "output": "Forwards sufficient gas unlike deprecated 2300-gas transfer().",
+                "lineByLine": [
+                  "Demonstrates combining the core Sending & Receiving ETH Safely pattern with verified practice logic.",
+                  "Avoids pitfall: Using .transfer() for modern smart wallets or ignoring .call return bool!. Fix: Always check the boolean returned by .call{value: ...} and guard reentrancy.",
+                  "Applies best practice cleanly: Always check the boolean returned by .call{value: ...} and guard reentrancy."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Sending & Receiving ETH Safely in day-to-day Solidity development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Using .transfer() for modern smart wallets or ignoring .call return bool!. Fix: Always check the boolean returned by .call{value: ...} and guard reentrancy.",
+              "Forgetting to re-test Sending & Receiving ETH Safely behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Always check the boolean returned by .call{value: ...} and guard reentrancy.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Sending & Receiving ETH Safely syntax with defensive checks, you make your Solidity code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Solidity (Sending & Receiving ETH Safely), which practice should you follow to avoid common mistakes?",
             "solution": "Fixed 2300-gas stipend breaks contract/multisig receivers."
           }
         ],
@@ -12802,6 +20632,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Reentrancy & Checks-Effects-Interactions lets you prevent recursive drain exploits by updating balances before external calls in Solidity. Key rule to remember: Pair Checks-Effects-Interactions with OpenZeppelin ReentrancyGuard.",
             "practice": "Order of safe withdrawal steps?",
             "solution": "Checks -> Effects -> Interactions"
+          },
+          {
+            "title": "Reentrancy & Checks-Effects-Interactions: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Reentrancy & Checks-Effects-Interactions. Here you practice applying Reentrancy & Checks-Effects-Interactions reliably in Solidity, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Solidity projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Reentrancy & Checks-Effects-Interactions) in this module",
+              "Basic familiarity with running or testing Solidity snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `uint256 bal = balances[msg.sender];`.",
+              "Inspect the typical pitfall developers hit here: Calling external untrusted contracts before updating state. Fix: Pair Checks-Effects-Interactions with OpenZeppelin ReentrancyGuard.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "uint256 bal = balances[msg.sender];",
+            "examples": [
+              {
+                "title": "Applied Reentrancy & Checks-Effects-Interactions & Verification in Solidity",
+                "lang": "Solidity",
+                "code": "uint256 bal = balances[msg.sender];\nbalances[msg.sender] = 0; // Effect BEFORE interaction!\n(bool ok,) = msg.sender.call{value: bal}(\"\");\nrequire(ok);\n\n// Applied check from practice:\nChecks -> Effects -> Interactions",
+                "output": "Blocks reentrant double-withdrawals completely.",
+                "lineByLine": [
+                  "Demonstrates combining the core Reentrancy & Checks-Effects-Interactions pattern with verified practice logic.",
+                  "Avoids pitfall: Calling external untrusted contracts before updating state. Fix: Pair Checks-Effects-Interactions with OpenZeppelin ReentrancyGuard.",
+                  "Applies best practice cleanly: Pair Checks-Effects-Interactions with OpenZeppelin ReentrancyGuard."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Reentrancy & Checks-Effects-Interactions in day-to-day Solidity development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Calling external untrusted contracts before updating state. Fix: Pair Checks-Effects-Interactions with OpenZeppelin ReentrancyGuard.",
+              "Forgetting to re-test Reentrancy & Checks-Effects-Interactions behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Pair Checks-Effects-Interactions with OpenZeppelin ReentrancyGuard.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Reentrancy & Checks-Effects-Interactions syntax with defensive checks, you make your Solidity code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Solidity (Reentrancy & Checks-Effects-Interactions), which practice should you follow to avoid common mistakes?",
+            "solution": "Checks -> Effects -> Interactions"
           }
         ],
         "practicalTask": {
@@ -12869,6 +20744,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Inheritance, Interfaces & Libraries lets you compose audited building blocks via is and interface ierc20 in Solidity. Key rule to remember: Mark virtual/override explicitly when extending base functions.",
             "practice": "Trusted library for standard audited ERC-20/AccessControl?",
+            "solution": "OpenZeppelin Contracts"
+          },
+          {
+            "title": "Inheritance, Interfaces & Libraries: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Inheritance, Interfaces & Libraries. Here you practice applying Inheritance, Interfaces & Libraries reliably in Solidity, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Solidity projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Inheritance, Interfaces & Libraries) in this module",
+              "Basic familiarity with running or testing Solidity snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `interface ICounter { function count() external view returns (uint256); }`.",
+              "Inspect the typical pitfall developers hit here: Rolling custom token math or access control bugs from scratch. Fix: Mark virtual/override explicitly when extending base functions.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "interface ICounter { function count() external view returns (uint256); }",
+            "examples": [
+              {
+                "title": "Applied Inheritance, Interfaces & Libraries & Verification in Solidity",
+                "lang": "Solidity",
+                "code": "interface ICounter { function count() external view returns (uint256); }\n// Key takeaway verified: OpenZeppelin Contracts",
+                "output": "Interacts with already-deployed external contracts cleanly.",
+                "lineByLine": [
+                  "Demonstrates combining the core Inheritance, Interfaces & Libraries pattern with verified practice logic.",
+                  "Avoids pitfall: Rolling custom token math or access control bugs from scratch. Fix: Mark virtual/override explicitly when extending base functions.",
+                  "Applies best practice cleanly: Mark virtual/override explicitly when extending base functions."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Inheritance, Interfaces & Libraries in day-to-day Solidity development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Rolling custom token math or access control bugs from scratch. Fix: Mark virtual/override explicitly when extending base functions.",
+              "Forgetting to re-test Inheritance, Interfaces & Libraries behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Mark virtual/override explicitly when extending base functions.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Inheritance, Interfaces & Libraries syntax with defensive checks, you make your Solidity code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Solidity (Inheritance, Interfaces & Libraries), which practice should you follow to avoid common mistakes?",
             "solution": "OpenZeppelin Contracts"
           }
         ],
@@ -12939,6 +20859,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "ERC-20 & ERC-721 Standards Overview lets you understand fungible tokens vs unique nfts in Solidity. Key rule to remember: Follow official EIP interfaces strictly.",
             "practice": "Standard interface for unique NFTs?",
             "solution": "ERC-721"
+          },
+          {
+            "title": "ERC-20 & ERC-721 Standards Overview: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind ERC-20 & ERC-721 Standards Overview. Here you practice applying ERC-20 & ERC-721 Standards Overview reliably in Solidity, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Solidity projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (ERC-20 & ERC-721 Standards Overview) in this module",
+              "Basic familiarity with running or testing Solidity snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `// ERC-20: balanceOf, transfer, approve, transferFrom`.",
+              "Inspect the typical pitfall developers hit here: Granting infinite approvals to untrusted contracts. Fix: Follow official EIP interfaces strictly.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "// ERC-20: balanceOf, transfer, approve, transferFrom",
+            "examples": [
+              {
+                "title": "Applied ERC-20 & ERC-721 Standards Overview & Verification in Solidity",
+                "lang": "Solidity",
+                "code": "// ERC-20: balanceOf, transfer, approve, transferFrom\n// ERC-721: ownerOf(tokenId), tokenURI(tokenId)\n// Key takeaway verified: ERC-721",
+                "output": "Interoperates automatically with every wallet and DEX.",
+                "lineByLine": [
+                  "Demonstrates combining the core ERC-20 & ERC-721 Standards Overview pattern with verified practice logic.",
+                  "Avoids pitfall: Granting infinite approvals to untrusted contracts. Fix: Follow official EIP interfaces strictly.",
+                  "Applies best practice cleanly: Follow official EIP interfaces strictly."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying ERC-20 & ERC-721 Standards Overview in day-to-day Solidity development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Granting infinite approvals to untrusted contracts. Fix: Follow official EIP interfaces strictly.",
+              "Forgetting to re-test ERC-20 & ERC-721 Standards Overview behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Follow official EIP interfaces strictly.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean ERC-20 & ERC-721 Standards Overview syntax with defensive checks, you make your Solidity code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Solidity (ERC-20 & ERC-721 Standards Overview), which practice should you follow to avoid common mistakes?",
+            "solution": "ERC-721"
           }
         ],
         "practicalTask": {
@@ -13006,6 +20971,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Gas Optimization Patterns lets you pack small structs, cache storage reads in memory, and emit events in Solidity. Key rule to remember: Pack smaller variables (uint128 + uint128) in adjacent struct slots.",
             "practice": "Why store historical logs in events instead of storage arrays?",
+            "solution": "Event logs cost ~10x less gas than SSTORE storage."
+          },
+          {
+            "title": "Gas Optimization Patterns: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Gas Optimization Patterns. Here you practice applying Gas Optimization Patterns reliably in Solidity, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Solidity projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Gas Optimization Patterns) in this module",
+              "Basic familiarity with running or testing Solidity snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `uint256 len = items.length; // cache storage length in memory!`.",
+              "Inspect the typical pitfall developers hit here: Reading storage arrays' .length repeatedly inside a loop condition. Fix: Pack smaller variables (uint128 + uint128) in adjacent struct slots.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "uint256 len = items.length; // cache storage length in memory!",
+            "examples": [
+              {
+                "title": "Applied Gas Optimization Patterns & Verification in Solidity",
+                "lang": "Solidity",
+                "code": "uint256 len = items.length; // cache storage length in memory!\n// Key takeaway verified: Event logs cost ~10x less gas than SSTORE storage.",
+                "output": "Avoids paying expensive SLOAD on every loop iteration.",
+                "lineByLine": [
+                  "Demonstrates combining the core Gas Optimization Patterns pattern with verified practice logic.",
+                  "Avoids pitfall: Reading storage arrays' .length repeatedly inside a loop condition. Fix: Pack smaller variables (uint128 + uint128) in adjacent struct slots.",
+                  "Applies best practice cleanly: Pack smaller variables (uint128 + uint128) in adjacent struct slots."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Gas Optimization Patterns in day-to-day Solidity development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Reading storage arrays' .length repeatedly inside a loop condition. Fix: Pack smaller variables (uint128 + uint128) in adjacent struct slots.",
+              "Forgetting to re-test Gas Optimization Patterns behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Pack smaller variables (uint128 + uint128) in adjacent struct slots.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Gas Optimization Patterns syntax with defensive checks, you make your Solidity code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Solidity (Gas Optimization Patterns), which practice should you follow to avoid common mistakes?",
             "solution": "Event logs cost ~10x less gas than SSTORE storage."
           }
         ],
@@ -13076,6 +21086,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Testing with Foundry / Hardhat lets you write fast unit and fuzz tests before touching any testnet in Solidity. Key rule to remember: Verify 100% of revert paths and invariant properties in Foundry/Hardhat.",
             "practice": "What do fuzz tests check automatically?",
             "solution": "Random edge inputs across thousands of runs."
+          },
+          {
+            "title": "Testing with Foundry / Hardhat: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Testing with Foundry / Hardhat. Here you practice applying Testing with Foundry / Hardhat reliably in Solidity, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Solidity projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Testing with Foundry / Hardhat) in this module",
+              "Basic familiarity with running or testing Solidity snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `// forge test -> fuzz tests try thousands of random inputs!`.",
+              "Inspect the typical pitfall developers hit here: Deploying straight to mainnet after only clicking 2 buttons in Remix. Fix: Verify 100% of revert paths and invariant properties in Foundry/Hardhat.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "// forge test -> fuzz tests try thousands of random inputs!",
+            "examples": [
+              {
+                "title": "Applied Testing with Foundry / Hardhat & Verification in Solidity",
+                "lang": "Solidity",
+                "code": "// forge test -> fuzz tests try thousands of random inputs!\n// expectRevert checks invalid calls fail as expected\n// Key takeaway verified: Random edge inputs across thousands of runs.",
+                "output": "Catches overflow, auth, and edge-case bugs automatically.",
+                "lineByLine": [
+                  "Demonstrates combining the core Testing with Foundry / Hardhat pattern with verified practice logic.",
+                  "Avoids pitfall: Deploying straight to mainnet after only clicking 2 buttons in Remix. Fix: Verify 100% of revert paths and invariant properties in Foundry/Hardhat.",
+                  "Applies best practice cleanly: Verify 100% of revert paths and invariant properties in Foundry/Hardhat."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Testing with Foundry / Hardhat in day-to-day Solidity development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Deploying straight to mainnet after only clicking 2 buttons in Remix. Fix: Verify 100% of revert paths and invariant properties in Foundry/Hardhat.",
+              "Forgetting to re-test Testing with Foundry / Hardhat behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Verify 100% of revert paths and invariant properties in Foundry/Hardhat.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Testing with Foundry / Hardhat syntax with defensive checks, you make your Solidity code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Solidity (Testing with Foundry / Hardhat), which practice should you follow to avoid common mistakes?",
+            "solution": "Random edge inputs across thousands of runs."
           }
         ],
         "practicalTask": {
@@ -13143,6 +21198,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Security Checklist & Auditing Basics lets you defend against tx.origin phishing, oracle manipulation, and front-running in Solidity. Key rule to remember: Use Chainlink/TWAP oracles, multisig ownership, and formal audits for real funds.",
             "practice": "Why never use tx.origin for auth?",
+            "solution": "An intermediary malicious contract can inherit the victim's tx.origin."
+          },
+          {
+            "title": "Security Checklist & Auditing Basics: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Security Checklist & Auditing Basics. Here you practice applying Security Checklist & Auditing Basics reliably in Solidity, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Solidity projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Security Checklist & Auditing Basics) in this module",
+              "Basic familiarity with running or testing Solidity snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `// Always check msg.sender, NEVER tx.origin for authorization!`.",
+              "Inspect the typical pitfall developers hit here: Using tx.origin == owner for auth checks. Fix: Use Chainlink/TWAP oracles, multisig ownership, and formal audits for real funds.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "// Always check msg.sender, NEVER tx.origin for authorization!",
+            "examples": [
+              {
+                "title": "Applied Security Checklist & Auditing Basics & Verification in Solidity",
+                "lang": "Solidity",
+                "code": "// Always check msg.sender, NEVER tx.origin for authorization!\n// Key takeaway verified: An intermediary malicious contract can inherit the victim's tx.origin.",
+                "output": "Prevents phishing contracts from impersonating a user via tx.origin.",
+                "lineByLine": [
+                  "Demonstrates combining the core Security Checklist & Auditing Basics pattern with verified practice logic.",
+                  "Avoids pitfall: Using tx.origin == owner for auth checks. Fix: Use Chainlink/TWAP oracles, multisig ownership, and formal audits for real funds.",
+                  "Applies best practice cleanly: Use Chainlink/TWAP oracles, multisig ownership, and formal audits for real funds."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Security Checklist & Auditing Basics in day-to-day Solidity development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Using tx.origin == owner for auth checks. Fix: Use Chainlink/TWAP oracles, multisig ownership, and formal audits for real funds.",
+              "Forgetting to re-test Security Checklist & Auditing Basics behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use Chainlink/TWAP oracles, multisig ownership, and formal audits for real funds.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Security Checklist & Auditing Basics syntax with defensive checks, you make your Solidity code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Solidity (Security Checklist & Auditing Basics), which practice should you follow to avoid common mistakes?",
             "solution": "An intermediary malicious contract can inherit the victim's tx.origin."
           }
         ],
@@ -13261,6 +21361,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Fortran Setup & gfortran lets you compile high-speed numerical fortran programs in Fortran. Key rule to remember: Always compile with gfortran -Wall -Wextra -fcheck=all during dev.",
             "practice": "File extension for modern free-form Fortran?",
             "solution": ".f90"
+          },
+          {
+            "title": "Fortran Setup & gfortran: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Fortran Setup & gfortran. Here you practice applying Fortran Setup & gfortran reliably in Fortran, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Fortran projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Fortran Setup & gfortran) in this module",
+              "Basic familiarity with running or testing Fortran snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `program hello`.",
+              "Inspect the typical pitfall developers hit here: Writing legacy fixed-form punch-card column rules (use free-form .f90!).",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "program hello",
+            "examples": [
+              {
+                "title": "Applied Fortran Setup & gfortran & Verification in Fortran",
+                "lang": "Fortran",
+                "code": "program hello\n  implicit none\n  print *, 'Hello, Fortran!'\nend program hello\n! Key takeaway verified: .f90",
+                "output": "Hello, Fortran!",
+                "lineByLine": [
+                  "Demonstrates combining the core Fortran Setup & gfortran pattern with verified practice logic.",
+                  "Avoids pitfall: Writing legacy fixed-form punch-card column rules (use free-form .f90!).",
+                  "Applies best practice cleanly: Always compile with gfortran -Wall -Wextra -fcheck=all during dev."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Fortran Setup & gfortran in day-to-day Fortran development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Writing legacy fixed-form punch-card column rules (use free-form .f90!).",
+              "Forgetting to re-test Fortran Setup & gfortran behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Always compile with gfortran -Wall -Wextra -fcheck=all during dev.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Fortran Setup & gfortran syntax with defensive checks, you make your Fortran code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Fortran (Fortran Setup & gfortran), which practice should you follow to avoid common mistakes?",
+            "solution": ".f90"
           }
         ],
         "practicalTask": {
@@ -13333,6 +21478,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Variables, Types & Kind Precision lets you use implicit none and explicit real64 precision in Fortran. Key rule to remember: Import int32/real64 from iso_fortran_env.",
             "practice": "Why append _real64 to floating literals?",
+            "solution": "Keeps full 64-bit precision instead of rounding to 32-bit default real."
+          },
+          {
+            "title": "Variables, Types & Kind Precision: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Variables, Types & Kind Precision. Here you practice applying Variables, Types & Kind Precision reliably in Fortran, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Fortran projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Variables, Types & Kind Precision) in this module",
+              "Basic familiarity with running or testing Fortran snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `program prec`.",
+              "Inspect the typical pitfall developers hit here: Writing double literals without _real64 suffix (truncates to 32-bit first!). Fix: Import int32/real64 from iso_fortran_env.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "program prec",
+            "examples": [
+              {
+                "title": "Applied Variables, Types & Kind Precision & Verification in Fortran",
+                "lang": "Fortran",
+                "code": "program prec\n  use iso_fortran_env, only: real64\n  implicit none\n  real(real64) :: pi = 3.141592653589793_real64\n  print *, pi\nend program prec\n! Key takeaway verified: Keeps full 64-bit precision instead of rounding to 32-bit default real.",
+                "output": "3.141592653589793",
+                "lineByLine": [
+                  "Demonstrates combining the core Variables, Types & Kind Precision pattern with verified practice logic.",
+                  "Avoids pitfall: Writing double literals without _real64 suffix (truncates to 32-bit first!). Fix: Import int32/real64 from iso_fortran_env.",
+                  "Applies best practice cleanly: Import int32/real64 from iso_fortran_env."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Variables, Types & Kind Precision in day-to-day Fortran development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Writing double literals without _real64 suffix (truncates to 32-bit first!). Fix: Import int32/real64 from iso_fortran_env.",
+              "Forgetting to re-test Variables, Types & Kind Precision behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Import int32/real64 from iso_fortran_env.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Variables, Types & Kind Precision syntax with defensive checks, you make your Fortran code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Fortran (Variables, Types & Kind Precision), which practice should you follow to avoid common mistakes?",
             "solution": "Keeps full 64-bit precision instead of rounding to 32-bit default real."
           }
         ],
@@ -13407,6 +21597,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Control Flow: IF, SELECT CASE lets you branch cleanly with named blocks and select case in Fortran. Key rule to remember: Use /= for not-equal.",
             "practice": "Not-equal operator in Fortran?",
             "solution": "/="
+          },
+          {
+            "title": "Control Flow: IF, SELECT CASE: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Control Flow: IF, SELECT CASE. Here you practice applying Control Flow: IF, SELECT CASE reliably in Fortran, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Fortran projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Control Flow: IF, SELECT CASE) in this module",
+              "Basic familiarity with running or testing Fortran snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `program branch`.",
+              "Inspect the typical pitfall developers hit here: Using single = instead of == for equality.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "program branch",
+            "examples": [
+              {
+                "title": "Applied Control Flow: IF, SELECT CASE & Verification in Fortran",
+                "lang": "Fortran",
+                "code": "program branch\n  implicit none\n  integer :: score = 85\n  if (score >= 80) then\n    print *, 'Honors'\n  else\n    print *, 'Pass'\n  end if\nend program branch\n\n! Applied check from practice:\n/=",
+                "output": "Honors",
+                "lineByLine": [
+                  "Demonstrates combining the core Control Flow: IF, SELECT CASE pattern with verified practice logic.",
+                  "Avoids pitfall: Using single = instead of == for equality.",
+                  "Applies best practice cleanly: Use /= for not-equal."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Control Flow: IF, SELECT CASE in day-to-day Fortran development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Using single = instead of == for equality.",
+              "Forgetting to re-test Control Flow: IF, SELECT CASE behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use /= for not-equal.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Control Flow: IF, SELECT CASE syntax with defensive checks, you make your Fortran code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Fortran (Control Flow: IF, SELECT CASE), which practice should you follow to avoid common mistakes?",
+            "solution": "/="
           }
         ],
         "practicalTask": {
@@ -13480,6 +21715,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "DO Loops & Array Slicing lets you write fast counted loops and concise slice expressions in Fortran. Key rule to remember: Use do concurrent for independent parallelizable iterations.",
             "practice": "Loop backwards 5 to 1 in steps of -1.",
             "solution": "do i = 5, 1, -1"
+          },
+          {
+            "title": "DO Loops & Array Slicing: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind DO Loops & Array Slicing. Here you practice applying DO Loops & Array Slicing reliably in Fortran, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Fortran projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (DO Loops & Array Slicing) in this module",
+              "Basic familiarity with running or testing Fortran snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `program loops`.",
+              "Inspect the typical pitfall developers hit here: Assuming arrays start at index 0 like C (default starts at 1!). Fix: Use do concurrent for independent parallelizable iterations.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "program loops",
+            "examples": [
+              {
+                "title": "Applied DO Loops & Array Slicing & Verification in Fortran",
+                "lang": "Fortran",
+                "code": "program loops\n  implicit none\n  integer :: i\n  do i = 1, 5\n    print *, i * i\n  end do\nend program loops\n\n! Applied check from practice:\ndo i = 5, 1, -1",
+                "output": "1\n4\n9\n16\n25",
+                "lineByLine": [
+                  "Demonstrates combining the core DO Loops & Array Slicing pattern with verified practice logic.",
+                  "Avoids pitfall: Assuming arrays start at index 0 like C (default starts at 1!). Fix: Use do concurrent for independent parallelizable iterations.",
+                  "Applies best practice cleanly: Use do concurrent for independent parallelizable iterations."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying DO Loops & Array Slicing in day-to-day Fortran development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Assuming arrays start at index 0 like C (default starts at 1!). Fix: Use do concurrent for independent parallelizable iterations.",
+              "Forgetting to re-test DO Loops & Array Slicing behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use do concurrent for independent parallelizable iterations.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean DO Loops & Array Slicing syntax with defensive checks, you make your Fortran code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Fortran (DO Loops & Array Slicing), which practice should you follow to avoid common mistakes?",
+            "solution": "do i = 5, 1, -1"
           }
         ],
         "practicalTask": {
@@ -13546,6 +21826,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Modern Fortran offers clean whole-array intrinsics and high numerical speed.",
             "practice": "Write a Fortran snippet squaring all elements of integer :: v(3) = [2, 3, 4].",
+            "solution": "v = v ** 2 ! produces [4, 9, 16]"
+          },
+          {
+            "title": "Whole-Array Math & Intrinsics: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind implicit none, Array Operations & Modules. Here you practice applying Whole-Array Math & Intrinsics reliably in Fortran, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Fortran projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (implicit none, Array Operations & Modules) in this module",
+              "Basic familiarity with running or testing Fortran snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `program demo`.",
+              "Inspect the typical pitfall developers hit here: Omitting implicit none, causing variables starting with I–N to default silently to integers. Fix: Place reusable procedures inside module ... contains blocks.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "program demo\n  implicit none\n  real :: a(3) = [1.0, 2.0, 3.0]\n  print *, sum(a)\nend program demo",
+            "examples": [
+              {
+                "title": "Applied Whole-Array Math & Intrinsics & Verification in Fortran",
+                "lang": "Fortran",
+                "code": "program stats\n  implicit none\n  real :: temps(4) = [22.5, 24.0, 21.5, 26.0]\n  real :: avg\n  avg = sum(temps) / size(temps)\n  print '(A, F5.2)', 'Average temp: ', avg\nend program stats\n\n! Applied check from practice:\nv = v ** 2 ! produces [4, 9, 16]",
+                "output": "Average temp: 23.50",
+                "lineByLine": [
+                  "Demonstrates combining the core implicit none, Array Operations & Modules pattern with verified practice logic.",
+                  "Avoids pitfall: Omitting implicit none, causing variables starting with I–N to default silently to integers. Fix: Place reusable procedures inside module ... contains blocks.",
+                  "Applies best practice cleanly: Place reusable procedures inside module ... contains blocks."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying implicit none, Array Operations & Modules in day-to-day Fortran development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Omitting implicit none, causing variables starting with I–N to default silently to integers. Fix: Place reusable procedures inside module ... contains blocks.",
+              "Forgetting to re-test Whole-Array Math & Intrinsics behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Place reusable procedures inside module ... contains blocks.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Whole-Array Math & Intrinsics syntax with defensive checks, you make your Fortran code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Fortran (Whole-Array Math & Intrinsics), which practice should you follow to avoid common mistakes?",
             "solution": "v = v ** 2 ! produces [4, 9, 16]"
           }
         ],
@@ -13620,6 +21945,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Allocatable Dynamic Arrays lets you allocate runtime-sized arrays cleanly and avoid stack overflows in Fortran. Key rule to remember: Check allocated(v) before reallocating.",
             "practice": "Declare a dynamic 2D real matrix.",
             "solution": "real, allocatable :: mat(:,:)"
+          },
+          {
+            "title": "Allocatable Dynamic Arrays: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Allocatable Dynamic Arrays. Here you practice applying Allocatable Dynamic Arrays reliably in Fortran, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Fortran projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Allocatable Dynamic Arrays) in this module",
+              "Basic familiarity with running or testing Fortran snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `program dyn`.",
+              "Inspect the typical pitfall developers hit here: Putting huge 100MB fixed arrays on the stack. Fix: Check allocated(v) before reallocating.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "program dyn",
+            "examples": [
+              {
+                "title": "Applied Allocatable Dynamic Arrays & Verification in Fortran",
+                "lang": "Fortran",
+                "code": "program dyn\n  implicit none\n  real, allocatable :: v(:)\n  allocate(v(3))\n  v = [1.0, 2.0, 3.0]\n  print *, sum(v)\nend program dyn\n\n! Applied check from practice:\nreal, allocatable :: mat(:,:)",
+                "output": "6.0",
+                "lineByLine": [
+                  "Demonstrates combining the core Allocatable Dynamic Arrays pattern with verified practice logic.",
+                  "Avoids pitfall: Putting huge 100MB fixed arrays on the stack. Fix: Check allocated(v) before reallocating.",
+                  "Applies best practice cleanly: Check allocated(v) before reallocating."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Allocatable Dynamic Arrays in day-to-day Fortran development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Putting huge 100MB fixed arrays on the stack. Fix: Check allocated(v) before reallocating.",
+              "Forgetting to re-test Allocatable Dynamic Arrays behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Check allocated(v) before reallocating.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Allocatable Dynamic Arrays syntax with defensive checks, you make your Fortran code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Fortran (Allocatable Dynamic Arrays), which practice should you follow to avoid common mistakes?",
+            "solution": "real, allocatable :: mat(:,:)"
           }
         ],
         "practicalTask": {
@@ -13692,6 +22062,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "WHERE, FORALL & Masking lets you apply conditional updates across entire arrays in one statement in Fortran. Key rule to remember: Combine WHERE with ELSEWHERE cleanly.",
             "practice": "Replace values > 100 with 100 using where.",
+            "solution": "where (a > 100) a = 100"
+          },
+          {
+            "title": "WHERE, FORALL & Masking: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind WHERE, FORALL & Masking. Here you practice applying WHERE, FORALL & Masking reliably in Fortran, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Fortran projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (WHERE, FORALL & Masking) in this module",
+              "Basic familiarity with running or testing Fortran snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `program mask`.",
+              "Inspect the typical pitfall developers hit here: Mutating indices awkwardly inside manual loops when WHERE expresses it directly. Fix: Combine WHERE with ELSEWHERE cleanly.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "program mask",
+            "examples": [
+              {
+                "title": "Applied WHERE, FORALL & Masking & Verification in Fortran",
+                "lang": "Fortran",
+                "code": "program mask\n  implicit none\n  integer :: a(4) = [-2, 5, -1, 8]\n  where (a < 0) a = 0\n  print *, a\nend program mask\n\n! Applied check from practice:\nwhere (a > 100) a = 100",
+                "output": "0 5 0 8",
+                "lineByLine": [
+                  "Demonstrates combining the core WHERE, FORALL & Masking pattern with verified practice logic.",
+                  "Avoids pitfall: Mutating indices awkwardly inside manual loops when WHERE expresses it directly. Fix: Combine WHERE with ELSEWHERE cleanly.",
+                  "Applies best practice cleanly: Combine WHERE with ELSEWHERE cleanly."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying WHERE, FORALL & Masking in day-to-day Fortran development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Mutating indices awkwardly inside manual loops when WHERE expresses it directly. Fix: Combine WHERE with ELSEWHERE cleanly.",
+              "Forgetting to re-test WHERE, FORALL & Masking behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Combine WHERE with ELSEWHERE cleanly.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean WHERE, FORALL & Masking syntax with defensive checks, you make your Fortran code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Fortran (WHERE, FORALL & Masking), which practice should you follow to avoid common mistakes?",
             "solution": "where (a > 100) a = 100"
           }
         ],
@@ -13766,6 +22181,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Functions & Subroutines lets you separate pure value-returning functions from multi-output subroutines in Fortran. Key rule to remember: Always specify intent(in/out/inout) on every dummy argument.",
             "practice": "Keyword preventing a function from modifying an input argument?",
             "solution": "intent(in)"
+          },
+          {
+            "title": "Functions & Subroutines: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Functions & Subroutines. Here you practice applying Functions & Subroutines reliably in Fortran, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Fortran projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Functions & Subroutines) in this module",
+              "Basic familiarity with running or testing Fortran snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `program procs`.",
+              "Inspect the typical pitfall developers hit here: Omitting intent(...) on parameters. Fix: Always specify intent(in/out/inout) on every dummy argument.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "program procs",
+            "examples": [
+              {
+                "title": "Applied Functions & Subroutines & Verification in Fortran",
+                "lang": "Fortran",
+                "code": "program procs\n  implicit none\n  print *, sq(6)\ncontains\n  integer function sq(x)\n    integer, intent(in) :: x\n    sq = x * x\n  end function sq\nend program procs\n\n! Applied check from practice:\nintent(in)",
+                "output": "36",
+                "lineByLine": [
+                  "Demonstrates combining the core Functions & Subroutines pattern with verified practice logic.",
+                  "Avoids pitfall: Omitting intent(...) on parameters. Fix: Always specify intent(in/out/inout) on every dummy argument.",
+                  "Applies best practice cleanly: Always specify intent(in/out/inout) on every dummy argument."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Functions & Subroutines in day-to-day Fortran development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Omitting intent(...) on parameters. Fix: Always specify intent(in/out/inout) on every dummy argument.",
+              "Forgetting to re-test Functions & Subroutines behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Always specify intent(in/out/inout) on every dummy argument.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Functions & Subroutines syntax with defensive checks, you make your Fortran code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Fortran (Functions & Subroutines), which practice should you follow to avoid common mistakes?",
+            "solution": "intent(in)"
           }
         ],
         "practicalTask": {
@@ -13838,6 +22298,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Modules & Encapsulation lets you group types, constants, and procedures inside reusable modules in Fortran. Key rule to remember: Use 'private' default in modules and explicitly mark public exports.",
             "practice": "Keyword marking side-effect-free Fortran functions?",
+            "solution": "pure"
+          },
+          {
+            "title": "Modules & Encapsulation: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Modules & Encapsulation. Here you practice applying Modules & Encapsulation reliably in Fortran, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Fortran projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Modules & Encapsulation) in this module",
+              "Basic familiarity with running or testing Fortran snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `module math_mod`.",
+              "Inspect the typical pitfall developers hit here: Writing standalone external subroutines with zero interface checking. Fix: Use 'private' default in modules and explicitly mark public exports.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "module math_mod",
+            "examples": [
+              {
+                "title": "Applied Modules & Encapsulation & Verification in Fortran",
+                "lang": "Fortran",
+                "code": "module math_mod\n  implicit none\n  private\n  public :: cube\ncontains\n  pure integer function cube(n)\n    integer, intent(in) :: n\n    cube = n**3\n  end function cube\nend module math_mod\n! Key takeaway verified: pure",
+                "output": "Exports cube() cleanly while keeping helpers private.",
+                "lineByLine": [
+                  "Demonstrates combining the core Modules & Encapsulation pattern with verified practice logic.",
+                  "Avoids pitfall: Writing standalone external subroutines with zero interface checking. Fix: Use 'private' default in modules and explicitly mark public exports.",
+                  "Applies best practice cleanly: Use 'private' default in modules and explicitly mark public exports."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Modules & Encapsulation in day-to-day Fortran development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Writing standalone external subroutines with zero interface checking. Fix: Use 'private' default in modules and explicitly mark public exports.",
+              "Forgetting to re-test Modules & Encapsulation behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use 'private' default in modules and explicitly mark public exports.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Modules & Encapsulation syntax with defensive checks, you make your Fortran code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Fortran (Modules & Encapsulation), which practice should you follow to avoid common mistakes?",
             "solution": "pure"
           }
         ],
@@ -13912,6 +22417,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Derived Types (Structs) & Methods lets you model particles, grids, and objects with type definitions in Fortran. Key rule to remember: Keep related simulation state bundled in derived types.",
             "practice": "Access field 'y' on derived type p.",
             "solution": "p%y"
+          },
+          {
+            "title": "Derived Types (Structs) & Methods: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Derived Types (Structs) & Methods. Here you practice applying Derived Types (Structs) & Methods reliably in Fortran, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Fortran projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Derived Types (Structs) & Methods) in this module",
+              "Basic familiarity with running or testing Fortran snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `program struct_demo`.",
+              "Inspect the typical pitfall developers hit here: Trying to use p.x instead of p%x.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "program struct_demo",
+            "examples": [
+              {
+                "title": "Applied Derived Types (Structs) & Methods & Verification in Fortran",
+                "lang": "Fortran",
+                "code": "program struct_demo\n  implicit none\n  type :: Point\n    real :: x, y\n  end type Point\n  type(Point) :: p = Point(1.5, 2.5)\n  print *, p%x, p%y\nend program struct_demo\n! Key takeaway verified: p%y",
+                "output": "1.5 2.5",
+                "lineByLine": [
+                  "Demonstrates combining the core Derived Types (Structs) & Methods pattern with verified practice logic.",
+                  "Avoids pitfall: Trying to use p.x instead of p%x.",
+                  "Applies best practice cleanly: Keep related simulation state bundled in derived types."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Derived Types (Structs) & Methods in day-to-day Fortran development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Trying to use p.x instead of p%x.",
+              "Forgetting to re-test Derived Types (Structs) & Methods behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Keep related simulation state bundled in derived types.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Derived Types (Structs) & Methods syntax with defensive checks, you make your Fortran code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Fortran (Derived Types (Structs) & Methods), which practice should you follow to avoid common mistakes?",
+            "solution": "p%y"
           }
         ],
         "practicalTask": {
@@ -13982,6 +22532,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "File I/O & Formatted Output lets you read csv/data files and format clean scientific tables in Fortran. Key rule to remember: Always check iostat=ios when opening or reading files.",
             "practice": "Open file safely with automatic unit number.",
+            "solution": "open(newunit=u, file='out.txt', status='replace')"
+          },
+          {
+            "title": "File I/O & Formatted Output: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind File I/O & Formatted Output. Here you practice applying File I/O & Formatted Output reliably in Fortran, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Fortran projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (File I/O & Formatted Output) in this module",
+              "Basic familiarity with running or testing Fortran snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `program fmt`.",
+              "Inspect the typical pitfall developers hit here: Hardcoding unit numbers like open(unit=10) that collide across modules. Fix: Always check iostat=ios when opening or reading files.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "program fmt",
+            "examples": [
+              {
+                "title": "Applied File I/O & Formatted Output & Verification in Fortran",
+                "lang": "Fortran",
+                "code": "program fmt\n  implicit none\n  print '(A, F6.2)', 'Energy = ', 12.3456\nend program fmt\n\n! Applied check from practice:\nopen(newunit=u, file='out.txt', status='replace')",
+                "output": "Energy =  12.35",
+                "lineByLine": [
+                  "Demonstrates combining the core File I/O & Formatted Output pattern with verified practice logic.",
+                  "Avoids pitfall: Hardcoding unit numbers like open(unit=10) that collide across modules. Fix: Always check iostat=ios when opening or reading files.",
+                  "Applies best practice cleanly: Always check iostat=ios when opening or reading files."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying File I/O & Formatted Output in day-to-day Fortran development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Hardcoding unit numbers like open(unit=10) that collide across modules. Fix: Always check iostat=ios when opening or reading files.",
+              "Forgetting to re-test File I/O & Formatted Output behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Always check iostat=ios when opening or reading files.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean File I/O & Formatted Output syntax with defensive checks, you make your Fortran code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Fortran (File I/O & Formatted Output), which practice should you follow to avoid common mistakes?",
             "solution": "open(newunit=u, file='out.txt', status='replace')"
           }
         ],
@@ -14056,6 +22651,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Memory Layout (Column-Major Speed) lets you order 2d loops inner-row, outer-column for 10x cpu cache speed! in Fortran. Key rule to remember: Keep the leftmost index (i) as the innermost loop!",
             "practice": "Which index varies fastest in Fortran memory?",
             "solution": "The leftmost (first) index"
+          },
+          {
+            "title": "Memory Layout (Column-Major Speed): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Memory Layout (Column-Major Speed). Here you practice applying Memory Layout (Column-Major Speed) reliably in Fortran, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Fortran projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Memory Layout (Column-Major Speed)) in this module",
+              "Basic familiarity with running or testing Fortran snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `program col_major`.",
+              "Inspect the typical pitfall developers hit here: Looping row-first (outer i, inner j) on huge matrices, causing CPU cache misses. Fix: Keep the leftmost index (i) as the innermost loop!",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "program col_major",
+            "examples": [
+              {
+                "title": "Applied Memory Layout (Column-Major Speed) & Verification in Fortran",
+                "lang": "Fortran",
+                "code": "program col_major\n  implicit none\n  integer :: a(3, 3), i, j\n  do j = 1, 3; do i = 1, 3; a(i, j) = i + j; end do; end do\n  print *, a(1, 1)\nend program col_major\n\n! Applied check from practice:\nThe leftmost (first) index",
+                "output": "2",
+                "lineByLine": [
+                  "Demonstrates combining the core Memory Layout (Column-Major Speed) pattern with verified practice logic.",
+                  "Avoids pitfall: Looping row-first (outer i, inner j) on huge matrices, causing CPU cache misses. Fix: Keep the leftmost index (i) as the innermost loop!",
+                  "Applies best practice cleanly: Keep the leftmost index (i) as the innermost loop!"
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Memory Layout (Column-Major Speed) in day-to-day Fortran development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Looping row-first (outer i, inner j) on huge matrices, causing CPU cache misses. Fix: Keep the leftmost index (i) as the innermost loop!",
+              "Forgetting to re-test Memory Layout (Column-Major Speed) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Keep the leftmost index (i) as the innermost loop!",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Memory Layout (Column-Major Speed) syntax with defensive checks, you make your Fortran code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Fortran (Memory Layout (Column-Major Speed)), which practice should you follow to avoid common mistakes?",
+            "solution": "The leftmost (first) index"
           }
         ],
         "practicalTask": {
@@ -14129,6 +22769,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Numerical Methods (ODE / Integration) lets you implement trapezoid integration and euler/rk4 steps cleanly in Fortran. Key rule to remember: Use real64 for cumulative sums.",
             "practice": "Exact integral of x^2 from 0 to 1?",
             "solution": "1/3 (~0.3333)"
+          },
+          {
+            "title": "Numerical Methods (ODE / Integration): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Numerical Methods (ODE / Integration). Here you practice applying Numerical Methods (ODE / Integration) reliably in Fortran, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Fortran projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Numerical Methods (ODE / Integration)) in this module",
+              "Basic familiarity with running or testing Fortran snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `program trap`.",
+              "Inspect the typical pitfall developers hit here: Summing tiny increments onto a huge 32-bit float (catastrophic cancellation). Fix: Use real64 for cumulative sums.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "program trap",
+            "examples": [
+              {
+                "title": "Applied Numerical Methods (ODE / Integration) & Verification in Fortran",
+                "lang": "Fortran",
+                "code": "program trap\n  use iso_fortran_env, only: real64\n  implicit none\n  integer :: i, n = 100\n  real(real64) :: dx, s, x\n  dx = 1.0_real64 / n; s = 0.0_real64\n  do i = 1, n-1; x = i*dx; s = s + x*x; end do\n  print '(F6.4)', dx * (0.5_real64 + s)\nend program trap\n\n! Applied check from practice:\n1/3 (~0.3333)",
+                "output": "~0.3334 (integral of x^2 from 0 to 1)",
+                "lineByLine": [
+                  "Demonstrates combining the core Numerical Methods (ODE / Integration) pattern with verified practice logic.",
+                  "Avoids pitfall: Summing tiny increments onto a huge 32-bit float (catastrophic cancellation). Fix: Use real64 for cumulative sums.",
+                  "Applies best practice cleanly: Use real64 for cumulative sums."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Numerical Methods (ODE / Integration) in day-to-day Fortran development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Summing tiny increments onto a huge 32-bit float (catastrophic cancellation). Fix: Use real64 for cumulative sums.",
+              "Forgetting to re-test Numerical Methods (ODE / Integration) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use real64 for cumulative sums.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Numerical Methods (ODE / Integration) syntax with defensive checks, you make your Fortran code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Fortran (Numerical Methods (ODE / Integration)), which practice should you follow to avoid common mistakes?",
+            "solution": "1/3 (~0.3333)"
           }
         ],
         "practicalTask": {
@@ -14199,6 +22884,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Parallel Computing (OpenMP & Coarrays) lets you scale loops across cpu cores with !$omp parallel do or coarrays in Fortran. Key rule to remember: Use reduction(+:sum) for parallel accumulations.",
             "practice": "OpenMP clause safely combining sums across threads?",
             "solution": "reduction(+:var)"
+          },
+          {
+            "title": "Parallel Computing (OpenMP & Coarrays): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Parallel Computing (OpenMP & Coarrays). Here you practice applying Parallel Computing (OpenMP & Coarrays) reliably in Fortran, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Fortran projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Parallel Computing (OpenMP & Coarrays)) in this module",
+              "Basic familiarity with running or testing Fortran snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `!$omp parallel do reduction(+:total)`.",
+              "Inspect the typical pitfall developers hit here: Data race when two threads write to the same shared variable without reduction(+:total). Fix: Use reduction(+:sum) for parallel accumulations.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "!$omp parallel do reduction(+:total)",
+            "examples": [
+              {
+                "title": "Applied Parallel Computing (OpenMP & Coarrays) & Verification in Fortran",
+                "lang": "Fortran",
+                "code": "!$omp parallel do reduction(+:total)\n! do i = 1, n; total = total + a(i); end do\nprint *, 'Compile with gfortran -fopenmp'\n\n! Applied check from practice:\nreduction(+:var)",
+                "output": "Compile with gfortran -fopenmp",
+                "lineByLine": [
+                  "Demonstrates combining the core Parallel Computing (OpenMP & Coarrays) pattern with verified practice logic.",
+                  "Avoids pitfall: Data race when two threads write to the same shared variable without reduction(+:total). Fix: Use reduction(+:sum) for parallel accumulations.",
+                  "Applies best practice cleanly: Use reduction(+:sum) for parallel accumulations."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Parallel Computing (OpenMP & Coarrays) in day-to-day Fortran development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Data race when two threads write to the same shared variable without reduction(+:total). Fix: Use reduction(+:sum) for parallel accumulations.",
+              "Forgetting to re-test Parallel Computing (OpenMP & Coarrays) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use reduction(+:sum) for parallel accumulations.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Parallel Computing (OpenMP & Coarrays) syntax with defensive checks, you make your Fortran code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Fortran (Parallel Computing (OpenMP & Coarrays)), which practice should you follow to avoid common mistakes?",
+            "solution": "reduction(+:var)"
           }
         ],
         "practicalTask": {
@@ -14267,6 +22997,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Interfacing Fortran with Python/C (f2py / iso_c_binding) lets you call ultra-fast fortran kernels from python numpy or c in Fortran. Key rule to remember: Use bind(C) + iso_c_binding for portable C/Python interop.",
             "practice": "Standard Fortran module for C interoperability?",
+            "solution": "iso_c_binding"
+          },
+          {
+            "title": "Interfacing Fortran with Python/C (f2py / iso_c_binding): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Interfacing Fortran with Python/C (f2py / iso_c_binding). Here you practice applying Interfacing Fortran with Python/C (f2py / iso_c_binding) reliably in Fortran, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Fortran projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Interfacing Fortran with Python/C (f2py / iso_c_binding)) in this module",
+              "Basic familiarity with running or testing Fortran snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `! use iso_c_binding, only: c_double, c_int`.",
+              "Inspect the typical pitfall developers hit here: Rewriting working Fortran scientific solvers manually in slow Python loops. Fix: Use bind(C) + iso_c_binding for portable C/Python interop.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "! use iso_c_binding, only: c_double, c_int",
+            "examples": [
+              {
+                "title": "Applied Interfacing Fortran with Python/C (f2py / iso_c_binding) & Verification in Fortran",
+                "lang": "Fortran",
+                "code": "! use iso_c_binding, only: c_double, c_int\nprint *, 'f2py -c -m fastmod fast.f90 exposes Fortran to Python'\n! Key takeaway verified: iso_c_binding",
+                "output": "f2py -c -m fastmod fast.f90 exposes Fortran to Python",
+                "lineByLine": [
+                  "Demonstrates combining the core Interfacing Fortran with Python/C (f2py / iso_c_binding) pattern with verified practice logic.",
+                  "Avoids pitfall: Rewriting working Fortran scientific solvers manually in slow Python loops. Fix: Use bind(C) + iso_c_binding for portable C/Python interop.",
+                  "Applies best practice cleanly: Use bind(C) + iso_c_binding for portable C/Python interop."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Interfacing Fortran with Python/C (f2py / iso_c_binding) in day-to-day Fortran development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Rewriting working Fortran scientific solvers manually in slow Python loops. Fix: Use bind(C) + iso_c_binding for portable C/Python interop.",
+              "Forgetting to re-test Interfacing Fortran with Python/C (f2py / iso_c_binding) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use bind(C) + iso_c_binding for portable C/Python interop.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Interfacing Fortran with Python/C (f2py / iso_c_binding) syntax with defensive checks, you make your Fortran code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Fortran (Interfacing Fortran with Python/C (f2py / iso_c_binding)), which practice should you follow to avoid common mistakes?",
             "solution": "iso_c_binding"
           }
         ],

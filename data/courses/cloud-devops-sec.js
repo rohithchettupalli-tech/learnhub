@@ -57,6 +57,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Shell Basics & Shebang lets you start portable scripts with #!/usr/bin/env bash in Bash Scripting. Key rule to remember: Check syntax without running via bash -n script.sh.",
             "practice": "Make script.sh executable.",
             "solution": "chmod +x script.sh"
+          },
+          {
+            "title": "Shell Basics & Shebang: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Shell Basics & Shebang. Here you practice applying Shell Basics & Shebang reliably in Bash Scripting, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Bash Scripting projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Shell Basics & Shebang) in this module",
+              "Basic familiarity with running or testing Bash Scripting snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `#!/usr/bin/env bash`.",
+              "Inspect the typical pitfall developers hit here: Running scripts without chmod +x script.sh. Fix: Check syntax without running via bash -n script.sh.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "#!/usr/bin/env bash",
+            "examples": [
+              {
+                "title": "Applied Shell Basics & Shebang & Verification in Bash Scripting",
+                "lang": "Bash Scripting",
+                "code": "#!/usr/bin/env bash\necho \"Hello, Bash!\"\n# Key takeaway verified: chmod +x script.sh",
+                "output": "Hello, Bash!",
+                "lineByLine": [
+                  "Demonstrates combining the core Shell Basics & Shebang pattern with verified practice logic.",
+                  "Avoids pitfall: Running scripts without chmod +x script.sh. Fix: Check syntax without running via bash -n script.sh.",
+                  "Applies best practice cleanly: Check syntax without running via bash -n script.sh."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Shell Basics & Shebang in day-to-day Bash Scripting development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Running scripts without chmod +x script.sh. Fix: Check syntax without running via bash -n script.sh.",
+              "Forgetting to re-test Shell Basics & Shebang behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Check syntax without running via bash -n script.sh.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Shell Basics & Shebang syntax with defensive checks, you make your Bash Scripting code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Bash Scripting (Shell Basics & Shebang), which practice should you follow to avoid common mistakes?",
+            "solution": "chmod +x script.sh"
           }
         ],
         "practicalTask": {
@@ -125,6 +170,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Variables, Quoting & Defaults lets you always quote \"$var\" to protect spaces and empty values in Bash Scripting. Key rule to remember: Use \"${var:-default}\" for safe defaults.",
             "practice": "Assign port=8080 cleanly in Bash.",
+            "solution": "port=8080"
+          },
+          {
+            "title": "Variables, Quoting & Defaults: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Variables, Quoting & Defaults. Here you practice applying Variables, Quoting & Defaults reliably in Bash Scripting, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Bash Scripting projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Variables, Quoting & Defaults) in this module",
+              "Basic familiarity with running or testing Bash Scripting snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `name=\"Techspace Learner\"`.",
+              "Inspect the typical pitfall developers hit here: Putting spaces around '=' in assignments (x = 1 fails in Bash!). Fix: Use \"${var:-default}\" for safe defaults.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "name=\"Techspace Learner\"",
+            "examples": [
+              {
+                "title": "Applied Variables, Quoting & Defaults & Verification in Bash Scripting",
+                "lang": "Bash Scripting",
+                "code": "name=\"Techspace Learner\"\necho \"Welcome, $name\"\n\n# Applied check from practice:\nport=8080",
+                "output": "Welcome, Techspace Learner",
+                "lineByLine": [
+                  "Demonstrates combining the core Variables, Quoting & Defaults pattern with verified practice logic.",
+                  "Avoids pitfall: Putting spaces around '=' in assignments (x = 1 fails in Bash!). Fix: Use \"${var:-default}\" for safe defaults.",
+                  "Applies best practice cleanly: Use \"${var:-default}\" for safe defaults."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Variables, Quoting & Defaults in day-to-day Bash Scripting development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Putting spaces around '=' in assignments (x = 1 fails in Bash!). Fix: Use \"${var:-default}\" for safe defaults.",
+              "Forgetting to re-test Variables, Quoting & Defaults behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use \"${var:-default}\" for safe defaults.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Variables, Quoting & Defaults syntax with defensive checks, you make your Bash Scripting code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Bash Scripting (Variables, Quoting & Defaults), which practice should you follow to avoid common mistakes?",
             "solution": "port=8080"
           }
         ],
@@ -196,6 +286,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Exit Codes & Strict Mode lets you fail fast with set -euo pipefail in Bash Scripting. Key rule to remember: Use trap 'cleanup' EXIT for guaranteed temp file cleanup.",
             "practice": "Exit code meaning success in Unix shells?",
             "solution": "0"
+          },
+          {
+            "title": "Exit Codes & Strict Mode: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Exit Codes & Strict Mode. Here you practice applying Exit Codes & Strict Mode reliably in Bash Scripting, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Bash Scripting projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Exit Codes & Strict Mode) in this module",
+              "Basic familiarity with running or testing Bash Scripting snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `#!/usr/bin/env bash`.",
+              "Inspect the typical pitfall developers hit here: Ignoring failing commands in a pipeline without pipefail. Fix: Use trap 'cleanup' EXIT for guaranteed temp file cleanup.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "#!/usr/bin/env bash",
+            "examples": [
+              {
+                "title": "Applied Exit Codes & Strict Mode & Verification in Bash Scripting",
+                "lang": "Bash Scripting",
+                "code": "#!/usr/bin/env bash\nset -euo pipefail\necho \"Last exit code: $?\"\n# Key takeaway verified: 0",
+                "output": "Last exit code: 0",
+                "lineByLine": [
+                  "Demonstrates combining the core Exit Codes & Strict Mode pattern with verified practice logic.",
+                  "Avoids pitfall: Ignoring failing commands in a pipeline without pipefail. Fix: Use trap 'cleanup' EXIT for guaranteed temp file cleanup.",
+                  "Applies best practice cleanly: Use trap 'cleanup' EXIT for guaranteed temp file cleanup."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Exit Codes & Strict Mode in day-to-day Bash Scripting development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Ignoring failing commands in a pipeline without pipefail. Fix: Use trap 'cleanup' EXIT for guaranteed temp file cleanup.",
+              "Forgetting to re-test Exit Codes & Strict Mode behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use trap 'cleanup' EXIT for guaranteed temp file cleanup.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Exit Codes & Strict Mode syntax with defensive checks, you make your Bash Scripting code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Bash Scripting (Exit Codes & Strict Mode), which practice should you follow to avoid common mistakes?",
+            "solution": "0"
           }
         ],
         "practicalTask": {
@@ -264,6 +399,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Conditionals & File Tests ([[ ]]) lets you test strings, numbers, and files safely with [[ ... ]] in Bash Scripting. Key rule to remember: Use -eq/-lt for integers and ==/!= for strings.",
             "practice": "Check if directory 'logs' exists.",
             "solution": "[[ -d \"logs\" ]]"
+          },
+          {
+            "title": "Conditionals & File Tests ([[ ]]): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Conditionals & File Tests ([[ ]]). Here you practice applying Conditionals & File Tests ([[ ]]) reliably in Bash Scripting, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Bash Scripting projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Conditionals & File Tests ([[ ]])) in this module",
+              "Basic familiarity with running or testing Bash Scripting snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `if [[ -f \"README.md\" ]]; then echo \"Found README\"; fi`.",
+              "Inspect the typical pitfall developers hit here: Using == for numbers inside [[ ]] instead of -eq/-gt.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "if [[ -f \"README.md\" ]]; then echo \"Found README\"; fi",
+            "examples": [
+              {
+                "title": "Applied Conditionals & File Tests ([[ ]]) & Verification in Bash Scripting",
+                "lang": "Bash Scripting",
+                "code": "if [[ -f \"README.md\" ]]; then echo \"Found README\"; fi\n# Key takeaway verified: [[ -d \"logs\" ]]",
+                "output": "Found README",
+                "lineByLine": [
+                  "Demonstrates combining the core Conditionals & File Tests ([[ ]]) pattern with verified practice logic.",
+                  "Avoids pitfall: Using == for numbers inside [[ ]] instead of -eq/-gt.",
+                  "Applies best practice cleanly: Use -eq/-lt for integers and ==/!= for strings."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Conditionals & File Tests ([[ ]]) in day-to-day Bash Scripting development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Using == for numbers inside [[ ]] instead of -eq/-gt.",
+              "Forgetting to re-test Conditionals & File Tests ([[ ]]) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use -eq/-lt for integers and ==/!= for strings.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Conditionals & File Tests ([[ ]]) syntax with defensive checks, you make your Bash Scripting code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Bash Scripting (Conditionals & File Tests ([[ ]])), which practice should you follow to avoid common mistakes?",
+            "solution": "[[ -d \"logs\" ]]"
           }
         ],
         "practicalTask": {
@@ -331,6 +511,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "For & While Loops lets you iterate file globs, ranges, and lines safely in Bash Scripting. Key rule to remember: Read lines cleanly with while IFS= read -r line.",
             "practice": "Loop 1 through 5 in Bash.",
+            "solution": "for i in {1..5}; do echo \"$i\"; done"
+          },
+          {
+            "title": "For & While Loops: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind For & While Loops. Here you practice applying For & While Loops reliably in Bash Scripting, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Bash Scripting projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (For & While Loops) in this module",
+              "Basic familiarity with running or testing Bash Scripting snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `for f in *.html; do [[ -e \"$f\" ]] && echo \"$f\"; done`.",
+              "Inspect the typical pitfall developers hit here: Parsing 'ls' output inside for loops (breaks on spaces!). Fix: Read lines cleanly with while IFS= read -r line.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "for f in *.html; do [[ -e \"$f\" ]] && echo \"$f\"; done",
+            "examples": [
+              {
+                "title": "Applied For & While Loops & Verification in Bash Scripting",
+                "lang": "Bash Scripting",
+                "code": "for f in *.html; do [[ -e \"$f\" ]] && echo \"$f\"; done\n\n# Applied check from practice:\nfor i in {1..5}; do echo \"$i\"; done",
+                "output": "Lists every .html file safely",
+                "lineByLine": [
+                  "Demonstrates combining the core For & While Loops pattern with verified practice logic.",
+                  "Avoids pitfall: Parsing 'ls' output inside for loops (breaks on spaces!). Fix: Read lines cleanly with while IFS= read -r line.",
+                  "Applies best practice cleanly: Read lines cleanly with while IFS= read -r line."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying For & While Loops in day-to-day Bash Scripting development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Parsing 'ls' output inside for loops (breaks on spaces!). Fix: Read lines cleanly with while IFS= read -r line.",
+              "Forgetting to re-test For & While Loops behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Read lines cleanly with while IFS= read -r line.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean For & While Loops syntax with defensive checks, you make your Bash Scripting code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Bash Scripting (For & While Loops), which practice should you follow to avoid common mistakes?",
             "solution": "for i in {1..5}; do echo \"$i\"; done"
           }
         ],
@@ -404,6 +629,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Functions & Local Scope lets you keep scripts modular with local variables inside functions in Bash Scripting. Key rule to remember: Return status 0/1 from functions and print data to stdout.",
             "practice": "Declare a local variable inside a Bash function.",
             "solution": "local count=0"
+          },
+          {
+            "title": "Functions & Local Scope: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Functions & Local Scope. Here you practice applying Functions & Local Scope reliably in Bash Scripting, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Bash Scripting projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Functions & Local Scope) in this module",
+              "Basic familiarity with running or testing Bash Scripting snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `greet() {`.",
+              "Inspect the typical pitfall developers hit here: Assuming function arguments use (a, b) parentheses—use $1, $2!",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "greet() {",
+            "examples": [
+              {
+                "title": "Applied Functions & Local Scope & Verification in Bash Scripting",
+                "lang": "Bash Scripting",
+                "code": "greet() {\n  local who=\"${1:-World}\"\n  echo \"Hi, $who!\"\n}\ngreet \"Asha\"\n\n# Applied check from practice:\nlocal count=0",
+                "output": "Hi, Asha!",
+                "lineByLine": [
+                  "Demonstrates combining the core Functions & Local Scope pattern with verified practice logic.",
+                  "Avoids pitfall: Assuming function arguments use (a, b) parentheses—use $1, $2!",
+                  "Applies best practice cleanly: Return status 0/1 from functions and print data to stdout."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Functions & Local Scope in day-to-day Bash Scripting development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Assuming function arguments use (a, b) parentheses—use $1, $2!",
+              "Forgetting to re-test Functions & Local Scope behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Return status 0/1 from functions and print data to stdout.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Functions & Local Scope syntax with defensive checks, you make your Bash Scripting code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Bash Scripting (Functions & Local Scope), which practice should you follow to avoid common mistakes?",
+            "solution": "local count=0"
           }
         ],
         "practicalTask": {
@@ -472,6 +742,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Arrays & Indexed Iteration lets you store lists safely when items contain spaces in Bash Scripting. Key rule to remember: Get array length with ${#langs[@]}.",
             "practice": "Print number of items in array langs.",
+            "solution": "echo \"${#langs[@]}\""
+          },
+          {
+            "title": "Arrays & Indexed Iteration: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Arrays & Indexed Iteration. Here you practice applying Arrays & Indexed Iteration reliably in Bash Scripting, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Bash Scripting projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Arrays & Indexed Iteration) in this module",
+              "Basic familiarity with running or testing Bash Scripting snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `langs=(\"Bash\" \"Python\" \"Go\")`.",
+              "Inspect the typical pitfall developers hit here: Using $arr instead of \"${arr[@]}\" (only prints first element!).",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "langs=(\"Bash\" \"Python\" \"Go\")",
+            "examples": [
+              {
+                "title": "Applied Arrays & Indexed Iteration & Verification in Bash Scripting",
+                "lang": "Bash Scripting",
+                "code": "langs=(\"Bash\" \"Python\" \"Go\")\nfor l in \"${langs[@]}\"; do echo \"$l\"; done\n\n# Applied check from practice:\necho \"${#langs[@]}\"",
+                "output": "Bash\nPython\nGo",
+                "lineByLine": [
+                  "Demonstrates combining the core Arrays & Indexed Iteration pattern with verified practice logic.",
+                  "Avoids pitfall: Using $arr instead of \"${arr[@]}\" (only prints first element!).",
+                  "Applies best practice cleanly: Get array length with ${#langs[@]}."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Arrays & Indexed Iteration in day-to-day Bash Scripting development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Using $arr instead of \"${arr[@]}\" (only prints first element!).",
+              "Forgetting to re-test Arrays & Indexed Iteration behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Get array length with ${#langs[@]}.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Arrays & Indexed Iteration syntax with defensive checks, you make your Bash Scripting code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Bash Scripting (Arrays & Indexed Iteration), which practice should you follow to avoid common mistakes?",
             "solution": "echo \"${#langs[@]}\""
           }
         ],
@@ -544,6 +859,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Redirection & Here-Documents lets you control stdout (>), append (>>), stderr (2>), and multi-line blocks in Bash Scripting. Key rule to remember: Send error messages to stderr via >&2.",
             "practice": "Redirect both stdout and stderr to run.log.",
             "solution": "cmd > run.log 2>&1"
+          },
+          {
+            "title": "Redirection & Here-Documents: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Redirection & Here-Documents. Here you practice applying Redirection & Here-Documents reliably in Bash Scripting, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Bash Scripting projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Redirection & Here-Documents) in this module",
+              "Basic familiarity with running or testing Bash Scripting snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `cat <<'EOF'`.",
+              "Inspect the typical pitfall developers hit here: Redirecting `cmd > file 2>&1` backwards (`2>&1 > file` leaves stderr on screen!). Fix: Send error messages to stderr via >&2.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "cat <<'EOF'",
+            "examples": [
+              {
+                "title": "Applied Redirection & Here-Documents & Verification in Bash Scripting",
+                "lang": "Bash Scripting",
+                "code": "cat <<'EOF'\nLine 1\nLine 2\nEOF\n\n# Applied check from practice:\ncmd > run.log 2>&1",
+                "output": "Line 1\nLine 2",
+                "lineByLine": [
+                  "Demonstrates combining the core Redirection & Here-Documents pattern with verified practice logic.",
+                  "Avoids pitfall: Redirecting `cmd > file 2>&1` backwards (`2>&1 > file` leaves stderr on screen!). Fix: Send error messages to stderr via >&2.",
+                  "Applies best practice cleanly: Send error messages to stderr via >&2."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Redirection & Here-Documents in day-to-day Bash Scripting development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Redirecting `cmd > file 2>&1` backwards (`2>&1 > file` leaves stderr on screen!). Fix: Send error messages to stderr via >&2.",
+              "Forgetting to re-test Redirection & Here-Documents behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Send error messages to stderr via >&2.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Redirection & Here-Documents syntax with defensive checks, you make your Bash Scripting code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Bash Scripting (Redirection & Here-Documents), which practice should you follow to avoid common mistakes?",
+            "solution": "cmd > run.log 2>&1"
           }
         ],
         "practicalTask": {
@@ -610,6 +970,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "set -euo pipefail + double-quoted variables + [[ ]] make Bash scripts dependable.",
             "practice": "Write a Bash loop printing all .sh files in the current directory safely.",
+            "solution": "for f in *.sh; do [[ -e \"$f\" ]] && echo \"$f\"; done"
+          },
+          {
+            "title": "Pipes, grep, sort & uniq: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Strict Mode, Quoting & Text Pipelines. Here you practice applying Pipes, grep, sort & uniq reliably in Bash Scripting, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Bash Scripting projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Strict Mode, Quoting & Text Pipelines) in this module",
+              "Basic familiarity with running or testing Bash Scripting snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `#!/usr/bin/env bash`.",
+              "Inspect the typical pitfall developers hit here: Using single brackets [ $x = y ] without quotes, crashing when $x is empty. Fix: Lint every script with shellcheck.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "#!/usr/bin/env bash\nset -euo pipefail\ngrep 'ERROR' \"$1\" | wc -l",
+            "examples": [
+              {
+                "title": "Applied Pipes, grep, sort & uniq & Verification in Bash Scripting",
+                "lang": "Bash Scripting",
+                "code": "#!/usr/bin/env bash\nset -euo pipefail\n\nlog_file=\"${1:-auth.log}\"\nif [[ ! -f \"$log_file\" ]]; then\n  echo \"Missing log: $log_file\" >&2\n  exit 1\nfi\ngrep \"Failed password\" \"$log_file\" | awk '{print $(NF-3)}' | sort | uniq -c | sort -nr | head -5\n\n# Applied check from practice:\nfor f in *.sh; do [[ -e \"$f\" ]] && echo \"$f\"; done",
+                "output": "      14 192.168.1.55\n       4 10.0.0.12",
+                "lineByLine": [
+                  "Demonstrates combining the core Strict Mode, Quoting & Text Pipelines pattern with verified practice logic.",
+                  "Avoids pitfall: Using single brackets [ $x = y ] without quotes, crashing when $x is empty. Fix: Lint every script with shellcheck.",
+                  "Applies best practice cleanly: Lint every script with shellcheck."
+                ]
+              }
+            ],
+            "useCases": [
+              "Security log triage",
+              "Automated backups & cron jobs",
+              "GitHub Actions CI steps"
+            ],
+            "commonErrors": [
+              "Using single brackets [ $x = y ] without quotes, crashing when $x is empty. Fix: Lint every script with shellcheck.",
+              "Forgetting to re-test Pipes, grep, sort & uniq behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Lint every script with shellcheck.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Pipes, grep, sort & uniq syntax with defensive checks, you make your Bash Scripting code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Bash Scripting (Pipes, grep, sort & uniq), which practice should you follow to avoid common mistakes?",
             "solution": "for f in *.sh; do [[ -e \"$f\" ]] && echo \"$f\"; done"
           }
         ],
@@ -679,6 +1084,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "sed & awk Text Processing lets you extract columns with awk and substitute text with sed in Bash Scripting. Key rule to remember: Test sed expressions without -i first before overwriting files.",
             "practice": "Print first comma-separated column with awk.",
             "solution": "awk -F',' '{print $1}' data.csv"
+          },
+          {
+            "title": "sed & awk Text Processing: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind sed & awk Text Processing. Here you practice applying sed & awk Text Processing reliably in Bash Scripting, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Bash Scripting projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (sed & awk Text Processing) in this module",
+              "Basic familiarity with running or testing Bash Scripting snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `echo \"user=asha role=admin\" | awk '{print $2}'`.",
+              "Inspect the typical pitfall developers hit here: Using sed -i inconsistently between GNU Linux and macOS BSD. Fix: Test sed expressions without -i first before overwriting files.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "echo \"user=asha role=admin\" | awk '{print $2}'",
+            "examples": [
+              {
+                "title": "Applied sed & awk Text Processing & Verification in Bash Scripting",
+                "lang": "Bash Scripting",
+                "code": "echo \"user=asha role=admin\" | awk '{print $2}'\n\n# Applied check from practice:\nawk -F',' '{print $1}' data.csv",
+                "output": "role=admin",
+                "lineByLine": [
+                  "Demonstrates combining the core sed & awk Text Processing pattern with verified practice logic.",
+                  "Avoids pitfall: Using sed -i inconsistently between GNU Linux and macOS BSD. Fix: Test sed expressions without -i first before overwriting files.",
+                  "Applies best practice cleanly: Test sed expressions without -i first before overwriting files."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying sed & awk Text Processing in day-to-day Bash Scripting development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Using sed -i inconsistently between GNU Linux and macOS BSD. Fix: Test sed expressions without -i first before overwriting files.",
+              "Forgetting to re-test sed & awk Text Processing behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Test sed expressions without -i first before overwriting files.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean sed & awk Text Processing syntax with defensive checks, you make your Bash Scripting code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Bash Scripting (sed & awk Text Processing), which practice should you follow to avoid common mistakes?",
+            "solution": "awk -F',' '{print $1}' data.csv"
           }
         ],
         "practicalTask": {
@@ -747,6 +1197,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "find & xargs Batch Operations lets you locate matching files and process names safely with -print0 in Bash Scripting. Key rule to remember: Preview destructive find actions with -print before adding -delete.",
             "practice": "Find .js files modified in last 1 day.",
+            "solution": "find . -name '*.js' -mtime -1"
+          },
+          {
+            "title": "find & xargs Batch Operations: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind find & xargs Batch Operations. Here you practice applying find & xargs Batch Operations reliably in Bash Scripting, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Bash Scripting projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (find & xargs Batch Operations) in this module",
+              "Basic familiarity with running or testing Bash Scripting snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `# find . -name '*.log' -print0 | xargs -0 wc -l`.",
+              "Inspect the typical pitfall developers hit here: Running `rm $(find ...)` without quoting. Fix: Preview destructive find actions with -print before adding -delete.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "# find . -name '*.log' -print0 | xargs -0 wc -l",
+            "examples": [
+              {
+                "title": "Applied find & xargs Batch Operations & Verification in Bash Scripting",
+                "lang": "Bash Scripting",
+                "code": "# find . -name '*.log' -print0 | xargs -0 wc -l\necho \"-print0 + -0 handles spaces in filenames safely\"\n# Key takeaway verified: find . -name '*.js' -mtime -1",
+                "output": "-print0 + -0 handles spaces in filenames safely",
+                "lineByLine": [
+                  "Demonstrates combining the core find & xargs Batch Operations pattern with verified practice logic.",
+                  "Avoids pitfall: Running `rm $(find ...)` without quoting. Fix: Preview destructive find actions with -print before adding -delete.",
+                  "Applies best practice cleanly: Preview destructive find actions with -print before adding -delete."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying find & xargs Batch Operations in day-to-day Bash Scripting development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Running `rm $(find ...)` without quoting. Fix: Preview destructive find actions with -print before adding -delete.",
+              "Forgetting to re-test find & xargs Batch Operations behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Preview destructive find actions with -print before adding -delete.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean find & xargs Batch Operations syntax with defensive checks, you make your Bash Scripting code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Bash Scripting (find & xargs Batch Operations), which practice should you follow to avoid common mistakes?",
             "solution": "find . -name '*.js' -mtime -1"
           }
         ],
@@ -818,6 +1313,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Process Management & Background Jobs lets you inspect processes with ps/pgrep and monitor background jobs in Bash Scripting. Key rule to remember: Trap SIGTERM/SIGINT to kill child PIDs on exit.",
             "practice": "Get current script's PID in Bash?",
             "solution": "$$"
+          },
+          {
+            "title": "Process Management & Background Jobs: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Process Management & Background Jobs. Here you practice applying Process Management & Background Jobs reliably in Bash Scripting, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Bash Scripting projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Process Management & Background Jobs) in this module",
+              "Basic familiarity with running or testing Bash Scripting snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `sleep 0.1 &`.",
+              "Inspect the typical pitfall developers hit here: Leaving orphaned background processes on Ctrl+C. Fix: Trap SIGTERM/SIGINT to kill child PIDs on exit.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "sleep 0.1 &",
+            "examples": [
+              {
+                "title": "Applied Process Management & Background Jobs & Verification in Bash Scripting",
+                "lang": "Bash Scripting",
+                "code": "sleep 0.1 &\nwait\necho \"Background job finished\"\n# Key takeaway verified: $$",
+                "output": "Background job finished",
+                "lineByLine": [
+                  "Demonstrates combining the core Process Management & Background Jobs pattern with verified practice logic.",
+                  "Avoids pitfall: Leaving orphaned background processes on Ctrl+C. Fix: Trap SIGTERM/SIGINT to kill child PIDs on exit.",
+                  "Applies best practice cleanly: Trap SIGTERM/SIGINT to kill child PIDs on exit."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Process Management & Background Jobs in day-to-day Bash Scripting development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Leaving orphaned background processes on Ctrl+C. Fix: Trap SIGTERM/SIGINT to kill child PIDs on exit.",
+              "Forgetting to re-test Process Management & Background Jobs behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Trap SIGTERM/SIGINT to kill child PIDs on exit.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Process Management & Background Jobs syntax with defensive checks, you make your Bash Scripting code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Bash Scripting (Process Management & Background Jobs), which practice should you follow to avoid common mistakes?",
+            "solution": "$$"
           }
         ],
         "practicalTask": {
@@ -885,6 +1425,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Command-Line Flags with getopts lets you parse -v, -f filename flags cleanly in shell tools in Bash Scripting. Key rule to remember: Provide a clean usage() helper for -h.",
             "practice": "Character after a flag in getopts meaning 'takes an argument'?",
+            "solution": "Colon ':' (e.g., 'f:v')"
+          },
+          {
+            "title": "Command-Line Flags with getopts: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Command-Line Flags with getopts. Here you practice applying Command-Line Flags with getopts reliably in Bash Scripting, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Bash Scripting projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Command-Line Flags with getopts) in this module",
+              "Basic familiarity with running or testing Bash Scripting snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `while getopts 'n:' opt; do echo \"Flag $opt=$OPTARG\"; done`.",
+              "Inspect the typical pitfall developers hit here: Manually checking $1/$2 when flags may arrive in any order. Fix: Provide a clean usage() helper for -h.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "while getopts 'n:' opt; do echo \"Flag $opt=$OPTARG\"; done",
+            "examples": [
+              {
+                "title": "Applied Command-Line Flags with getopts & Verification in Bash Scripting",
+                "lang": "Bash Scripting",
+                "code": "while getopts 'n:' opt; do echo \"Flag $opt=$OPTARG\"; done\n\n# Applied check from practice:\nColon ':' (e.g., 'f:v')",
+                "output": "Parses short CLI options reliably",
+                "lineByLine": [
+                  "Demonstrates combining the core Command-Line Flags with getopts pattern with verified practice logic.",
+                  "Avoids pitfall: Manually checking $1/$2 when flags may arrive in any order. Fix: Provide a clean usage() helper for -h.",
+                  "Applies best practice cleanly: Provide a clean usage() helper for -h."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Command-Line Flags with getopts in day-to-day Bash Scripting development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Manually checking $1/$2 when flags may arrive in any order. Fix: Provide a clean usage() helper for -h.",
+              "Forgetting to re-test Command-Line Flags with getopts behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Provide a clean usage() helper for -h.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Command-Line Flags with getopts syntax with defensive checks, you make your Bash Scripting code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Bash Scripting (Command-Line Flags with getopts), which practice should you follow to avoid common mistakes?",
             "solution": "Colon ':' (e.g., 'f:v')"
           }
         ],
@@ -955,6 +1540,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Linting with ShellCheck lets you catch subtle quoting and subshell bugs before running scripts in Bash Scripting. Key rule to remember: Add ShellCheck to GitHub Actions for all .sh files.",
             "practice": "Static analyzer tool for Bash/sh scripts?",
             "solution": "ShellCheck"
+          },
+          {
+            "title": "Linting with ShellCheck: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Linting with ShellCheck. Here you practice applying Linting with ShellCheck reliably in Bash Scripting, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Bash Scripting projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Linting with ShellCheck) in this module",
+              "Basic familiarity with running or testing Bash Scripting snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `# shellcheck myscript.sh`.",
+              "Inspect the typical pitfall developers hit here: Ignoring ShellCheck warnings in CI scripts. Fix: Add ShellCheck to GitHub Actions for all .sh files.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "# shellcheck myscript.sh",
+            "examples": [
+              {
+                "title": "Applied Linting with ShellCheck & Verification in Bash Scripting",
+                "lang": "Bash Scripting",
+                "code": "# shellcheck myscript.sh\necho \"Always verify scripts with shellcheck\"\n# Key takeaway verified: ShellCheck",
+                "output": "Always verify scripts with shellcheck",
+                "lineByLine": [
+                  "Demonstrates combining the core Linting with ShellCheck pattern with verified practice logic.",
+                  "Avoids pitfall: Ignoring ShellCheck warnings in CI scripts. Fix: Add ShellCheck to GitHub Actions for all .sh files.",
+                  "Applies best practice cleanly: Add ShellCheck to GitHub Actions for all .sh files."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Linting with ShellCheck in day-to-day Bash Scripting development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Ignoring ShellCheck warnings in CI scripts. Fix: Add ShellCheck to GitHub Actions for all .sh files.",
+              "Forgetting to re-test Linting with ShellCheck behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Add ShellCheck to GitHub Actions for all .sh files.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Linting with ShellCheck syntax with defensive checks, you make your Bash Scripting code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Bash Scripting (Linting with ShellCheck), which practice should you follow to avoid common mistakes?",
+            "solution": "ShellCheck"
           }
         ],
         "practicalTask": {
@@ -1023,6 +1653,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Cron & System Automation lets you schedule recurring backups and log rotations safely in Bash Scripting. Key rule to remember: Use flock to prevent overlapping slow cron runs.",
             "practice": "Cron schedule '0 2 * * *' runs when?",
+            "solution": "Daily at 2:00 AM"
+          },
+          {
+            "title": "Cron & System Automation: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Cron & System Automation. Here you practice applying Cron & System Automation reliably in Bash Scripting, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Bash Scripting projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Cron & System Automation) in this module",
+              "Basic familiarity with running or testing Bash Scripting snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `# 0 2 * * * /usr/local/bin/backup.sh >> /var/log/backup.log 2>&1`.",
+              "Inspect the typical pitfall developers hit here: Assuming cron loads your interactive ~/.bashrc environment. Fix: Use flock to prevent overlapping slow cron runs.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "# 0 2 * * * /usr/local/bin/backup.sh >> /var/log/backup.log 2>&1",
+            "examples": [
+              {
+                "title": "Applied Cron & System Automation & Verification in Bash Scripting",
+                "lang": "Bash Scripting",
+                "code": "# 0 2 * * * /usr/local/bin/backup.sh >> /var/log/backup.log 2>&1\necho \"Cron uses minimal PATH—use full paths!\"\n# Key takeaway verified: Daily at 2:00 AM",
+                "output": "Cron uses minimal PATH—use full paths!",
+                "lineByLine": [
+                  "Demonstrates combining the core Cron & System Automation pattern with verified practice logic.",
+                  "Avoids pitfall: Assuming cron loads your interactive ~/.bashrc environment. Fix: Use flock to prevent overlapping slow cron runs.",
+                  "Applies best practice cleanly: Use flock to prevent overlapping slow cron runs."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Cron & System Automation in day-to-day Bash Scripting development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Assuming cron loads your interactive ~/.bashrc environment. Fix: Use flock to prevent overlapping slow cron runs.",
+              "Forgetting to re-test Cron & System Automation behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use flock to prevent overlapping slow cron runs.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Cron & System Automation syntax with defensive checks, you make your Bash Scripting code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Bash Scripting (Cron & System Automation), which practice should you follow to avoid common mistakes?",
             "solution": "Daily at 2:00 AM"
           }
         ],
@@ -1138,6 +1813,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "PowerShell Basics & Help System lets you discover commands anytime using get-help and get-command in PowerShell. Key rule to remember: Run Update-Help once to unlock rich offline examples.",
             "practice": "Discover all cmdlets containing 'Service'.",
             "solution": "Get-Command *Service*"
+          },
+          {
+            "title": "PowerShell Basics & Help System: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind PowerShell Basics & Help System. Here you practice applying PowerShell Basics & Help System reliably in PowerShell, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real PowerShell projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (PowerShell Basics & Help System) in this module",
+              "Basic familiarity with running or testing PowerShell snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `Write-Output \"Hello, PowerShell!\"`.",
+              "Inspect the typical pitfall developers hit here: Using old cmd.exe batch habits instead of object cmdlets.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "Write-Output \"Hello, PowerShell!\"",
+            "examples": [
+              {
+                "title": "Applied PowerShell Basics & Help System & Verification in PowerShell",
+                "lang": "PowerShell",
+                "code": "Write-Output \"Hello, PowerShell!\"\n# Key takeaway verified: Get-Command *Service*",
+                "output": "Hello, PowerShell!",
+                "lineByLine": [
+                  "Demonstrates combining the core PowerShell Basics & Help System pattern with verified practice logic.",
+                  "Avoids pitfall: Using old cmd.exe batch habits instead of object cmdlets.",
+                  "Applies best practice cleanly: Run Update-Help once to unlock rich offline examples."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying PowerShell Basics & Help System in day-to-day PowerShell development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Using old cmd.exe batch habits instead of object cmdlets.",
+              "Forgetting to re-test PowerShell Basics & Help System behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Run Update-Help once to unlock rich offline examples.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean PowerShell Basics & Help System syntax with defensive checks, you make your PowerShell code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In PowerShell (PowerShell Basics & Help System), which practice should you follow to avoid common mistakes?",
+            "solution": "Get-Command *Service*"
           }
         ],
         "practicalTask": {
@@ -1206,6 +1926,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Variables, Types & Strings lets you store values in $vars and expand inside double-quoted strings in PowerShell. Key rule to remember: Always wrap properties in $($obj.Prop) inside strings.",
             "practice": "Interpolate process count cleanly.",
+            "solution": "\"Total: $($procs.Count)\""
+          },
+          {
+            "title": "Variables, Types & Strings: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Variables, Types & Strings. Here you practice applying Variables, Types & Strings reliably in PowerShell, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real PowerShell projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Variables, Types & Strings) in this module",
+              "Basic familiarity with running or testing PowerShell snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `$name = \"Asha\"`.",
+              "Inspect the typical pitfall developers hit here: Trying to interpolate object properties like \"$u.Name\" without $() subexpression. Fix: Always wrap properties in $($obj.Prop) inside strings.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "$name = \"Asha\"",
+            "examples": [
+              {
+                "title": "Applied Variables, Types & Strings & Verification in PowerShell",
+                "lang": "PowerShell",
+                "code": "$name = \"Asha\"\nWrite-Output \"Welcome, $name\"\n\n# Applied check from practice:\n\"Total: $($procs.Count)\"",
+                "output": "Welcome, Asha",
+                "lineByLine": [
+                  "Demonstrates combining the core Variables, Types & Strings pattern with verified practice logic.",
+                  "Avoids pitfall: Trying to interpolate object properties like \"$u.Name\" without $() subexpression. Fix: Always wrap properties in $($obj.Prop) inside strings.",
+                  "Applies best practice cleanly: Always wrap properties in $($obj.Prop) inside strings."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Variables, Types & Strings in day-to-day PowerShell development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Trying to interpolate object properties like \"$u.Name\" without $() subexpression. Fix: Always wrap properties in $($obj.Prop) inside strings.",
+              "Forgetting to re-test Variables, Types & Strings behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Always wrap properties in $($obj.Prop) inside strings.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Variables, Types & Strings syntax with defensive checks, you make your PowerShell code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In PowerShell (Variables, Types & Strings), which practice should you follow to avoid common mistakes?",
             "solution": "\"Total: $($procs.Count)\""
           }
         ],
@@ -1276,6 +2041,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Arrays & Hashtables (@() and @{}) lets you store lists and key-value dictionaries cleanly in PowerShell. Key rule to remember: Prefer generic List[string] for big dynamic lists.",
             "practice": "Create an ordered hashtable.",
             "solution": "[ordered]@{ A = 1; B = 2 }"
+          },
+          {
+            "title": "Arrays & Hashtables (@() and @{}): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Arrays & Hashtables (@() and @{}). Here you practice applying Arrays & Hashtables (@() and @{}) reliably in PowerShell, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real PowerShell projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Arrays & Hashtables (@() and @{})) in this module",
+              "Basic familiarity with running or testing PowerShell snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `$user = @{ Name = 'Asha'; Role = 'SecOps' }`.",
+              "Inspect the typical pitfall developers hit here: Appending to fixed arrays with += in huge loops (use System.Collections.Generic.List!).",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "$user = @{ Name = 'Asha'; Role = 'SecOps' }",
+            "examples": [
+              {
+                "title": "Applied Arrays & Hashtables (@() and @{}) & Verification in PowerShell",
+                "lang": "PowerShell",
+                "code": "$user = @{ Name = 'Asha'; Role = 'SecOps' }\nWrite-Output $user.Name\n\n# Applied check from practice:\n[ordered]@{ A = 1; B = 2 }",
+                "output": "Asha",
+                "lineByLine": [
+                  "Demonstrates combining the core Arrays & Hashtables (@() and @{}) pattern with verified practice logic.",
+                  "Avoids pitfall: Appending to fixed arrays with += in huge loops (use System.Collections.Generic.List!).",
+                  "Applies best practice cleanly: Prefer generic List[string] for big dynamic lists."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Arrays & Hashtables (@() and @{}) in day-to-day PowerShell development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Appending to fixed arrays with += in huge loops (use System.Collections.Generic.List!).",
+              "Forgetting to re-test Arrays & Hashtables (@() and @{}) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Prefer generic List[string] for big dynamic lists.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Arrays & Hashtables (@() and @{}) syntax with defensive checks, you make your PowerShell code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In PowerShell (Arrays & Hashtables (@() and @{})), which practice should you follow to avoid common mistakes?",
+            "solution": "[ordered]@{ A = 1; B = 2 }"
           }
         ],
         "practicalTask": {
@@ -1342,6 +2152,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "PowerShell pipes structured objects through Verb-Noun cmdlets using -eq, -gt, and -like.",
             "practice": "Write a PowerShell pipeline listing all stopped Windows services.",
+            "solution": "Get-Service | Where-Object { $_.Status -eq 'Stopped' } | Select-Object Name, DisplayName"
+          },
+          {
+            "title": "Object Pipelines & Filtering: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Verb-Noun Cmdlets & Object Pipelines. Here you practice applying Object Pipelines & Filtering reliably in PowerShell, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real PowerShell projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Verb-Noun Cmdlets & Object Pipelines) in this module",
+              "Basic familiarity with running or testing PowerShell snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `Get-Process | Where-Object { $_.WorkingSet64 -gt 100MB } | Select-Object Name, Id`.",
+              "Inspect the typical pitfall developers hit here: Using > instead of -gt for numeric comparisons (in PowerShell, > redirects output to a file!).",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "Get-Process | Where-Object { $_.WorkingSet64 -gt 100MB } | Select-Object Name, Id",
+            "examples": [
+              {
+                "title": "Applied Object Pipelines & Filtering & Verification in PowerShell",
+                "lang": "PowerShell",
+                "code": "Get-Process |\n  Sort-Object WorkingSet64 -Descending |\n  Select-Object -First 5 Name, Id, @{N='MemMB';E={[math]::Round($_.WorkingSet64/1MB,1)}} |\n  Format-Table -AutoSize\n\n# Applied check from practice:\nGet-Service | Where-Object { $_.Status -eq 'Stopped' } | Select-Object Name, DisplayName",
+                "output": "Name       Id MemMB\n----       -- -----\ncode    14220 412.4\nchrome   8840 385.1",
+                "lineByLine": [
+                  "Demonstrates combining the core Verb-Noun Cmdlets & Object Pipelines pattern with verified practice logic.",
+                  "Avoids pitfall: Using > instead of -gt for numeric comparisons (in PowerShell, > redirects output to a file!).",
+                  "Applies best practice cleanly: Use full cmdlet names in scripts (Where-Object, not ?) for readability."
+                ]
+              }
+            ],
+            "useCases": [
+              "Windows Server & Active Directory automation",
+              "DFIR security triage",
+              "Azure CLI scripting"
+            ],
+            "commonErrors": [
+              "Using > instead of -gt for numeric comparisons (in PowerShell, > redirects output to a file!).",
+              "Forgetting to re-test Object Pipelines & Filtering behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use full cmdlet names in scripts (Where-Object, not ?) for readability.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Object Pipelines & Filtering syntax with defensive checks, you make your PowerShell code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In PowerShell (Object Pipelines & Filtering), which practice should you follow to avoid common mistakes?",
             "solution": "Get-Service | Where-Object { $_.Status -eq 'Stopped' } | Select-Object Name, DisplayName"
           }
         ],
@@ -1412,6 +2267,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Comparison Operators (-eq, -gt, -like, -match) lets you compare values without accidentally redirecting output via > in PowerShell. Key rule to remember: Use -match for regex and -like for wildcard * patterns.",
             "practice": "Check if $name starts with 'Tech' using -like.",
             "solution": "$name -like 'Tech*'"
+          },
+          {
+            "title": "Comparison Operators (-eq, -gt, -like, -match): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Comparison Operators (-eq, -gt, -like, -match). Here you practice applying Comparison Operators (-eq, -gt, -like, -match) reliably in PowerShell, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real PowerShell projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Comparison Operators (-eq, -gt, -like, -match)) in this module",
+              "Basic familiarity with running or testing PowerShell snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `$score = 88`.",
+              "Inspect the typical pitfall developers hit here: Writing `if ($a > $b)` (creates a file named after $b!). Fix: Use -match for regex and -like for wildcard * patterns.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "$score = 88",
+            "examples": [
+              {
+                "title": "Applied Comparison Operators (-eq, -gt, -like, -match) & Verification in PowerShell",
+                "lang": "PowerShell",
+                "code": "$score = 88\n$score -ge 80 -and $score -le 100\n# Key takeaway verified: $name -like 'Tech*'",
+                "output": "True",
+                "lineByLine": [
+                  "Demonstrates combining the core Comparison Operators (-eq, -gt, -like, -match) pattern with verified practice logic.",
+                  "Avoids pitfall: Writing `if ($a > $b)` (creates a file named after $b!). Fix: Use -match for regex and -like for wildcard * patterns.",
+                  "Applies best practice cleanly: Use -match for regex and -like for wildcard * patterns."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Comparison Operators (-eq, -gt, -like, -match) in day-to-day PowerShell development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Writing `if ($a > $b)` (creates a file named after $b!). Fix: Use -match for regex and -like for wildcard * patterns.",
+              "Forgetting to re-test Comparison Operators (-eq, -gt, -like, -match) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use -match for regex and -like for wildcard * patterns.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Comparison Operators (-eq, -gt, -like, -match) syntax with defensive checks, you make your PowerShell code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In PowerShell (Comparison Operators (-eq, -gt, -like, -match)), which practice should you follow to avoid common mistakes?",
+            "solution": "$name -like 'Tech*'"
           }
         ],
         "practicalTask": {
@@ -1479,6 +2379,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Control Flow & Loops lets you use if/elseif/else, switch, foreach, and foreach-object in PowerShell. Key rule to remember: Use switch -Wildcard or -Regex for fast log matching.",
             "practice": "Loop 1 to 3 using foreach keyword.",
+            "solution": "foreach ($i in 1..3) { $i }"
+          },
+          {
+            "title": "Control Flow & Loops: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Control Flow & Loops. Here you practice applying Control Flow & Loops reliably in PowerShell, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real PowerShell projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Control Flow & Loops) in this module",
+              "Basic familiarity with running or testing PowerShell snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `1..4 | ForEach-Object { $_ * 10 }`.",
+              "Inspect the typical pitfall developers hit here: Confusing pipeline $_ with foreach loop variable. Fix: Use switch -Wildcard or -Regex for fast log matching.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "1..4 | ForEach-Object { $_ * 10 }",
+            "examples": [
+              {
+                "title": "Applied Control Flow & Loops & Verification in PowerShell",
+                "lang": "PowerShell",
+                "code": "1..4 | ForEach-Object { $_ * 10 }\n\n# Applied check from practice:\nforeach ($i in 1..3) { $i }",
+                "output": "10\n20\n30\n40",
+                "lineByLine": [
+                  "Demonstrates combining the core Control Flow & Loops pattern with verified practice logic.",
+                  "Avoids pitfall: Confusing pipeline $_ with foreach loop variable. Fix: Use switch -Wildcard or -Regex for fast log matching.",
+                  "Applies best practice cleanly: Use switch -Wildcard or -Regex for fast log matching."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Control Flow & Loops in day-to-day PowerShell development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Confusing pipeline $_ with foreach loop variable. Fix: Use switch -Wildcard or -Regex for fast log matching.",
+              "Forgetting to re-test Control Flow & Loops behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use switch -Wildcard or -Regex for fast log matching.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Control Flow & Loops syntax with defensive checks, you make your PowerShell code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In PowerShell (Control Flow & Loops), which practice should you follow to avoid common mistakes?",
             "solution": "foreach ($i in 1..3) { $i }"
           }
         ],
@@ -1552,6 +2497,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Functions & [CmdletBinding()] Parameters lets you write reusable functions with typed parameters and pipeline support in PowerShell. Key rule to remember: Call PowerShell functions as `Verb-Noun -Param val`, not `foo(1, 2)`.",
             "practice": "Make a function parameter mandatory.",
             "solution": "[Parameter(Mandatory)]"
+          },
+          {
+            "title": "Functions & [CmdletBinding()] Parameters: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Functions & [CmdletBinding()] Parameters. Here you practice applying Functions & [CmdletBinding()] Parameters reliably in PowerShell, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real PowerShell projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Functions & [CmdletBinding()] Parameters) in this module",
+              "Basic familiarity with running or testing PowerShell snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `function Get-Square {`.",
+              "Inspect the typical pitfall developers hit here: Defining functions like JS `function foo(a, b)` without checking PowerShell space-separated calls (foo 1 2!). Fix: Call PowerShell functions as `Verb-Noun -Param val`, not `foo(1, 2)`.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "function Get-Square {",
+            "examples": [
+              {
+                "title": "Applied Functions & [CmdletBinding()] Parameters & Verification in PowerShell",
+                "lang": "PowerShell",
+                "code": "function Get-Square {\n  param([int]$Number = 2)\n  return $Number * $Number\n}\nGet-Square -Number 6\n\n# Applied check from practice:\n[Parameter(Mandatory)]",
+                "output": "36",
+                "lineByLine": [
+                  "Demonstrates combining the core Functions & [CmdletBinding()] Parameters pattern with verified practice logic.",
+                  "Avoids pitfall: Defining functions like JS `function foo(a, b)` without checking PowerShell space-separated calls (foo 1 2!). Fix: Call PowerShell functions as `Verb-Noun -Param val`, not `foo(1, 2)`.",
+                  "Applies best practice cleanly: Call PowerShell functions as `Verb-Noun -Param val`, not `foo(1, 2)`."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Functions & [CmdletBinding()] Parameters in day-to-day PowerShell development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Defining functions like JS `function foo(a, b)` without checking PowerShell space-separated calls (foo 1 2!). Fix: Call PowerShell functions as `Verb-Noun -Param val`, not `foo(1, 2)`.",
+              "Forgetting to re-test Functions & [CmdletBinding()] Parameters behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Call PowerShell functions as `Verb-Noun -Param val`, not `foo(1, 2)`.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Functions & [CmdletBinding()] Parameters syntax with defensive checks, you make your PowerShell code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In PowerShell (Functions & [CmdletBinding()] Parameters), which practice should you follow to avoid common mistakes?",
+            "solution": "[Parameter(Mandatory)]"
           }
         ],
         "practicalTask": {
@@ -1619,6 +2609,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Working with Files, CSV & JSON lets you import/export structured csv and json effortlessly in PowerShell. Key rule to remember: Always pass -NoTypeInformation in PowerShell 5.1 Export-Csv.",
             "practice": "Parse JSON string $raw into an object.",
+            "solution": "$raw | ConvertFrom-Json"
+          },
+          {
+            "title": "Working with Files, CSV & JSON: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Working with Files, CSV & JSON. Here you practice applying Working with Files, CSV & JSON reliably in PowerShell, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real PowerShell projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Working with Files, CSV & JSON) in this module",
+              "Basic familiarity with running or testing PowerShell snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `@{ course = 'PowerShell'; level = 'Beginner' } | ConvertTo-Json -Compress`.",
+              "Inspect the typical pitfall developers hit here: Default ConvertTo-Json depth is only 2—deep nested objects truncate unless -Depth 5+ is passed!. Fix: Always pass -NoTypeInformation in PowerShell 5.1 Export-Csv.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "@{ course = 'PowerShell'; level = 'Beginner' } | ConvertTo-Json -Compress",
+            "examples": [
+              {
+                "title": "Applied Working with Files, CSV & JSON & Verification in PowerShell",
+                "lang": "PowerShell",
+                "code": "@{ course = 'PowerShell'; level = 'Beginner' } | ConvertTo-Json -Compress\n# Key takeaway verified: $raw | ConvertFrom-Json",
+                "output": "{\"level\":\"Beginner\",\"course\":\"PowerShell\"}",
+                "lineByLine": [
+                  "Demonstrates combining the core Working with Files, CSV & JSON pattern with verified practice logic.",
+                  "Avoids pitfall: Default ConvertTo-Json depth is only 2—deep nested objects truncate unless -Depth 5+ is passed!. Fix: Always pass -NoTypeInformation in PowerShell 5.1 Export-Csv.",
+                  "Applies best practice cleanly: Always pass -NoTypeInformation in PowerShell 5.1 Export-Csv."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Working with Files, CSV & JSON in day-to-day PowerShell development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Default ConvertTo-Json depth is only 2—deep nested objects truncate unless -Depth 5+ is passed!. Fix: Always pass -NoTypeInformation in PowerShell 5.1 Export-Csv.",
+              "Forgetting to re-test Working with Files, CSV & JSON behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Always pass -NoTypeInformation in PowerShell 5.1 Export-Csv.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Working with Files, CSV & JSON syntax with defensive checks, you make your PowerShell code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In PowerShell (Working with Files, CSV & JSON), which practice should you follow to avoid common mistakes?",
             "solution": "$raw | ConvertFrom-Json"
           }
         ],
@@ -1689,6 +2724,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Error Handling (try / catch & -ErrorAction) lets you make non-terminating cmdlet errors catchable cleanly in PowerShell. Key rule to remember: Set $ErrorActionPreference = 'Stop' at top of strict automation scripts.",
             "practice": "Flag turning non-terminating cmdlet errors into catchable exceptions?",
             "solution": "-ErrorAction Stop"
+          },
+          {
+            "title": "Error Handling (try / catch & -ErrorAction): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Error Handling (try / catch & -ErrorAction). Here you practice applying Error Handling (try / catch & -ErrorAction) reliably in PowerShell, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real PowerShell projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Error Handling (try / catch & -ErrorAction)) in this module",
+              "Basic familiarity with running or testing PowerShell snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `try { Get-Item 'Z:\\missing.txt' -ErrorAction Stop }`.",
+              "Inspect the typical pitfall developers hit here: Writing try/catch without -ErrorAction Stop and wondering why catch never runs. Fix: Set $ErrorActionPreference = 'Stop' at top of strict automation scripts.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "try { Get-Item 'Z:\\missing.txt' -ErrorAction Stop }",
+            "examples": [
+              {
+                "title": "Applied Error Handling (try / catch & -ErrorAction) & Verification in PowerShell",
+                "lang": "PowerShell",
+                "code": "try { Get-Item 'Z:\\missing.txt' -ErrorAction Stop }\ncatch { Write-Output \"Handled: $($_.Exception.Message)\" }\n# Key takeaway verified: -ErrorAction Stop",
+                "output": "Handled: Cannot find path...",
+                "lineByLine": [
+                  "Demonstrates combining the core Error Handling (try / catch & -ErrorAction) pattern with verified practice logic.",
+                  "Avoids pitfall: Writing try/catch without -ErrorAction Stop and wondering why catch never runs. Fix: Set $ErrorActionPreference = 'Stop' at top of strict automation scripts.",
+                  "Applies best practice cleanly: Set $ErrorActionPreference = 'Stop' at top of strict automation scripts."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Error Handling (try / catch & -ErrorAction) in day-to-day PowerShell development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Writing try/catch without -ErrorAction Stop and wondering why catch never runs. Fix: Set $ErrorActionPreference = 'Stop' at top of strict automation scripts.",
+              "Forgetting to re-test Error Handling (try / catch & -ErrorAction) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Set $ErrorActionPreference = 'Stop' at top of strict automation scripts.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Error Handling (try / catch & -ErrorAction) syntax with defensive checks, you make your PowerShell code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In PowerShell (Error Handling (try / catch & -ErrorAction)), which practice should you follow to avoid common mistakes?",
+            "solution": "-ErrorAction Stop"
           }
         ],
         "practicalTask": {
@@ -1756,6 +2836,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "System & Service Administration lets you inspect windows/cross-platform services, disks, and env vars in PowerShell. Key rule to remember: Use Join-Path for portable file paths.",
             "practice": "Read PATH environment variable in PowerShell.",
+            "solution": "$env:PATH"
+          },
+          {
+            "title": "System & Service Administration: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind System & Service Administration. Here you practice applying System & Service Administration reliably in PowerShell, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real PowerShell projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (System & Service Administration) in this module",
+              "Basic familiarity with running or testing PowerShell snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `Get-ChildItem Env: | Select-Object -First 3 Name, Value`.",
+              "Inspect the typical pitfall developers hit here: Hardcoding user paths instead of $env:USERPROFILE or $HOME.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "Get-ChildItem Env: | Select-Object -First 3 Name, Value",
+            "examples": [
+              {
+                "title": "Applied System & Service Administration & Verification in PowerShell",
+                "lang": "PowerShell",
+                "code": "Get-ChildItem Env: | Select-Object -First 3 Name, Value\n# Key takeaway verified: $env:PATH",
+                "output": "Lists environment variables cleanly",
+                "lineByLine": [
+                  "Demonstrates combining the core System & Service Administration pattern with verified practice logic.",
+                  "Avoids pitfall: Hardcoding user paths instead of $env:USERPROFILE or $HOME.",
+                  "Applies best practice cleanly: Use Join-Path for portable file paths."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying System & Service Administration in day-to-day PowerShell development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Hardcoding user paths instead of $env:USERPROFILE or $HOME.",
+              "Forgetting to re-test System & Service Administration behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use Join-Path for portable file paths.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean System & Service Administration syntax with defensive checks, you make your PowerShell code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In PowerShell (System & Service Administration), which practice should you follow to avoid common mistakes?",
             "solution": "$env:PATH"
           }
         ],
@@ -1826,6 +2951,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Windows Event Logs & Security Triage lets you query security and system logs efficiently using filterhashtable in PowerShell. Key rule to remember: Always use -FilterHashtable and -MaxEvents.",
             "practice": "Cmdlet replacing legacy Get-EventLog?",
             "solution": "Get-WinEvent"
+          },
+          {
+            "title": "Windows Event Logs & Security Triage: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Windows Event Logs & Security Triage. Here you practice applying Windows Event Logs & Security Triage reliably in PowerShell, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real PowerShell projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Windows Event Logs & Security Triage) in this module",
+              "Basic familiarity with running or testing PowerShell snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `# Get-WinEvent -FilterHashtable @{ LogName='System'; Level=2 } -MaxEvents 10`.",
+              "Inspect the typical pitfall developers hit here: Piping Get-WinEvent directly into Where-Object on huge Security logs. Fix: Always use -FilterHashtable and -MaxEvents.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "# Get-WinEvent -FilterHashtable @{ LogName='System'; Level=2 } -MaxEvents 10",
+            "examples": [
+              {
+                "title": "Applied Windows Event Logs & Security Triage & Verification in PowerShell",
+                "lang": "PowerShell",
+                "code": "# Get-WinEvent -FilterHashtable @{ LogName='System'; Level=2 } -MaxEvents 10\nWrite-Output 'FilterHashtable filters at source (10x faster than Where-Object!)'\n# Key takeaway verified: Get-WinEvent",
+                "output": "FilterHashtable filters at source (10x faster than Where-Object!)",
+                "lineByLine": [
+                  "Demonstrates combining the core Windows Event Logs & Security Triage pattern with verified practice logic.",
+                  "Avoids pitfall: Piping Get-WinEvent directly into Where-Object on huge Security logs. Fix: Always use -FilterHashtable and -MaxEvents.",
+                  "Applies best practice cleanly: Always use -FilterHashtable and -MaxEvents."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Windows Event Logs & Security Triage in day-to-day PowerShell development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Piping Get-WinEvent directly into Where-Object on huge Security logs. Fix: Always use -FilterHashtable and -MaxEvents.",
+              "Forgetting to re-test Windows Event Logs & Security Triage behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Always use -FilterHashtable and -MaxEvents.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Windows Event Logs & Security Triage syntax with defensive checks, you make your PowerShell code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In PowerShell (Windows Event Logs & Security Triage), which practice should you follow to avoid common mistakes?",
+            "solution": "Get-WinEvent"
           }
         ],
         "practicalTask": {
@@ -1894,6 +3064,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Network Diagnostics (Test-NetConnection / Invoke-RestMethod) lets you test open tcp ports and call rest json apis natively in PowerShell. Key rule to remember: Always pass -TimeoutSec on network calls.",
             "practice": "Test if port 443 is reachable on example.com.",
+            "solution": "Test-NetConnection example.com -Port 443"
+          },
+          {
+            "title": "Network Diagnostics (Test-NetConnection / Invoke-RestMethod): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Network Diagnostics (Test-NetConnection / Invoke-RestMethod). Here you practice applying Network Diagnostics (Test-NetConnection / Invoke-RestMethod) reliably in PowerShell, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real PowerShell projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Network Diagnostics (Test-NetConnection / Invoke-RestMethod)) in this module",
+              "Basic familiarity with running or testing PowerShell snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `# Invoke-RestMethod parses JSON responses directly into objects!`.",
+              "Inspect the typical pitfall developers hit here: Using Invoke-WebRequest when you just want parsed JSON objects. Fix: Always pass -TimeoutSec on network calls.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "# Invoke-RestMethod parses JSON responses directly into objects!",
+            "examples": [
+              {
+                "title": "Applied Network Diagnostics (Test-NetConnection / Invoke-RestMethod) & Verification in PowerShell",
+                "lang": "PowerShell",
+                "code": "# Invoke-RestMethod parses JSON responses directly into objects!\nWrite-Output 'Use Test-NetConnection host -Port 443'\n# Key takeaway verified: Test-NetConnection example.com -Port 443",
+                "output": "Use Test-NetConnection host -Port 443",
+                "lineByLine": [
+                  "Demonstrates combining the core Network Diagnostics (Test-NetConnection / Invoke-RestMethod) pattern with verified practice logic.",
+                  "Avoids pitfall: Using Invoke-WebRequest when you just want parsed JSON objects. Fix: Always pass -TimeoutSec on network calls.",
+                  "Applies best practice cleanly: Always pass -TimeoutSec on network calls."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Network Diagnostics (Test-NetConnection / Invoke-RestMethod) in day-to-day PowerShell development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Using Invoke-WebRequest when you just want parsed JSON objects. Fix: Always pass -TimeoutSec on network calls.",
+              "Forgetting to re-test Network Diagnostics (Test-NetConnection / Invoke-RestMethod) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Always pass -TimeoutSec on network calls.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Network Diagnostics (Test-NetConnection / Invoke-RestMethod) syntax with defensive checks, you make your PowerShell code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In PowerShell (Network Diagnostics (Test-NetConnection / Invoke-RestMethod)), which practice should you follow to avoid common mistakes?",
             "solution": "Test-NetConnection example.com -Port 443"
           }
         ],
@@ -1964,6 +3179,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "File Hashing & Integrity Checks lets you verify downloads and hunt suspicious binaries with get-filehash in PowerShell. Key rule to remember: Compare downloaded file hashes against vendor published checksums.",
             "practice": "Default algorithm of Get-FileHash?",
             "solution": "SHA256"
+          },
+          {
+            "title": "File Hashing & Integrity Checks: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind File Hashing & Integrity Checks. Here you practice applying File Hashing & Integrity Checks reliably in PowerShell, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real PowerShell projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (File Hashing & Integrity Checks) in this module",
+              "Basic familiarity with running or testing PowerShell snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `# Get-FileHash ./app.exe -Algorithm SHA256`.",
+              "Inspect the typical pitfall developers hit here: Relying on MD5 for security integrity (prefer SHA256). Fix: Compare downloaded file hashes against vendor published checksums.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "# Get-FileHash ./app.exe -Algorithm SHA256",
+            "examples": [
+              {
+                "title": "Applied File Hashing & Integrity Checks & Verification in PowerShell",
+                "lang": "PowerShell",
+                "code": "# Get-FileHash ./app.exe -Algorithm SHA256\nWrite-Output 'SHA256 verifies file integrity cleanly'\n# Key takeaway verified: SHA256",
+                "output": "SHA256 verifies file integrity cleanly",
+                "lineByLine": [
+                  "Demonstrates combining the core File Hashing & Integrity Checks pattern with verified practice logic.",
+                  "Avoids pitfall: Relying on MD5 for security integrity (prefer SHA256). Fix: Compare downloaded file hashes against vendor published checksums.",
+                  "Applies best practice cleanly: Compare downloaded file hashes against vendor published checksums."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying File Hashing & Integrity Checks in day-to-day PowerShell development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Relying on MD5 for security integrity (prefer SHA256). Fix: Compare downloaded file hashes against vendor published checksums.",
+              "Forgetting to re-test File Hashing & Integrity Checks behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Compare downloaded file hashes against vendor published checksums.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean File Hashing & Integrity Checks syntax with defensive checks, you make your PowerShell code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In PowerShell (File Hashing & Integrity Checks), which practice should you follow to avoid common mistakes?",
+            "solution": "SHA256"
           }
         ],
         "practicalTask": {
@@ -2033,6 +3293,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Execution Policy & Script Signing lets you understand remotesigned vs bypass and never run untrusted scripts in PowerShell. Key rule to remember: Use PSScriptAnalyzer to lint PowerShell scripts.",
             "practice": "Recommended local dev ExecutionPolicy for CurrentUser?",
             "solution": "RemoteSigned"
+          },
+          {
+            "title": "Execution Policy & Script Signing: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Execution Policy & Script Signing. Here you practice applying Execution Policy & Script Signing reliably in PowerShell, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real PowerShell projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Execution Policy & Script Signing) in this module",
+              "Basic familiarity with running or testing PowerShell snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `# Get-ExecutionPolicy -List`.",
+              "Inspect the typical pitfall developers hit here: Setting Unrestricted globally on admin workstations. Fix: Use PSScriptAnalyzer to lint PowerShell scripts.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "# Get-ExecutionPolicy -List",
+            "examples": [
+              {
+                "title": "Applied Execution Policy & Script Signing & Verification in PowerShell",
+                "lang": "PowerShell",
+                "code": "# Get-ExecutionPolicy -List\nWrite-Output 'ExecutionPolicy is a safety belt, sign prod scripts with Authenticode'\n# Key takeaway verified: RemoteSigned",
+                "output": "ExecutionPolicy is a safety belt, sign prod scripts with Authenticode",
+                "lineByLine": [
+                  "Demonstrates combining the core Execution Policy & Script Signing pattern with verified practice logic.",
+                  "Avoids pitfall: Setting Unrestricted globally on admin workstations. Fix: Use PSScriptAnalyzer to lint PowerShell scripts.",
+                  "Applies best practice cleanly: Use PSScriptAnalyzer to lint PowerShell scripts."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Execution Policy & Script Signing in day-to-day PowerShell development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Setting Unrestricted globally on admin workstations. Fix: Use PSScriptAnalyzer to lint PowerShell scripts.",
+              "Forgetting to re-test Execution Policy & Script Signing behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use PSScriptAnalyzer to lint PowerShell scripts.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Execution Policy & Script Signing syntax with defensive checks, you make your PowerShell code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In PowerShell (Execution Policy & Script Signing), which practice should you follow to avoid common mistakes?",
+            "solution": "RemoteSigned"
           }
         ],
         "practicalTask": {
@@ -2101,6 +3406,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Testing with Pester & CI Automation lets you write automated powershell tests with pester describe/it in PowerShell. Key rule to remember: Support -WhatIf via SupportsShouldProcess on destructive scripts!",
             "practice": "Switch parameter previewing changes without executing them?",
+            "solution": "-WhatIf"
+          },
+          {
+            "title": "Testing with Pester & CI Automation: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Testing with Pester & CI Automation. Here you practice applying Testing with Pester & CI Automation reliably in PowerShell, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real PowerShell projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Testing with Pester & CI Automation) in this module",
+              "Basic familiarity with running or testing PowerShell snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `# Describe 'Calc' { It 'adds' { (2 + 3) | Should -Be 5 } }`.",
+              "Inspect the typical pitfall developers hit here: Running destructive infrastructure scripts straight in production without -WhatIf. Fix: Support -WhatIf via SupportsShouldProcess on destructive scripts!",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "# Describe 'Calc' { It 'adds' { (2 + 3) | Should -Be 5 } }",
+            "examples": [
+              {
+                "title": "Applied Testing with Pester & CI Automation & Verification in PowerShell",
+                "lang": "PowerShell",
+                "code": "# Describe 'Calc' { It 'adds' { (2 + 3) | Should -Be 5 } }\nWrite-Output 'Run Invoke-Pester to verify scripts'\n# Key takeaway verified: -WhatIf",
+                "output": "Run Invoke-Pester to verify scripts",
+                "lineByLine": [
+                  "Demonstrates combining the core Testing with Pester & CI Automation pattern with verified practice logic.",
+                  "Avoids pitfall: Running destructive infrastructure scripts straight in production without -WhatIf. Fix: Support -WhatIf via SupportsShouldProcess on destructive scripts!",
+                  "Applies best practice cleanly: Support -WhatIf via SupportsShouldProcess on destructive scripts!"
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Testing with Pester & CI Automation in day-to-day PowerShell development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Running destructive infrastructure scripts straight in production without -WhatIf. Fix: Support -WhatIf via SupportsShouldProcess on destructive scripts!",
+              "Forgetting to re-test Testing with Pester & CI Automation behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Support -WhatIf via SupportsShouldProcess on destructive scripts!",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Testing with Pester & CI Automation syntax with defensive checks, you make your PowerShell code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In PowerShell (Testing with Pester & CI Automation), which practice should you follow to avoid common mistakes?",
             "solution": "-WhatIf"
           }
         ],
@@ -2216,6 +3566,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "What is YARA & How Scanning Works lets you understand pattern-matching malware classification rules in YARA Rules. Key rule to remember: Always compile rules cleanly with yarac when scanning at scale.",
             "practice": "CLI command to scan folder samples/ with rules.yar?",
             "solution": "yara -r rules.yar samples/"
+          },
+          {
+            "title": "What is YARA & How Scanning Works: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind What is YARA & How Scanning Works. Here you practice applying What is YARA & How Scanning Works reliably in YARA Rules, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real YARA Rules projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (What is YARA & How Scanning Works) in this module",
+              "Basic familiarity with running or testing YARA Rules snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `// yara my_rule.yar target_file_or_dir/`.",
+              "Inspect the typical pitfall developers hit here: Running huge unindexed regex-heavy rules across terabytes without filesize caps. Fix: Always compile rules cleanly with yarac when scanning at scale.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "// yara my_rule.yar target_file_or_dir/",
+            "examples": [
+              {
+                "title": "Applied What is YARA & How Scanning Works & Verification in YARA Rules",
+                "lang": "YARA Rules",
+                "code": "// yara my_rule.yar target_file_or_dir/\n// Evaluates strings + condition cleanly against files or memory\n# Key takeaway verified: yara -r rules.yar samples/",
+                "output": "Prints rule_name target_file when matched",
+                "lineByLine": [
+                  "Demonstrates combining the core What is YARA & How Scanning Works pattern with verified practice logic.",
+                  "Avoids pitfall: Running huge unindexed regex-heavy rules across terabytes without filesize caps. Fix: Always compile rules cleanly with yarac when scanning at scale.",
+                  "Applies best practice cleanly: Always compile rules cleanly with yarac when scanning at scale."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying What is YARA & How Scanning Works in day-to-day YARA Rules development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Running huge unindexed regex-heavy rules across terabytes without filesize caps. Fix: Always compile rules cleanly with yarac when scanning at scale.",
+              "Forgetting to re-test What is YARA & How Scanning Works behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Always compile rules cleanly with yarac when scanning at scale.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean What is YARA & How Scanning Works syntax with defensive checks, you make your YARA Rules code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In YARA Rules (What is YARA & How Scanning Works), which practice should you follow to avoid common mistakes?",
+            "solution": "yara -r rules.yar samples/"
           }
         ],
         "practicalTask": {
@@ -2282,6 +3677,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Strong YARA rules combine multiple specific indicators with file header and size constraints.",
             "practice": "What magic bytes at offset 0 identify a Windows PE executable (MZ) in YARA?",
+            "solution": "uint16(0) == 0x5A4D (little-endian 'MZ')."
+          },
+          {
+            "title": "Rule Structure (meta, strings, condition): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind meta, strings & condition Blocks. Here you practice applying Rule Structure (meta, strings, condition) reliably in YARA Rules, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real YARA Rules projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (meta, strings & condition Blocks) in this module",
+              "Basic familiarity with running or testing YARA Rules snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `rule ExampleRule {`.",
+              "Inspect the typical pitfall developers hit here: Writing a condition matching a single generic string like \"http://\", triggering thousands of false positives. Fix: Test every rule against a cleanware corpus (Windows System32 / benign scripts) before deploying.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "rule ExampleRule {\n  meta: author = \"Analyst\"\n  strings: $a = \"suspicious_cmd\" ascii\n  condition: uint16(0) == 0x5A4D and $a\n}",
+            "examples": [
+              {
+                "title": "Applied Rule Structure (meta, strings, condition) & Verification in YARA Rules",
+                "lang": "YARA Rules",
+                "code": "rule Suspicious_PS_Encoded_Script {\n    meta:\n        description = \"Detects scripts combining hidden window and encodedcommand\"\n        author = \"Techspace Sec\"\n        severity = \"medium\"\n    strings:\n        $ps = \"powershell\" nocase\n        $enc1 = \"-EncodedCommand\" nocase\n        $enc2 = \"-enc \" nocase\n        $hid = \"-WindowStyle Hidden\" nocase\n    condition:\n        filesize < 500KB and $ps and $hid and ($enc1 or $enc2)\n}\n\n# Applied check from practice:\nuint16(0) == 0x5A4D (little-endian 'MZ').",
+                "output": "Matches files under 500KB containing powershell + hidden window + encoded command flag.",
+                "lineByLine": [
+                  "Demonstrates combining the core meta, strings & condition Blocks pattern with verified practice logic.",
+                  "Avoids pitfall: Writing a condition matching a single generic string like \"http://\", triggering thousands of false positives. Fix: Test every rule against a cleanware corpus (Windows System32 / benign scripts) before deploying.",
+                  "Applies best practice cleanly: Test every rule against a cleanware corpus (Windows System32 / benign scripts) before deploying."
+                ]
+              }
+            ],
+            "useCases": [
+              "Malware triage & classification",
+              "SOC attachment scanning",
+              "Memory forensics (Volatility)"
+            ],
+            "commonErrors": [
+              "Writing a condition matching a single generic string like \"http://\", triggering thousands of false positives. Fix: Test every rule against a cleanware corpus (Windows System32 / benign scripts) before deploying.",
+              "Forgetting to re-test Rule Structure (meta, strings, condition) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Test every rule against a cleanware corpus (Windows System32 / benign scripts) before deploying.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Rule Structure (meta, strings, condition) syntax with defensive checks, you make your YARA Rules code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In YARA Rules (Rule Structure (meta, strings, condition)), which practice should you follow to avoid common mistakes?",
             "solution": "uint16(0) == 0x5A4D (little-endian 'MZ')."
           }
         ],
@@ -2353,6 +3793,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Text Strings & Modifiers (nocase, wide, ascii, fullword) lets you match ascii, utf-16le wide strings, and exact word boundaries in YARA Rules. Key rule to remember: Use 'fullword' on short strings like 'cmd' or 'run' to cut false positives.",
             "practice": "Modifier matching UTF-16LE strings?",
             "solution": "wide"
+          },
+          {
+            "title": "Text Strings & Modifiers (nocase, wide, ascii, fullword): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Text Strings & Modifiers (nocase, wide, ascii, fullword). Here you practice applying Text Strings & Modifiers (nocase, wide, ascii, fullword) reliably in YARA Rules, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real YARA Rules projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Text Strings & Modifiers (nocase, wide, ascii, fullword)) in this module",
+              "Basic familiarity with running or testing YARA Rules snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `strings:`.",
+              "Inspect the typical pitfall developers hit here: Using 'wide' without 'ascii' when a file could contain either. Fix: Use 'fullword' on short strings like 'cmd' or 'run' to cut false positives.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "strings:",
+            "examples": [
+              {
+                "title": "Applied Text Strings & Modifiers (nocase, wide, ascii, fullword) & Verification in YARA Rules",
+                "lang": "YARA Rules",
+                "code": "strings:\n  $w = \"powershell\" wide ascii nocase\n  $tok = \"cmd\" fullword\n# Key takeaway verified: wide",
+                "output": "Matches both UTF-8/ASCII and Windows UTF-16LE strings without matching 'scmd'.",
+                "lineByLine": [
+                  "Demonstrates combining the core Text Strings & Modifiers (nocase, wide, ascii, fullword) pattern with verified practice logic.",
+                  "Avoids pitfall: Using 'wide' without 'ascii' when a file could contain either. Fix: Use 'fullword' on short strings like 'cmd' or 'run' to cut false positives.",
+                  "Applies best practice cleanly: Use 'fullword' on short strings like 'cmd' or 'run' to cut false positives."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Text Strings & Modifiers (nocase, wide, ascii, fullword) in day-to-day YARA Rules development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Using 'wide' without 'ascii' when a file could contain either. Fix: Use 'fullword' on short strings like 'cmd' or 'run' to cut false positives.",
+              "Forgetting to re-test Text Strings & Modifiers (nocase, wide, ascii, fullword) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use 'fullword' on short strings like 'cmd' or 'run' to cut false positives.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Text Strings & Modifiers (nocase, wide, ascii, fullword) syntax with defensive checks, you make your YARA Rules code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In YARA Rules (Text Strings & Modifiers (nocase, wide, ascii, fullword)), which practice should you follow to avoid common mistakes?",
+            "solution": "wide"
           }
         ],
         "practicalTask": {
@@ -2423,6 +3908,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Hexadecimal Byte Patterns & Wildcards lets you match opcodes, magic headers, and byte gaps with ?? and [n-m] in YARA Rules. Key rule to remember: Keep jump ranges bounded like [0-16] for fast scanning.",
             "practice": "Hex magic bytes for PNG header?",
             "solution": "{ 89 50 4E 47 0D 0A 1A 0A }"
+          },
+          {
+            "title": "Hexadecimal Byte Patterns & Wildcards: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Hexadecimal Byte Patterns & Wildcards. Here you practice applying Hexadecimal Byte Patterns & Wildcards reliably in YARA Rules, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real YARA Rules projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Hexadecimal Byte Patterns & Wildcards) in this module",
+              "Basic familiarity with running or testing YARA Rules snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `strings:`.",
+              "Inspect the typical pitfall developers hit here: Writing unbounded { 4D 5A [*] 50 45 } wildcards (slow!). Fix: Keep jump ranges bounded like [0-16] for fast scanning.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "strings:",
+            "examples": [
+              {
+                "title": "Applied Hexadecimal Byte Patterns & Wildcards & Verification in YARA Rules",
+                "lang": "YARA Rules",
+                "code": "strings:\n  $mz = { 4D 5A ?? ?? }\n  $jump = { E8 [2-4] 83 C4 }\n\n# Applied check from practice:\n{ 89 50 4E 47 0D 0A 1A 0A }",
+                "output": "Matches 'MZ' header followed by any 2 bytes, or opcode with 2–4 byte gap.",
+                "lineByLine": [
+                  "Demonstrates combining the core Hexadecimal Byte Patterns & Wildcards pattern with verified practice logic.",
+                  "Avoids pitfall: Writing unbounded { 4D 5A [*] 50 45 } wildcards (slow!). Fix: Keep jump ranges bounded like [0-16] for fast scanning.",
+                  "Applies best practice cleanly: Keep jump ranges bounded like [0-16] for fast scanning."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Hexadecimal Byte Patterns & Wildcards in day-to-day YARA Rules development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Writing unbounded { 4D 5A [*] 50 45 } wildcards (slow!). Fix: Keep jump ranges bounded like [0-16] for fast scanning.",
+              "Forgetting to re-test Hexadecimal Byte Patterns & Wildcards behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Keep jump ranges bounded like [0-16] for fast scanning.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Hexadecimal Byte Patterns & Wildcards syntax with defensive checks, you make your YARA Rules code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In YARA Rules (Hexadecimal Byte Patterns & Wildcards), which practice should you follow to avoid common mistakes?",
+            "solution": "{ 89 50 4E 47 0D 0A 1A 0A }"
           }
         ],
         "practicalTask": {
@@ -2491,6 +4021,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Regular Expressions in YARA lets you use bounded /regex/ patterns for dynamic iocs and urls in YARA Rules. Key rule to remember: Combine 1 literal string + 1 regex in condition.",
             "practice": "Modifier making a YARA regex case-insensitive?",
+            "solution": "/pattern/i"
+          },
+          {
+            "title": "Regular Expressions in YARA: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Regular Expressions in YARA. Here you practice applying Regular Expressions in YARA reliably in YARA Rules, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real YARA Rules projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Regular Expressions in YARA) in this module",
+              "Basic familiarity with running or testing YARA Rules snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `strings:`.",
+              "Inspect the typical pitfall developers hit here: Writing unanchored /.+evil.+/ regexes that tank scanner speed. Fix: Combine 1 literal string + 1 regex in condition.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "strings:",
+            "examples": [
+              {
+                "title": "Applied Regular Expressions in YARA & Verification in YARA Rules",
+                "lang": "YARA Rules",
+                "code": "strings:\n  $ip = /\\b(10|192\\.168)\\.\\d{1,3}\\.\\d{1,3}\\b/\n# Key takeaway verified: /pattern/i",
+                "output": "Matches private IP ranges cleanly.",
+                "lineByLine": [
+                  "Demonstrates combining the core Regular Expressions in YARA pattern with verified practice logic.",
+                  "Avoids pitfall: Writing unanchored /.+evil.+/ regexes that tank scanner speed. Fix: Combine 1 literal string + 1 regex in condition.",
+                  "Applies best practice cleanly: Combine 1 literal string + 1 regex in condition."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Regular Expressions in YARA in day-to-day YARA Rules development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Writing unanchored /.+evil.+/ regexes that tank scanner speed. Fix: Combine 1 literal string + 1 regex in condition.",
+              "Forgetting to re-test Regular Expressions in YARA behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Combine 1 literal string + 1 regex in condition.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Regular Expressions in YARA syntax with defensive checks, you make your YARA Rules code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In YARA Rules (Regular Expressions in YARA), which practice should you follow to avoid common mistakes?",
             "solution": "/pattern/i"
           }
         ],
@@ -2561,6 +4136,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Boolean Conditions & 'of' Quantifiers lets you express thresholds cleanly using '2 of ($s*)', 'all of them', and 'none of' in YARA Rules. Key rule to remember: Prefer 3 of them / 2 of ($a*) thresholds for stronger confidence.",
             "practice": "Condition requiring at least 3 strings starting with $s?",
             "solution": "3 of ($s*)"
+          },
+          {
+            "title": "Boolean Conditions & 'of' Quantifiers: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Boolean Conditions & 'of' Quantifiers. Here you practice applying Boolean Conditions & 'of' Quantifiers reliably in YARA Rules, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real YARA Rules projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Boolean Conditions & 'of' Quantifiers) in this module",
+              "Basic familiarity with running or testing YARA Rules snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `condition:`.",
+              "Inspect the typical pitfall developers hit here: Writing 'any of them' on a rule with 10 weak strings. Fix: Prefer 3 of them / 2 of ($a*) thresholds for stronger confidence.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "condition:",
+            "examples": [
+              {
+                "title": "Applied Boolean Conditions & 'of' Quantifiers & Verification in YARA Rules",
+                "lang": "YARA Rules",
+                "code": "condition:\n  2 of ($api*) and not any of ($benign*)\n\n# Applied check from practice:\n3 of ($s*)",
+                "output": "Matches only when 2+ API indicators appear and zero benign markers match.",
+                "lineByLine": [
+                  "Demonstrates combining the core Boolean Conditions & 'of' Quantifiers pattern with verified practice logic.",
+                  "Avoids pitfall: Writing 'any of them' on a rule with 10 weak strings. Fix: Prefer 3 of them / 2 of ($a*) thresholds for stronger confidence.",
+                  "Applies best practice cleanly: Prefer 3 of them / 2 of ($a*) thresholds for stronger confidence."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Boolean Conditions & 'of' Quantifiers in day-to-day YARA Rules development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Writing 'any of them' on a rule with 10 weak strings. Fix: Prefer 3 of them / 2 of ($a*) thresholds for stronger confidence.",
+              "Forgetting to re-test Boolean Conditions & 'of' Quantifiers behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Prefer 3 of them / 2 of ($a*) thresholds for stronger confidence.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Boolean Conditions & 'of' Quantifiers syntax with defensive checks, you make your YARA Rules code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In YARA Rules (Boolean Conditions & 'of' Quantifiers), which practice should you follow to avoid common mistakes?",
+            "solution": "3 of ($s*)"
           }
         ],
         "practicalTask": {
@@ -2630,6 +4250,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Counts (#), Offsets (@) & Lengths (!) lets you check exact occurrence counts and file positions in YARA Rules. Key rule to remember: Use '$s at 0' or '$s in (0..1024)' for fast header-anchored checks.",
             "practice": "Syntax checking $hdr appears at byte offset 0?",
             "solution": "$hdr at 0"
+          },
+          {
+            "title": "Counts (#), Offsets (@) & Lengths (!): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Counts (#), Offsets (@) & Lengths (!). Here you practice applying Counts (#), Offsets (@) & Lengths (!) reliably in YARA Rules, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real YARA Rules projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Counts (#), Offsets (@) & Lengths (!)) in this module",
+              "Basic familiarity with running or testing YARA Rules snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `condition:`.",
+              "Inspect the typical pitfall developers hit here: Forgetting YARA @offsets are 1-indexed for match occurrences (@s[1]). Fix: Use '$s at 0' or '$s in (0..1024)' for fast header-anchored checks.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "condition:",
+            "examples": [
+              {
+                "title": "Applied Counts (#), Offsets (@) & Lengths (!) & Verification in YARA Rules",
+                "lang": "YARA Rules",
+                "code": "condition:\n  #url > 3 and @mz[1] == 0\n# Key takeaway verified: $hdr at 0",
+                "output": "Requires >3 occurrences of $url and $mz starting at byte offset 0.",
+                "lineByLine": [
+                  "Demonstrates combining the core Counts (#), Offsets (@) & Lengths (!) pattern with verified practice logic.",
+                  "Avoids pitfall: Forgetting YARA @offsets are 1-indexed for match occurrences (@s[1]). Fix: Use '$s at 0' or '$s in (0..1024)' for fast header-anchored checks.",
+                  "Applies best practice cleanly: Use '$s at 0' or '$s in (0..1024)' for fast header-anchored checks."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Counts (#), Offsets (@) & Lengths (!) in day-to-day YARA Rules development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Forgetting YARA @offsets are 1-indexed for match occurrences (@s[1]). Fix: Use '$s at 0' or '$s in (0..1024)' for fast header-anchored checks.",
+              "Forgetting to re-test Counts (#), Offsets (@) & Lengths (!) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use '$s at 0' or '$s in (0..1024)' for fast header-anchored checks.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Counts (#), Offsets (@) & Lengths (!) syntax with defensive checks, you make your YARA Rules code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In YARA Rules (Counts (#), Offsets (@) & Lengths (!)), which practice should you follow to avoid common mistakes?",
+            "solution": "$hdr at 0"
           }
         ],
         "practicalTask": {
@@ -2698,6 +4363,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "File Size & Magic Header Guards (uint16) lets you speed up scans by rejecting wrong file types/sizes early in YARA Rules. Key rule to remember: Put magic byte and filesize checks FIRST in condition!",
             "practice": "Little-endian uint16(0) value for 'MZ'?",
+            "solution": "0x5A4D"
+          },
+          {
+            "title": "File Size & Magic Header Guards (uint16): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind File Size & Magic Header Guards (uint16). Here you practice applying File Size & Magic Header Guards (uint16) reliably in YARA Rules, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real YARA Rules projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (File Size & Magic Header Guards (uint16)) in this module",
+              "Basic familiarity with running or testing YARA Rules snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `condition:`.",
+              "Inspect the typical pitfall developers hit here: Putting filesize check at the END of a slow regex condition. Fix: Put magic byte and filesize checks FIRST in condition!",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "condition:",
+            "examples": [
+              {
+                "title": "Applied File Size & Magic Header Guards (uint16) & Verification in YARA Rules",
+                "lang": "YARA Rules",
+                "code": "condition:\n  uint16(0) == 0x5A4D and filesize < 2MB\n# Key takeaway verified: 0x5A4D",
+                "output": "Only scans Windows PE executables under 2MB.",
+                "lineByLine": [
+                  "Demonstrates combining the core File Size & Magic Header Guards (uint16) pattern with verified practice logic.",
+                  "Avoids pitfall: Putting filesize check at the END of a slow regex condition. Fix: Put magic byte and filesize checks FIRST in condition!",
+                  "Applies best practice cleanly: Put magic byte and filesize checks FIRST in condition!"
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying File Size & Magic Header Guards (uint16) in day-to-day YARA Rules development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Putting filesize check at the END of a slow regex condition. Fix: Put magic byte and filesize checks FIRST in condition!",
+              "Forgetting to re-test File Size & Magic Header Guards (uint16) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Put magic byte and filesize checks FIRST in condition!",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean File Size & Magic Header Guards (uint16) syntax with defensive checks, you make your YARA Rules code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In YARA Rules (File Size & Magic Header Guards (uint16)), which practice should you follow to avoid common mistakes?",
             "solution": "0x5A4D"
           }
         ],
@@ -2769,6 +4479,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Built-in Modules: pe & elf lets you inspect pe sections, imports, timestamps, and imphash cleanly in YARA Rules. Key rule to remember: Check pe.number_of_sections or pe.entropy if available via math module.",
             "practice": "Module imported for Windows PE inspection?",
             "solution": "import \"pe\""
+          },
+          {
+            "title": "Built-in Modules: pe & elf: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Built-in Modules: pe & elf. Here you practice applying Built-in Modules: pe & elf reliably in YARA Rules, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real YARA Rules projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Built-in Modules: pe & elf) in this module",
+              "Basic familiarity with running or testing YARA Rules snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `import \"pe\"`.",
+              "Inspect the typical pitfall developers hit here: Forgetting `import \"pe\"` at the top of the file. Fix: Check pe.number_of_sections or pe.entropy if available via math module.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "import \"pe\"",
+            "examples": [
+              {
+                "title": "Applied Built-in Modules: pe & elf & Verification in YARA Rules",
+                "lang": "YARA Rules",
+                "code": "import \"pe\"\ncondition:\n  pe.is_pe and pe.imports(\"kernel32.dll\", \"VirtualAlloc\")\n# Key takeaway verified: import \"pe\"",
+                "output": "Detects PEs importing memory-allocation APIs cleanly.",
+                "lineByLine": [
+                  "Demonstrates combining the core Built-in Modules: pe & elf pattern with verified practice logic.",
+                  "Avoids pitfall: Forgetting `import \"pe\"` at the top of the file. Fix: Check pe.number_of_sections or pe.entropy if available via math module.",
+                  "Applies best practice cleanly: Check pe.number_of_sections or pe.entropy if available via math module."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Built-in Modules: pe & elf in day-to-day YARA Rules development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Forgetting `import \"pe\"` at the top of the file. Fix: Check pe.number_of_sections or pe.entropy if available via math module.",
+              "Forgetting to re-test Built-in Modules: pe & elf behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Check pe.number_of_sections or pe.entropy if available via math module.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Built-in Modules: pe & elf syntax with defensive checks, you make your YARA Rules code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In YARA Rules (Built-in Modules: pe & elf), which practice should you follow to avoid common mistakes?",
+            "solution": "import \"pe\""
           }
         ],
         "practicalTask": {
@@ -2838,6 +4593,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Math & Entropy Detection lets you spot packed or encrypted payloads using import \"math\" in YARA Rules. Key rule to remember: Check entropy per PE section rather than whole file.",
             "practice": "Maximum Shannon entropy per byte?",
+            "solution": "8.0"
+          },
+          {
+            "title": "Math & Entropy Detection: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Math & Entropy Detection. Here you practice applying Math & Entropy Detection reliably in YARA Rules, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real YARA Rules projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Math & Entropy Detection) in this module",
+              "Basic familiarity with running or testing YARA Rules snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `import \"math\"`.",
+              "Inspect the typical pitfall developers hit here: Alerting solely on entropy >= 7.0 (huge false positives on compressed files!). Fix: Check entropy per PE section rather than whole file.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "import \"math\"",
+            "examples": [
+              {
+                "title": "Applied Math & Entropy Detection & Verification in YARA Rules",
+                "lang": "YARA Rules",
+                "code": "import \"math\"\ncondition:\n  math.entropy(0, filesize) >= 7.2\n# Key takeaway verified: 8.0",
+                "output": "Flags high-entropy packed/encrypted files (max entropy = 8.0).",
+                "lineByLine": [
+                  "Demonstrates combining the core Math & Entropy Detection pattern with verified practice logic.",
+                  "Avoids pitfall: Alerting solely on entropy >= 7.0 (huge false positives on compressed files!). Fix: Check entropy per PE section rather than whole file.",
+                  "Applies best practice cleanly: Check entropy per PE section rather than whole file."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Math & Entropy Detection in day-to-day YARA Rules development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Alerting solely on entropy >= 7.0 (huge false positives on compressed files!). Fix: Check entropy per PE section rather than whole file.",
+              "Forgetting to re-test Math & Entropy Detection behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Check entropy per PE section rather than whole file.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Math & Entropy Detection syntax with defensive checks, you make your YARA Rules code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In YARA Rules (Math & Entropy Detection), which practice should you follow to avoid common mistakes?",
             "solution": "8.0"
           }
         ],
@@ -2909,6 +4709,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Hash Module & Exact IOC Matching lets you match md5/sha256 hashes natively inside yara in YARA Rules. Key rule to remember: Pair behavioral string/hex rules with hash allowlists.",
             "practice": "Module providing sha256/md5 in YARA?",
             "solution": "import \"hash\""
+          },
+          {
+            "title": "Hash Module & Exact IOC Matching: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Hash Module & Exact IOC Matching. Here you practice applying Hash Module & Exact IOC Matching reliably in YARA Rules, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real YARA Rules projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Hash Module & Exact IOC Matching) in this module",
+              "Basic familiarity with running or testing YARA Rules snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `import \"hash\"`.",
+              "Inspect the typical pitfall developers hit here: Relying only on hashes (1-byte recompile changes the hash completely!). Fix: Pair behavioral string/hex rules with hash allowlists.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "import \"hash\"",
+            "examples": [
+              {
+                "title": "Applied Hash Module & Exact IOC Matching & Verification in YARA Rules",
+                "lang": "YARA Rules",
+                "code": "import \"hash\"\ncondition:\n  hash.sha256(0, filesize) == \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\"\n# Key takeaway verified: import \"hash\"",
+                "output": "Matches exact empty-file SHA256 hash.",
+                "lineByLine": [
+                  "Demonstrates combining the core Hash Module & Exact IOC Matching pattern with verified practice logic.",
+                  "Avoids pitfall: Relying only on hashes (1-byte recompile changes the hash completely!). Fix: Pair behavioral string/hex rules with hash allowlists.",
+                  "Applies best practice cleanly: Pair behavioral string/hex rules with hash allowlists."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Hash Module & Exact IOC Matching in day-to-day YARA Rules development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Relying only on hashes (1-byte recompile changes the hash completely!). Fix: Pair behavioral string/hex rules with hash allowlists.",
+              "Forgetting to re-test Hash Module & Exact IOC Matching behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Pair behavioral string/hex rules with hash allowlists.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Hash Module & Exact IOC Matching syntax with defensive checks, you make your YARA Rules code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In YARA Rules (Hash Module & Exact IOC Matching), which practice should you follow to avoid common mistakes?",
+            "solution": "import \"hash\""
           }
         ],
         "practicalTask": {
@@ -2977,6 +4822,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Private Rules & Rule Reuse lets you organize helper conditions with 'private rule' blocks in YARA Rules. Key rule to remember: Put shared file-type helpers in private rules.",
             "practice": "Keyword hiding helper rule from match output?",
+            "solution": "private rule"
+          },
+          {
+            "title": "Private Rules & Rule Reuse: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Private Rules & Rule Reuse. Here you practice applying Private Rules & Rule Reuse reliably in YARA Rules, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real YARA Rules projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Private Rules & Rule Reuse) in this module",
+              "Basic familiarity with running or testing YARA Rules snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `private rule IsPE { condition: uint16(0) == 0x5A4D }`.",
+              "Inspect the typical pitfall developers hit here: Duplicating complex header checks across 50 rules. Fix: Put shared file-type helpers in private rules.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "private rule IsPE { condition: uint16(0) == 0x5A4D }",
+            "examples": [
+              {
+                "title": "Applied Private Rules & Rule Reuse & Verification in YARA Rules",
+                "lang": "YARA Rules",
+                "code": "private rule IsPE { condition: uint16(0) == 0x5A4D }\nrule Demo { condition: IsPE and filesize < 1MB }\n# Key takeaway verified: private rule",
+                "output": "Reuses IsPE cleanly without emitting noisy 'IsPE' match alerts.",
+                "lineByLine": [
+                  "Demonstrates combining the core Private Rules & Rule Reuse pattern with verified practice logic.",
+                  "Avoids pitfall: Duplicating complex header checks across 50 rules. Fix: Put shared file-type helpers in private rules.",
+                  "Applies best practice cleanly: Put shared file-type helpers in private rules."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Private Rules & Rule Reuse in day-to-day YARA Rules development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Duplicating complex header checks across 50 rules. Fix: Put shared file-type helpers in private rules.",
+              "Forgetting to re-test Private Rules & Rule Reuse behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Put shared file-type helpers in private rules.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Private Rules & Rule Reuse syntax with defensive checks, you make your YARA Rules code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In YARA Rules (Private Rules & Rule Reuse), which practice should you follow to avoid common mistakes?",
             "solution": "private rule"
           }
         ],
@@ -3047,6 +4937,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Performance Optimization & Atom Selection lets you write fast 4+ byte literal atoms so yara's aho-corasick engine flies in YARA Rules. Key rule to remember: Watch yara warnings for 'too many matches' or 'slowing down scanning'.",
             "practice": "Why avoid 2-byte literal strings in YARA?",
             "solution": "They match everywhere in binary data and slow down scanning."
+          },
+          {
+            "title": "Performance Optimization & Atom Selection: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Performance Optimization & Atom Selection. Here you practice applying Performance Optimization & Atom Selection reliably in YARA Rules, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real YARA Rules projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Performance Optimization & Atom Selection) in this module",
+              "Basic familiarity with running or testing YARA Rules snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `// Avoid short 2-byte strings like $a = \"ab\" or short hex { 00 01 }`.",
+              "Inspect the typical pitfall developers hit here: Using 2-character strings with wildcards. Fix: Watch yara warnings for 'too many matches' or 'slowing down scanning'.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "// Avoid short 2-byte strings like $a = \"ab\" or short hex { 00 01 }",
+            "examples": [
+              {
+                "title": "Applied Performance Optimization & Atom Selection & Verification in YARA Rules",
+                "lang": "YARA Rules",
+                "code": "// Avoid short 2-byte strings like $a = \"ab\" or short hex { 00 01 }\n// Prefer 6+ unique literal bytes so YARA scans at GB/sec\n# Key takeaway verified: They match everywhere in binary data and slow down scanning.",
+                "output": "Avoids excessive condition re-evaluations.",
+                "lineByLine": [
+                  "Demonstrates combining the core Performance Optimization & Atom Selection pattern with verified practice logic.",
+                  "Avoids pitfall: Using 2-character strings with wildcards. Fix: Watch yara warnings for 'too many matches' or 'slowing down scanning'.",
+                  "Applies best practice cleanly: Watch yara warnings for 'too many matches' or 'slowing down scanning'."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Performance Optimization & Atom Selection in day-to-day YARA Rules development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Using 2-character strings with wildcards. Fix: Watch yara warnings for 'too many matches' or 'slowing down scanning'.",
+              "Forgetting to re-test Performance Optimization & Atom Selection behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Watch yara warnings for 'too many matches' or 'slowing down scanning'.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Performance Optimization & Atom Selection syntax with defensive checks, you make your YARA Rules code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In YARA Rules (Performance Optimization & Atom Selection), which practice should you follow to avoid common mistakes?",
+            "solution": "They match everywhere in binary data and slow down scanning."
           }
         ],
         "practicalTask": {
@@ -3115,6 +5050,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "False-Positive Testing & Corpus Validation lets you verify rules against benign os/app corpora before production in YARA Rules. Key rule to remember: Run CI checks against a cleanware test directory.",
             "practice": "First test step after writing any YARA rule?",
+            "solution": "Scan a cleanware corpus to verify zero false positives."
+          },
+          {
+            "title": "False-Positive Testing & Corpus Validation: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind False-Positive Testing & Corpus Validation. Here you practice applying False-Positive Testing & Corpus Validation reliably in YARA Rules, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real YARA Rules projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (False-Positive Testing & Corpus Validation) in this module",
+              "Basic familiarity with running or testing YARA Rules snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `// Test against benign corpus: yara -r rules.yar /usr/bin/`.",
+              "Inspect the typical pitfall developers hit here: Deploying untested rules directly into EDR blocking mode. Fix: Run CI checks against a cleanware test directory.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "// Test against benign corpus: yara -r rules.yar /usr/bin/",
+            "examples": [
+              {
+                "title": "Applied False-Positive Testing & Corpus Validation & Verification in YARA Rules",
+                "lang": "YARA Rules",
+                "code": "// Test against benign corpus: yara -r rules.yar /usr/bin/\n// Goal: 0 hits on benign files, 100% hits on target family\n# Key takeaway verified: Scan a cleanware corpus to verify zero false positives.",
+                "output": "Catches noisy rules before paging SOC analysts at 3 AM.",
+                "lineByLine": [
+                  "Demonstrates combining the core False-Positive Testing & Corpus Validation pattern with verified practice logic.",
+                  "Avoids pitfall: Deploying untested rules directly into EDR blocking mode. Fix: Run CI checks against a cleanware test directory.",
+                  "Applies best practice cleanly: Run CI checks against a cleanware test directory."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying False-Positive Testing & Corpus Validation in day-to-day YARA Rules development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Deploying untested rules directly into EDR blocking mode. Fix: Run CI checks against a cleanware test directory.",
+              "Forgetting to re-test False-Positive Testing & Corpus Validation behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Run CI checks against a cleanware test directory.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean False-Positive Testing & Corpus Validation syntax with defensive checks, you make your YARA Rules code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In YARA Rules (False-Positive Testing & Corpus Validation), which practice should you follow to avoid common mistakes?",
             "solution": "Scan a cleanware corpus to verify zero false positives."
           }
         ],
@@ -3186,6 +5166,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Automating Scans with yara-python lets you integrate yara rules into python triage pipelines in YARA Rules. Key rule to remember: Pass timeout= to rules.match() so pathological files never hang workers.",
             "practice": "Python binding package for YARA?",
+            "solution": "yara-python"
+          },
+          {
+            "title": "Automating Scans with yara-python: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Automating Scans with yara-python. Here you practice applying Automating Scans with yara-python reliably in YARA Rules, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real YARA Rules projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Automating Scans with yara-python) in this module",
+              "Basic familiarity with running or testing YARA Rules snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `# import yara`.",
+              "Inspect the typical pitfall developers hit here: Recompiling .yar files inside a per-file loop. Fix: Pass timeout= to rules.match() so pathological files never hang workers.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "# import yara",
+            "examples": [
+              {
+                "title": "Applied Automating Scans with yara-python & Verification in YARA Rules",
+                "lang": "YARA Rules",
+                "code": "# import yara\n# rules = yara.compile(filepath='rules.yar')\n# matches = rules.match('sample.bin')\nprint('Use yara-python with timeout=10 for automated pipelines')\n# Key takeaway verified: yara-python",
+                "output": "Use yara-python with timeout=10 for automated pipelines",
+                "lineByLine": [
+                  "Demonstrates combining the core Automating Scans with yara-python pattern with verified practice logic.",
+                  "Avoids pitfall: Recompiling .yar files inside a per-file loop. Fix: Pass timeout= to rules.match() so pathological files never hang workers.",
+                  "Applies best practice cleanly: Pass timeout= to rules.match() so pathological files never hang workers."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Automating Scans with yara-python in day-to-day YARA Rules development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Recompiling .yar files inside a per-file loop. Fix: Pass timeout= to rules.match() so pathological files never hang workers.",
+              "Forgetting to re-test Automating Scans with yara-python behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Pass timeout= to rules.match() so pathological files never hang workers.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Automating Scans with yara-python syntax with defensive checks, you make your YARA Rules code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In YARA Rules (Automating Scans with yara-python), which practice should you follow to avoid common mistakes?",
             "solution": "yara-python"
           }
         ],
@@ -3301,6 +5326,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "What is Sigma & SIEM Portability lets you write vendor-neutral log detection rules once, convert anywhere in Sigma Rules. Key rule to remember: Check SigmaHQ repository for thousands of peer-reviewed examples.",
             "practice": "Main file format used by Sigma rules?",
             "solution": "YAML"
+          },
+          {
+            "title": "What is Sigma & SIEM Portability: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind What is Sigma & SIEM Portability. Here you practice applying What is Sigma & SIEM Portability reliably in Sigma Rules, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Sigma Rules projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (What is Sigma & SIEM Portability) in this module",
+              "Basic familiarity with running or testing Sigma Rules snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `# Sigma YAML -> Splunk SPL | Elastic KQL | Microsoft Sentinel KQL`.",
+              "Inspect the typical pitfall developers hit here: Locking detection knowledge inside proprietary SIEM syntax. Fix: Check SigmaHQ repository for thousands of peer-reviewed examples.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "# Sigma YAML -> Splunk SPL | Elastic KQL | Microsoft Sentinel KQL",
+            "examples": [
+              {
+                "title": "Applied What is Sigma & SIEM Portability & Verification in Sigma Rules",
+                "lang": "Sigma Rules",
+                "code": "# Sigma YAML -> Splunk SPL | Elastic KQL | Microsoft Sentinel KQL\n# Write once, detect across any SIEM!\n# Key takeaway verified: YAML",
+                "output": "Eliminates rewriting detections per SIEM tool",
+                "lineByLine": [
+                  "Demonstrates combining the core What is Sigma & SIEM Portability pattern with verified practice logic.",
+                  "Avoids pitfall: Locking detection knowledge inside proprietary SIEM syntax. Fix: Check SigmaHQ repository for thousands of peer-reviewed examples.",
+                  "Applies best practice cleanly: Check SigmaHQ repository for thousands of peer-reviewed examples."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying What is Sigma & SIEM Portability in day-to-day Sigma Rules development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Locking detection knowledge inside proprietary SIEM syntax. Fix: Check SigmaHQ repository for thousands of peer-reviewed examples.",
+              "Forgetting to re-test What is Sigma & SIEM Portability behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Check SigmaHQ repository for thousands of peer-reviewed examples.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean What is Sigma & SIEM Portability syntax with defensive checks, you make your Sigma Rules code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Sigma Rules (What is Sigma & SIEM Portability), which practice should you follow to avoid common mistakes?",
+            "solution": "YAML"
           }
         ],
         "practicalTask": {
@@ -3367,6 +5437,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Sigma YAML expresses portable SIEM detections with selection and filter blocks.",
             "practice": "How do you exclude a known admin user 'svc_backup' in a Sigma condition?",
+            "solution": "Add filter_admin: { User: 'svc_backup' } and set condition: selection and not filter_admin."
+          },
+          {
+            "title": "Sigma Rule Anatomy (metadata & logsource): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind logsource, selection & condition: selection and not filter. Here you practice applying Sigma Rule Anatomy (metadata & logsource) reliably in Sigma Rules, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Sigma Rules projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (logsource, selection & condition: selection and not filter) in this module",
+              "Basic familiarity with running or testing Sigma Rules snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `detection:`.",
+              "Inspect the typical pitfall developers hit here: Forgetting filter exclusions, flooding SOC analysts with false-positive alerts. Fix: Tag MITRE ATT&CK techniques (tags: attack.t1105) and document falsepositives.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "detection:\n  selection:\n    Image|endswith: '\\whoami.exe'\n  condition: selection",
+            "examples": [
+              {
+                "title": "Applied Sigma Rule Anatomy (metadata & logsource) & Verification in Sigma Rules",
+                "lang": "Sigma Rules",
+                "code": "title: Certutil File Download Attempt\nid: 7a1b2c3d-1111-4444-8888-abcdef123456\nstatus: test\nlogsource:\n    category: process_creation\n    product: windows\ndetection:\n    selection:\n        Image|endswith: '\\certutil.exe'\n        CommandLine|contains:\n            - '-urlcache'\n            - '-split'\n    condition: selection\nlevel: high\n\n# Applied check from practice:\nAdd filter_admin: { User: 'svc_backup' } and set condition: selection and not filter_admin.",
+                "output": "Triggers a high-severity alert whenever certutil.exe runs with -urlcache or -split.",
+                "lineByLine": [
+                  "Demonstrates combining the core logsource, selection & condition: selection and not filter pattern with verified practice logic.",
+                  "Avoids pitfall: Forgetting filter exclusions, flooding SOC analysts with false-positive alerts. Fix: Tag MITRE ATT&CK techniques (tags: attack.t1105) and document falsepositives.",
+                  "Applies best practice cleanly: Tag MITRE ATT&CK techniques (tags: attack.t1105) and document falsepositives."
+                ]
+              }
+            ],
+            "useCases": [
+              "SIEM detection engineering",
+              "MITRE ATT&CK coverage",
+              "SOC alert tuning"
+            ],
+            "commonErrors": [
+              "Forgetting filter exclusions, flooding SOC analysts with false-positive alerts. Fix: Tag MITRE ATT&CK techniques (tags: attack.t1105) and document falsepositives.",
+              "Forgetting to re-test Sigma Rule Anatomy (metadata & logsource) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Tag MITRE ATT&CK techniques (tags: attack.t1105) and document falsepositives.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Sigma Rule Anatomy (metadata & logsource) syntax with defensive checks, you make your Sigma Rules code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Sigma Rules (Sigma Rule Anatomy (metadata & logsource)), which practice should you follow to avoid common mistakes?",
             "solution": "Add filter_admin: { User: 'svc_backup' } and set condition: selection and not filter_admin."
           }
         ],
@@ -3437,6 +5552,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Logsource Categories & Products lets you target process_creation, network_connection, dns_query, or webserver logs in Sigma Rules. Key rule to remember: Follow official Sigma taxonomy for field and logsource names.",
             "practice": "Logsource category for new process launches?",
+            "solution": "process_creation"
+          },
+          {
+            "title": "Logsource Categories & Products: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Logsource Categories & Products. Here you practice applying Logsource Categories & Products reliably in Sigma Rules, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Sigma Rules projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Logsource Categories & Products) in this module",
+              "Basic familiarity with running or testing Sigma Rules snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `logsource:`.",
+              "Inspect the typical pitfall developers hit here: Inventing non-standard logsource category names. Fix: Follow official Sigma taxonomy for field and logsource names.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "logsource:",
+            "examples": [
+              {
+                "title": "Applied Logsource Categories & Products & Verification in Sigma Rules",
+                "lang": "Sigma Rules",
+                "code": "logsource:\n  category: process_creation\n  product: windows\n# Key takeaway verified: process_creation",
+                "output": "Maps cleanly to Sysmon Event ID 1 or Defender DeviceProcessEvents.",
+                "lineByLine": [
+                  "Demonstrates combining the core Logsource Categories & Products pattern with verified practice logic.",
+                  "Avoids pitfall: Inventing non-standard logsource category names. Fix: Follow official Sigma taxonomy for field and logsource names.",
+                  "Applies best practice cleanly: Follow official Sigma taxonomy for field and logsource names."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Logsource Categories & Products in day-to-day Sigma Rules development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Inventing non-standard logsource category names. Fix: Follow official Sigma taxonomy for field and logsource names.",
+              "Forgetting to re-test Logsource Categories & Products behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Follow official Sigma taxonomy for field and logsource names.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Logsource Categories & Products syntax with defensive checks, you make your Sigma Rules code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Sigma Rules (Logsource Categories & Products), which practice should you follow to avoid common mistakes?",
             "solution": "process_creation"
           }
         ],
@@ -3510,6 +5670,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Selection Blocks & Field Lists lets you combine and (different fields) and or (lists under one field) in Sigma Rules. Key rule to remember: Keep selections readable by naming them selection_img, selection_cli.",
             "practice": "Boolean logic among multiple keys in one selection map?",
             "solution": "AND"
+          },
+          {
+            "title": "Selection Blocks & Field Lists: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Selection Blocks & Field Lists. Here you practice applying Selection Blocks & Field Lists reliably in Sigma Rules, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Sigma Rules projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Selection Blocks & Field Lists) in this module",
+              "Basic familiarity with running or testing Sigma Rules snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `detection:`.",
+              "Inspect the typical pitfall developers hit here: Thinking a list under one key requires ALL items to match. Fix: Keep selections readable by naming them selection_img, selection_cli.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "detection:",
+            "examples": [
+              {
+                "title": "Applied Selection Blocks & Field Lists & Verification in Sigma Rules",
+                "lang": "Sigma Rules",
+                "code": "detection:\n  selection:\n    Image|endswith: '\\cmd.exe'\n    CommandLine|contains: ['/c ', '/k ']\n  condition: selection\n# Key takeaway verified: AND",
+                "output": "Matches cmd.exe launched with either /c or /k.",
+                "lineByLine": [
+                  "Demonstrates combining the core Selection Blocks & Field Lists pattern with verified practice logic.",
+                  "Avoids pitfall: Thinking a list under one key requires ALL items to match. Fix: Keep selections readable by naming them selection_img, selection_cli.",
+                  "Applies best practice cleanly: Keep selections readable by naming them selection_img, selection_cli."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Selection Blocks & Field Lists in day-to-day Sigma Rules development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Thinking a list under one key requires ALL items to match. Fix: Keep selections readable by naming them selection_img, selection_cli.",
+              "Forgetting to re-test Selection Blocks & Field Lists behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Keep selections readable by naming them selection_img, selection_cli.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Selection Blocks & Field Lists syntax with defensive checks, you make your Sigma Rules code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Sigma Rules (Selection Blocks & Field Lists), which practice should you follow to avoid common mistakes?",
+            "solution": "AND"
           }
         ],
         "practicalTask": {
@@ -3580,6 +5785,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Value Modifiers (|contains, |startswith, |endswith, |all) lets you control exact substring, prefix, suffix, and all-match behavior in Sigma Rules. Key rule to remember: Use |endswith for Windows binary paths regardless of install drive.",
             "practice": "Modifier requiring every list value to match?",
             "solution": "|all"
+          },
+          {
+            "title": "Value Modifiers (|contains, |startswith, |endswith, |all): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Value Modifiers (|contains, |startswith, |endswith, |all). Here you practice applying Value Modifiers (|contains, |startswith, |endswith, |all) reliably in Sigma Rules, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Sigma Rules projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Value Modifiers (|contains, |startswith, |endswith, |all)) in this module",
+              "Basic familiarity with running or testing Sigma Rules snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `CommandLine|contains|all:`.",
+              "Inspect the typical pitfall developers hit here: Using |contains without |all when you needed all flags present. Fix: Use |endswith for Windows binary paths regardless of install drive.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "CommandLine|contains|all:",
+            "examples": [
+              {
+                "title": "Applied Value Modifiers (|contains, |startswith, |endswith, |all) & Verification in Sigma Rules",
+                "lang": "Sigma Rules",
+                "code": "CommandLine|contains|all:\n  - 'Invoke-WebRequest'\n  - '-OutFile'\n# Key takeaway verified: |all",
+                "output": "Matches only when CommandLine contains BOTH strings.",
+                "lineByLine": [
+                  "Demonstrates combining the core Value Modifiers (|contains, |startswith, |endswith, |all) pattern with verified practice logic.",
+                  "Avoids pitfall: Using |contains without |all when you needed all flags present. Fix: Use |endswith for Windows binary paths regardless of install drive.",
+                  "Applies best practice cleanly: Use |endswith for Windows binary paths regardless of install drive."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Value Modifiers (|contains, |startswith, |endswith, |all) in day-to-day Sigma Rules development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Using |contains without |all when you needed all flags present. Fix: Use |endswith for Windows binary paths regardless of install drive.",
+              "Forgetting to re-test Value Modifiers (|contains, |startswith, |endswith, |all) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use |endswith for Windows binary paths regardless of install drive.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Value Modifiers (|contains, |startswith, |endswith, |all) syntax with defensive checks, you make your Sigma Rules code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Sigma Rules (Value Modifiers (|contains, |startswith, |endswith, |all)), which practice should you follow to avoid common mistakes?",
+            "solution": "|all"
           }
         ],
         "practicalTask": {
@@ -3647,6 +5897,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Regex (|re) & Base64 Modifiers lets you match complex patterns or base64-encoded payloads cleanly in Sigma Rules. Key rule to remember: Keep regex modifiers simple without catastrophic backtracking.",
             "practice": "Sigma modifier matching 3 Base64 byte offsets automatically?",
+            "solution": "|base64offset"
+          },
+          {
+            "title": "Regex (|re) & Base64 Modifiers: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Regex (|re) & Base64 Modifiers. Here you practice applying Regex (|re) & Base64 Modifiers reliably in Sigma Rules, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Sigma Rules projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Regex (|re) & Base64 Modifiers) in this module",
+              "Basic familiarity with running or testing Sigma Rules snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `CommandLine|base64offset|contains: 'IEX'`.",
+              "Inspect the typical pitfall developers hit here: Using slow |re regexes when simple |contains or |endswith works. Fix: Keep regex modifiers simple without catastrophic backtracking.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "CommandLine|base64offset|contains: 'IEX'",
+            "examples": [
+              {
+                "title": "Applied Regex (|re) & Base64 Modifiers & Verification in Sigma Rules",
+                "lang": "Sigma Rules",
+                "code": "CommandLine|base64offset|contains: 'IEX'\n# Key takeaway verified: |base64offset",
+                "output": "Automatically generates the 3 shifted Base64 variants of 'IEX'!",
+                "lineByLine": [
+                  "Demonstrates combining the core Regex (|re) & Base64 Modifiers pattern with verified practice logic.",
+                  "Avoids pitfall: Using slow |re regexes when simple |contains or |endswith works. Fix: Keep regex modifiers simple without catastrophic backtracking.",
+                  "Applies best practice cleanly: Keep regex modifiers simple without catastrophic backtracking."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Regex (|re) & Base64 Modifiers in day-to-day Sigma Rules development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Using slow |re regexes when simple |contains or |endswith works. Fix: Keep regex modifiers simple without catastrophic backtracking.",
+              "Forgetting to re-test Regex (|re) & Base64 Modifiers behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Keep regex modifiers simple without catastrophic backtracking.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Regex (|re) & Base64 Modifiers syntax with defensive checks, you make your Sigma Rules code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Sigma Rules (Regex (|re) & Base64 Modifiers), which practice should you follow to avoid common mistakes?",
             "solution": "|base64offset"
           }
         ],
@@ -3716,6 +6011,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Conditions & Exclusions (and not filter) lets you suppress known benign admin tools cleanly without losing visibility in Sigma Rules. Key rule to remember: Narrow filters as tightly as possible (Image + ParentImage + User).",
             "practice": "Condition combining selection while excluding filter_admin?",
             "solution": "selection and not filter_admin"
+          },
+          {
+            "title": "Conditions & Exclusions (and not filter): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Conditions & Exclusions (and not filter). Here you practice applying Conditions & Exclusions (and not filter) reliably in Sigma Rules, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Sigma Rules projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Conditions & Exclusions (and not filter)) in this module",
+              "Basic familiarity with running or testing Sigma Rules snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `condition: selection and not 1 of filter_*`.",
+              "Inspect the typical pitfall developers hit here: Excluding an entire process name globally (filter specific parent+user pairs!). Fix: Narrow filters as tightly as possible (Image + ParentImage + User).",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "condition: selection and not 1 of filter_*",
+            "examples": [
+              {
+                "title": "Applied Conditions & Exclusions (and not filter) & Verification in Sigma Rules",
+                "lang": "Sigma Rules",
+                "code": "condition: selection and not 1 of filter_*\n# Key takeaway verified: selection and not filter_admin",
+                "output": "Triggers only when selection matches and no exclusion filter matches.",
+                "lineByLine": [
+                  "Demonstrates combining the core Conditions & Exclusions (and not filter) pattern with verified practice logic.",
+                  "Avoids pitfall: Excluding an entire process name globally (filter specific parent+user pairs!). Fix: Narrow filters as tightly as possible (Image + ParentImage + User).",
+                  "Applies best practice cleanly: Narrow filters as tightly as possible (Image + ParentImage + User)."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Conditions & Exclusions (and not filter) in day-to-day Sigma Rules development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Excluding an entire process name globally (filter specific parent+user pairs!). Fix: Narrow filters as tightly as possible (Image + ParentImage + User).",
+              "Forgetting to re-test Conditions & Exclusions (and not filter) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Narrow filters as tightly as possible (Image + ParentImage + User).",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Conditions & Exclusions (and not filter) syntax with defensive checks, you make your Sigma Rules code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Sigma Rules (Conditions & Exclusions (and not filter)), which practice should you follow to avoid common mistakes?",
+            "solution": "selection and not filter_admin"
           }
         ],
         "practicalTask": {
@@ -3783,6 +6123,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Wildcard Quantifiers (1 of / all of) lets you scale multi-selection conditions cleanly in Sigma Rules. Key rule to remember: Never write 'all of them' if filters live in detection:!",
             "practice": "Why avoid '1 of them' when filter_* blocks exist?",
+            "solution": "'them' includes filters too; use '1 of selection_*'."
+          },
+          {
+            "title": "Wildcard Quantifiers (1 of / all of): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Wildcard Quantifiers (1 of / all of). Here you practice applying Wildcard Quantifiers (1 of / all of) reliably in Sigma Rules, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Sigma Rules projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Wildcard Quantifiers (1 of / all of)) in this module",
+              "Basic familiarity with running or testing Sigma Rules snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `condition: selection_base and 1 of selection_flag_*`.",
+              "Inspect the typical pitfall developers hit here: Using '1 of them' when 'filter_*' rules also exist in detection! (always scope to selection_*!). Fix: Never write 'all of them' if filters live in detection:!",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "condition: selection_base and 1 of selection_flag_*",
+            "examples": [
+              {
+                "title": "Applied Wildcard Quantifiers (1 of / all of) & Verification in Sigma Rules",
+                "lang": "Sigma Rules",
+                "code": "condition: selection_base and 1 of selection_flag_*\n\n# Applied check from practice:\n'them' includes filters too; use '1 of selection_*'.",
+                "output": "Matches base selection plus any flagged variant.",
+                "lineByLine": [
+                  "Demonstrates combining the core Wildcard Quantifiers (1 of / all of) pattern with verified practice logic.",
+                  "Avoids pitfall: Using '1 of them' when 'filter_*' rules also exist in detection! (always scope to selection_*!). Fix: Never write 'all of them' if filters live in detection:!",
+                  "Applies best practice cleanly: Never write 'all of them' if filters live in detection:!"
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Wildcard Quantifiers (1 of / all of) in day-to-day Sigma Rules development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Using '1 of them' when 'filter_*' rules also exist in detection! (always scope to selection_*!). Fix: Never write 'all of them' if filters live in detection:!",
+              "Forgetting to re-test Wildcard Quantifiers (1 of / all of) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Never write 'all of them' if filters live in detection:!",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Wildcard Quantifiers (1 of / all of) syntax with defensive checks, you make your Sigma Rules code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Sigma Rules (Wildcard Quantifiers (1 of / all of)), which practice should you follow to avoid common mistakes?",
             "solution": "'them' includes filters too; use '1 of selection_*'."
           }
         ],
@@ -3852,6 +6237,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Timeframes & Aggregation (count / near) lets you detect brute-force bursts or multi-event sequences in Sigma Rules. Key rule to remember: Check whether your target SIEM converter supports Sigma correlations.",
             "practice": "Keyword specifying the sliding window duration?",
+            "solution": "timeframe"
+          },
+          {
+            "title": "Timeframes & Aggregation (count / near): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Timeframes & Aggregation (count / near). Here you practice applying Timeframes & Aggregation (count / near) reliably in Sigma Rules, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Sigma Rules projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Timeframes & Aggregation (count / near)) in this module",
+              "Basic familiarity with running or testing Sigma Rules snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `condition: selection | count(User) by SourceIp > 10`.",
+              "Inspect the typical pitfall developers hit here: Setting unrealistic timeframes or forgetting 'by' grouping fields. Fix: Check whether your target SIEM converter supports Sigma correlations.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "condition: selection | count(User) by SourceIp > 10",
+            "examples": [
+              {
+                "title": "Applied Timeframes & Aggregation (count / near) & Verification in Sigma Rules",
+                "lang": "Sigma Rules",
+                "code": "condition: selection | count(User) by SourceIp > 10\ntimeframe: 5m\n# Key takeaway verified: timeframe",
+                "output": "Alerts when 10+ distinct users fail login from one IP within 5 minutes.",
+                "lineByLine": [
+                  "Demonstrates combining the core Timeframes & Aggregation (count / near) pattern with verified practice logic.",
+                  "Avoids pitfall: Setting unrealistic timeframes or forgetting 'by' grouping fields. Fix: Check whether your target SIEM converter supports Sigma correlations.",
+                  "Applies best practice cleanly: Check whether your target SIEM converter supports Sigma correlations."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Timeframes & Aggregation (count / near) in day-to-day Sigma Rules development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Setting unrealistic timeframes or forgetting 'by' grouping fields. Fix: Check whether your target SIEM converter supports Sigma correlations.",
+              "Forgetting to re-test Timeframes & Aggregation (count / near) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Check whether your target SIEM converter supports Sigma correlations.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Timeframes & Aggregation (count / near) syntax with defensive checks, you make your Sigma Rules code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Sigma Rules (Timeframes & Aggregation (count / near)), which practice should you follow to avoid common mistakes?",
             "solution": "timeframe"
           }
         ],
@@ -3923,6 +6353,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Mapping MITRE ATT&CK Tags lets you tag techniques cleanly for coverage gap tracking in Sigma Rules. Key rule to remember: Always lowercase tag strings in Sigma YAML.",
             "practice": "Prefix for MITRE ATT&CK tags in Sigma?",
             "solution": "attack."
+          },
+          {
+            "title": "Mapping MITRE ATT&CK Tags: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Mapping MITRE ATT&CK Tags. Here you practice applying Mapping MITRE ATT&CK Tags reliably in Sigma Rules, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Sigma Rules projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Mapping MITRE ATT&CK Tags) in this module",
+              "Basic familiarity with running or testing Sigma Rules snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `tags:`.",
+              "Inspect the typical pitfall developers hit here: Tagging inaccurate T-codes without checking attack.mitre.org. Fix: Always lowercase tag strings in Sigma YAML.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "tags:",
+            "examples": [
+              {
+                "title": "Applied Mapping MITRE ATT&CK Tags & Verification in Sigma Rules",
+                "lang": "Sigma Rules",
+                "code": "tags:\n  - attack.execution\n  - attack.t1059.001\n# Key takeaway verified: attack.",
+                "output": "Maps rule to Execution -> PowerShell in ATT&CK Navigator.",
+                "lineByLine": [
+                  "Demonstrates combining the core Mapping MITRE ATT&CK Tags pattern with verified practice logic.",
+                  "Avoids pitfall: Tagging inaccurate T-codes without checking attack.mitre.org. Fix: Always lowercase tag strings in Sigma YAML.",
+                  "Applies best practice cleanly: Always lowercase tag strings in Sigma YAML."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Mapping MITRE ATT&CK Tags in day-to-day Sigma Rules development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Tagging inaccurate T-codes without checking attack.mitre.org. Fix: Always lowercase tag strings in Sigma YAML.",
+              "Forgetting to re-test Mapping MITRE ATT&CK Tags behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Always lowercase tag strings in Sigma YAML.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Mapping MITRE ATT&CK Tags syntax with defensive checks, you make your Sigma Rules code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Sigma Rules (Mapping MITRE ATT&CK Tags), which practice should you follow to avoid common mistakes?",
+            "solution": "attack."
           }
         ],
         "practicalTask": {
@@ -3991,6 +6466,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Severity Levels & Status Lifecycle lets you classify informational, low, medium, high, and critical alerts in Sigma Rules. Key rule to remember: Document clear falsepositives and references URLs.",
             "practice": "Initial status for newly written unverified rules?",
+            "solution": "experimental / test"
+          },
+          {
+            "title": "Severity Levels & Status Lifecycle: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Severity Levels & Status Lifecycle. Here you practice applying Severity Levels & Status Lifecycle reliably in Sigma Rules, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Sigma Rules projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Severity Levels & Status Lifecycle) in this module",
+              "Basic familiarity with running or testing Sigma Rules snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `status: test`.",
+              "Inspect the typical pitfall developers hit here: Marking every single informational log rule as 'critical'. Fix: Document clear falsepositives and references URLs.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "status: test",
+            "examples": [
+              {
+                "title": "Applied Severity Levels & Status Lifecycle & Verification in Sigma Rules",
+                "lang": "Sigma Rules",
+                "code": "status: test\nlevel: high\n# Key takeaway verified: experimental / test",
+                "output": "Indicates rule is in testing phase with high alert priority.",
+                "lineByLine": [
+                  "Demonstrates combining the core Severity Levels & Status Lifecycle pattern with verified practice logic.",
+                  "Avoids pitfall: Marking every single informational log rule as 'critical'. Fix: Document clear falsepositives and references URLs.",
+                  "Applies best practice cleanly: Document clear falsepositives and references URLs."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Severity Levels & Status Lifecycle in day-to-day Sigma Rules development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Marking every single informational log rule as 'critical'. Fix: Document clear falsepositives and references URLs.",
+              "Forgetting to re-test Severity Levels & Status Lifecycle behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Document clear falsepositives and references URLs.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Severity Levels & Status Lifecycle syntax with defensive checks, you make your Sigma Rules code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Sigma Rules (Severity Levels & Status Lifecycle), which practice should you follow to avoid common mistakes?",
             "solution": "experimental / test"
           }
         ],
@@ -4061,6 +6581,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Converting Rules with sigma-cli & pySigma lets you translate sigma yaml into splunk, elastic, or sentinel kql in Sigma Rules. Key rule to remember: Automate sigma check + sigma convert in CI.",
             "practice": "CLI tool converting Sigma rules to target SIEM queries?",
             "solution": "sigma-cli (sigma convert)"
+          },
+          {
+            "title": "Converting Rules with sigma-cli & pySigma: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Converting Rules with sigma-cli & pySigma. Here you practice applying Converting Rules with sigma-cli & pySigma reliably in Sigma Rules, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Sigma Rules projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Converting Rules with sigma-cli & pySigma) in this module",
+              "Basic familiarity with running or testing Sigma Rules snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `# sigma convert -t splunk -p sysmon rule.yml`.",
+              "Inspect the typical pitfall developers hit here: Converting without specifying the right target pipeline (-p). Fix: Automate sigma check + sigma convert in CI.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "# sigma convert -t splunk -p sysmon rule.yml",
+            "examples": [
+              {
+                "title": "Applied Converting Rules with sigma-cli & pySigma & Verification in Sigma Rules",
+                "lang": "Sigma Rules",
+                "code": "# sigma convert -t splunk -p sysmon rule.yml\n# sigma convert -t kusto -p microsoft_xdr rule.yml\n\n# Applied check from practice:\nsigma-cli (sigma convert)",
+                "output": "Outputs ready-to-run SIEM query using target field mappings.",
+                "lineByLine": [
+                  "Demonstrates combining the core Converting Rules with sigma-cli & pySigma pattern with verified practice logic.",
+                  "Avoids pitfall: Converting without specifying the right target pipeline (-p). Fix: Automate sigma check + sigma convert in CI.",
+                  "Applies best practice cleanly: Automate sigma check + sigma convert in CI."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Converting Rules with sigma-cli & pySigma in day-to-day Sigma Rules development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Converting without specifying the right target pipeline (-p). Fix: Automate sigma check + sigma convert in CI.",
+              "Forgetting to re-test Converting Rules with sigma-cli & pySigma behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Automate sigma check + sigma convert in CI.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Converting Rules with sigma-cli & pySigma syntax with defensive checks, you make your Sigma Rules code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Sigma Rules (Converting Rules with sigma-cli & pySigma), which practice should you follow to avoid common mistakes?",
+            "solution": "sigma-cli (sigma convert)"
           }
         ],
         "practicalTask": {
@@ -4129,6 +6694,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Field Mapping Pipelines Explained lets you understand how sigma maps generic fields to sysmon, elastic, or sentinel in Sigma Rules. Key rule to remember: Always write rules using standard Sigma field names.",
             "practice": "Purpose of a pySigma processing pipeline?",
+            "solution": "Translates standard Sigma fields/logsources to vendor SIEM schemas."
+          },
+          {
+            "title": "Field Mapping Pipelines Explained: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Field Mapping Pipelines Explained. Here you practice applying Field Mapping Pipelines Explained reliably in Sigma Rules, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Sigma Rules projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Field Mapping Pipelines Explained) in this module",
+              "Basic familiarity with running or testing Sigma Rules snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `// Generic: CommandLine -> Sentinel DeviceProcessEvents: ProcessCommandLine`.",
+              "Inspect the typical pitfall developers hit here: Hardcoding vendor-specific column names like ProcessCommandLine inside generic Sigma rules. Fix: Always write rules using standard Sigma field names.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "// Generic: CommandLine -> Sentinel DeviceProcessEvents: ProcessCommandLine",
+            "examples": [
+              {
+                "title": "Applied Field Mapping Pipelines Explained & Verification in Sigma Rules",
+                "lang": "Sigma Rules",
+                "code": "// Generic: CommandLine -> Sentinel DeviceProcessEvents: ProcessCommandLine\n// Pipelines handle vendor field renames automatically!\n# Key takeaway verified: Translates standard Sigma fields/logsources to vendor SIEM schemas.",
+                "output": "Keeps base rules 100% vendor-neutral.",
+                "lineByLine": [
+                  "Demonstrates combining the core Field Mapping Pipelines Explained pattern with verified practice logic.",
+                  "Avoids pitfall: Hardcoding vendor-specific column names like ProcessCommandLine inside generic Sigma rules. Fix: Always write rules using standard Sigma field names.",
+                  "Applies best practice cleanly: Always write rules using standard Sigma field names."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Field Mapping Pipelines Explained in day-to-day Sigma Rules development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Hardcoding vendor-specific column names like ProcessCommandLine inside generic Sigma rules. Fix: Always write rules using standard Sigma field names.",
+              "Forgetting to re-test Field Mapping Pipelines Explained behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Always write rules using standard Sigma field names.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Field Mapping Pipelines Explained syntax with defensive checks, you make your Sigma Rules code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Sigma Rules (Field Mapping Pipelines Explained), which practice should you follow to avoid common mistakes?",
             "solution": "Translates standard Sigma fields/logsources to vendor SIEM schemas."
           }
         ],
@@ -4199,6 +6809,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Correlation Rules (Multi-Event Chaining) lets you link related alerts across time using modern sigma correlations in Sigma Rules. Key rule to remember: Group correlations by shared fields like SourceIp or User.",
             "practice": "What type of Sigma rule links multiple separate base rules?",
             "solution": "Correlation rule (temporal / event_count)"
+          },
+          {
+            "title": "Correlation Rules (Multi-Event Chaining): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Correlation Rules (Multi-Event Chaining). Here you practice applying Correlation Rules (Multi-Event Chaining) reliably in Sigma Rules, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Sigma Rules projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Correlation Rules (Multi-Event Chaining)) in this module",
+              "Basic familiarity with running or testing Sigma Rules snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `// Correlate: Failed Logins followed by Successful Logon from same IP`.",
+              "Inspect the typical pitfall developers hit here: Alerting solely on every failed password across the internet. Fix: Group correlations by shared fields like SourceIp or User.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "// Correlate: Failed Logins followed by Successful Logon from same IP",
+            "examples": [
+              {
+                "title": "Applied Correlation Rules (Multi-Event Chaining) & Verification in Sigma Rules",
+                "lang": "Sigma Rules",
+                "code": "// Correlate: Failed Logins followed by Successful Logon from same IP\n// Modern Sigma supports type: event_count / temporal rules\n\n# Applied check from practice:\nCorrelation rule (temporal / event_count)",
+                "output": "Detects successful brute-force break-ins instead of noisy failures alone.",
+                "lineByLine": [
+                  "Demonstrates combining the core Correlation Rules (Multi-Event Chaining) pattern with verified practice logic.",
+                  "Avoids pitfall: Alerting solely on every failed password across the internet. Fix: Group correlations by shared fields like SourceIp or User.",
+                  "Applies best practice cleanly: Group correlations by shared fields like SourceIp or User."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Correlation Rules (Multi-Event Chaining) in day-to-day Sigma Rules development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Alerting solely on every failed password across the internet. Fix: Group correlations by shared fields like SourceIp or User.",
+              "Forgetting to re-test Correlation Rules (Multi-Event Chaining) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Group correlations by shared fields like SourceIp or User.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Correlation Rules (Multi-Event Chaining) syntax with defensive checks, you make your Sigma Rules code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Sigma Rules (Correlation Rules (Multi-Event Chaining)), which practice should you follow to avoid common mistakes?",
+            "solution": "Correlation rule (temporal / event_count)"
           }
         ],
         "practicalTask": {
@@ -4267,6 +6922,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "CI Validation & Detection-as-Code lets you lint, test, and version sigma packs in git pull requests in Sigma Rules. Key rule to remember: Include sample matching + non-matching test logs alongside new rules.",
             "practice": "Command validating Sigma rule schemas in CI?",
+            "solution": "sigma check"
+          },
+          {
+            "title": "CI Validation & Detection-as-Code: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind CI Validation & Detection-as-Code. Here you practice applying CI Validation & Detection-as-Code reliably in Sigma Rules, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Sigma Rules projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (CI Validation & Detection-as-Code) in this module",
+              "Basic familiarity with running or testing Sigma Rules snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `# sigma check rules/`.",
+              "Inspect the typical pitfall developers hit here: Editing live SIEM alerts manually with no Git history or peer review. Fix: Include sample matching + non-matching test logs alongside new rules.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "# sigma check rules/",
+            "examples": [
+              {
+                "title": "Applied CI Validation & Detection-as-Code & Verification in Sigma Rules",
+                "lang": "Sigma Rules",
+                "code": "# sigma check rules/\n# Peer review + automated conversion checks on every PR\n# Key takeaway verified: sigma check",
+                "output": "Blocks broken YAML or invalid modifiers before deployment.",
+                "lineByLine": [
+                  "Demonstrates combining the core CI Validation & Detection-as-Code pattern with verified practice logic.",
+                  "Avoids pitfall: Editing live SIEM alerts manually with no Git history or peer review. Fix: Include sample matching + non-matching test logs alongside new rules.",
+                  "Applies best practice cleanly: Include sample matching + non-matching test logs alongside new rules."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying CI Validation & Detection-as-Code in day-to-day Sigma Rules development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Editing live SIEM alerts manually with no Git history or peer review. Fix: Include sample matching + non-matching test logs alongside new rules.",
+              "Forgetting to re-test CI Validation & Detection-as-Code behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Include sample matching + non-matching test logs alongside new rules.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean CI Validation & Detection-as-Code syntax with defensive checks, you make your Sigma Rules code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Sigma Rules (CI Validation & Detection-as-Code), which practice should you follow to avoid common mistakes?",
             "solution": "sigma check"
           }
         ],
@@ -4381,6 +7081,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "KQL Fundamentals & Pipe Syntax lets you query telemetry top-to-bottom using table | operator pipelines in Kusto Query Language. Key rule to remember: Use '| take 10' when exploring an unfamiliar table's columns.",
             "practice": "Operator returning N arbitrary sample rows?",
             "solution": "take (or limit)"
+          },
+          {
+            "title": "KQL Fundamentals & Pipe Syntax: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind KQL Fundamentals & Pipe Syntax. Here you practice applying KQL Fundamentals & Pipe Syntax reliably in Kusto Query Language, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Kusto Query Language projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (KQL Fundamentals & Pipe Syntax) in this module",
+              "Basic familiarity with running or testing Kusto Query Language snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `SecurityEvent`.",
+              "Inspect the typical pitfall developers hit here: Forgetting the leading pipe '|' on each new operator line. Fix: Use '| take 10' when exploring an unfamiliar table's columns.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "SecurityEvent",
+            "examples": [
+              {
+                "title": "Applied KQL Fundamentals & Pipe Syntax & Verification in Kusto Query Language",
+                "lang": "Kusto Query Language",
+                "code": "SecurityEvent\n| take 5\n\n// Applied check from practice:\ntake (or limit)",
+                "output": "Returns 5 sample rows from SecurityEvent.",
+                "lineByLine": [
+                  "Demonstrates combining the core KQL Fundamentals & Pipe Syntax pattern with verified practice logic.",
+                  "Avoids pitfall: Forgetting the leading pipe '|' on each new operator line. Fix: Use '| take 10' when exploring an unfamiliar table's columns.",
+                  "Applies best practice cleanly: Use '| take 10' when exploring an unfamiliar table's columns."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying KQL Fundamentals & Pipe Syntax in day-to-day Kusto Query Language development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Forgetting the leading pipe '|' on each new operator line. Fix: Use '| take 10' when exploring an unfamiliar table's columns.",
+              "Forgetting to re-test KQL Fundamentals & Pipe Syntax behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use '| take 10' when exploring an unfamiliar table's columns.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean KQL Fundamentals & Pipe Syntax syntax with defensive checks, you make your Kusto Query Language code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Kusto Query Language (KQL Fundamentals & Pipe Syntax), which practice should you follow to avoid common mistakes?",
+            "solution": "take (or limit)"
           }
         ],
         "practicalTask": {
@@ -4451,6 +7196,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Filtering Time & Rows with where lets you filter timegenerated first and combine ==, !=, and, or in Kusto Query Language. Key rule to remember: Remember '==' is case-sensitive while '=~' is case-insensitive.",
             "practice": "Case-insensitive equality operator in KQL?",
             "solution": "=~"
+          },
+          {
+            "title": "Filtering Time & Rows with where: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Filtering Time & Rows with where. Here you practice applying Filtering Time & Rows with where reliably in Kusto Query Language, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Kusto Query Language projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Filtering Time & Rows with where) in this module",
+              "Basic familiarity with running or testing Kusto Query Language snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `SigninLogs`.",
+              "Inspect the typical pitfall developers hit here: Using '=' instead of '==' for equality in KQL.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "SigninLogs",
+            "examples": [
+              {
+                "title": "Applied Filtering Time & Rows with where & Verification in Kusto Query Language",
+                "lang": "Kusto Query Language",
+                "code": "SigninLogs\n| where TimeGenerated > ago(24h)\n| where ResultType != \"0\"\n\n// Applied check from practice:\n=~",
+                "output": "Scans only the last 24 hours of failed sign-ins.",
+                "lineByLine": [
+                  "Demonstrates combining the core Filtering Time & Rows with where pattern with verified practice logic.",
+                  "Avoids pitfall: Using '=' instead of '==' for equality in KQL.",
+                  "Applies best practice cleanly: Remember '==' is case-sensitive while '=~' is case-insensitive."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Filtering Time & Rows with where in day-to-day Kusto Query Language development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Using '=' instead of '==' for equality in KQL.",
+              "Forgetting to re-test Filtering Time & Rows with where behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Remember '==' is case-sensitive while '=~' is case-insensitive.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Filtering Time & Rows with where syntax with defensive checks, you make your Kusto Query Language code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Kusto Query Language (Filtering Time & Rows with where), which practice should you follow to avoid common mistakes?",
+            "solution": "=~"
           }
         ],
         "practicalTask": {
@@ -4520,6 +7310,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Fast String Operators (has vs contains) lets you choose indexed 'has' over slow substring 'contains' whenever possible in Kusto Query Language. Key rule to remember: Use has, has_any, startswith, and endswith before falling back to contains.",
             "practice": "Why is 'has' much faster than 'contains' in KQL?",
             "solution": "'has' uses the inverted term index on token boundaries."
+          },
+          {
+            "title": "Fast String Operators (has vs contains): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Fast String Operators (has vs contains). Here you practice applying Fast String Operators (has vs contains) reliably in Kusto Query Language, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Kusto Query Language projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Fast String Operators (has vs contains)) in this module",
+              "Basic familiarity with running or testing Kusto Query Language snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `DeviceProcessEvents`.",
+              "Inspect the typical pitfall developers hit here: Writing `where CommandLine contains \"exe\"` across 30 days of logs. Fix: Use has, has_any, startswith, and endswith before falling back to contains.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "DeviceProcessEvents",
+            "examples": [
+              {
+                "title": "Applied Fast String Operators (has vs contains) & Verification in Kusto Query Language",
+                "lang": "Kusto Query Language",
+                "code": "DeviceProcessEvents\n| where FileName has \"powershell\"\n// Key takeaway verified: 'has' uses the inverted term index on token boundaries.",
+                "output": "Finds powershell.exe orders of magnitude faster using term indexes.",
+                "lineByLine": [
+                  "Demonstrates combining the core Fast String Operators (has vs contains) pattern with verified practice logic.",
+                  "Avoids pitfall: Writing `where CommandLine contains \"exe\"` across 30 days of logs. Fix: Use has, has_any, startswith, and endswith before falling back to contains.",
+                  "Applies best practice cleanly: Use has, has_any, startswith, and endswith before falling back to contains."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Fast String Operators (has vs contains) in day-to-day Kusto Query Language development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Writing `where CommandLine contains \"exe\"` across 30 days of logs. Fix: Use has, has_any, startswith, and endswith before falling back to contains.",
+              "Forgetting to re-test Fast String Operators (has vs contains) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use has, has_any, startswith, and endswith before falling back to contains.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Fast String Operators (has vs contains) syntax with defensive checks, you make your Kusto Query Language code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Kusto Query Language (Fast String Operators (has vs contains)), which practice should you follow to avoid common mistakes?",
+            "solution": "'has' uses the inverted term index on token boundaries."
           }
         ],
         "practicalTask": {
@@ -4588,6 +7423,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Selecting & Renaming Columns (project) lets you keep only relevant columns or drop noise with project-away in Kusto Query Language. Key rule to remember: Use project-rename to clarify cryptic fields.",
             "practice": "Drop column RawData while keeping everything else?",
+            "solution": "| project-away RawData"
+          },
+          {
+            "title": "Selecting & Renaming Columns (project): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Selecting & Renaming Columns (project). Here you practice applying Selecting & Renaming Columns (project) reliably in Kusto Query Language, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Kusto Query Language projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Selecting & Renaming Columns (project)) in this module",
+              "Basic familiarity with running or testing Kusto Query Language snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `SecurityEvent`.",
+              "Inspect the typical pitfall developers hit here: Leaving 80 noisy raw columns in analyst workbooks. Fix: Use project-rename to clarify cryptic fields.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "SecurityEvent",
+            "examples": [
+              {
+                "title": "Applied Selecting & Renaming Columns (project) & Verification in Kusto Query Language",
+                "lang": "Kusto Query Language",
+                "code": "SecurityEvent\n| project TimeGenerated, Account, Computer, EventID\n// Key takeaway verified: | project-away RawData",
+                "output": "Returns a clean 4-column table.",
+                "lineByLine": [
+                  "Demonstrates combining the core Selecting & Renaming Columns (project) pattern with verified practice logic.",
+                  "Avoids pitfall: Leaving 80 noisy raw columns in analyst workbooks. Fix: Use project-rename to clarify cryptic fields.",
+                  "Applies best practice cleanly: Use project-rename to clarify cryptic fields."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Selecting & Renaming Columns (project) in day-to-day Kusto Query Language development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Leaving 80 noisy raw columns in analyst workbooks. Fix: Use project-rename to clarify cryptic fields.",
+              "Forgetting to re-test Selecting & Renaming Columns (project) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use project-rename to clarify cryptic fields.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Selecting & Renaming Columns (project) syntax with defensive checks, you make your Kusto Query Language code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Kusto Query Language (Selecting & Renaming Columns (project)), which practice should you follow to avoid common mistakes?",
             "solution": "| project-away RawData"
           }
         ],
@@ -4659,6 +7539,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Creating Calculated Columns (extend) lets you compute new fields or extract substrings with extend in Kusto Query Language. Key rule to remember: Combine extend with iff(cond, trueVal, falseVal) for quick labels.",
             "practice": "Conditional inline helper in KQL?",
             "solution": "iff(condition, a, b)"
+          },
+          {
+            "title": "Creating Calculated Columns (extend): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Creating Calculated Columns (extend). Here you practice applying Creating Calculated Columns (extend) reliably in Kusto Query Language, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Kusto Query Language projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Creating Calculated Columns (extend)) in this module",
+              "Basic familiarity with running or testing Kusto Query Language snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `SigninLogs`.",
+              "Inspect the typical pitfall developers hit here: Trying to use a variable without declaring it via let or extend.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "SigninLogs",
+            "examples": [
+              {
+                "title": "Applied Creating Calculated Columns (extend) & Verification in Kusto Query Language",
+                "lang": "Kusto Query Language",
+                "code": "SigninLogs\n| extend Domain = tostring(split(UserPrincipalName, \"@\")[1])\n| project UserPrincipalName, Domain\n\n// Applied check from practice:\niff(condition, a, b)",
+                "output": "Adds a clean Domain column for grouping.",
+                "lineByLine": [
+                  "Demonstrates combining the core Creating Calculated Columns (extend) pattern with verified practice logic.",
+                  "Avoids pitfall: Trying to use a variable without declaring it via let or extend.",
+                  "Applies best practice cleanly: Combine extend with iff(cond, trueVal, falseVal) for quick labels."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Creating Calculated Columns (extend) in day-to-day Kusto Query Language development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Trying to use a variable without declaring it via let or extend.",
+              "Forgetting to re-test Creating Calculated Columns (extend) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Combine extend with iff(cond, trueVal, falseVal) for quick labels.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Creating Calculated Columns (extend) syntax with defensive checks, you make your Kusto Query Language code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Kusto Query Language (Creating Calculated Columns (extend)), which practice should you follow to avoid common mistakes?",
+            "solution": "iff(condition, a, b)"
           }
         ],
         "practicalTask": {
@@ -4729,6 +7654,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Sorting & Top-N Ranking (sort / top) lets you order findings and pull top offenders cleanly in Kusto Query Language. Key rule to remember: Always summarize or filter BEFORE sorting.",
             "practice": "Keyword returning top 5 rows sorted by Count?",
             "solution": "| top 5 by Count desc"
+          },
+          {
+            "title": "Sorting & Top-N Ranking (sort / top): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Sorting & Top-N Ranking (sort / top). Here you practice applying Sorting & Top-N Ranking (sort / top) reliably in Kusto Query Language, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Kusto Query Language projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Sorting & Top-N Ranking (sort / top)) in this module",
+              "Basic familiarity with running or testing Kusto Query Language snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `SecurityEvent`.",
+              "Inspect the typical pitfall developers hit here: Sorting 10 million raw rows before summarizing. Fix: Always summarize or filter BEFORE sorting.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "SecurityEvent",
+            "examples": [
+              {
+                "title": "Applied Sorting & Top-N Ranking (sort / top) & Verification in Kusto Query Language",
+                "lang": "Kusto Query Language",
+                "code": "SecurityEvent\n| summarize Failures = count() by IpAddress\n| top 10 by Failures desc\n// Key takeaway verified: | top 5 by Count desc",
+                "output": "Returns top 10 IPs ranked highest failures first.",
+                "lineByLine": [
+                  "Demonstrates combining the core Sorting & Top-N Ranking (sort / top) pattern with verified practice logic.",
+                  "Avoids pitfall: Sorting 10 million raw rows before summarizing. Fix: Always summarize or filter BEFORE sorting.",
+                  "Applies best practice cleanly: Always summarize or filter BEFORE sorting."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Sorting & Top-N Ranking (sort / top) in day-to-day Kusto Query Language development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Sorting 10 million raw rows before summarizing. Fix: Always summarize or filter BEFORE sorting.",
+              "Forgetting to re-test Sorting & Top-N Ranking (sort / top) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Always summarize or filter BEFORE sorting.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Sorting & Top-N Ranking (sort / top) syntax with defensive checks, you make your Kusto Query Language code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Kusto Query Language (Sorting & Top-N Ranking (sort / top)), which practice should you follow to avoid common mistakes?",
+            "solution": "| top 5 by Count desc"
           }
         ],
         "practicalTask": {
@@ -4795,6 +7765,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "KQL pipes telemetry top-to-bottom from raw tables through where, summarize, and sort.",
             "practice": "Write a KQL query counting DeviceProcessEvents over the last 12 hours grouped by FileName.",
+            "solution": "DeviceProcessEvents | where Timestamp > ago(12h) | summarize count() by FileName | sort by count_ desc"
+          },
+          {
+            "title": "Aggregations with summarize: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind where, summarize, project & ago(). Here you practice applying Aggregations with summarize reliably in Kusto Query Language, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Kusto Query Language projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (where, summarize, project & ago()) in this module",
+              "Basic familiarity with running or testing Kusto Query Language snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `SecurityEvent`.",
+              "Inspect the typical pitfall developers hit here: Using '=' instead of '==' for equality, or using 'contains' before 'has' (has is indexed and much faster!).",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "SecurityEvent\n| where TimeGenerated > ago(1d) and EventID == 4625\n| summarize Attempts=count() by IpAddress\n| top 10 by Attempts desc",
+            "examples": [
+              {
+                "title": "Applied Aggregations with summarize & Verification in Kusto Query Language",
+                "lang": "Kusto Query Language",
+                "code": "SigninLogs\n| where TimeGenerated >= ago(24h)\n| where ResultType != \"0\"\n| summarize FailedCount = count(), Apps = make_set(AppDisplayName) by UserPrincipalName, IPAddress\n| where FailedCount >= 5\n| sort by FailedCount desc\n\n// Applied check from practice:\nDeviceProcessEvents | where Timestamp > ago(12h) | summarize count() by FileName | sort by count_ desc",
+                "output": "Returns users & IPs with 5+ failed sign-ins in the last 24 hours along with targeted apps.",
+                "lineByLine": [
+                  "Demonstrates combining the core where, summarize, project & ago() pattern with verified practice logic.",
+                  "Avoids pitfall: Using '=' instead of '==' for equality, or using 'contains' before 'has' (has is indexed and much faster!).",
+                  "Applies best practice cleanly: Filter time range first and prefer case-insensitive == / =~ / has over substring contains."
+                ]
+              }
+            ],
+            "useCases": [
+              "Microsoft Sentinel threat hunting",
+              "Azure Application Insights latency debugging",
+              "Defender XDR endpoint hunts"
+            ],
+            "commonErrors": [
+              "Using '=' instead of '==' for equality, or using 'contains' before 'has' (has is indexed and much faster!).",
+              "Forgetting to re-test Aggregations with summarize behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Filter time range first and prefer case-insensitive == / =~ / has over substring contains.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Aggregations with summarize syntax with defensive checks, you make your Kusto Query Language code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Kusto Query Language (Aggregations with summarize), which practice should you follow to avoid common mistakes?",
             "solution": "DeviceProcessEvents | where Timestamp > ago(12h) | summarize count() by FileName | sort by count_ desc"
           }
         ],
@@ -4867,6 +7882,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Time Buckets & Timecharts (bin) lets you group events into hourly/daily intervals with bin(timegenerated, 1h) in Kusto Query Language. Key rule to remember: Use bin(TimeGenerated, 1d) for weekly/monthly trends.",
             "practice": "Bucket timestamps into 15-minute intervals.",
             "solution": "bin(TimeGenerated, 15m)"
+          },
+          {
+            "title": "Time Buckets & Timecharts (bin): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Time Buckets & Timecharts (bin). Here you practice applying Time Buckets & Timecharts (bin) reliably in Kusto Query Language, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Kusto Query Language projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Time Buckets & Timecharts (bin)) in this module",
+              "Basic familiarity with running or testing Kusto Query Language snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `SigninLogs`.",
+              "Inspect the typical pitfall developers hit here: Using raw unbinned TimeGenerated inside summarize. Fix: Use bin(TimeGenerated, 1d) for weekly/monthly trends.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "SigninLogs",
+            "examples": [
+              {
+                "title": "Applied Time Buckets & Timecharts (bin) & Verification in Kusto Query Language",
+                "lang": "Kusto Query Language",
+                "code": "SigninLogs\n| where TimeGenerated > ago(7d)\n| summarize Logins = count() by bin(TimeGenerated, 1h)\n| render timechart\n\n// Applied check from practice:\nbin(TimeGenerated, 15m)",
+                "output": "Plots hourly login spikes visually over 7 days.",
+                "lineByLine": [
+                  "Demonstrates combining the core Time Buckets & Timecharts (bin) pattern with verified practice logic.",
+                  "Avoids pitfall: Using raw unbinned TimeGenerated inside summarize. Fix: Use bin(TimeGenerated, 1d) for weekly/monthly trends.",
+                  "Applies best practice cleanly: Use bin(TimeGenerated, 1d) for weekly/monthly trends."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Time Buckets & Timecharts (bin) in day-to-day Kusto Query Language development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Using raw unbinned TimeGenerated inside summarize. Fix: Use bin(TimeGenerated, 1d) for weekly/monthly trends.",
+              "Forgetting to re-test Time Buckets & Timecharts (bin) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use bin(TimeGenerated, 1d) for weekly/monthly trends.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Time Buckets & Timecharts (bin) syntax with defensive checks, you make your Kusto Query Language code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Kusto Query Language (Time Buckets & Timecharts (bin)), which practice should you follow to avoid common mistakes?",
+            "solution": "bin(TimeGenerated, 15m)"
           }
         ],
         "practicalTask": {
@@ -4937,6 +7997,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "let Statements & Reusable Variables lets you store thresholds, ip lists, and sub-tables cleanly using let in Kusto Query Language. Key rule to remember: Use dynamic([...]) for inline lists in KQL.",
             "practice": "Declare a KQL variable threshold = 5.",
             "solution": "let threshold = 5;"
+          },
+          {
+            "title": "let Statements & Reusable Variables: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind let Statements & Reusable Variables. Here you practice applying let Statements & Reusable Variables reliably in Kusto Query Language, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Kusto Query Language projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (let Statements & Reusable Variables) in this module",
+              "Basic familiarity with running or testing Kusto Query Language snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `let lookback = 24h;`.",
+              "Inspect the typical pitfall developers hit here: Forgetting the semicolon ';' at the end of a let statement. Fix: Use dynamic([...]) for inline lists in KQL.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "let lookback = 24h;",
+            "examples": [
+              {
+                "title": "Applied let Statements & Reusable Variables & Verification in Kusto Query Language",
+                "lang": "Kusto Query Language",
+                "code": "let lookback = 24h;\nlet watchlist = dynamic([\"10.0.0.5\", \"10.0.0.9\"]);\nSecurityEvent | where TimeGenerated > ago(lookback) and IpAddress in (watchlist)\n\n// Applied check from practice:\nlet threshold = 5;",
+                "output": "Filters against reusable dynamic IP watchlist cleanly.",
+                "lineByLine": [
+                  "Demonstrates combining the core let Statements & Reusable Variables pattern with verified practice logic.",
+                  "Avoids pitfall: Forgetting the semicolon ';' at the end of a let statement. Fix: Use dynamic([...]) for inline lists in KQL.",
+                  "Applies best practice cleanly: Use dynamic([...]) for inline lists in KQL."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying let Statements & Reusable Variables in day-to-day Kusto Query Language development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Forgetting the semicolon ';' at the end of a let statement. Fix: Use dynamic([...]) for inline lists in KQL.",
+              "Forgetting to re-test let Statements & Reusable Variables behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use dynamic([...]) for inline lists in KQL.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean let Statements & Reusable Variables syntax with defensive checks, you make your Kusto Query Language code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Kusto Query Language (let Statements & Reusable Variables), which practice should you follow to avoid common mistakes?",
+            "solution": "let threshold = 5;"
           }
         ],
         "practicalTask": {
@@ -5006,6 +8111,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Parsing JSON & Dynamic Fields (parse_json / mv-expand) lets you extract nested keys and expand json arrays into rows in Kusto Query Language. Key rule to remember: Cast extracted fields with tostring() / toint() for clean joins.",
             "practice": "Function parsing a JSON string into dynamic object?",
             "solution": "parse_json(col)"
+          },
+          {
+            "title": "Parsing JSON & Dynamic Fields (parse_json / mv-expand): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Parsing JSON & Dynamic Fields (parse_json / mv-expand). Here you practice applying Parsing JSON & Dynamic Fields (parse_json / mv-expand) reliably in Kusto Query Language, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Kusto Query Language projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Parsing JSON & Dynamic Fields (parse_json / mv-expand)) in this module",
+              "Basic familiarity with running or testing Kusto Query Language snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `let raw = datatable(msg:string)['{\"user\":\"asha\",\"roles\":[\"dev\",\"sec\"]}'];`.",
+              "Inspect the typical pitfall developers hit here: Trying to access dot-paths on a string column before calling parse_json(). Fix: Cast extracted fields with tostring() / toint() for clean joins.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "let raw = datatable(msg:string)['{\"user\":\"asha\",\"roles\":[\"dev\",\"sec\"]}'];",
+            "examples": [
+              {
+                "title": "Applied Parsing JSON & Dynamic Fields (parse_json / mv-expand) & Verification in Kusto Query Language",
+                "lang": "Kusto Query Language",
+                "code": "let raw = datatable(msg:string)['{\"user\":\"asha\",\"roles\":[\"dev\",\"sec\"]}'];\nraw | extend obj = parse_json(msg) | project user = obj.user, roles = obj.roles | mv-expand roles\n\n// Applied check from practice:\nparse_json(col)",
+                "output": "Expands array into 2 rows: (asha, dev) and (asha, sec).",
+                "lineByLine": [
+                  "Demonstrates combining the core Parsing JSON & Dynamic Fields (parse_json / mv-expand) pattern with verified practice logic.",
+                  "Avoids pitfall: Trying to access dot-paths on a string column before calling parse_json(). Fix: Cast extracted fields with tostring() / toint() for clean joins.",
+                  "Applies best practice cleanly: Cast extracted fields with tostring() / toint() for clean joins."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Parsing JSON & Dynamic Fields (parse_json / mv-expand) in day-to-day Kusto Query Language development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Trying to access dot-paths on a string column before calling parse_json(). Fix: Cast extracted fields with tostring() / toint() for clean joins.",
+              "Forgetting to re-test Parsing JSON & Dynamic Fields (parse_json / mv-expand) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Cast extracted fields with tostring() / toint() for clean joins.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Parsing JSON & Dynamic Fields (parse_json / mv-expand) syntax with defensive checks, you make your Kusto Query Language code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Kusto Query Language (Parsing JSON & Dynamic Fields (parse_json / mv-expand)), which practice should you follow to avoid common mistakes?",
+            "solution": "parse_json(col)"
           }
         ],
         "practicalTask": {
@@ -5073,6 +8223,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Joining & Enriching Tables (join / lookup) lets you correlate sign-ins with threat intel or device tables in Kusto Query Language. Key rule to remember: Explicitly specify kind=inner or kind=leftouter (or use lookup) and put the smaller table on the right!",
             "practice": "Why specify kind=inner explicitly in KQL join?",
+            "solution": "Default KQL join is innerunique, which drops duplicate left-side keys."
+          },
+          {
+            "title": "Joining & Enriching Tables (join / lookup): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Joining & Enriching Tables (join / lookup). Here you practice applying Joining & Enriching Tables (join / lookup) reliably in Kusto Query Language, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Kusto Query Language projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Joining & Enriching Tables (join / lookup)) in this module",
+              "Basic familiarity with running or testing Kusto Query Language snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `TableA | lookup kind=leftouter TableB on UserId`.",
+              "Inspect the typical pitfall developers hit here: Using default `join` expecting standard SQL inner join (innerunique deduplicates left keys!). Fix: Explicitly specify kind=inner or kind=leftouter (or use lookup) and put the smaller table on the right!",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "TableA | lookup kind=leftouter TableB on UserId",
+            "examples": [
+              {
+                "title": "Applied Joining & Enriching Tables (join / lookup) & Verification in Kusto Query Language",
+                "lang": "Kusto Query Language",
+                "code": "TableA | lookup kind=leftouter TableB on UserId\n// Key takeaway verified: Default KQL join is innerunique, which drops duplicate left-side keys.",
+                "output": "Enriches TableA rows without dropping unmatched entries.",
+                "lineByLine": [
+                  "Demonstrates combining the core Joining & Enriching Tables (join / lookup) pattern with verified practice logic.",
+                  "Avoids pitfall: Using default `join` expecting standard SQL inner join (innerunique deduplicates left keys!). Fix: Explicitly specify kind=inner or kind=leftouter (or use lookup) and put the smaller table on the right!",
+                  "Applies best practice cleanly: Explicitly specify kind=inner or kind=leftouter (or use lookup) and put the smaller table on the right!"
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Joining & Enriching Tables (join / lookup) in day-to-day Kusto Query Language development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Using default `join` expecting standard SQL inner join (innerunique deduplicates left keys!). Fix: Explicitly specify kind=inner or kind=leftouter (or use lookup) and put the smaller table on the right!",
+              "Forgetting to re-test Joining & Enriching Tables (join / lookup) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Explicitly specify kind=inner or kind=leftouter (or use lookup) and put the smaller table on the right!",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Joining & Enriching Tables (join / lookup) syntax with defensive checks, you make your Kusto Query Language code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Kusto Query Language (Joining & Enriching Tables (join / lookup)), which practice should you follow to avoid common mistakes?",
             "solution": "Default KQL join is innerunique, which drops duplicate left-side keys."
           }
         ],
@@ -5144,6 +8339,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Combining Tables Vertically (union) lets you search across multiple tables simultaneously with union in Kusto Query Language. Key rule to remember: Always bound time and list specific table names.",
             "practice": "Flag ignoring missing tables in union?",
             "solution": "isfuzzy=true"
+          },
+          {
+            "title": "Combining Tables Vertically (union): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Combining Tables Vertically (union). Here you practice applying Combining Tables Vertically (union) reliably in Kusto Query Language, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Kusto Query Language projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Combining Tables Vertically (union)) in this module",
+              "Basic familiarity with running or testing Kusto Query Language snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `union isfuzzy=true SecurityEvent, Syslog`.",
+              "Inspect the typical pitfall developers hit here: Running unbounded `union *` across every table with no time filter. Fix: Always bound time and list specific table names.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "union isfuzzy=true SecurityEvent, Syslog",
+            "examples": [
+              {
+                "title": "Applied Combining Tables Vertically (union) & Verification in Kusto Query Language",
+                "lang": "Kusto Query Language",
+                "code": "union isfuzzy=true SecurityEvent, Syslog\n| where TimeGenerated > ago(1h)\n| take 20\n\n// Applied check from practice:\nisfuzzy=true",
+                "output": "Searches both Windows and Linux tables in one query.",
+                "lineByLine": [
+                  "Demonstrates combining the core Combining Tables Vertically (union) pattern with verified practice logic.",
+                  "Avoids pitfall: Running unbounded `union *` across every table with no time filter. Fix: Always bound time and list specific table names.",
+                  "Applies best practice cleanly: Always bound time and list specific table names."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Combining Tables Vertically (union) in day-to-day Kusto Query Language development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Running unbounded `union *` across every table with no time filter. Fix: Always bound time and list specific table names.",
+              "Forgetting to re-test Combining Tables Vertically (union) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Always bound time and list specific table names.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Combining Tables Vertically (union) syntax with defensive checks, you make your Kusto Query Language code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Kusto Query Language (Combining Tables Vertically (union)), which practice should you follow to avoid common mistakes?",
+            "solution": "isfuzzy=true"
           }
         ],
         "practicalTask": {
@@ -5214,6 +8454,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Detecting Anomalies & Rare Processes lets you use arg_max, dcount, and percentiles to spot outliers in Kusto Query Language. Key rule to remember: Combine dcount(DeviceName) with prevalence baselines.",
             "practice": "Function returning approximate distinct count fast?",
             "solution": "dcount(col)"
+          },
+          {
+            "title": "Detecting Anomalies & Rare Processes: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Detecting Anomalies & Rare Processes. Here you practice applying Detecting Anomalies & Rare Processes reliably in Kusto Query Language, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Kusto Query Language projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Detecting Anomalies & Rare Processes) in this module",
+              "Basic familiarity with running or testing Kusto Query Language snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `DeviceProcessEvents`.",
+              "Inspect the typical pitfall developers hit here: Using count() instead of dcount(DeviceName) (1 noisy script on 1 host could run 500 times!).",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "DeviceProcessEvents",
+            "examples": [
+              {
+                "title": "Applied Detecting Anomalies & Rare Processes & Verification in Kusto Query Language",
+                "lang": "Kusto Query Language",
+                "code": "DeviceProcessEvents\n| summarize HostCount = dcount(DeviceName), Sample = any(ProcessCommandLine) by FileName\n| where HostCount == 1\n\n// Applied check from practice:\ndcount(col)",
+                "output": "Surfaces rare binaries running on only a single machine.",
+                "lineByLine": [
+                  "Demonstrates combining the core Detecting Anomalies & Rare Processes pattern with verified practice logic.",
+                  "Avoids pitfall: Using count() instead of dcount(DeviceName) (1 noisy script on 1 host could run 500 times!).",
+                  "Applies best practice cleanly: Combine dcount(DeviceName) with prevalence baselines."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Detecting Anomalies & Rare Processes in day-to-day Kusto Query Language development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Using count() instead of dcount(DeviceName) (1 noisy script on 1 host could run 500 times!).",
+              "Forgetting to re-test Detecting Anomalies & Rare Processes behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Combine dcount(DeviceName) with prevalence baselines.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Detecting Anomalies & Rare Processes syntax with defensive checks, you make your Kusto Query Language code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Kusto Query Language (Detecting Anomalies & Rare Processes), which practice should you follow to avoid common mistakes?",
+            "solution": "dcount(col)"
           }
         ],
         "practicalTask": {
@@ -5283,6 +8568,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Parsing Unstructured Text (parse & extract) lets you pull structured fields out of raw log lines cleanly in Kusto Query Language. Key rule to remember: Use parse-where to drop lines that don't match the pattern.",
             "practice": "Simple KQL operator extracting fields between literal markers?",
             "solution": "parse"
+          },
+          {
+            "title": "Parsing Unstructured Text (parse & extract): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Parsing Unstructured Text (parse & extract). Here you practice applying Parsing Unstructured Text (parse & extract) reliably in Kusto Query Language, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Kusto Query Language projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Parsing Unstructured Text (parse & extract)) in this module",
+              "Basic familiarity with running or testing Kusto Query Language snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `let t = datatable(line:string)['user=asha ip=10.1.2.3'];`.",
+              "Inspect the typical pitfall developers hit here: Overusing heavy regex extract() when simple literal delimiters work. Fix: Use parse-where to drop lines that don't match the pattern.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "let t = datatable(line:string)['user=asha ip=10.1.2.3'];",
+            "examples": [
+              {
+                "title": "Applied Parsing Unstructured Text (parse & extract) & Verification in Kusto Query Language",
+                "lang": "Kusto Query Language",
+                "code": "let t = datatable(line:string)['user=asha ip=10.1.2.3'];\nt | parse line with \"user=\" User \" ip=\" Ip\n// Key takeaway verified: parse",
+                "output": "Produces clean User ('asha') and Ip ('10.1.2.3') columns.",
+                "lineByLine": [
+                  "Demonstrates combining the core Parsing Unstructured Text (parse & extract) pattern with verified practice logic.",
+                  "Avoids pitfall: Overusing heavy regex extract() when simple literal delimiters work. Fix: Use parse-where to drop lines that don't match the pattern.",
+                  "Applies best practice cleanly: Use parse-where to drop lines that don't match the pattern."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Parsing Unstructured Text (parse & extract) in day-to-day Kusto Query Language development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Overusing heavy regex extract() when simple literal delimiters work. Fix: Use parse-where to drop lines that don't match the pattern.",
+              "Forgetting to re-test Parsing Unstructured Text (parse & extract) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use parse-where to drop lines that don't match the pattern.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Parsing Unstructured Text (parse & extract) syntax with defensive checks, you make your Kusto Query Language code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Kusto Query Language (Parsing Unstructured Text (parse & extract)), which practice should you follow to avoid common mistakes?",
+            "solution": "parse"
           }
         ],
         "practicalTask": {
@@ -5351,6 +8681,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "External Data & Threat Intel Matching lets you match live logs against ioc feeds and optimize query cost in Kusto Query Language. Key rule to remember: Test scheduled analytics queries over their exact lookback window before enabling.",
             "practice": "Always verify lookback >= frequency in scheduled alert rules to avoid blind spots.",
+            "solution": "Keep scheduled rule lookback slightly >= run frequency."
+          },
+          {
+            "title": "External Data & Threat Intel Matching: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind External Data & Threat Intel Matching. Here you practice applying External Data & Threat Intel Matching reliably in Kusto Query Language, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Kusto Query Language projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (External Data & Threat Intel Matching) in this module",
+              "Basic familiarity with running or testing Kusto Query Language snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `let bad_ips = dynamic([\"203.0.113.5\"]);`.",
+              "Inspect the typical pitfall developers hit here: Joining huge 30-day tables on unindexed extracted strings in scheduled rules. Fix: Test scheduled analytics queries over their exact lookback window before enabling.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "let bad_ips = dynamic([\"203.0.113.5\"]);",
+            "examples": [
+              {
+                "title": "Applied External Data & Threat Intel Matching & Verification in Kusto Query Language",
+                "lang": "Kusto Query Language",
+                "code": "let bad_ips = dynamic([\"203.0.113.5\"]);\nDeviceNetworkEvents | where RemoteIP in (bad_ips)\n\n// Applied check from practice:\nKeep scheduled rule lookback slightly >= run frequency.",
+                "output": "Flags outbound connections to known bad indicator IPs.",
+                "lineByLine": [
+                  "Demonstrates combining the core External Data & Threat Intel Matching pattern with verified practice logic.",
+                  "Avoids pitfall: Joining huge 30-day tables on unindexed extracted strings in scheduled rules. Fix: Test scheduled analytics queries over their exact lookback window before enabling.",
+                  "Applies best practice cleanly: Test scheduled analytics queries over their exact lookback window before enabling."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying External Data & Threat Intel Matching in day-to-day Kusto Query Language development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Joining huge 30-day tables on unindexed extracted strings in scheduled rules. Fix: Test scheduled analytics queries over their exact lookback window before enabling.",
+              "Forgetting to re-test External Data & Threat Intel Matching behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Test scheduled analytics queries over their exact lookback window before enabling.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean External Data & Threat Intel Matching syntax with defensive checks, you make your Kusto Query Language code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Kusto Query Language (External Data & Threat Intel Matching), which practice should you follow to avoid common mistakes?",
             "solution": "Keep scheduled rule lookback slightly >= run frequency."
           }
         ],
@@ -5465,6 +8840,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "What is Regex & Literal Matching lets you search text patterns concisely across editors, logs, and code in Regular Expressions. Key rule to remember: Use simple string methods (.includes/.startsWith) when no pattern matching is needed.",
             "practice": "Flag making regex case-insensitive?",
             "solution": "i (e.g., /tech/i)"
+          },
+          {
+            "title": "What is Regex & Literal Matching: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind What is Regex & Literal Matching. Here you practice applying What is Regex & Literal Matching reliably in Regular Expressions, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Regular Expressions projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (What is Regex & Literal Matching) in this module",
+              "Basic familiarity with running or testing Regular Expressions snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `console.log(/tech/.test('techspace'));`.",
+              "Inspect the typical pitfall developers hit here: Forgetting regex is case-sensitive unless the /i flag is set. Fix: Use simple string methods (.includes/.startsWith) when no pattern matching is needed.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "console.log(/tech/.test('techspace'));",
+            "examples": [
+              {
+                "title": "Applied What is Regex & Literal Matching & Verification in Regular Expressions",
+                "lang": "Regular Expressions",
+                "code": "console.log(/tech/.test('techspace'));\n\n// Applied check from practice:\ni (e.g., /tech/i)",
+                "output": "true",
+                "lineByLine": [
+                  "Demonstrates combining the core What is Regex & Literal Matching pattern with verified practice logic.",
+                  "Avoids pitfall: Forgetting regex is case-sensitive unless the /i flag is set. Fix: Use simple string methods (.includes/.startsWith) when no pattern matching is needed.",
+                  "Applies best practice cleanly: Use simple string methods (.includes/.startsWith) when no pattern matching is needed."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying What is Regex & Literal Matching in day-to-day Regular Expressions development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Forgetting regex is case-sensitive unless the /i flag is set. Fix: Use simple string methods (.includes/.startsWith) when no pattern matching is needed.",
+              "Forgetting to re-test What is Regex & Literal Matching behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use simple string methods (.includes/.startsWith) when no pattern matching is needed.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean What is Regex & Literal Matching syntax with defensive checks, you make your Regular Expressions code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Regular Expressions (What is Regex & Literal Matching), which practice should you follow to avoid common mistakes?",
+            "solution": "i (e.g., /tech/i)"
           }
         ],
         "practicalTask": {
@@ -5532,6 +8952,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Character Classes (\\d, \\w, \\s, [abc]) lets you match digits, word chars, whitespace, and custom sets in Regular Expressions. Key rule to remember: Negate sets with [^...] like [^,]+ to match up to the next comma.",
             "practice": "Escape a literal dot '.' inside regex.",
+            "solution": "\\."
+          },
+          {
+            "title": "Character Classes (\\d, \\w, \\s, [abc]): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Character Classes (\\d, \\w, \\s, [abc]). Here you practice applying Character Classes (\\d, \\w, \\s, [abc]) reliably in Regular Expressions, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Regular Expressions projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Character Classes (\\d, \\w, \\s, [abc])) in this module",
+              "Basic familiarity with running or testing Regular Expressions snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `console.log('Room 404'.match(/\\d+/)[0]);`.",
+              "Inspect the typical pitfall developers hit here: Using . (any char) when you actually meant literal dot \\.. Fix: Negate sets with [^...] like [^,]+ to match up to the next comma.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "console.log('Room 404'.match(/\\d+/)[0]);",
+            "examples": [
+              {
+                "title": "Applied Character Classes (\\d, \\w, \\s, [abc]) & Verification in Regular Expressions",
+                "lang": "Regular Expressions",
+                "code": "console.log('Room 404'.match(/\\d+/)[0]);\n// Key takeaway verified: \\.",
+                "output": "404",
+                "lineByLine": [
+                  "Demonstrates combining the core Character Classes (\\d, \\w, \\s, [abc]) pattern with verified practice logic.",
+                  "Avoids pitfall: Using . (any char) when you actually meant literal dot \\.. Fix: Negate sets with [^...] like [^,]+ to match up to the next comma.",
+                  "Applies best practice cleanly: Negate sets with [^...] like [^,]+ to match up to the next comma."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Character Classes (\\d, \\w, \\s, [abc]) in day-to-day Regular Expressions development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Using . (any char) when you actually meant literal dot \\.. Fix: Negate sets with [^...] like [^,]+ to match up to the next comma.",
+              "Forgetting to re-test Character Classes (\\d, \\w, \\s, [abc]) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Negate sets with [^...] like [^,]+ to match up to the next comma.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Character Classes (\\d, \\w, \\s, [abc]) syntax with defensive checks, you make your Regular Expressions code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Regular Expressions (Character Classes (\\d, \\w, \\s, [abc])), which practice should you follow to avoid common mistakes?",
             "solution": "\\."
           }
         ],
@@ -5604,6 +9069,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Anchor validation patterns with ^...$ and keep quantifiers simple and unambiguous.",
             "practice": "Write a regex matching dates formatted YYYY-MM-DD.",
             "solution": "^\\d{4}-\\d{2}-\\d{2}$"
+          },
+          {
+            "title": "Anchors (^, $, \\b) & Boundaries: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Character Classes, Anchors & Groups. Here you practice applying Anchors (^, $, \\b) & Boundaries reliably in Regular Expressions, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Regular Expressions projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Character Classes, Anchors & Groups) in this module",
+              "Basic familiarity with running or testing Regular Expressions snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `^[a-zA-Z0-9_-]{3,16}$   // username 3-16 chars`.",
+              "Inspect the typical pitfall developers hit here: Forgetting ^ and $ in validation, allowing 'abc123!!!' to pass /[a-z0-9]+/. Fix: Never nest ambiguous quantifiers like (a+)+ on untrusted input (causes ReDoS slowdown).",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "^[a-zA-Z0-9_-]{3,16}$   // username 3-16 chars",
+            "examples": [
+              {
+                "title": "Applied Anchors (^, $, \\b) & Boundaries & Verification in Regular Expressions",
+                "lang": "Regular Expressions",
+                "code": "const log = 'user=asha status=200 ip=10.0.0.5';\nconst matches = [...log.matchAll(/(\\w+)=([\\w.]+)/g)];\nfor (const [, k, v] of matches) {\n  console.log(k, '->', v);\n}\n\n// Applied check from practice:\n^\\d{4}-\\d{2}-\\d{2}$",
+                "output": "user -> asha\nstatus -> 200\nip -> 10.0.0.5",
+                "lineByLine": [
+                  "Demonstrates combining the core Character Classes, Anchors & Groups pattern with verified practice logic.",
+                  "Avoids pitfall: Forgetting ^ and $ in validation, allowing 'abc123!!!' to pass /[a-z0-9]+/. Fix: Never nest ambiguous quantifiers like (a+)+ on untrusted input (causes ReDoS slowdown).",
+                  "Applies best practice cleanly: Never nest ambiguous quantifiers like (a+)+ on untrusted input (causes ReDoS slowdown)."
+                ]
+              }
+            ],
+            "useCases": [
+              "Form input validation",
+              "SIEM log parsing & IOC extraction",
+              "Code refactoring search/replace"
+            ],
+            "commonErrors": [
+              "Forgetting ^ and $ in validation, allowing 'abc123!!!' to pass /[a-z0-9]+/. Fix: Never nest ambiguous quantifiers like (a+)+ on untrusted input (causes ReDoS slowdown).",
+              "Forgetting to re-test Anchors (^, $, \\b) & Boundaries behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Never nest ambiguous quantifiers like (a+)+ on untrusted input (causes ReDoS slowdown).",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Anchors (^, $, \\b) & Boundaries syntax with defensive checks, you make your Regular Expressions code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Regular Expressions (Anchors (^, $, \\b) & Boundaries), which practice should you follow to avoid common mistakes?",
+            "solution": "^\\d{4}-\\d{2}-\\d{2}$"
           }
         ],
         "practicalTask": {
@@ -5671,6 +9181,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Quantifiers (*, +, ?, {m,n}) lets you control repetition counts accurately in Regular Expressions. Key rule to remember: Use {min,max} to limit username/ZIP lengths cleanly.",
             "practice": "Match 2 or 3 digits.",
+            "solution": "\\d{2,3}"
+          },
+          {
+            "title": "Quantifiers (*, +, ?, {m,n}): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Quantifiers (*, +, ?, {m,n}). Here you practice applying Quantifiers (*, +, ?, {m,n}) reliably in Regular Expressions, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Regular Expressions projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Quantifiers (*, +, ?, {m,n})) in this module",
+              "Basic familiarity with running or testing Regular Expressions snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `console.log(/^\\d{4}$/.test('2026'), /^\\d{4}$/.test('26'));`.",
+              "Inspect the typical pitfall developers hit here: Using * when you require at least 1 character (+). Fix: Use {min,max} to limit username/ZIP lengths cleanly.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "console.log(/^\\d{4}$/.test('2026'), /^\\d{4}$/.test('26'));",
+            "examples": [
+              {
+                "title": "Applied Quantifiers (*, +, ?, {m,n}) & Verification in Regular Expressions",
+                "lang": "Regular Expressions",
+                "code": "console.log(/^\\d{4}$/.test('2026'), /^\\d{4}$/.test('26'));\n\n// Applied check from practice:\n\\d{2,3}",
+                "output": "true false",
+                "lineByLine": [
+                  "Demonstrates combining the core Quantifiers (*, +, ?, {m,n}) pattern with verified practice logic.",
+                  "Avoids pitfall: Using * when you require at least 1 character (+). Fix: Use {min,max} to limit username/ZIP lengths cleanly.",
+                  "Applies best practice cleanly: Use {min,max} to limit username/ZIP lengths cleanly."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Quantifiers (*, +, ?, {m,n}) in day-to-day Regular Expressions development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Using * when you require at least 1 character (+). Fix: Use {min,max} to limit username/ZIP lengths cleanly.",
+              "Forgetting to re-test Quantifiers (*, +, ?, {m,n}) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use {min,max} to limit username/ZIP lengths cleanly.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Quantifiers (*, +, ?, {m,n}) syntax with defensive checks, you make your Regular Expressions code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Regular Expressions (Quantifiers (*, +, ?, {m,n})), which practice should you follow to avoid common mistakes?",
             "solution": "\\d{2,3}"
           }
         ],
@@ -5741,6 +9296,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Greedy vs Lazy Quantifiers (* vs *?) lets you stop .* from swallowing too much text across closing quotes/tags in Regular Expressions. Key rule to remember: Prefer negated class \"([^\"]*)\" which is even faster and safer than .*?.",
             "practice": "Make + quantifier non-greedy (lazy).",
             "solution": "+?"
+          },
+          {
+            "title": "Greedy vs Lazy Quantifiers (* vs *?): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Greedy vs Lazy Quantifiers (* vs *?). Here you practice applying Greedy vs Lazy Quantifiers (* vs *?) reliably in Regular Expressions, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Regular Expressions projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Greedy vs Lazy Quantifiers (* vs *?)) in this module",
+              "Basic familiarity with running or testing Regular Expressions snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `const s = '\"one\" and \"two\"';`.",
+              "Inspect the typical pitfall developers hit here: Using \"(.*)\" to extract quoted strings (matches from first quote to final quote on the line!). Fix: Prefer negated class \"([^\"]*)\" which is even faster and safer than .*?.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "const s = '\"one\" and \"two\"';",
+            "examples": [
+              {
+                "title": "Applied Greedy vs Lazy Quantifiers (* vs *?) & Verification in Regular Expressions",
+                "lang": "Regular Expressions",
+                "code": "const s = '\"one\" and \"two\"';\nconsole.log(s.match(/\".*?\"/)[0]);\n// Key takeaway verified: +?",
+                "output": "\"one\"",
+                "lineByLine": [
+                  "Demonstrates combining the core Greedy vs Lazy Quantifiers (* vs *?) pattern with verified practice logic.",
+                  "Avoids pitfall: Using \"(.*)\" to extract quoted strings (matches from first quote to final quote on the line!). Fix: Prefer negated class \"([^\"]*)\" which is even faster and safer than .*?.",
+                  "Applies best practice cleanly: Prefer negated class \"([^\"]*)\" which is even faster and safer than .*?."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Greedy vs Lazy Quantifiers (* vs *?) in day-to-day Regular Expressions development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Using \"(.*)\" to extract quoted strings (matches from first quote to final quote on the line!). Fix: Prefer negated class \"([^\"]*)\" which is even faster and safer than .*?.",
+              "Forgetting to re-test Greedy vs Lazy Quantifiers (* vs *?) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Prefer negated class \"([^\"]*)\" which is even faster and safer than .*?.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Greedy vs Lazy Quantifiers (* vs *?) syntax with defensive checks, you make your Regular Expressions code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Regular Expressions (Greedy vs Lazy Quantifiers (* vs *?)), which practice should you follow to avoid common mistakes?",
+            "solution": "+?"
           }
         ],
         "practicalTask": {
@@ -5808,6 +9408,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Alternation (|) & Grouping ( ) lets you combine alternatives cleanly inside parentheses in Regular Expressions. Key rule to remember: Wrap every alternation inside (...) or (?:...).",
             "practice": "Match 'http' or 'https' cleanly.",
+            "solution": "https?"
+          },
+          {
+            "title": "Alternation (|) & Grouping ( ): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Alternation (|) & Grouping ( ). Here you practice applying Alternation (|) & Grouping ( ) reliably in Regular Expressions, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Regular Expressions projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Alternation (|) & Grouping ( )) in this module",
+              "Basic familiarity with running or testing Regular Expressions snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `console.log(/^(cat|dog)$/.test('dog'));`.",
+              "Inspect the typical pitfall developers hit here: Writing /^cat|dog$/ forgetting grouping parentheses. Fix: Wrap every alternation inside (...) or (?:...).",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "console.log(/^(cat|dog)$/.test('dog'));",
+            "examples": [
+              {
+                "title": "Applied Alternation (|) & Grouping ( ) & Verification in Regular Expressions",
+                "lang": "Regular Expressions",
+                "code": "console.log(/^(cat|dog)$/.test('dog'));\n// Key takeaway verified: https?",
+                "output": "true",
+                "lineByLine": [
+                  "Demonstrates combining the core Alternation (|) & Grouping ( ) pattern with verified practice logic.",
+                  "Avoids pitfall: Writing /^cat|dog$/ forgetting grouping parentheses. Fix: Wrap every alternation inside (...) or (?:...).",
+                  "Applies best practice cleanly: Wrap every alternation inside (...) or (?:...)."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Alternation (|) & Grouping ( ) in day-to-day Regular Expressions development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Writing /^cat|dog$/ forgetting grouping parentheses. Fix: Wrap every alternation inside (...) or (?:...).",
+              "Forgetting to re-test Alternation (|) & Grouping ( ) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Wrap every alternation inside (...) or (?:...).",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Alternation (|) & Grouping ( ) syntax with defensive checks, you make your Regular Expressions code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Regular Expressions (Alternation (|) & Grouping ( )), which practice should you follow to avoid common mistakes?",
             "solution": "https?"
           }
         ],
@@ -5878,6 +9523,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Capture Groups & Backreferences lets you extract sub-matches and reference earlier captured text in Regular Expressions. Key rule to remember: Use non-capturing (?:...) when grouping purely for precedence.",
             "practice": "Syntax for a non-capturing group?",
             "solution": "(?:pattern)"
+          },
+          {
+            "title": "Capture Groups & Backreferences: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Capture Groups & Backreferences. Here you practice applying Capture Groups & Backreferences reliably in Regular Expressions, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Regular Expressions projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Capture Groups & Backreferences) in this module",
+              "Basic familiarity with running or testing Regular Expressions snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `const m = '2026-12-17'.match(/(\\d{4})-(\\d{2})-(\\d{2})/);`.",
+              "Inspect the typical pitfall developers hit here: Confusing group 0 (whole match) with group 1 (first parentheses). Fix: Use non-capturing (?:...) when grouping purely for precedence.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "const m = '2026-12-17'.match(/(\\d{4})-(\\d{2})-(\\d{2})/);",
+            "examples": [
+              {
+                "title": "Applied Capture Groups & Backreferences & Verification in Regular Expressions",
+                "lang": "Regular Expressions",
+                "code": "const m = '2026-12-17'.match(/(\\d{4})-(\\d{2})-(\\d{2})/);\nconsole.log(m[1], m[2], m[3]);\n\n// Applied check from practice:\n(?:pattern)",
+                "output": "2026 12 17",
+                "lineByLine": [
+                  "Demonstrates combining the core Capture Groups & Backreferences pattern with verified practice logic.",
+                  "Avoids pitfall: Confusing group 0 (whole match) with group 1 (first parentheses). Fix: Use non-capturing (?:...) when grouping purely for precedence.",
+                  "Applies best practice cleanly: Use non-capturing (?:...) when grouping purely for precedence."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Capture Groups & Backreferences in day-to-day Regular Expressions development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Confusing group 0 (whole match) with group 1 (first parentheses). Fix: Use non-capturing (?:...) when grouping purely for precedence.",
+              "Forgetting to re-test Capture Groups & Backreferences behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use non-capturing (?:...) when grouping purely for precedence.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Capture Groups & Backreferences syntax with defensive checks, you make your Regular Expressions code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Regular Expressions (Capture Groups & Backreferences), which practice should you follow to avoid common mistakes?",
+            "solution": "(?:pattern)"
           }
         ],
         "practicalTask": {
@@ -5947,6 +9637,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Named Capture Groups (?<name>...) lets you make regex extraction self-documenting in js and python in Regular Expressions. Key rule to remember: Use named groups on complex log parsers.",
             "practice": "Access named group 'year' in JS match m.",
             "solution": "m.groups.year"
+          },
+          {
+            "title": "Named Capture Groups (?<name>...): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Named Capture Groups (?<name>...). Here you practice applying Named Capture Groups (?<name>...) reliably in Regular Expressions, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Regular Expressions projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Named Capture Groups (?<name>...)) in this module",
+              "Basic familiarity with running or testing Regular Expressions snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `const m = 'id=42'.match(/id=(?<id>\\d+)/);`.",
+              "Inspect the typical pitfall developers hit here: Forgetting Python uses (?P<name>...) while JS uses (?<name>...). Fix: Use named groups on complex log parsers.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "const m = 'id=42'.match(/id=(?<id>\\d+)/);",
+            "examples": [
+              {
+                "title": "Applied Named Capture Groups (?<name>...) & Verification in Regular Expressions",
+                "lang": "Regular Expressions",
+                "code": "const m = 'id=42'.match(/id=(?<id>\\d+)/);\nconsole.log(m.groups.id);\n// Key takeaway verified: m.groups.year",
+                "output": "42",
+                "lineByLine": [
+                  "Demonstrates combining the core Named Capture Groups (?<name>...) pattern with verified practice logic.",
+                  "Avoids pitfall: Forgetting Python uses (?P<name>...) while JS uses (?<name>...). Fix: Use named groups on complex log parsers.",
+                  "Applies best practice cleanly: Use named groups on complex log parsers."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Named Capture Groups (?<name>...) in day-to-day Regular Expressions development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Forgetting Python uses (?P<name>...) while JS uses (?<name>...). Fix: Use named groups on complex log parsers.",
+              "Forgetting to re-test Named Capture Groups (?<name>...) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use named groups on complex log parsers.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Named Capture Groups (?<name>...) syntax with defensive checks, you make your Regular Expressions code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Regular Expressions (Named Capture Groups (?<name>...)), which practice should you follow to avoid common mistakes?",
+            "solution": "m.groups.year"
           }
         ],
         "practicalTask": {
@@ -6015,6 +9750,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Lookahead & Lookbehind Assertions lets you assert surrounding context without consuming those characters in Regular Expressions. Key rule to remember: Use negative lookahead (?!...) to exclude specific words cleanly.",
             "practice": "Match 'foo' only if NOT followed by 'bar'.",
             "solution": "foo(?!bar)"
+          },
+          {
+            "title": "Lookahead & Lookbehind Assertions: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Lookahead & Lookbehind Assertions. Here you practice applying Lookahead & Lookbehind Assertions reliably in Regular Expressions, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Regular Expressions projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Lookahead & Lookbehind Assertions) in this module",
+              "Basic familiarity with running or testing Regular Expressions snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `console.log('$120'.match(/(?<=\\$)\\d+/)[0]);`.",
+              "Inspect the typical pitfall developers hit here: Assuming lookbehind works identically in very old IE browsers (modern JS ES2018+ & Python support it). Fix: Use negative lookahead (?!...) to exclude specific words cleanly.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "console.log('$120'.match(/(?<=\\$)\\d+/)[0]);",
+            "examples": [
+              {
+                "title": "Applied Lookahead & Lookbehind Assertions & Verification in Regular Expressions",
+                "lang": "Regular Expressions",
+                "code": "console.log('$120'.match(/(?<=\\$)\\d+/)[0]);\n\n// Applied check from practice:\nfoo(?!bar)",
+                "output": "120",
+                "lineByLine": [
+                  "Demonstrates combining the core Lookahead & Lookbehind Assertions pattern with verified practice logic.",
+                  "Avoids pitfall: Assuming lookbehind works identically in very old IE browsers (modern JS ES2018+ & Python support it). Fix: Use negative lookahead (?!...) to exclude specific words cleanly.",
+                  "Applies best practice cleanly: Use negative lookahead (?!...) to exclude specific words cleanly."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Lookahead & Lookbehind Assertions in day-to-day Regular Expressions development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Assuming lookbehind works identically in very old IE browsers (modern JS ES2018+ & Python support it). Fix: Use negative lookahead (?!...) to exclude specific words cleanly.",
+              "Forgetting to re-test Lookahead & Lookbehind Assertions behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use negative lookahead (?!...) to exclude specific words cleanly.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Lookahead & Lookbehind Assertions syntax with defensive checks, you make your Regular Expressions code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Regular Expressions (Lookahead & Lookbehind Assertions), which practice should you follow to avoid common mistakes?",
+            "solution": "foo(?!bar)"
           }
         ],
         "practicalTask": {
@@ -6082,6 +9862,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Multiline & DotAll Flags (m, s, g) lets you make ^/$ match line boundaries and '.' match newlines in Regular Expressions. Key rule to remember: Never put /g on a regex passed repeatedly to .test().",
             "practice": "Why does /abc/g.test('abc') return false on the second call?",
+            "solution": "The /g flag mutates regex.lastIndex after each match."
+          },
+          {
+            "title": "Multiline & DotAll Flags (m, s, g): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Multiline & DotAll Flags (m, s, g). Here you practice applying Multiline & DotAll Flags (m, s, g) reliably in Regular Expressions, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Regular Expressions projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Multiline & DotAll Flags (m, s, g)) in this module",
+              "Basic familiarity with running or testing Regular Expressions snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `console.log('a\\nb'.match(/^b$/m)[0]);`.",
+              "Inspect the typical pitfall developers hit here: Calling /g regex.test() repeatedly in a loop (lastIndex advances and flips true/false!). Fix: Never put /g on a regex passed repeatedly to .test().",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "console.log('a\\nb'.match(/^b$/m)[0]);",
+            "examples": [
+              {
+                "title": "Applied Multiline & DotAll Flags (m, s, g) & Verification in Regular Expressions",
+                "lang": "Regular Expressions",
+                "code": "console.log('a\\nb'.match(/^b$/m)[0]);\n// Key takeaway verified: The /g flag mutates regex.lastIndex after each match.",
+                "output": "b",
+                "lineByLine": [
+                  "Demonstrates combining the core Multiline & DotAll Flags (m, s, g) pattern with verified practice logic.",
+                  "Avoids pitfall: Calling /g regex.test() repeatedly in a loop (lastIndex advances and flips true/false!). Fix: Never put /g on a regex passed repeatedly to .test().",
+                  "Applies best practice cleanly: Never put /g on a regex passed repeatedly to .test()."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Multiline & DotAll Flags (m, s, g) in day-to-day Regular Expressions development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Calling /g regex.test() repeatedly in a loop (lastIndex advances and flips true/false!). Fix: Never put /g on a regex passed repeatedly to .test().",
+              "Forgetting to re-test Multiline & DotAll Flags (m, s, g) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Never put /g on a regex passed repeatedly to .test().",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Multiline & DotAll Flags (m, s, g) syntax with defensive checks, you make your Regular Expressions code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Regular Expressions (Multiline & DotAll Flags (m, s, g)), which practice should you follow to avoid common mistakes?",
             "solution": "The /g flag mutates regex.lastIndex after each match."
           }
         ],
@@ -6152,6 +9977,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Regex in Python (re module) lets you use raw strings r'...' with re.search, findall, sub, and compile in Regular Expressions. Key rule to remember: Compile frequently reused patterns with re.compile().",
             "practice": "Difference between re.match and re.search in Python?",
             "solution": "re.match checks only the start of the string; re.search scans anywhere."
+          },
+          {
+            "title": "Regex in Python (re module): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Regex in Python (re module). Here you practice applying Regex in Python (re module) reliably in Regular Expressions, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Regular Expressions projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Regex in Python (re module)) in this module",
+              "Basic familiarity with running or testing Regular Expressions snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `import re`.",
+              "Inspect the typical pitfall developers hit here: Using re.match() expecting it to search anywhere (re.match only checks index 0—use re.search()!).",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "import re",
+            "examples": [
+              {
+                "title": "Applied Regex in Python (re module) & Verification in Regular Expressions",
+                "lang": "Regular Expressions",
+                "code": "import re\nprint(re.findall(r'\\d+', 'a12 b34'))\n\n// Applied check from practice:\nre.match checks only the start of the string; re.search scans anywhere.",
+                "output": "['12', '34']",
+                "lineByLine": [
+                  "Demonstrates combining the core Regex in Python (re module) pattern with verified practice logic.",
+                  "Avoids pitfall: Using re.match() expecting it to search anywhere (re.match only checks index 0—use re.search()!).",
+                  "Applies best practice cleanly: Compile frequently reused patterns with re.compile()."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Regex in Python (re module) in day-to-day Regular Expressions development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Using re.match() expecting it to search anywhere (re.match only checks index 0—use re.search()!).",
+              "Forgetting to re-test Regex in Python (re module) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Compile frequently reused patterns with re.compile().",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Regex in Python (re module) syntax with defensive checks, you make your Regular Expressions code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Regular Expressions (Regex in Python (re module)), which practice should you follow to avoid common mistakes?",
+            "solution": "re.match checks only the start of the string; re.search scans anywhere."
           }
         ],
         "practicalTask": {
@@ -6219,6 +10089,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Regex in JavaScript (matchAll & replace) lets you use matchall with /g and clean replacement callbacks in Regular Expressions. Key rule to remember: Use replaceAll or global regex /.../g cleanly.",
             "practice": "Method returning iterator of global matches WITH capture groups?",
+            "solution": "str.matchAll(/pattern/g)"
+          },
+          {
+            "title": "Regex in JavaScript (matchAll & replace): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Regex in JavaScript (matchAll & replace). Here you practice applying Regex in JavaScript (matchAll & replace) reliably in Regular Expressions, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Regular Expressions projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Regex in JavaScript (matchAll & replace)) in this module",
+              "Basic familiarity with running or testing Regular Expressions snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `console.log('a1 b2'.replace(/\\d/g, d => Number(d) * 10));`.",
+              "Inspect the typical pitfall developers hit here: Using string .match(/.../g) expecting capture groups (global match drops capture groups—use matchAll!).",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "console.log('a1 b2'.replace(/\\d/g, d => Number(d) * 10));",
+            "examples": [
+              {
+                "title": "Applied Regex in JavaScript (matchAll & replace) & Verification in Regular Expressions",
+                "lang": "Regular Expressions",
+                "code": "console.log('a1 b2'.replace(/\\d/g, d => Number(d) * 10));\n\n// Applied check from practice:\nstr.matchAll(/pattern/g)",
+                "output": "a10 b20",
+                "lineByLine": [
+                  "Demonstrates combining the core Regex in JavaScript (matchAll & replace) pattern with verified practice logic.",
+                  "Avoids pitfall: Using string .match(/.../g) expecting capture groups (global match drops capture groups—use matchAll!).",
+                  "Applies best practice cleanly: Use replaceAll or global regex /.../g cleanly."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Regex in JavaScript (matchAll & replace) in day-to-day Regular Expressions development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Using string .match(/.../g) expecting capture groups (global match drops capture groups—use matchAll!).",
+              "Forgetting to re-test Regex in JavaScript (matchAll & replace) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use replaceAll or global regex /.../g cleanly.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Regex in JavaScript (matchAll & replace) syntax with defensive checks, you make your Regular Expressions code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Regular Expressions (Regex in JavaScript (matchAll & replace)), which practice should you follow to avoid common mistakes?",
             "solution": "str.matchAll(/pattern/g)"
           }
         ],
@@ -6289,6 +10204,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Input Validation Patterns (Dates, Slugs, Passwords) lets you validate practical formats cleanly without rejecting valid emails! in Regular Expressions. Key rule to remember: Keep email regex simple (/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/) and verify via confirmation email.",
             "practice": "Test if string s is strictly 6 hex digits.",
             "solution": "/^[0-9a-fA-F]{6}$/.test(s)"
+          },
+          {
+            "title": "Input Validation Patterns (Dates, Slugs, Passwords): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Input Validation Patterns (Dates, Slugs, Passwords). Here you practice applying Input Validation Patterns (Dates, Slugs, Passwords) reliably in Regular Expressions, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Regular Expressions projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Input Validation Patterns (Dates, Slugs, Passwords)) in this module",
+              "Basic familiarity with running or testing Regular Expressions snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `const slug = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;`.",
+              "Inspect the typical pitfall developers hit here: Writing giant 500-char 'email regexes' that reject valid domains like user+tag@sub.co.uk. Fix: Keep email regex simple (/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/) and verify via confirmation email.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "const slug = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;",
+            "examples": [
+              {
+                "title": "Applied Input Validation Patterns (Dates, Slugs, Passwords) & Verification in Regular Expressions",
+                "lang": "Regular Expressions",
+                "code": "const slug = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;\nconsole.log(slug.test('tech-space-2026'));\n\n// Applied check from practice:\n/^[0-9a-fA-F]{6}$/.test(s)",
+                "output": "true",
+                "lineByLine": [
+                  "Demonstrates combining the core Input Validation Patterns (Dates, Slugs, Passwords) pattern with verified practice logic.",
+                  "Avoids pitfall: Writing giant 500-char 'email regexes' that reject valid domains like user+tag@sub.co.uk. Fix: Keep email regex simple (/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/) and verify via confirmation email.",
+                  "Applies best practice cleanly: Keep email regex simple (/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/) and verify via confirmation email."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Input Validation Patterns (Dates, Slugs, Passwords) in day-to-day Regular Expressions development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Writing giant 500-char 'email regexes' that reject valid domains like user+tag@sub.co.uk. Fix: Keep email regex simple (/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/) and verify via confirmation email.",
+              "Forgetting to re-test Input Validation Patterns (Dates, Slugs, Passwords) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Keep email regex simple (/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/) and verify via confirmation email.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Input Validation Patterns (Dates, Slugs, Passwords) syntax with defensive checks, you make your Regular Expressions code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Regular Expressions (Input Validation Patterns (Dates, Slugs, Passwords)), which practice should you follow to avoid common mistakes?",
+            "solution": "/^[0-9a-fA-F]{6}$/.test(s)"
           }
         ],
         "practicalTask": {
@@ -6358,6 +10318,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Avoiding Catastrophic Backtracking (ReDoS) lets you keep quantifiers unambiguous so malicious inputs never hang cpu in Regular Expressions. Key rule to remember: Keep character classes disjoint and avoid nested +/* groups.",
             "practice": "What is ReDoS?",
             "solution": "Regular Expression Denial of Service caused by exponential backtracking."
+          },
+          {
+            "title": "Avoiding Catastrophic Backtracking (ReDoS): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Avoiding Catastrophic Backtracking (ReDoS). Here you practice applying Avoiding Catastrophic Backtracking (ReDoS) reliably in Regular Expressions, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Regular Expressions projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Avoiding Catastrophic Backtracking (ReDoS)) in this module",
+              "Basic familiarity with running or testing Regular Expressions snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `// BAD:  /^(a+)+$/  -> hangs on 'aaaaaaaaaaaaaaaaaaaaaaaa!'`.",
+              "Inspect the typical pitfall developers hit here: Running nested (.*)* patterns on untrusted public form inputs. Fix: Keep character classes disjoint and avoid nested +/* groups.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "// BAD:  /^(a+)+$/  -> hangs on 'aaaaaaaaaaaaaaaaaaaaaaaa!'",
+            "examples": [
+              {
+                "title": "Applied Avoiding Catastrophic Backtracking (ReDoS) & Verification in Regular Expressions",
+                "lang": "Regular Expressions",
+                "code": "// BAD:  /^(a+)+$/  -> hangs on 'aaaaaaaaaaaaaaaaaaaaaaaa!'\n// GOOD: /^a+$/      -> linear O(n) time!\n// Key takeaway verified: Regular Expression Denial of Service caused by exponential backtracking.",
+                "output": "Linear O(n) safe regex",
+                "lineByLine": [
+                  "Demonstrates combining the core Avoiding Catastrophic Backtracking (ReDoS) pattern with verified practice logic.",
+                  "Avoids pitfall: Running nested (.*)* patterns on untrusted public form inputs. Fix: Keep character classes disjoint and avoid nested +/* groups.",
+                  "Applies best practice cleanly: Keep character classes disjoint and avoid nested +/* groups."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Avoiding Catastrophic Backtracking (ReDoS) in day-to-day Regular Expressions development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Running nested (.*)* patterns on untrusted public form inputs. Fix: Keep character classes disjoint and avoid nested +/* groups.",
+              "Forgetting to re-test Avoiding Catastrophic Backtracking (ReDoS) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Keep character classes disjoint and avoid nested +/* groups.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Avoiding Catastrophic Backtracking (ReDoS) syntax with defensive checks, you make your Regular Expressions code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Regular Expressions (Avoiding Catastrophic Backtracking (ReDoS)), which practice should you follow to avoid common mistakes?",
+            "solution": "Regular Expression Denial of Service caused by exponential backtracking."
           }
         ],
         "practicalTask": {
@@ -6425,6 +10430,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "When NOT to Use Regex lets you use real parsers for html, json, xml, and csv! in Regular Expressions. Key rule to remember: Combine regex tokenization with proper parsers where structured nesting exists.",
             "practice": "Best tool to parse HTML or XML safely?",
+            "solution": "A real DOM/XML parser (not regex)."
+          },
+          {
+            "title": "When NOT to Use Regex: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind When NOT to Use Regex. Here you practice applying When NOT to Use Regex reliably in Regular Expressions, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Regular Expressions projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (When NOT to Use Regex) in this module",
+              "Basic familiarity with running or testing Regular Expressions snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `console.log('Use DOMParser/JSON.parse for HTML/JSON; regex for flat tokens!');`.",
+              "Inspect the typical pitfall developers hit here: Trying to strip <script> tags with regex for security (use DOMPurify / HTML escaping!).",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "console.log('Use DOMParser/JSON.parse for HTML/JSON; regex for flat tokens!');",
+            "examples": [
+              {
+                "title": "Applied When NOT to Use Regex & Verification in Regular Expressions",
+                "lang": "Regular Expressions",
+                "code": "console.log('Use DOMParser/JSON.parse for HTML/JSON; regex for flat tokens!');\n\n// Applied check from practice:\nA real DOM/XML parser (not regex).",
+                "output": "Use DOMParser/JSON.parse for HTML/JSON; regex for flat tokens!",
+                "lineByLine": [
+                  "Demonstrates combining the core When NOT to Use Regex pattern with verified practice logic.",
+                  "Avoids pitfall: Trying to strip <script> tags with regex for security (use DOMPurify / HTML escaping!).",
+                  "Applies best practice cleanly: Combine regex tokenization with proper parsers where structured nesting exists."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying When NOT to Use Regex in day-to-day Regular Expressions development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Trying to strip <script> tags with regex for security (use DOMPurify / HTML escaping!).",
+              "Forgetting to re-test When NOT to Use Regex behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Combine regex tokenization with proper parsers where structured nesting exists.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean When NOT to Use Regex syntax with defensive checks, you make your Regular Expressions code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Regular Expressions (When NOT to Use Regex), which practice should you follow to avoid common mistakes?",
             "solution": "A real DOM/XML parser (not regex)."
           }
         ],
@@ -6539,6 +10589,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "CIA Triad & Defense in Depth lets you apply confidentiality, integrity, availability across layered controls in Network Security & Ethical Hacking. Key rule to remember: Apply least privilege at network, host, app, and DB layers.",
             "practice": "Three pillars of the CIA triad?",
             "solution": "Confidentiality, Integrity, Availability"
+          },
+          {
+            "title": "CIA Triad & Defense in Depth: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind CIA Triad & Defense in Depth. Here you practice applying CIA Triad & Defense in Depth reliably in Network Security & Ethical Hacking, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Network Security & Ethical Hacking projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (CIA Triad & Defense in Depth) in this module",
+              "Basic familiarity with running or testing Network Security & Ethical Hacking snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `console.log('CIA: Confidentiality, Integrity, Availability');`.",
+              "Inspect the typical pitfall developers hit here: Relying only on perimeter firewalls while leaving internal APIs unauthenticated. Fix: Apply least privilege at network, host, app, and DB layers.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "console.log('CIA: Confidentiality, Integrity, Availability');",
+            "examples": [
+              {
+                "title": "Applied CIA Triad & Defense in Depth & Verification in Network Security & Ethical Hacking",
+                "lang": "Network Security & Ethical Hacking",
+                "code": "console.log('CIA: Confidentiality, Integrity, Availability');\n// Key takeaway verified: Confidentiality, Integrity, Availability",
+                "output": "CIA: Confidentiality, Integrity, Availability",
+                "lineByLine": [
+                  "Demonstrates combining the core CIA Triad & Defense in Depth pattern with verified practice logic.",
+                  "Avoids pitfall: Relying only on perimeter firewalls while leaving internal APIs unauthenticated. Fix: Apply least privilege at network, host, app, and DB layers.",
+                  "Applies best practice cleanly: Apply least privilege at network, host, app, and DB layers."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying CIA Triad & Defense in Depth in day-to-day Network Security & Ethical Hacking development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Relying only on perimeter firewalls while leaving internal APIs unauthenticated. Fix: Apply least privilege at network, host, app, and DB layers.",
+              "Forgetting to re-test CIA Triad & Defense in Depth behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Apply least privilege at network, host, app, and DB layers.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean CIA Triad & Defense in Depth syntax with defensive checks, you make your Network Security & Ethical Hacking code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Network Security & Ethical Hacking (CIA Triad & Defense in Depth), which practice should you follow to avoid common mistakes?",
+            "solution": "Confidentiality, Integrity, Availability"
           }
         ],
         "practicalTask": {
@@ -6606,6 +10701,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "TCP/IP, Ports & The 3-Way Handshake lets you understand ip addressing, subnets, common ports (22, 80, 443), and syn/syn-ack/ack in Network Security & Ethical Hacking. Key rule to remember: Bind internal databases strictly to localhost or private VPC subnets.",
             "practice": "Three packets of a TCP connection handshake?",
+            "solution": "SYN -> SYN-ACK -> ACK"
+          },
+          {
+            "title": "TCP/IP, Ports & The 3-Way Handshake: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind TCP/IP, Ports & The 3-Way Handshake. Here you practice applying TCP/IP, Ports & The 3-Way Handshake reliably in Network Security & Ethical Hacking, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Network Security & Ethical Hacking projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (TCP/IP, Ports & The 3-Way Handshake) in this module",
+              "Basic familiarity with running or testing Network Security & Ethical Hacking snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `console.log('SSH:22 | HTTP:80 | HTTPS:443 | Postgres:5432');`.",
+              "Inspect the typical pitfall developers hit here: Exposing database ports (5432/27017/6379) directly to 0.0.0.0/0 public internet. Fix: Bind internal databases strictly to localhost or private VPC subnets.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "console.log('SSH:22 | HTTP:80 | HTTPS:443 | Postgres:5432');",
+            "examples": [
+              {
+                "title": "Applied TCP/IP, Ports & The 3-Way Handshake & Verification in Network Security & Ethical Hacking",
+                "lang": "Network Security & Ethical Hacking",
+                "code": "console.log('SSH:22 | HTTP:80 | HTTPS:443 | Postgres:5432');\n\n// Applied check from practice:\nSYN -> SYN-ACK -> ACK",
+                "output": "SSH:22 | HTTP:80 | HTTPS:443 | Postgres:5432",
+                "lineByLine": [
+                  "Demonstrates combining the core TCP/IP, Ports & The 3-Way Handshake pattern with verified practice logic.",
+                  "Avoids pitfall: Exposing database ports (5432/27017/6379) directly to 0.0.0.0/0 public internet. Fix: Bind internal databases strictly to localhost or private VPC subnets.",
+                  "Applies best practice cleanly: Bind internal databases strictly to localhost or private VPC subnets."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying TCP/IP, Ports & The 3-Way Handshake in day-to-day Network Security & Ethical Hacking development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Exposing database ports (5432/27017/6379) directly to 0.0.0.0/0 public internet. Fix: Bind internal databases strictly to localhost or private VPC subnets.",
+              "Forgetting to re-test TCP/IP, Ports & The 3-Way Handshake behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Bind internal databases strictly to localhost or private VPC subnets.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean TCP/IP, Ports & The 3-Way Handshake syntax with defensive checks, you make your Network Security & Ethical Hacking code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Network Security & Ethical Hacking (TCP/IP, Ports & The 3-Way Handshake), which practice should you follow to avoid common mistakes?",
             "solution": "SYN -> SYN-ACK -> ACK"
           }
         ],
@@ -6675,6 +10815,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "DNS Security & Spoofing Risks lets you understand a/aaaa/mx/txt records, dnssec, and spf/dmarc in Network Security & Ethical Hacking. Key rule to remember: Clean up DNS CNAME records immediately when deleting cloud hosts.",
             "practice": "Three DNS records defending email domains against spoofing?",
             "solution": "SPF, DKIM, DMARC"
+          },
+          {
+            "title": "DNS Security & Spoofing Risks: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind DNS Security & Spoofing Risks. Here you practice applying DNS Security & Spoofing Risks reliably in Network Security & Ethical Hacking, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Network Security & Ethical Hacking projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (DNS Security & Spoofing Risks) in this module",
+              "Basic familiarity with running or testing Network Security & Ethical Hacking snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `console.log('SPF + DKIM + DMARC protect domains against email spoofing');`.",
+              "Inspect the typical pitfall developers hit here: Leaving dangling CNAME records pointing to unclaimed cloud buckets/apps (subdomain takeover!). Fix: Clean up DNS CNAME records immediately when deleting cloud hosts.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "console.log('SPF + DKIM + DMARC protect domains against email spoofing');",
+            "examples": [
+              {
+                "title": "Applied DNS Security & Spoofing Risks & Verification in Network Security & Ethical Hacking",
+                "lang": "Network Security & Ethical Hacking",
+                "code": "console.log('SPF + DKIM + DMARC protect domains against email spoofing');\n// Key takeaway verified: SPF, DKIM, DMARC",
+                "output": "SPF + DKIM + DMARC protect domains against email spoofing",
+                "lineByLine": [
+                  "Demonstrates combining the core DNS Security & Spoofing Risks pattern with verified practice logic.",
+                  "Avoids pitfall: Leaving dangling CNAME records pointing to unclaimed cloud buckets/apps (subdomain takeover!). Fix: Clean up DNS CNAME records immediately when deleting cloud hosts.",
+                  "Applies best practice cleanly: Clean up DNS CNAME records immediately when deleting cloud hosts."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying DNS Security & Spoofing Risks in day-to-day Network Security & Ethical Hacking development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Leaving dangling CNAME records pointing to unclaimed cloud buckets/apps (subdomain takeover!). Fix: Clean up DNS CNAME records immediately when deleting cloud hosts.",
+              "Forgetting to re-test DNS Security & Spoofing Risks behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Clean up DNS CNAME records immediately when deleting cloud hosts.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean DNS Security & Spoofing Risks syntax with defensive checks, you make your Network Security & Ethical Hacking code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Network Security & Ethical Hacking (DNS Security & Spoofing Risks), which practice should you follow to avoid common mistakes?",
+            "solution": "SPF, DKIM, DMARC"
           }
         ],
         "practicalTask": {
@@ -6742,6 +10927,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "HTTPS, TLS & Certificates lets you encrypt traffic in transit and verify server identity via tls in Network Security & Ethical Hacking. Key rule to remember: Use free automated TLS via Let's Encrypt / cloud load balancers + HSTS.",
             "practice": "Why enable HSTS (Strict-Transport-Security)?",
+            "solution": "Forces browsers to connect strictly over HTTPS."
+          },
+          {
+            "title": "HTTPS, TLS & Certificates: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind HTTPS, TLS & Certificates. Here you practice applying HTTPS, TLS & Certificates reliably in Network Security & Ethical Hacking, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Network Security & Ethical Hacking projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (HTTPS, TLS & Certificates) in this module",
+              "Basic familiarity with running or testing Network Security & Ethical Hacking snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `console.log('TLS encrypts traffic + verifies server via CA certificate');`.",
+              "Inspect the typical pitfall developers hit here: Disabling TLS verification (verify=False / NODE_TLS_REJECT_UNAUTHORIZED=0) in prod. Fix: Use free automated TLS via Let's Encrypt / cloud load balancers + HSTS.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "console.log('TLS encrypts traffic + verifies server via CA certificate');",
+            "examples": [
+              {
+                "title": "Applied HTTPS, TLS & Certificates & Verification in Network Security & Ethical Hacking",
+                "lang": "Network Security & Ethical Hacking",
+                "code": "console.log('TLS encrypts traffic + verifies server via CA certificate');\n// Key takeaway verified: Forces browsers to connect strictly over HTTPS.",
+                "output": "TLS encrypts traffic + verifies server via CA certificate",
+                "lineByLine": [
+                  "Demonstrates combining the core HTTPS, TLS & Certificates pattern with verified practice logic.",
+                  "Avoids pitfall: Disabling TLS verification (verify=False / NODE_TLS_REJECT_UNAUTHORIZED=0) in prod. Fix: Use free automated TLS via Let's Encrypt / cloud load balancers + HSTS.",
+                  "Applies best practice cleanly: Use free automated TLS via Let's Encrypt / cloud load balancers + HSTS."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying HTTPS, TLS & Certificates in day-to-day Network Security & Ethical Hacking development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Disabling TLS verification (verify=False / NODE_TLS_REJECT_UNAUTHORIZED=0) in prod. Fix: Use free automated TLS via Let's Encrypt / cloud load balancers + HSTS.",
+              "Forgetting to re-test HTTPS, TLS & Certificates behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use free automated TLS via Let's Encrypt / cloud load balancers + HSTS.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean HTTPS, TLS & Certificates syntax with defensive checks, you make your Network Security & Ethical Hacking code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Network Security & Ethical Hacking (HTTPS, TLS & Certificates), which practice should you follow to avoid common mistakes?",
             "solution": "Forces browsers to connect strictly over HTTPS."
           }
         ],
@@ -6811,6 +11041,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Firewalls, NAT & Network Segmentation lets you restrict inbound traffic to explicit allowlists with ufw/security groups in Network Security & Ethical Hacking. Key rule to remember: Restrict admin/SSH access to VPN/bastion IPs and SSH keys.",
             "practice": "Default inbound policy for secure firewalls?",
             "solution": "Deny all by default, allow only required ports."
+          },
+          {
+            "title": "Firewalls, NAT & Network Segmentation: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Firewalls, NAT & Network Segmentation. Here you practice applying Firewalls, NAT & Network Segmentation reliably in Network Security & Ethical Hacking, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Network Security & Ethical Hacking projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Firewalls, NAT & Network Segmentation) in this module",
+              "Basic familiarity with running or testing Network Security & Ethical Hacking snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `console.log('Default-deny inbound; allow only 443/80 + restricted SSH');`.",
+              "Inspect the typical pitfall developers hit here: Opening SSH port 22 to 0.0.0.0/0 with password auth enabled. Fix: Restrict admin/SSH access to VPN/bastion IPs and SSH keys.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "console.log('Default-deny inbound; allow only 443/80 + restricted SSH');",
+            "examples": [
+              {
+                "title": "Applied Firewalls, NAT & Network Segmentation & Verification in Network Security & Ethical Hacking",
+                "lang": "Network Security & Ethical Hacking",
+                "code": "console.log('Default-deny inbound; allow only 443/80 + restricted SSH');\n// Key takeaway verified: Deny all by default, allow only required ports.",
+                "output": "Default-deny inbound; allow only 443/80 + restricted SSH",
+                "lineByLine": [
+                  "Demonstrates combining the core Firewalls, NAT & Network Segmentation pattern with verified practice logic.",
+                  "Avoids pitfall: Opening SSH port 22 to 0.0.0.0/0 with password auth enabled. Fix: Restrict admin/SSH access to VPN/bastion IPs and SSH keys.",
+                  "Applies best practice cleanly: Restrict admin/SSH access to VPN/bastion IPs and SSH keys."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Firewalls, NAT & Network Segmentation in day-to-day Network Security & Ethical Hacking development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Opening SSH port 22 to 0.0.0.0/0 with password auth enabled. Fix: Restrict admin/SSH access to VPN/bastion IPs and SSH keys.",
+              "Forgetting to re-test Firewalls, NAT & Network Segmentation behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Restrict admin/SSH access to VPN/bastion IPs and SSH keys.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Firewalls, NAT & Network Segmentation syntax with defensive checks, you make your Network Security & Ethical Hacking code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Network Security & Ethical Hacking (Firewalls, NAT & Network Segmentation), which practice should you follow to avoid common mistakes?",
+            "solution": "Deny all by default, allow only required ports."
           }
         ],
         "practicalTask": {
@@ -6878,6 +11153,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Hashing vs Encryption vs Encoding lets you choose sha-256, argon2/bcrypt, aes-gcm, and base64 accurately in Network Security & Ethical Hacking. Key rule to remember: Use Argon2id or bcrypt for passwords, AES-256-GCM for encrypted data.",
             "practice": "Is Base64 encryption?",
+            "solution": "No—it is reversible encoding with zero secrecy."
+          },
+          {
+            "title": "Hashing vs Encryption vs Encoding: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Hashing vs Encryption vs Encoding. Here you practice applying Hashing vs Encryption vs Encoding reliably in Network Security & Ethical Hacking, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Network Security & Ethical Hacking projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Hashing vs Encryption vs Encoding) in this module",
+              "Basic familiarity with running or testing Network Security & Ethical Hacking snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `console.log('Base64 = encoding (NOT security!) | SHA256 = hash | AES = encryption');`.",
+              "Inspect the typical pitfall developers hit here: Using Base64 or unsalted MD5/SHA1 to 'hide' secrets or passwords. Fix: Use Argon2id or bcrypt for passwords, AES-256-GCM for encrypted data.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "console.log('Base64 = encoding (NOT security!) | SHA256 = hash | AES = encryption');",
+            "examples": [
+              {
+                "title": "Applied Hashing vs Encryption vs Encoding & Verification in Network Security & Ethical Hacking",
+                "lang": "Network Security & Ethical Hacking",
+                "code": "console.log('Base64 = encoding (NOT security!) | SHA256 = hash | AES = encryption');\n// Key takeaway verified: No—it is reversible encoding with zero secrecy.",
+                "output": "Base64 = encoding (NOT security!) | SHA256 = hash | AES = encryption",
+                "lineByLine": [
+                  "Demonstrates combining the core Hashing vs Encryption vs Encoding pattern with verified practice logic.",
+                  "Avoids pitfall: Using Base64 or unsalted MD5/SHA1 to 'hide' secrets or passwords. Fix: Use Argon2id or bcrypt for passwords, AES-256-GCM for encrypted data.",
+                  "Applies best practice cleanly: Use Argon2id or bcrypt for passwords, AES-256-GCM for encrypted data."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Hashing vs Encryption vs Encoding in day-to-day Network Security & Ethical Hacking development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Using Base64 or unsalted MD5/SHA1 to 'hide' secrets or passwords. Fix: Use Argon2id or bcrypt for passwords, AES-256-GCM for encrypted data.",
+              "Forgetting to re-test Hashing vs Encryption vs Encoding behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use Argon2id or bcrypt for passwords, AES-256-GCM for encrypted data.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Hashing vs Encryption vs Encoding syntax with defensive checks, you make your Network Security & Ethical Hacking code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Network Security & Ethical Hacking (Hashing vs Encryption vs Encoding), which practice should you follow to avoid common mistakes?",
             "solution": "No—it is reversible encoding with zero secrecy."
           }
         ],
@@ -6947,6 +11267,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Authentication, MFA & Session Security lets you protect logins with rate limiting, mfa, and httponly secure cookies in Network Security & Ethical Hacking. Key rule to remember: Add MFA on all admin/cloud/GitHub accounts.",
             "practice": "Cookie flag blocking JS access via document.cookie?",
+            "solution": "HttpOnly"
+          },
+          {
+            "title": "Authentication, MFA & Session Security: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Authentication, MFA & Session Security. Here you practice applying Authentication, MFA & Session Security reliably in Network Security & Ethical Hacking, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Network Security & Ethical Hacking projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Authentication, MFA & Session Security) in this module",
+              "Basic familiarity with running or testing Network Security & Ethical Hacking snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `// Cookie: Set-Cookie: sid=...; HttpOnly; Secure; SameSite=Lax`.",
+              "Inspect the typical pitfall developers hit here: Storing long-lived admin tokens in readable localStorage with no expiry. Fix: Add MFA on all admin/cloud/GitHub accounts.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "// Cookie: Set-Cookie: sid=...; HttpOnly; Secure; SameSite=Lax",
+            "examples": [
+              {
+                "title": "Applied Authentication, MFA & Session Security & Verification in Network Security & Ethical Hacking",
+                "lang": "Network Security & Ethical Hacking",
+                "code": "// Cookie: Set-Cookie: sid=...; HttpOnly; Secure; SameSite=Lax\nconsole.log('HttpOnly blocks JavaScript document.cookie theft');\n// Key takeaway verified: HttpOnly",
+                "output": "HttpOnly blocks JavaScript document.cookie theft",
+                "lineByLine": [
+                  "Demonstrates combining the core Authentication, MFA & Session Security pattern with verified practice logic.",
+                  "Avoids pitfall: Storing long-lived admin tokens in readable localStorage with no expiry. Fix: Add MFA on all admin/cloud/GitHub accounts.",
+                  "Applies best practice cleanly: Add MFA on all admin/cloud/GitHub accounts."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Authentication, MFA & Session Security in day-to-day Network Security & Ethical Hacking development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Storing long-lived admin tokens in readable localStorage with no expiry. Fix: Add MFA on all admin/cloud/GitHub accounts.",
+              "Forgetting to re-test Authentication, MFA & Session Security behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Add MFA on all admin/cloud/GitHub accounts.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Authentication, MFA & Session Security syntax with defensive checks, you make your Network Security & Ethical Hacking code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Network Security & Ethical Hacking (Authentication, MFA & Session Security), which practice should you follow to avoid common mistakes?",
             "solution": "HttpOnly"
           }
         ],
@@ -7020,6 +11385,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Enforce server-side authorization, parameterized queries, output escaping, and least privilege.",
             "practice": "Why is textContent safer than innerHTML when displaying user comments?",
             "solution": "textContent treats <script> tags as plain literal text instead of executing HTML/JS."
+          },
+          {
+            "title": "OWASP Top 10: Access Control & Auth: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Defending Against XSS, SQLi & Broken Access Control. Here you practice applying OWASP Top 10: Access Control & Auth reliably in Network Security & Ethical Hacking, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Network Security & Ethical Hacking projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Defending Against XSS, SQLi & Broken Access Control) in this module",
+              "Basic familiarity with running or testing Network Security & Ethical Hacking snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `// Safe DOM rendering`.",
+              "Inspect the typical pitfall developers hit here: Hiding admin buttons only in frontend React/JS without checking roles on the backend API. Fix: Only test systems you own or have explicit written authorization to test.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "// Safe DOM rendering\nel.textContent = userInput; // NEVER el.innerHTML = userInput",
+            "examples": [
+              {
+                "title": "Applied OWASP Top 10: Access Control & Auth & Verification in Network Security & Ethical Hacking",
+                "lang": "Network Security & Ethical Hacking",
+                "code": "// Vulnerable:\n// app.get('/api/notes/:id', (req, res) => Note.findById(req.params.id));\n\n// Secure: enforce ownership in the query\napp.get('/api/notes/:id', requireAuth, async (req, res) => {\n  const note = await Note.findOne({ _id: req.params.id, ownerId: req.user.id });\n  if (!note) return res.status(404).json({ error: 'Not found' });\n  res.json(note);\n});\n\n// Applied check from practice:\ntextContent treats <script> tags as plain literal text instead of executing HTML/JS.",
+                "output": "Users can never read another user's private note by guessing numeric/UUID IDs.",
+                "lineByLine": [
+                  "Demonstrates combining the core Defending Against XSS, SQLi & Broken Access Control pattern with verified practice logic.",
+                  "Avoids pitfall: Hiding admin buttons only in frontend React/JS without checking roles on the backend API. Fix: Only test systems you own or have explicit written authorization to test.",
+                  "Applies best practice cleanly: Only test systems you own or have explicit written authorization to test."
+                ]
+              }
+            ],
+            "useCases": [
+              "Web app security reviews",
+              "Authorized penetration testing labs",
+              "Hardening APIs"
+            ],
+            "commonErrors": [
+              "Hiding admin buttons only in frontend React/JS without checking roles on the backend API. Fix: Only test systems you own or have explicit written authorization to test.",
+              "Forgetting to re-test OWASP Top 10: Access Control & Auth behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Only test systems you own or have explicit written authorization to test.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean OWASP Top 10: Access Control & Auth syntax with defensive checks, you make your Network Security & Ethical Hacking code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Network Security & Ethical Hacking (OWASP Top 10: Access Control & Auth), which practice should you follow to avoid common mistakes?",
+            "solution": "textContent treats <script> tags as plain literal text instead of executing HTML/JS."
           }
         ],
         "practicalTask": {
@@ -7087,6 +11497,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "OWASP Top 10: Injection (SQLi & Command Injection) lets you separate code from data using parameterized queries and execfile arrays in Network Security & Ethical Hacking. Key rule to remember: Apply the same rule to OS commands: never pass user strings to shell=True.",
             "practice": "Only reliable defense against SQL injection?",
+            "solution": "Parameterized queries / prepared statements."
+          },
+          {
+            "title": "OWASP Top 10: Injection (SQLi & Command Injection): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind OWASP Top 10: Injection (SQLi & Command Injection). Here you practice applying OWASP Top 10: Injection (SQLi & Command Injection) reliably in Network Security & Ethical Hacking, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Network Security & Ethical Hacking projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (OWASP Top 10: Injection (SQLi & Command Injection)) in this module",
+              "Basic familiarity with running or testing Network Security & Ethical Hacking snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `// Always use ? / $1 SQL placeholders—never string concatenation!`.",
+              "Inspect the typical pitfall developers hit here: Blacklisting quotes ' or words like SELECT instead of parameterizing.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "// Always use ? / $1 SQL placeholders—never string concatenation!",
+            "examples": [
+              {
+                "title": "Applied OWASP Top 10: Injection (SQLi & Command Injection) & Verification in Network Security & Ethical Hacking",
+                "lang": "Network Security & Ethical Hacking",
+                "code": "// Always use ? / $1 SQL placeholders—never string concatenation!\n// Key takeaway verified: Parameterized queries / prepared statements.",
+                "output": "Zero SQL injection regardless of special characters in input",
+                "lineByLine": [
+                  "Demonstrates combining the core OWASP Top 10: Injection (SQLi & Command Injection) pattern with verified practice logic.",
+                  "Avoids pitfall: Blacklisting quotes ' or words like SELECT instead of parameterizing.",
+                  "Applies best practice cleanly: Apply the same rule to OS commands: never pass user strings to shell=True."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying OWASP Top 10: Injection (SQLi & Command Injection) in day-to-day Network Security & Ethical Hacking development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Blacklisting quotes ' or words like SELECT instead of parameterizing.",
+              "Forgetting to re-test OWASP Top 10: Injection (SQLi & Command Injection) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Apply the same rule to OS commands: never pass user strings to shell=True.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean OWASP Top 10: Injection (SQLi & Command Injection) syntax with defensive checks, you make your Network Security & Ethical Hacking code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Network Security & Ethical Hacking (OWASP Top 10: Injection (SQLi & Command Injection)), which practice should you follow to avoid common mistakes?",
             "solution": "Parameterized queries / prepared statements."
           }
         ],
@@ -7157,6 +11612,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "OWASP Top 10: XSS & Content Security Policy lets you escape outputs by context and deploy csp headers in Network Security & Ethical Hacking. Key rule to remember: Add Content-Security-Policy headers to block inline script execution.",
             "practice": "Header restricting where scripts can load and execute?",
             "solution": "Content-Security-Policy (CSP)"
+          },
+          {
+            "title": "OWASP Top 10: XSS & Content Security Policy: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind OWASP Top 10: XSS & Content Security Policy. Here you practice applying OWASP Top 10: XSS & Content Security Policy reliably in Network Security & Ethical Hacking, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Network Security & Ethical Hacking projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (OWASP Top 10: XSS & Content Security Policy) in this module",
+              "Basic familiarity with running or testing Network Security & Ethical Hacking snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `const safeText = '<script>alert(1)</script>';`.",
+              "Inspect the typical pitfall developers hit here: Using innerHTML or React dangerouslySetInnerHTML with user strings. Fix: Add Content-Security-Policy headers to block inline script execution.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "const safeText = '<script>alert(1)</script>';",
+            "examples": [
+              {
+                "title": "Applied OWASP Top 10: XSS & Content Security Policy & Verification in Network Security & Ethical Hacking",
+                "lang": "Network Security & Ethical Hacking",
+                "code": "const safeText = '<script>alert(1)</script>';\n// Render with el.textContent = safeText (never el.innerHTML!)\n\n// Applied check from practice:\nContent-Security-Policy (CSP)",
+                "output": "Displays literal text safely without running script",
+                "lineByLine": [
+                  "Demonstrates combining the core OWASP Top 10: XSS & Content Security Policy pattern with verified practice logic.",
+                  "Avoids pitfall: Using innerHTML or React dangerouslySetInnerHTML with user strings. Fix: Add Content-Security-Policy headers to block inline script execution.",
+                  "Applies best practice cleanly: Add Content-Security-Policy headers to block inline script execution."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying OWASP Top 10: XSS & Content Security Policy in day-to-day Network Security & Ethical Hacking development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Using innerHTML or React dangerouslySetInnerHTML with user strings. Fix: Add Content-Security-Policy headers to block inline script execution.",
+              "Forgetting to re-test OWASP Top 10: XSS & Content Security Policy behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Add Content-Security-Policy headers to block inline script execution.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean OWASP Top 10: XSS & Content Security Policy syntax with defensive checks, you make your Network Security & Ethical Hacking code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Network Security & Ethical Hacking (OWASP Top 10: XSS & Content Security Policy), which practice should you follow to avoid common mistakes?",
+            "solution": "Content-Security-Policy (CSP)"
           }
         ],
         "practicalTask": {
@@ -7224,6 +11724,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "CSRF & CORS Misconfigurations lets you defend state-changing endpoints against forged cross-site requests in Network Security & Ethical Hacking. Key rule to remember: Never mutate state via GET requests.",
             "practice": "Cookie attribute mitigating CSRF by default in modern browsers?",
+            "solution": "SameSite=Lax / Strict"
+          },
+          {
+            "title": "CSRF & CORS Misconfigurations: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind CSRF & CORS Misconfigurations. Here you practice applying CSRF & CORS Misconfigurations reliably in Network Security & Ethical Hacking, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Network Security & Ethical Hacking projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (CSRF & CORS Misconfigurations) in this module",
+              "Basic familiarity with running or testing Network Security & Ethical Hacking snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `console.log('SameSite=Lax/Strict cookies + CSRF tokens + strict CORS origins');`.",
+              "Inspect the typical pitfall developers hit here: Returning Access-Control-Allow-Origin: * with Access-Control-Allow-Credentials: true. Fix: Never mutate state via GET requests.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "console.log('SameSite=Lax/Strict cookies + CSRF tokens + strict CORS origins');",
+            "examples": [
+              {
+                "title": "Applied CSRF & CORS Misconfigurations & Verification in Network Security & Ethical Hacking",
+                "lang": "Network Security & Ethical Hacking",
+                "code": "console.log('SameSite=Lax/Strict cookies + CSRF tokens + strict CORS origins');\n\n// Applied check from practice:\nSameSite=Lax / Strict",
+                "output": "SameSite=Lax/Strict cookies + CSRF tokens + strict CORS origins",
+                "lineByLine": [
+                  "Demonstrates combining the core CSRF & CORS Misconfigurations pattern with verified practice logic.",
+                  "Avoids pitfall: Returning Access-Control-Allow-Origin: * with Access-Control-Allow-Credentials: true. Fix: Never mutate state via GET requests.",
+                  "Applies best practice cleanly: Never mutate state via GET requests."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying CSRF & CORS Misconfigurations in day-to-day Network Security & Ethical Hacking development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Returning Access-Control-Allow-Origin: * with Access-Control-Allow-Credentials: true. Fix: Never mutate state via GET requests.",
+              "Forgetting to re-test CSRF & CORS Misconfigurations behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Never mutate state via GET requests.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean CSRF & CORS Misconfigurations syntax with defensive checks, you make your Network Security & Ethical Hacking code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Network Security & Ethical Hacking (CSRF & CORS Misconfigurations), which practice should you follow to avoid common mistakes?",
             "solution": "SameSite=Lax / Strict"
           }
         ],
@@ -7294,6 +11839,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Packet Inspection & Diagnostics (Wireshark / tcpdump) lets you read dns, tcp, and tls handshakes in packet captures in Network Security & Ethical Hacking. Key rule to remember: Use Wireshark display filters like `tcp.port == 443 && ip.addr == ...`.",
             "practice": "CLI packet capture tool built into Linux?",
             "solution": "tcpdump"
+          },
+          {
+            "title": "Packet Inspection & Diagnostics (Wireshark / tcpdump): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Packet Inspection & Diagnostics (Wireshark / tcpdump). Here you practice applying Packet Inspection & Diagnostics (Wireshark / tcpdump) reliably in Network Security & Ethical Hacking, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Network Security & Ethical Hacking projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Packet Inspection & Diagnostics (Wireshark / tcpdump)) in this module",
+              "Basic familiarity with running or testing Network Security & Ethical Hacking snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `# tcpdump -i any port 443 -c 10`.",
+              "Inspect the typical pitfall developers hit here: Capturing traffic on networks you don't own or lack written permission for. Fix: Use Wireshark display filters like `tcp.port == 443 && ip.addr == ...`.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "# tcpdump -i any port 443 -c 10",
+            "examples": [
+              {
+                "title": "Applied Packet Inspection & Diagnostics (Wireshark / tcpdump) & Verification in Network Security & Ethical Hacking",
+                "lang": "Network Security & Ethical Hacking",
+                "code": "# tcpdump -i any port 443 -c 10\nconsole.log('Inspect headers/handshakes safely on authorized networks')\n// Key takeaway verified: tcpdump",
+                "output": "Inspect headers/handshakes safely on authorized networks",
+                "lineByLine": [
+                  "Demonstrates combining the core Packet Inspection & Diagnostics (Wireshark / tcpdump) pattern with verified practice logic.",
+                  "Avoids pitfall: Capturing traffic on networks you don't own or lack written permission for. Fix: Use Wireshark display filters like `tcp.port == 443 && ip.addr == ...`.",
+                  "Applies best practice cleanly: Use Wireshark display filters like `tcp.port == 443 && ip.addr == ...`."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Packet Inspection & Diagnostics (Wireshark / tcpdump) in day-to-day Network Security & Ethical Hacking development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Capturing traffic on networks you don't own or lack written permission for. Fix: Use Wireshark display filters like `tcp.port == 443 && ip.addr == ...`.",
+              "Forgetting to re-test Packet Inspection & Diagnostics (Wireshark / tcpdump) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use Wireshark display filters like `tcp.port == 443 && ip.addr == ...`.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Packet Inspection & Diagnostics (Wireshark / tcpdump) syntax with defensive checks, you make your Network Security & Ethical Hacking code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Network Security & Ethical Hacking (Packet Inspection & Diagnostics (Wireshark / tcpdump)), which practice should you follow to avoid common mistakes?",
+            "solution": "tcpdump"
           }
         ],
         "practicalTask": {
@@ -7363,6 +11953,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Vulnerability Scanning & Dependency Hygiene lets you keep dependencies patched with npm audit / pip-audit / dependabot in Network Security & Ethical Hacking. Key rule to remember: Enable GitHub Dependabot alerts and secret scanning on every repo.",
             "practice": "Command auditing Node dependencies for known CVEs?",
             "solution": "npm audit"
+          },
+          {
+            "title": "Vulnerability Scanning & Dependency Hygiene: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Vulnerability Scanning & Dependency Hygiene. Here you practice applying Vulnerability Scanning & Dependency Hygiene reliably in Network Security & Ethical Hacking, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Network Security & Ethical Hacking projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Vulnerability Scanning & Dependency Hygiene) in this module",
+              "Basic familiarity with running or testing Network Security & Ethical Hacking snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `# npm audit --omit=dev`.",
+              "Inspect the typical pitfall developers hit here: Ignoring hundreds of critical CVE alerts in package-lock.json. Fix: Enable GitHub Dependabot alerts and secret scanning on every repo.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "# npm audit --omit=dev",
+            "examples": [
+              {
+                "title": "Applied Vulnerability Scanning & Dependency Hygiene & Verification in Network Security & Ethical Hacking",
+                "lang": "Network Security & Ethical Hacking",
+                "code": "# npm audit --omit=dev\nconsole.log('Patch known CVEs in third-party packages early')\n// Key takeaway verified: npm audit",
+                "output": "Patch known CVEs in third-party packages early",
+                "lineByLine": [
+                  "Demonstrates combining the core Vulnerability Scanning & Dependency Hygiene pattern with verified practice logic.",
+                  "Avoids pitfall: Ignoring hundreds of critical CVE alerts in package-lock.json. Fix: Enable GitHub Dependabot alerts and secret scanning on every repo.",
+                  "Applies best practice cleanly: Enable GitHub Dependabot alerts and secret scanning on every repo."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Vulnerability Scanning & Dependency Hygiene in day-to-day Network Security & Ethical Hacking development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Ignoring hundreds of critical CVE alerts in package-lock.json. Fix: Enable GitHub Dependabot alerts and secret scanning on every repo.",
+              "Forgetting to re-test Vulnerability Scanning & Dependency Hygiene behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Enable GitHub Dependabot alerts and secret scanning on every repo.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Vulnerability Scanning & Dependency Hygiene syntax with defensive checks, you make your Network Security & Ethical Hacking code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Network Security & Ethical Hacking (Vulnerability Scanning & Dependency Hygiene), which practice should you follow to avoid common mistakes?",
+            "solution": "npm audit"
           }
         ],
         "practicalTask": {
@@ -7431,6 +12066,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Secret Management & Zero-Key Frontends lets you keep api keys, db passwords, and tokens strictly off frontend repos in Network Security & Ethical Hacking. Key rule to remember: Rotate any key immediately if ever committed to Git.",
             "practice": "If a secret is accidentally pushed to GitHub, what must you do?",
             "solution": "Revoke/rotate the key immediately (deleting in a new commit isn't enough!)."
+          },
+          {
+            "title": "Secret Management & Zero-Key Frontends: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Secret Management & Zero-Key Frontends. Here you practice applying Secret Management & Zero-Key Frontends reliably in Network Security & Ethical Hacking, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Network Security & Ethical Hacking projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Secret Management & Zero-Key Frontends) in this module",
+              "Basic familiarity with running or testing Network Security & Ethical Hacking snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `console.log('Use server .env + .gitignore + backend proxy for API keys');`.",
+              "Inspect the typical pitfall developers hit here: Hardcoding GEMINI_API_KEY or AWS keys inside browser JavaScript. Fix: Rotate any key immediately if ever committed to Git.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "console.log('Use server .env + .gitignore + backend proxy for API keys');",
+            "examples": [
+              {
+                "title": "Applied Secret Management & Zero-Key Frontends & Verification in Network Security & Ethical Hacking",
+                "lang": "Network Security & Ethical Hacking",
+                "code": "console.log('Use server .env + .gitignore + backend proxy for API keys');\n\n// Applied check from practice:\nRevoke/rotate the key immediately (deleting in a new commit isn't enough!).",
+                "output": "Use server .env + .gitignore + backend proxy for API keys",
+                "lineByLine": [
+                  "Demonstrates combining the core Secret Management & Zero-Key Frontends pattern with verified practice logic.",
+                  "Avoids pitfall: Hardcoding GEMINI_API_KEY or AWS keys inside browser JavaScript. Fix: Rotate any key immediately if ever committed to Git.",
+                  "Applies best practice cleanly: Rotate any key immediately if ever committed to Git."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Secret Management & Zero-Key Frontends in day-to-day Network Security & Ethical Hacking development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Hardcoding GEMINI_API_KEY or AWS keys inside browser JavaScript. Fix: Rotate any key immediately if ever committed to Git.",
+              "Forgetting to re-test Secret Management & Zero-Key Frontends behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Rotate any key immediately if ever committed to Git.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Secret Management & Zero-Key Frontends syntax with defensive checks, you make your Network Security & Ethical Hacking code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Network Security & Ethical Hacking (Secret Management & Zero-Key Frontends), which practice should you follow to avoid common mistakes?",
+            "solution": "Revoke/rotate the key immediately (deleting in a new commit isn't enough!)."
           }
         ],
         "practicalTask": {
@@ -7498,6 +12178,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Authorized Ethical Hacking & Incident Response lets you follow responsible disclosure, lab isolation, and ir containment steps in Network Security & Ethical Hacking. Key rule to remember: Practice ethically on local VMs, Hack The Box, TryHackMe, and OWASP Juice Shop.",
             "practice": "First technical containment priority during an active host compromise?",
+            "solution": "Isolate the affected host/credentials while preserving forensic logs."
+          },
+          {
+            "title": "Authorized Ethical Hacking & Incident Response: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Authorized Ethical Hacking & Incident Response. Here you practice applying Authorized Ethical Hacking & Incident Response reliably in Network Security & Ethical Hacking, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Network Security & Ethical Hacking projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Authorized Ethical Hacking & Incident Response) in this module",
+              "Basic familiarity with running or testing Network Security & Ethical Hacking snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `console.log('Identify -> Contain -> Eradicate -> Recover -> Lessons Learned');`.",
+              "Inspect the typical pitfall developers hit here: Scanning or probing external websites without explicit written authorization. Fix: Practice ethically on local VMs, Hack The Box, TryHackMe, and OWASP Juice Shop.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "console.log('Identify -> Contain -> Eradicate -> Recover -> Lessons Learned');",
+            "examples": [
+              {
+                "title": "Applied Authorized Ethical Hacking & Incident Response & Verification in Network Security & Ethical Hacking",
+                "lang": "Network Security & Ethical Hacking",
+                "code": "console.log('Identify -> Contain -> Eradicate -> Recover -> Lessons Learned');\n// Key takeaway verified: Isolate the affected host/credentials while preserving forensic logs.",
+                "output": "Identify -> Contain -> Eradicate -> Recover -> Lessons Learned",
+                "lineByLine": [
+                  "Demonstrates combining the core Authorized Ethical Hacking & Incident Response pattern with verified practice logic.",
+                  "Avoids pitfall: Scanning or probing external websites without explicit written authorization. Fix: Practice ethically on local VMs, Hack The Box, TryHackMe, and OWASP Juice Shop.",
+                  "Applies best practice cleanly: Practice ethically on local VMs, Hack The Box, TryHackMe, and OWASP Juice Shop."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Authorized Ethical Hacking & Incident Response in day-to-day Network Security & Ethical Hacking development",
+              "Writing precise detection rules and audit queries that catch suspicious activity with low false positives",
+              "Hardening application configurations, authentication checks, and network boundaries proactively"
+            ],
+            "commonErrors": [
+              "Scanning or probing external websites without explicit written authorization. Fix: Practice ethically on local VMs, Hack The Box, TryHackMe, and OWASP Juice Shop.",
+              "Forgetting to re-test Authorized Ethical Hacking & Incident Response behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Practice ethically on local VMs, Hack The Box, TryHackMe, and OWASP Juice Shop.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Authorized Ethical Hacking & Incident Response syntax with defensive checks, you make your Network Security & Ethical Hacking code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Network Security & Ethical Hacking (Authorized Ethical Hacking & Incident Response), which practice should you follow to avoid common mistakes?",
             "solution": "Isolate the affected host/credentials while preserving forensic logs."
           }
         ],
@@ -7615,6 +12340,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "What is YAML & Human-Readable Config lets you understand why docker, kubernetes, and ci/cd standardize on yaml in YAML. Key rule to remember: Configure your editor to insert 2 spaces when pressing Tab in .yml/.yaml files.",
             "practice": "Comment character in YAML?",
             "solution": "#"
+          },
+          {
+            "title": "What is YAML & Human-Readable Config: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind What is YAML & Human-Readable Config. Here you practice applying What is YAML & Human-Readable Config reliably in YAML, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real YAML projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (What is YAML & Human-Readable Config) in this module",
+              "Basic familiarity with running or testing YAML snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `app: Techspace`.",
+              "Inspect the typical pitfall developers hit here: Using tabs instead of spaces anywhere in a YAML file.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "app: Techspace",
+            "examples": [
+              {
+                "title": "Applied What is YAML & Human-Readable Config & Verification in YAML",
+                "lang": "YAML",
+                "code": "app: Techspace\nversion: 2\nactive: true\n# Key takeaway verified: #",
+                "output": "Parses to { app: 'Techspace', version: 2, active: true }",
+                "lineByLine": [
+                  "Demonstrates combining the core What is YAML & Human-Readable Config pattern with verified practice logic.",
+                  "Avoids pitfall: Using tabs instead of spaces anywhere in a YAML file.",
+                  "Applies best practice cleanly: Configure your editor to insert 2 spaces when pressing Tab in .yml/.yaml files."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying What is YAML & Human-Readable Config in day-to-day YAML development",
+              "Packaging applications cleanly inside reproducible containers and automated CI/CD workflows",
+              "Managing branches, configuration manifests, and server services without manual fragile edits"
+            ],
+            "commonErrors": [
+              "Using tabs instead of spaces anywhere in a YAML file.",
+              "Forgetting to re-test What is YAML & Human-Readable Config behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Configure your editor to insert 2 spaces when pressing Tab in .yml/.yaml files.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean What is YAML & Human-Readable Config syntax with defensive checks, you make your YAML code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In YAML (What is YAML & Human-Readable Config), which practice should you follow to avoid common mistakes?",
+            "solution": "#"
           }
         ],
         "practicalTask": {
@@ -7684,6 +12454,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Scalars, Strings & Quoting Gotchas lets you avoid yaml's norway problem ('no' -> false) and base-60 ports! in YAML. Key rule to remember: Quote strings containing colons, leading zeros, or boolean-like words.",
             "practice": "Why quote \"8080:80\" in Docker Compose YAML?",
+            "solution": "Prevents YAML 1.1 parsers from treating colons as sexagesimal numbers."
+          },
+          {
+            "title": "Scalars, Strings & Quoting Gotchas: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Scalars, Strings & Quoting Gotchas. Here you practice applying Scalars, Strings & Quoting Gotchas reliably in YAML, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real YAML projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Scalars, Strings & Quoting Gotchas) in this module",
+              "Basic familiarity with running or testing YAML snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `port: \"8080:80\"`.",
+              "Inspect the typical pitfall developers hit here: Writing `country: NO` or `ports: [80:80]` unquoted. Fix: Quote strings containing colons, leading zeros, or boolean-like words.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "port: \"8080:80\"",
+            "examples": [
+              {
+                "title": "Applied Scalars, Strings & Quoting Gotchas & Verification in YAML",
+                "lang": "YAML",
+                "code": "port: \"8080:80\"\ncountry: \"NO\"\nversion: \"01.0\"\n# Key takeaway verified: Prevents YAML 1.1 parsers from treating colons as sexagesimal numbers.",
+                "output": "Preserves exact strings without converting 'NO' to boolean false!",
+                "lineByLine": [
+                  "Demonstrates combining the core Scalars, Strings & Quoting Gotchas pattern with verified practice logic.",
+                  "Avoids pitfall: Writing `country: NO` or `ports: [80:80]` unquoted. Fix: Quote strings containing colons, leading zeros, or boolean-like words.",
+                  "Applies best practice cleanly: Quote strings containing colons, leading zeros, or boolean-like words."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Scalars, Strings & Quoting Gotchas in day-to-day YAML development",
+              "Packaging applications cleanly inside reproducible containers and automated CI/CD workflows",
+              "Managing branches, configuration manifests, and server services without manual fragile edits"
+            ],
+            "commonErrors": [
+              "Writing `country: NO` or `ports: [80:80]` unquoted. Fix: Quote strings containing colons, leading zeros, or boolean-like words.",
+              "Forgetting to re-test Scalars, Strings & Quoting Gotchas behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Quote strings containing colons, leading zeros, or boolean-like words.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Scalars, Strings & Quoting Gotchas syntax with defensive checks, you make your YAML code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In YAML (Scalars, Strings & Quoting Gotchas), which practice should you follow to avoid common mistakes?",
             "solution": "Prevents YAML 1.1 parsers from treating colons as sexagesimal numbers."
           }
         ],
@@ -7755,6 +12570,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Mappings (Key-Value Objects) & Nesting lets you nest structured settings consistently with 2-space indents in YAML. Key rule to remember: Always place one space after ':' in key: value.",
             "practice": "How many spaces per indent level is standard in YAML?",
             "solution": "2 spaces"
+          },
+          {
+            "title": "Mappings (Key-Value Objects) & Nesting: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Mappings (Key-Value Objects) & Nesting. Here you practice applying Mappings (Key-Value Objects) & Nesting reliably in YAML, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real YAML projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Mappings (Key-Value Objects) & Nesting) in this module",
+              "Basic familiarity with running or testing YAML snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `server:`.",
+              "Inspect the typical pitfall developers hit here: Missing the space after colon (`port:3001` becomes a single string key!). Fix: Always place one space after ':' in key: value.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "server:",
+            "examples": [
+              {
+                "title": "Applied Mappings (Key-Value Objects) & Nesting & Verification in YAML",
+                "lang": "YAML",
+                "code": "server:\n  host: 0.0.0.0\n  port: 3001\n# Key takeaway verified: 2 spaces",
+                "output": "Parses to { server: { host: '0.0.0.0', port: 3001 } }",
+                "lineByLine": [
+                  "Demonstrates combining the core Mappings (Key-Value Objects) & Nesting pattern with verified practice logic.",
+                  "Avoids pitfall: Missing the space after colon (`port:3001` becomes a single string key!). Fix: Always place one space after ':' in key: value.",
+                  "Applies best practice cleanly: Always place one space after ':' in key: value."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Mappings (Key-Value Objects) & Nesting in day-to-day YAML development",
+              "Packaging applications cleanly inside reproducible containers and automated CI/CD workflows",
+              "Managing branches, configuration manifests, and server services without manual fragile edits"
+            ],
+            "commonErrors": [
+              "Missing the space after colon (`port:3001` becomes a single string key!). Fix: Always place one space after ':' in key: value.",
+              "Forgetting to re-test Mappings (Key-Value Objects) & Nesting behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Always place one space after ':' in key: value.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Mappings (Key-Value Objects) & Nesting syntax with defensive checks, you make your YAML code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In YAML (Mappings (Key-Value Objects) & Nesting), which practice should you follow to avoid common mistakes?",
+            "solution": "2 spaces"
           }
         ],
         "practicalTask": {
@@ -7825,6 +12685,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Sequences (Lists) in Block & Flow Styles lets you write vertical '- item' lists and compact inline [a, b] arrays in YAML. Key rule to remember: Put complex objects inside block lists for readability.",
             "practice": "Write a 2-item YAML list for 'dev' and 'prod'.",
+            "solution": "envs:\n  - dev\n  - prod"
+          },
+          {
+            "title": "Sequences (Lists) in Block & Flow Styles: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Sequences (Lists) in Block & Flow Styles. Here you practice applying Sequences (Lists) in Block & Flow Styles reliably in YAML, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real YAML projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Sequences (Lists) in Block & Flow Styles) in this module",
+              "Basic familiarity with running or testing YAML snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `tags:`.",
+              "Inspect the typical pitfall developers hit here: Misaligning '-' items at inconsistent indentation. Fix: Put complex objects inside block lists for readability.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "tags:",
+            "examples": [
+              {
+                "title": "Applied Sequences (Lists) in Block & Flow Styles & Verification in YAML",
+                "lang": "YAML",
+                "code": "tags:\n  - yaml\n  - devops\ninline_ports: [80, 443]\n\n# Applied check from practice:\nenvs:\n  - dev\n  - prod",
+                "output": "Both styles produce arrays cleanly.",
+                "lineByLine": [
+                  "Demonstrates combining the core Sequences (Lists) in Block & Flow Styles pattern with verified practice logic.",
+                  "Avoids pitfall: Misaligning '-' items at inconsistent indentation. Fix: Put complex objects inside block lists for readability.",
+                  "Applies best practice cleanly: Put complex objects inside block lists for readability."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Sequences (Lists) in Block & Flow Styles in day-to-day YAML development",
+              "Packaging applications cleanly inside reproducible containers and automated CI/CD workflows",
+              "Managing branches, configuration manifests, and server services without manual fragile edits"
+            ],
+            "commonErrors": [
+              "Misaligning '-' items at inconsistent indentation. Fix: Put complex objects inside block lists for readability.",
+              "Forgetting to re-test Sequences (Lists) in Block & Flow Styles behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Put complex objects inside block lists for readability.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Sequences (Lists) in Block & Flow Styles syntax with defensive checks, you make your YAML code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In YAML (Sequences (Lists) in Block & Flow Styles), which practice should you follow to avoid common mistakes?",
             "solution": "envs:\n  - dev\n  - prod"
           }
         ],
@@ -7898,6 +12803,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "2-space indentation, quoted port strings, and '|' blocks make YAML clean and error-free.",
             "practice": "Fix this broken YAML: ports: [8080:80] and env: yes.",
             "solution": "ports:\n  - \"8080:80\"\nenv: \"yes\""
+          },
+          {
+            "title": "Multi-Line Strings (| Literal vs > Folded): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Indentation, Lists & Multi-Line Strings. Here you practice applying Multi-Line Strings (| Literal vs > Folded) reliably in YAML, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real YAML projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Indentation, Lists & Multi-Line Strings) in this module",
+              "Basic familiarity with running or testing YAML snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `services:`.",
+              "Inspect the typical pitfall developers hit here: Mixing tabs and spaces, or forgetting quotes around \"80:80\" (which YAML 1.1 parses as base-60 time!). Fix: Validate YAML files with yamllint or python -c 'import yaml...'.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "services:\n  web:\n    image: nginx:alpine\n    ports:\n      - \"8080:80\"",
+            "examples": [
+              {
+                "title": "Applied Multi-Line Strings (| Literal vs > Folded) & Verification in YAML",
+                "lang": "YAML",
+                "code": "name: Deploy Techspace\non:\n  push:\n    branches: [main]\njobs:\n  verify:\n    runs-on: ubuntu-latest\n    steps:\n      - uses: actions/checkout@v4\n      - name: Run check\n        run: |\n          echo \"Checking files...\"\n          ls -la\n\n# Applied check from practice:\nports:\n  - \"8080:80\"\nenv: \"yes\"",
+                "output": "Valid GitHub Actions workflow triggered on every push to main.",
+                "lineByLine": [
+                  "Demonstrates combining the core Indentation, Lists & Multi-Line Strings pattern with verified practice logic.",
+                  "Avoids pitfall: Mixing tabs and spaces, or forgetting quotes around \"80:80\" (which YAML 1.1 parses as base-60 time!). Fix: Validate YAML files with yamllint or python -c 'import yaml...'.",
+                  "Applies best practice cleanly: Validate YAML files with yamllint or python -c 'import yaml...'."
+                ]
+              }
+            ],
+            "useCases": [
+              "GitHub Actions CI/CD",
+              "Docker Compose & Kubernetes",
+              "Sigma & Ansible"
+            ],
+            "commonErrors": [
+              "Mixing tabs and spaces, or forgetting quotes around \"80:80\" (which YAML 1.1 parses as base-60 time!). Fix: Validate YAML files with yamllint or python -c 'import yaml...'.",
+              "Forgetting to re-test Multi-Line Strings (| Literal vs > Folded) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Validate YAML files with yamllint or python -c 'import yaml...'.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Multi-Line Strings (| Literal vs > Folded) syntax with defensive checks, you make your YAML code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In YAML (Multi-Line Strings (| Literal vs > Folded)), which practice should you follow to avoid common mistakes?",
+            "solution": "ports:\n  - \"8080:80\"\nenv: \"yes\""
           }
         ],
         "practicalTask": {
@@ -7967,6 +12917,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Chomping Indicators (|- and |+) lets you control trailing newlines in multi-line yaml blocks cleanly in YAML. Key rule to remember: Use |- when embedding exact token or single-command strings.",
             "practice": "Indicator keeping newlines inside text while stripping final trailing newline?",
+            "solution": "|-"
+          },
+          {
+            "title": "Chomping Indicators (|- and |+): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Chomping Indicators (|- and |+). Here you practice applying Chomping Indicators (|- and |+) reliably in YAML, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real YAML projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Chomping Indicators (|- and |+)) in this module",
+              "Basic familiarity with running or testing YAML snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `script: |-`.",
+              "Inspect the typical pitfall developers hit here: Leaving unintended trailing newlines inside base64 or secret strings. Fix: Use |- when embedding exact token or single-command strings.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "script: |-",
+            "examples": [
+              {
+                "title": "Applied Chomping Indicators (|- and |+) & Verification in YAML",
+                "lang": "YAML",
+                "code": "script: |-\n  echo line1\n  echo line2\n# Key takeaway verified: |-",
+                "output": "Strips trailing newline cleanly.",
+                "lineByLine": [
+                  "Demonstrates combining the core Chomping Indicators (|- and |+) pattern with verified practice logic.",
+                  "Avoids pitfall: Leaving unintended trailing newlines inside base64 or secret strings. Fix: Use |- when embedding exact token or single-command strings.",
+                  "Applies best practice cleanly: Use |- when embedding exact token or single-command strings."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Chomping Indicators (|- and |+) in day-to-day YAML development",
+              "Packaging applications cleanly inside reproducible containers and automated CI/CD workflows",
+              "Managing branches, configuration manifests, and server services without manual fragile edits"
+            ],
+            "commonErrors": [
+              "Leaving unintended trailing newlines inside base64 or secret strings. Fix: Use |- when embedding exact token or single-command strings.",
+              "Forgetting to re-test Chomping Indicators (|- and |+) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use |- when embedding exact token or single-command strings.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Chomping Indicators (|- and |+) syntax with defensive checks, you make your YAML code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In YAML (Chomping Indicators (|- and |+)), which practice should you follow to avoid common mistakes?",
             "solution": "|-"
           }
         ],
@@ -8040,6 +13035,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Anchors (&) and Aliases (*) for Reuse lets you reuse repeated config blocks cleanly without copy-pasting in YAML. Key rule to remember: Remember GitHub Actions restricts YAML anchors in some contexts—check docs!",
             "practice": "Symbol defining a reusable YAML anchor vs referencing it?",
             "solution": "& defines, * references"
+          },
+          {
+            "title": "Anchors (&) and Aliases (*) for Reuse: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Anchors (&) and Aliases (*) for Reuse. Here you practice applying Anchors (&) and Aliases (*) for Reuse reliably in YAML, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real YAML projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Anchors (&) and Aliases (*) for Reuse) in this module",
+              "Basic familiarity with running or testing YAML snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `defaults: &base`.",
+              "Inspect the typical pitfall developers hit here: Overusing deep anchor overrides until nobody can trace the final config. Fix: Remember GitHub Actions restricts YAML anchors in some contexts—check docs!",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "defaults: &base",
+            "examples": [
+              {
+                "title": "Applied Anchors (&) and Aliases (*) for Reuse & Verification in YAML",
+                "lang": "YAML",
+                "code": "defaults: &base\n  timeout: 30\nservice_a:\n  <<: *base\n  port: 8000\n# Key takeaway verified: & defines, * references",
+                "output": "service_a inherits timeout: 30 alongside port: 8000.",
+                "lineByLine": [
+                  "Demonstrates combining the core Anchors (&) and Aliases (*) for Reuse pattern with verified practice logic.",
+                  "Avoids pitfall: Overusing deep anchor overrides until nobody can trace the final config. Fix: Remember GitHub Actions restricts YAML anchors in some contexts—check docs!",
+                  "Applies best practice cleanly: Remember GitHub Actions restricts YAML anchors in some contexts—check docs!"
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Anchors (&) and Aliases (*) for Reuse in day-to-day YAML development",
+              "Packaging applications cleanly inside reproducible containers and automated CI/CD workflows",
+              "Managing branches, configuration manifests, and server services without manual fragile edits"
+            ],
+            "commonErrors": [
+              "Overusing deep anchor overrides until nobody can trace the final config. Fix: Remember GitHub Actions restricts YAML anchors in some contexts—check docs!",
+              "Forgetting to re-test Anchors (&) and Aliases (*) for Reuse behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Remember GitHub Actions restricts YAML anchors in some contexts—check docs!",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Anchors (&) and Aliases (*) for Reuse syntax with defensive checks, you make your YAML code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In YAML (Anchors (&) and Aliases (*) for Reuse), which practice should you follow to avoid common mistakes?",
+            "solution": "& defines, * references"
           }
         ],
         "practicalTask": {
@@ -8111,6 +13151,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Multi-Document YAML Files (---) lets you separate multiple kubernetes manifests in one file using --- in YAML. Key rule to remember: End documents optionally with '...' if streaming.",
             "practice": "Separator between multiple YAML documents in one file?",
+            "solution": "---"
+          },
+          {
+            "title": "Multi-Document YAML Files (---): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Multi-Document YAML Files (---). Here you practice applying Multi-Document YAML Files (---) reliably in YAML, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real YAML projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Multi-Document YAML Files (---)) in this module",
+              "Basic familiarity with running or testing YAML snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `apiVersion: v1`.",
+              "Inspect the typical pitfall developers hit here: Forgetting '---' between manifests in one file. Fix: End documents optionally with '...' if streaming.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "apiVersion: v1",
+            "examples": [
+              {
+                "title": "Applied Multi-Document YAML Files (---) & Verification in YAML",
+                "lang": "YAML",
+                "code": "apiVersion: v1\nkind: ConfigMap\n---\napiVersion: v1\nkind: Service\n# Key takeaway verified: ---",
+                "output": "Parses cleanly as two separate YAML documents.",
+                "lineByLine": [
+                  "Demonstrates combining the core Multi-Document YAML Files (---) pattern with verified practice logic.",
+                  "Avoids pitfall: Forgetting '---' between manifests in one file. Fix: End documents optionally with '...' if streaming.",
+                  "Applies best practice cleanly: End documents optionally with '...' if streaming."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Multi-Document YAML Files (---) in day-to-day YAML development",
+              "Packaging applications cleanly inside reproducible containers and automated CI/CD workflows",
+              "Managing branches, configuration manifests, and server services without manual fragile edits"
+            ],
+            "commonErrors": [
+              "Forgetting '---' between manifests in one file. Fix: End documents optionally with '...' if streaming.",
+              "Forgetting to re-test Multi-Document YAML Files (---) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "End documents optionally with '...' if streaming.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Multi-Document YAML Files (---) syntax with defensive checks, you make your YAML code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In YAML (Multi-Document YAML Files (---)), which practice should you follow to avoid common mistakes?",
             "solution": "---"
           }
         ],
@@ -8184,6 +13269,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "YAML in Docker Compose lets you read and write clean services, volumes, and networks yaml in YAML. Key rule to remember: Keep secrets in .env referenced via ${VAR}, not hardcoded in compose.yaml.",
             "practice": "Top-level key listing containers in compose.yaml?",
             "solution": "services:"
+          },
+          {
+            "title": "YAML in Docker Compose: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind YAML in Docker Compose. Here you practice applying YAML in Docker Compose reliably in YAML, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real YAML projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (YAML in Docker Compose) in this module",
+              "Basic familiarity with running or testing YAML snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `services:`.",
+              "Inspect the typical pitfall developers hit here: Using outdated `version: '3'` warnings or unquoted ports. Fix: Keep secrets in .env referenced via ${VAR}, not hardcoded in compose.yaml.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "services:",
+            "examples": [
+              {
+                "title": "Applied YAML in Docker Compose & Verification in YAML",
+                "lang": "YAML",
+                "code": "services:\n  api:\n    build: .\n    ports:\n      - \"8000:8000\"\n# Key takeaway verified: services:",
+                "output": "Defines api container service cleanly.",
+                "lineByLine": [
+                  "Demonstrates combining the core YAML in Docker Compose pattern with verified practice logic.",
+                  "Avoids pitfall: Using outdated `version: '3'` warnings or unquoted ports. Fix: Keep secrets in .env referenced via ${VAR}, not hardcoded in compose.yaml.",
+                  "Applies best practice cleanly: Keep secrets in .env referenced via ${VAR}, not hardcoded in compose.yaml."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying YAML in Docker Compose in day-to-day YAML development",
+              "Packaging applications cleanly inside reproducible containers and automated CI/CD workflows",
+              "Managing branches, configuration manifests, and server services without manual fragile edits"
+            ],
+            "commonErrors": [
+              "Using outdated `version: '3'` warnings or unquoted ports. Fix: Keep secrets in .env referenced via ${VAR}, not hardcoded in compose.yaml.",
+              "Forgetting to re-test YAML in Docker Compose behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Keep secrets in .env referenced via ${VAR}, not hardcoded in compose.yaml.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean YAML in Docker Compose syntax with defensive checks, you make your YAML code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In YAML (YAML in Docker Compose), which practice should you follow to avoid common mistakes?",
+            "solution": "services:"
           }
         ],
         "practicalTask": {
@@ -8254,6 +13384,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "YAML in Kubernetes Manifests lets you structure apiversion, kind, metadata, and spec cleanly in YAML. Key rule to remember: Run kubectl apply --dry-run=client -f file.yaml to validate locally.",
             "practice": "Four standard top-level keys of Kubernetes YAML?",
+            "solution": "apiVersion, kind, metadata, spec"
+          },
+          {
+            "title": "YAML in Kubernetes Manifests: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind YAML in Kubernetes Manifests. Here you practice applying YAML in Kubernetes Manifests reliably in YAML, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real YAML projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (YAML in Kubernetes Manifests) in this module",
+              "Basic familiarity with running or testing YAML snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `apiVersion: v1`.",
+              "Inspect the typical pitfall developers hit here: Indenting spec: inside metadata: accidentally (spec sits at top level!). Fix: Run kubectl apply --dry-run=client -f file.yaml to validate locally.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "apiVersion: v1",
+            "examples": [
+              {
+                "title": "Applied YAML in Kubernetes Manifests & Verification in YAML",
+                "lang": "YAML",
+                "code": "apiVersion: v1\nkind: Namespace\nmetadata:\n  name: techspace\n# Key takeaway verified: apiVersion, kind, metadata, spec",
+                "output": "Declares a Kubernetes Namespace cleanly.",
+                "lineByLine": [
+                  "Demonstrates combining the core YAML in Kubernetes Manifests pattern with verified practice logic.",
+                  "Avoids pitfall: Indenting spec: inside metadata: accidentally (spec sits at top level!). Fix: Run kubectl apply --dry-run=client -f file.yaml to validate locally.",
+                  "Applies best practice cleanly: Run kubectl apply --dry-run=client -f file.yaml to validate locally."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying YAML in Kubernetes Manifests in day-to-day YAML development",
+              "Packaging applications cleanly inside reproducible containers and automated CI/CD workflows",
+              "Managing branches, configuration manifests, and server services without manual fragile edits"
+            ],
+            "commonErrors": [
+              "Indenting spec: inside metadata: accidentally (spec sits at top level!). Fix: Run kubectl apply --dry-run=client -f file.yaml to validate locally.",
+              "Forgetting to re-test YAML in Kubernetes Manifests behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Run kubectl apply --dry-run=client -f file.yaml to validate locally.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean YAML in Kubernetes Manifests syntax with defensive checks, you make your YAML code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In YAML (YAML in Kubernetes Manifests), which practice should you follow to avoid common mistakes?",
             "solution": "apiVersion, kind, metadata, spec"
           }
         ],
@@ -8326,6 +13501,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "YAML in GitHub Actions CI/CD lets you automate tests and static checks on push/pr in YAML. Key rule to remember: Pass untrusted GitHub event fields via `env:` variables inside `run:`.",
             "practice": "Folder where GitHub Actions YAML files live?",
             "solution": ".github/workflows/"
+          },
+          {
+            "title": "YAML in GitHub Actions CI/CD: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind YAML in GitHub Actions CI/CD. Here you practice applying YAML in GitHub Actions CI/CD reliably in YAML, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real YAML projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (YAML in GitHub Actions CI/CD) in this module",
+              "Basic familiarity with running or testing YAML snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `on: [push, pull_request]`.",
+              "Inspect the typical pitfall developers hit here: Writing `${{ ... }}` untrusted PR titles directly inside `run:` shell commands (script injection!). Fix: Pass untrusted GitHub event fields via `env:` variables inside `run:`.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "on: [push, pull_request]",
+            "examples": [
+              {
+                "title": "Applied YAML in GitHub Actions CI/CD & Verification in YAML",
+                "lang": "YAML",
+                "code": "on: [push, pull_request]\njobs:\n  test:\n    runs-on: ubuntu-latest\n# Key takeaway verified: .github/workflows/",
+                "output": "Runs CI checks on every commit and PR.",
+                "lineByLine": [
+                  "Demonstrates combining the core YAML in GitHub Actions CI/CD pattern with verified practice logic.",
+                  "Avoids pitfall: Writing `${{ ... }}` untrusted PR titles directly inside `run:` shell commands (script injection!). Fix: Pass untrusted GitHub event fields via `env:` variables inside `run:`.",
+                  "Applies best practice cleanly: Pass untrusted GitHub event fields via `env:` variables inside `run:`."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying YAML in GitHub Actions CI/CD in day-to-day YAML development",
+              "Packaging applications cleanly inside reproducible containers and automated CI/CD workflows",
+              "Managing branches, configuration manifests, and server services without manual fragile edits"
+            ],
+            "commonErrors": [
+              "Writing `${{ ... }}` untrusted PR titles directly inside `run:` shell commands (script injection!). Fix: Pass untrusted GitHub event fields via `env:` variables inside `run:`.",
+              "Forgetting to re-test YAML in GitHub Actions CI/CD behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Pass untrusted GitHub event fields via `env:` variables inside `run:`.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean YAML in GitHub Actions CI/CD syntax with defensive checks, you make your YAML code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In YAML (YAML in GitHub Actions CI/CD), which practice should you follow to avoid common mistakes?",
+            "solution": ".github/workflows/"
           }
         ],
         "practicalTask": {
@@ -8397,6 +13617,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "YAML in Ansible & Sigma Rules lets you author idempotent server playbooks and threat detections in YAML. Key rule to remember: Always name every Ansible task clearly.",
             "practice": "What makes an Ansible YAML task idempotent?",
             "solution": "Running it 10 times produces the exact same safe end state."
+          },
+          {
+            "title": "YAML in Ansible & Sigma Rules: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind YAML in Ansible & Sigma Rules. Here you practice applying YAML in Ansible & Sigma Rules reliably in YAML, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real YAML projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (YAML in Ansible & Sigma Rules) in this module",
+              "Basic familiarity with running or testing YAML snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `- name: Ensure nginx installed`.",
+              "Inspect the typical pitfall developers hit here: Using shell commands in Ansible when built-in idempotent modules exist. Fix: Always name every Ansible task clearly.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "- name: Ensure nginx installed",
+            "examples": [
+              {
+                "title": "Applied YAML in Ansible & Sigma Rules & Verification in YAML",
+                "lang": "YAML",
+                "code": "- name: Ensure nginx installed\n  ansible.builtin.apt:\n    name: nginx\n    state: present\n# Key takeaway verified: Running it 10 times produces the exact same safe end state.",
+                "output": "Idempotently installs nginx if missing.",
+                "lineByLine": [
+                  "Demonstrates combining the core YAML in Ansible & Sigma Rules pattern with verified practice logic.",
+                  "Avoids pitfall: Using shell commands in Ansible when built-in idempotent modules exist. Fix: Always name every Ansible task clearly.",
+                  "Applies best practice cleanly: Always name every Ansible task clearly."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying YAML in Ansible & Sigma Rules in day-to-day YAML development",
+              "Packaging applications cleanly inside reproducible containers and automated CI/CD workflows",
+              "Managing branches, configuration manifests, and server services without manual fragile edits"
+            ],
+            "commonErrors": [
+              "Using shell commands in Ansible when built-in idempotent modules exist. Fix: Always name every Ansible task clearly.",
+              "Forgetting to re-test YAML in Ansible & Sigma Rules behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Always name every Ansible task clearly.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean YAML in Ansible & Sigma Rules syntax with defensive checks, you make your YAML code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In YAML (YAML in Ansible & Sigma Rules), which practice should you follow to avoid common mistakes?",
+            "solution": "Running it 10 times produces the exact same safe end state."
           }
         ],
         "practicalTask": {
@@ -8467,6 +13732,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Parsing & Emitting YAML Safely in Python/JS lets you use yaml.safe_load()—never yaml.load() on untrusted yaml! in YAML. Key rule to remember: Use js-yaml in Node.js and PyYAML safe_load in Python.",
             "practice": "Safe PyYAML function for parsing untrusted YAML?",
             "solution": "yaml.safe_load()"
+          },
+          {
+            "title": "Parsing & Emitting YAML Safely in Python/JS: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Parsing & Emitting YAML Safely in Python/JS. Here you practice applying Parsing & Emitting YAML Safely in Python/JS reliably in YAML, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real YAML projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Parsing & Emitting YAML Safely in Python/JS) in this module",
+              "Basic familiarity with running or testing YAML snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `import yaml`.",
+              "Inspect the typical pitfall developers hit here: Calling yaml.load(untrusted) without SafeLoader. Fix: Use js-yaml in Node.js and PyYAML safe_load in Python.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "import yaml",
+            "examples": [
+              {
+                "title": "Applied Parsing & Emitting YAML Safely in Python/JS & Verification in YAML",
+                "lang": "YAML",
+                "code": "import yaml\n# data = yaml.safe_load(raw_text)  # NEVER yaml.load()!\nprint('Always use yaml.safe_load()')\n\n# Applied check from practice:\nyaml.safe_load()",
+                "output": "Blocks arbitrary Python code execution exploits!",
+                "lineByLine": [
+                  "Demonstrates combining the core Parsing & Emitting YAML Safely in Python/JS pattern with verified practice logic.",
+                  "Avoids pitfall: Calling yaml.load(untrusted) without SafeLoader. Fix: Use js-yaml in Node.js and PyYAML safe_load in Python.",
+                  "Applies best practice cleanly: Use js-yaml in Node.js and PyYAML safe_load in Python."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Parsing & Emitting YAML Safely in Python/JS in day-to-day YAML development",
+              "Packaging applications cleanly inside reproducible containers and automated CI/CD workflows",
+              "Managing branches, configuration manifests, and server services without manual fragile edits"
+            ],
+            "commonErrors": [
+              "Calling yaml.load(untrusted) without SafeLoader. Fix: Use js-yaml in Node.js and PyYAML safe_load in Python.",
+              "Forgetting to re-test Parsing & Emitting YAML Safely in Python/JS behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use js-yaml in Node.js and PyYAML safe_load in Python.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Parsing & Emitting YAML Safely in Python/JS syntax with defensive checks, you make your YAML code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In YAML (Parsing & Emitting YAML Safely in Python/JS), which practice should you follow to avoid common mistakes?",
+            "solution": "yaml.safe_load()"
           }
         ],
         "practicalTask": {
@@ -8536,6 +13846,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Linting & Validating YAML (yamllint / Schemas) lets you catch duplicate keys, bad indentation, and line bloat early in YAML. Key rule to remember: Enable YAML schema validation (SchemaStore) in VS Code.",
             "practice": "Danger of duplicate keys in YAML?",
             "solution": "Later keys silently overwrite earlier keys without raising an error in basic parsers."
+          },
+          {
+            "title": "Linting & Validating YAML (yamllint / Schemas): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Linting & Validating YAML (yamllint / Schemas). Here you practice applying Linting & Validating YAML (yamllint / Schemas) reliably in YAML, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real YAML projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Linting & Validating YAML (yamllint / Schemas)) in this module",
+              "Basic familiarity with running or testing YAML snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `# yamllint .github/workflows/`.",
+              "Inspect the typical pitfall developers hit here: Manually debugging a 2-space alignment typo across 200 lines. Fix: Enable YAML schema validation (SchemaStore) in VS Code.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "# yamllint .github/workflows/",
+            "examples": [
+              {
+                "title": "Applied Linting & Validating YAML (yamllint / Schemas) & Verification in YAML",
+                "lang": "YAML",
+                "code": "# yamllint .github/workflows/\nconsole.log('YAML allows duplicate keys unless your linter catches them!')\n# Key takeaway verified: Later keys silently overwrite earlier keys without raising an error in basic parsers.",
+                "output": "YAML allows duplicate keys unless your linter catches them!",
+                "lineByLine": [
+                  "Demonstrates combining the core Linting & Validating YAML (yamllint / Schemas) pattern with verified practice logic.",
+                  "Avoids pitfall: Manually debugging a 2-space alignment typo across 200 lines. Fix: Enable YAML schema validation (SchemaStore) in VS Code.",
+                  "Applies best practice cleanly: Enable YAML schema validation (SchemaStore) in VS Code."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Linting & Validating YAML (yamllint / Schemas) in day-to-day YAML development",
+              "Packaging applications cleanly inside reproducible containers and automated CI/CD workflows",
+              "Managing branches, configuration manifests, and server services without manual fragile edits"
+            ],
+            "commonErrors": [
+              "Manually debugging a 2-space alignment typo across 200 lines. Fix: Enable YAML schema validation (SchemaStore) in VS Code.",
+              "Forgetting to re-test Linting & Validating YAML (yamllint / Schemas) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Enable YAML schema validation (SchemaStore) in VS Code.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Linting & Validating YAML (yamllint / Schemas) syntax with defensive checks, you make your YAML code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In YAML (Linting & Validating YAML (yamllint / Schemas)), which practice should you follow to avoid common mistakes?",
+            "solution": "Later keys silently overwrite earlier keys without raising an error in basic parsers."
           }
         ],
         "practicalTask": {
@@ -8603,6 +13958,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "YAML vs JSON vs TOML lets you pick toml for app manifests (pyproject/cargo), json for apis, yaml for ops in YAML. Key rule to remember: Keep YAML configs flat, commented, and validated in CI.",
             "practice": "Which format is standard in Python pyproject.toml and Rust Cargo.toml?",
+            "solution": "TOML"
+          },
+          {
+            "title": "YAML vs JSON vs TOML: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind YAML vs JSON vs TOML. Here you practice applying YAML vs JSON vs TOML reliably in YAML, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real YAML projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (YAML vs JSON vs TOML) in this module",
+              "Basic familiarity with running or testing YAML snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `console.log('JSON=APIs | TOML=Package Configs | YAML=CI/K8s/Compose');`.",
+              "Inspect the typical pitfall developers hit here: Writing deeply nested 10-level YAML when simple TOML or JSON fits better. Fix: Keep YAML configs flat, commented, and validated in CI.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "console.log('JSON=APIs | TOML=Package Configs | YAML=CI/K8s/Compose');",
+            "examples": [
+              {
+                "title": "Applied YAML vs JSON vs TOML & Verification in YAML",
+                "lang": "YAML",
+                "code": "console.log('JSON=APIs | TOML=Package Configs | YAML=CI/K8s/Compose');\n# Key takeaway verified: TOML",
+                "output": "JSON=APIs | TOML=Package Configs | YAML=CI/K8s/Compose",
+                "lineByLine": [
+                  "Demonstrates combining the core YAML vs JSON vs TOML pattern with verified practice logic.",
+                  "Avoids pitfall: Writing deeply nested 10-level YAML when simple TOML or JSON fits better. Fix: Keep YAML configs flat, commented, and validated in CI.",
+                  "Applies best practice cleanly: Keep YAML configs flat, commented, and validated in CI."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying YAML vs JSON vs TOML in day-to-day YAML development",
+              "Packaging applications cleanly inside reproducible containers and automated CI/CD workflows",
+              "Managing branches, configuration manifests, and server services without manual fragile edits"
+            ],
+            "commonErrors": [
+              "Writing deeply nested 10-level YAML when simple TOML or JSON fits better. Fix: Keep YAML configs flat, commented, and validated in CI.",
+              "Forgetting to re-test YAML vs JSON vs TOML behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Keep YAML configs flat, commented, and validated in CI.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean YAML vs JSON vs TOML syntax with defensive checks, you make your YAML code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In YAML (YAML vs JSON vs TOML), which practice should you follow to avoid common mistakes?",
             "solution": "TOML"
           }
         ],
@@ -8717,6 +14117,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "What is HCL & Infrastructure as Code lets you manage cloud resources declaratively with terraform/opentofu hcl in HCL. Key rule to remember: Run terraform fmt and terraform validate before committing.",
             "practice": "Two popular open/standard tools executing HCL?",
             "solution": "Terraform and OpenTofu"
+          },
+          {
+            "title": "What is HCL & Infrastructure as Code: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind What is HCL & Infrastructure as Code. Here you practice applying What is HCL & Infrastructure as Code reliably in HCL, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real HCL projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (What is HCL & Infrastructure as Code) in this module",
+              "Basic familiarity with running or testing HCL snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `# HCL declares desired cloud state; Terraform plans & applies diffs`.",
+              "Inspect the typical pitfall developers hit here: Editing cloud resources manually in the web console after Terraform creates them (state drift!). Fix: Run terraform fmt and terraform validate before committing.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "# HCL declares desired cloud state; Terraform plans & applies diffs",
+            "examples": [
+              {
+                "title": "Applied What is HCL & Infrastructure as Code & Verification in HCL",
+                "lang": "HCL",
+                "code": "# HCL declares desired cloud state; Terraform plans & applies diffs\n# Key takeaway verified: Terraform and OpenTofu",
+                "output": "Predictable, repeatable infrastructure",
+                "lineByLine": [
+                  "Demonstrates combining the core What is HCL & Infrastructure as Code pattern with verified practice logic.",
+                  "Avoids pitfall: Editing cloud resources manually in the web console after Terraform creates them (state drift!). Fix: Run terraform fmt and terraform validate before committing.",
+                  "Applies best practice cleanly: Run terraform fmt and terraform validate before committing."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying What is HCL & Infrastructure as Code in day-to-day HCL development",
+              "Provisioning reproducible cloud infrastructure safely using declarative config and least-privilege IAM",
+              "Deploying scalable web apps, storage buckets, and serverless handlers with cost-aware defaults"
+            ],
+            "commonErrors": [
+              "Editing cloud resources manually in the web console after Terraform creates them (state drift!). Fix: Run terraform fmt and terraform validate before committing.",
+              "Forgetting to re-test What is HCL & Infrastructure as Code behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Run terraform fmt and terraform validate before committing.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean What is HCL & Infrastructure as Code syntax with defensive checks, you make your HCL code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In HCL (What is HCL & Infrastructure as Code), which practice should you follow to avoid common mistakes?",
+            "solution": "Terraform and OpenTofu"
           }
         ],
         "practicalTask": {
@@ -8786,6 +14231,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Blocks, Arguments & Expressions lets you understand resource/data/variable blocks and key = value syntax in HCL. Key rule to remember: Use locals {} to compute shared naming prefixes once.",
             "practice": "HCL block for intermediate computed constants?",
+            "solution": "locals { ... }"
+          },
+          {
+            "title": "Blocks, Arguments & Expressions: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Blocks, Arguments & Expressions. Here you practice applying Blocks, Arguments & Expressions reliably in HCL, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real HCL projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Blocks, Arguments & Expressions) in this module",
+              "Basic familiarity with running or testing HCL snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `locals {`.",
+              "Inspect the typical pitfall developers hit here: Forgetting quotes around string values. Fix: Use locals {} to compute shared naming prefixes once.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "locals {",
+            "examples": [
+              {
+                "title": "Applied Blocks, Arguments & Expressions & Verification in HCL",
+                "lang": "HCL",
+                "code": "locals {\n  env_tag = \"dev\"\n}\n\n# Applied check from practice:\nlocals { ... }",
+                "output": "Defines reusable local expression env_tag.",
+                "lineByLine": [
+                  "Demonstrates combining the core Blocks, Arguments & Expressions pattern with verified practice logic.",
+                  "Avoids pitfall: Forgetting quotes around string values. Fix: Use locals {} to compute shared naming prefixes once.",
+                  "Applies best practice cleanly: Use locals {} to compute shared naming prefixes once."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Blocks, Arguments & Expressions in day-to-day HCL development",
+              "Provisioning reproducible cloud infrastructure safely using declarative config and least-privilege IAM",
+              "Deploying scalable web apps, storage buckets, and serverless handlers with cost-aware defaults"
+            ],
+            "commonErrors": [
+              "Forgetting quotes around string values. Fix: Use locals {} to compute shared naming prefixes once.",
+              "Forgetting to re-test Blocks, Arguments & Expressions behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use locals {} to compute shared naming prefixes once.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Blocks, Arguments & Expressions syntax with defensive checks, you make your HCL code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In HCL (Blocks, Arguments & Expressions), which practice should you follow to avoid common mistakes?",
             "solution": "locals { ... }"
           }
         ],
@@ -8859,6 +14349,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Providers & Required Versions lets you pin provider versions in terraform {} so builds never break unexpectedly in HCL. Key rule to remember: Commit .terraform.lock.hcl so every engineer uses exact provider hashes.",
             "practice": "Lockfile generated by terraform init?",
             "solution": ".terraform.lock.hcl"
+          },
+          {
+            "title": "Providers & Required Versions: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Providers & Required Versions. Here you practice applying Providers & Required Versions reliably in HCL, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real HCL projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Providers & Required Versions) in this module",
+              "Basic familiarity with running or testing HCL snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `terraform {`.",
+              "Inspect the typical pitfall developers hit here: Leaving provider versions unpinned in shared team repos. Fix: Commit .terraform.lock.hcl so every engineer uses exact provider hashes.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "terraform {",
+            "examples": [
+              {
+                "title": "Applied Providers & Required Versions & Verification in HCL",
+                "lang": "HCL",
+                "code": "terraform {\n  required_providers {\n    aws = { source = \"hashicorp/aws\", version = \"~> 5.0\" }\n  }\n}\n# Key takeaway verified: .terraform.lock.hcl",
+                "output": "Locks AWS provider cleanly to compatible 5.x releases.",
+                "lineByLine": [
+                  "Demonstrates combining the core Providers & Required Versions pattern with verified practice logic.",
+                  "Avoids pitfall: Leaving provider versions unpinned in shared team repos. Fix: Commit .terraform.lock.hcl so every engineer uses exact provider hashes.",
+                  "Applies best practice cleanly: Commit .terraform.lock.hcl so every engineer uses exact provider hashes."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Providers & Required Versions in day-to-day HCL development",
+              "Provisioning reproducible cloud infrastructure safely using declarative config and least-privilege IAM",
+              "Deploying scalable web apps, storage buckets, and serverless handlers with cost-aware defaults"
+            ],
+            "commonErrors": [
+              "Leaving provider versions unpinned in shared team repos. Fix: Commit .terraform.lock.hcl so every engineer uses exact provider hashes.",
+              "Forgetting to re-test Providers & Required Versions behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Commit .terraform.lock.hcl so every engineer uses exact provider hashes.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Providers & Required Versions syntax with defensive checks, you make your HCL code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In HCL (Providers & Required Versions), which practice should you follow to avoid common mistakes?",
+            "solution": ".terraform.lock.hcl"
           }
         ],
         "practicalTask": {
@@ -8925,6 +14460,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "HCL turns cloud infrastructure into reviewable, repeatable code.",
             "practice": "What command previews infrastructure changes WITHOUT creating or deleting anything?",
+            "solution": "terraform plan"
+          },
+          {
+            "title": "Resources, Variables & Outputs: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind resource, variable & output Blocks. Here you practice applying Resources, Variables & Outputs reliably in HCL, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real HCL projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (resource, variable & output Blocks) in this module",
+              "Basic familiarity with running or testing HCL snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `variable \"env\" { type = string }`.",
+              "Inspect the typical pitfall developers hit here: Committing terraform.tfstate (which can contain secrets) or AWS keys to Git. Fix: Store state remotely (S3 + locking) and run terraform fmt before committing.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "variable \"env\" { type = string }\nresource \"aws_s3_bucket\" \"assets\" {\n  bucket = \"techspace-${var.env}\"\n}",
+            "examples": [
+              {
+                "title": "Applied Resources, Variables & Outputs & Verification in HCL",
+                "lang": "HCL",
+                "code": "terraform {\n  required_version = \">= 1.6\"\n}\n\nvariable \"project\" {\n  type    = string\n  default = \"techspace\"\n}\n\nresource \"aws_s3_bucket\" \"static\" {\n  bucket = \"${var.project}-assets-demo\"\n}\n\noutput \"bucket_arn\" {\n  value = aws_s3_bucket.static.arn\n}\n# Key takeaway verified: terraform plan",
+                "output": "Plan: 1 to add, 0 to change, 0 to destroy.",
+                "lineByLine": [
+                  "Demonstrates combining the core resource, variable & output Blocks pattern with verified practice logic.",
+                  "Avoids pitfall: Committing terraform.tfstate (which can contain secrets) or AWS keys to Git. Fix: Store state remotely (S3 + locking) and run terraform fmt before committing.",
+                  "Applies best practice cleanly: Store state remotely (S3 + locking) and run terraform fmt before committing."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying resource, variable & output Blocks in day-to-day HCL development",
+              "Provisioning reproducible cloud infrastructure safely using declarative config and least-privilege IAM",
+              "Deploying scalable web apps, storage buckets, and serverless handlers with cost-aware defaults"
+            ],
+            "commonErrors": [
+              "Committing terraform.tfstate (which can contain secrets) or AWS keys to Git. Fix: Store state remotely (S3 + locking) and run terraform fmt before committing.",
+              "Forgetting to re-test Resources, Variables & Outputs behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Store state remotely (S3 + locking) and run terraform fmt before committing.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Resources, Variables & Outputs syntax with defensive checks, you make your HCL code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In HCL (Resources, Variables & Outputs), which practice should you follow to avoid common mistakes?",
             "solution": "terraform plan"
           }
         ],
@@ -8999,6 +14579,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Input Variable Types & Validation lets you constrain variable types, descriptions, and custom validation rules in HCL. Key rule to remember: Mark secret variables with sensitive = true so plan hides their values.",
             "practice": "Attribute hiding secret values in CLI output?",
             "solution": "sensitive = true"
+          },
+          {
+            "title": "Input Variable Types & Validation: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Input Variable Types & Validation. Here you practice applying Input Variable Types & Validation reliably in HCL, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real HCL projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Input Variable Types & Validation) in this module",
+              "Basic familiarity with running or testing HCL snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `variable \"port\" {`.",
+              "Inspect the typical pitfall developers hit here: Using type = any without descriptions or constraints. Fix: Mark secret variables with sensitive = true so plan hides their values.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "variable \"port\" {",
+            "examples": [
+              {
+                "title": "Applied Input Variable Types & Validation & Verification in HCL",
+                "lang": "HCL",
+                "code": "variable \"port\" {\n  type    = number\n  default = 8080\n  validation { condition = var.port > 0 && var.port < 65536\n               error_message = \"Port must be 1-65535.\" }\n}\n\n# Applied check from practice:\nsensitive = true",
+                "output": "Rejects invalid ports cleanly during terraform plan.",
+                "lineByLine": [
+                  "Demonstrates combining the core Input Variable Types & Validation pattern with verified practice logic.",
+                  "Avoids pitfall: Using type = any without descriptions or constraints. Fix: Mark secret variables with sensitive = true so plan hides their values.",
+                  "Applies best practice cleanly: Mark secret variables with sensitive = true so plan hides their values."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Input Variable Types & Validation in day-to-day HCL development",
+              "Provisioning reproducible cloud infrastructure safely using declarative config and least-privilege IAM",
+              "Deploying scalable web apps, storage buckets, and serverless handlers with cost-aware defaults"
+            ],
+            "commonErrors": [
+              "Using type = any without descriptions or constraints. Fix: Mark secret variables with sensitive = true so plan hides their values.",
+              "Forgetting to re-test Input Variable Types & Validation behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Mark secret variables with sensitive = true so plan hides their values.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Input Variable Types & Validation syntax with defensive checks, you make your HCL code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In HCL (Input Variable Types & Validation), which practice should you follow to avoid common mistakes?",
+            "solution": "sensitive = true"
           }
         ],
         "practicalTask": {
@@ -9068,6 +14693,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Data Sources (Reading Existing Infra) lets you query existing vpcs, amis, or caller identity without managing them in HCL. Key rule to remember: Prefer data sources for shared read-only lookups.",
             "practice": "Block type reading existing external resources?",
             "solution": "data"
+          },
+          {
+            "title": "Data Sources (Reading Existing Infra): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Data Sources (Reading Existing Infra). Here you practice applying Data Sources (Reading Existing Infra) reliably in HCL, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real HCL projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Data Sources (Reading Existing Infra)) in this module",
+              "Basic familiarity with running or testing HCL snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `data \"aws_caller_identity\" \"current\" {}`.",
+              "Inspect the typical pitfall developers hit here: Hardcoding region-specific AMI IDs (use data \"aws_ami\" instead!).",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "data \"aws_caller_identity\" \"current\" {}",
+            "examples": [
+              {
+                "title": "Applied Data Sources (Reading Existing Infra) & Verification in HCL",
+                "lang": "HCL",
+                "code": "data \"aws_caller_identity\" \"current\" {}\n# Reference via: data.aws_caller_identity.current.account_id\n# Key takeaway verified: data",
+                "output": "Looks up current AWS account ID dynamically.",
+                "lineByLine": [
+                  "Demonstrates combining the core Data Sources (Reading Existing Infra) pattern with verified practice logic.",
+                  "Avoids pitfall: Hardcoding region-specific AMI IDs (use data \"aws_ami\" instead!).",
+                  "Applies best practice cleanly: Prefer data sources for shared read-only lookups."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Data Sources (Reading Existing Infra) in day-to-day HCL development",
+              "Provisioning reproducible cloud infrastructure safely using declarative config and least-privilege IAM",
+              "Deploying scalable web apps, storage buckets, and serverless handlers with cost-aware defaults"
+            ],
+            "commonErrors": [
+              "Hardcoding region-specific AMI IDs (use data \"aws_ami\" instead!).",
+              "Forgetting to re-test Data Sources (Reading Existing Infra) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Prefer data sources for shared read-only lookups.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Data Sources (Reading Existing Infra) syntax with defensive checks, you make your HCL code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In HCL (Data Sources (Reading Existing Infra)), which practice should you follow to avoid common mistakes?",
+            "solution": "data"
           }
         ],
         "practicalTask": {
@@ -9136,6 +14806,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Implicit & Explicit Dependencies lets you let terraform order creation automatically via references in HCL. Key rule to remember: Rely on attribute references like aws_vpc.main.id.",
             "practice": "How does Terraform automatically know creation order?",
+            "solution": "By analyzing resource attribute references into a dependency DAG."
+          },
+          {
+            "title": "Implicit & Explicit Dependencies: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Implicit & Explicit Dependencies. Here you practice applying Implicit & Explicit Dependencies reliably in HCL, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real HCL projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Implicit & Explicit Dependencies) in this module",
+              "Basic familiarity with running or testing HCL snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `// Referencing aws_vpc.main.id creates an automatic dependency edge!`.",
+              "Inspect the typical pitfall developers hit here: Adding depends_on everywhere unnecessarily (slows plans). Fix: Rely on attribute references like aws_vpc.main.id.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "// Referencing aws_vpc.main.id creates an automatic dependency edge!",
+            "examples": [
+              {
+                "title": "Applied Implicit & Explicit Dependencies & Verification in HCL",
+                "lang": "HCL",
+                "code": "// Referencing aws_vpc.main.id creates an automatic dependency edge!\n// Use depends_on = [...] only when a hidden runtime dependency exists\n# Key takeaway verified: By analyzing resource attribute references into a dependency DAG.",
+                "output": "Creates VPC before Subnet automatically.",
+                "lineByLine": [
+                  "Demonstrates combining the core Implicit & Explicit Dependencies pattern with verified practice logic.",
+                  "Avoids pitfall: Adding depends_on everywhere unnecessarily (slows plans). Fix: Rely on attribute references like aws_vpc.main.id.",
+                  "Applies best practice cleanly: Rely on attribute references like aws_vpc.main.id."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Implicit & Explicit Dependencies in day-to-day HCL development",
+              "Provisioning reproducible cloud infrastructure safely using declarative config and least-privilege IAM",
+              "Deploying scalable web apps, storage buckets, and serverless handlers with cost-aware defaults"
+            ],
+            "commonErrors": [
+              "Adding depends_on everywhere unnecessarily (slows plans). Fix: Rely on attribute references like aws_vpc.main.id.",
+              "Forgetting to re-test Implicit & Explicit Dependencies behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Rely on attribute references like aws_vpc.main.id.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Implicit & Explicit Dependencies syntax with defensive checks, you make your HCL code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In HCL (Implicit & Explicit Dependencies), which practice should you follow to avoid common mistakes?",
             "solution": "By analyzing resource attribute references into a dependency DAG."
           }
         ],
@@ -9209,6 +14924,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "count vs for_each Meta-Arguments lets you create multiple resources cleanly—prefer for_each over count! in HCL. Key rule to remember: Use count only for simple 0/1 feature toggles (count = var.enabled ? 1 : 0); use for_each for sets/maps.",
             "practice": "Why prefer for_each over count for multiple resources?",
             "solution": "for_each keys by map/set key so removing 1 item doesn't shift/recreate neighbors."
+          },
+          {
+            "title": "count vs for_each Meta-Arguments: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind count vs for_each Meta-Arguments. Here you practice applying count vs for_each Meta-Arguments reliably in HCL, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real HCL projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (count vs for_each Meta-Arguments) in this module",
+              "Basic familiarity with running or testing HCL snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `variable \"buckets\" { default = toset([\"logs\", \"assets\"]) }`.",
+              "Inspect the typical pitfall developers hit here: Using count = length(var.list) for named resources that may be removed individually. Fix: Use count only for simple 0/1 feature toggles (count = var.enabled ? 1 : 0); use for_each for sets/maps.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "variable \"buckets\" { default = toset([\"logs\", \"assets\"]) }",
+            "examples": [
+              {
+                "title": "Applied count vs for_each Meta-Arguments & Verification in HCL",
+                "lang": "HCL",
+                "code": "variable \"buckets\" { default = toset([\"logs\", \"assets\"]) }\nresource \"aws_s3_bucket\" \"b\" {\n  for_each = var.buckets\n  bucket   = \"techspace-${each.key}\"\n}\n# Key takeaway verified: for_each keys by map/set key so removing 1 item doesn't shift/recreate neighbors.",
+                "output": "Identifies each bucket by stable key ('logs', 'assets') instead of fragile numeric index!",
+                "lineByLine": [
+                  "Demonstrates combining the core count vs for_each Meta-Arguments pattern with verified practice logic.",
+                  "Avoids pitfall: Using count = length(var.list) for named resources that may be removed individually. Fix: Use count only for simple 0/1 feature toggles (count = var.enabled ? 1 : 0); use for_each for sets/maps.",
+                  "Applies best practice cleanly: Use count only for simple 0/1 feature toggles (count = var.enabled ? 1 : 0); use for_each for sets/maps."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying count vs for_each Meta-Arguments in day-to-day HCL development",
+              "Provisioning reproducible cloud infrastructure safely using declarative config and least-privilege IAM",
+              "Deploying scalable web apps, storage buckets, and serverless handlers with cost-aware defaults"
+            ],
+            "commonErrors": [
+              "Using count = length(var.list) for named resources that may be removed individually. Fix: Use count only for simple 0/1 feature toggles (count = var.enabled ? 1 : 0); use for_each for sets/maps.",
+              "Forgetting to re-test count vs for_each Meta-Arguments behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use count only for simple 0/1 feature toggles (count = var.enabled ? 1 : 0); use for_each for sets/maps.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean count vs for_each Meta-Arguments syntax with defensive checks, you make your HCL code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In HCL (count vs for_each Meta-Arguments), which practice should you follow to avoid common mistakes?",
+            "solution": "for_each keys by map/set key so removing 1 item doesn't shift/recreate neighbors."
           }
         ],
         "practicalTask": {
@@ -9277,6 +15037,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Dynamic Blocks & Built-in Functions lets you generate repeated nested blocks cleanly and use format/merge/lookup in HCL. Key rule to remember: Prefer jsonencode() over heredoc JSON strings for IAM policies.",
             "practice": "HCL function safely encoding maps into JSON?",
+            "solution": "jsonencode(...)"
+          },
+          {
+            "title": "Dynamic Blocks & Built-in Functions: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Dynamic Blocks & Built-in Functions. Here you practice applying Dynamic Blocks & Built-in Functions reliably in HCL, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real HCL projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Dynamic Blocks & Built-in Functions) in this module",
+              "Basic familiarity with running or testing HCL snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `// Built-in HCL functions: merge(var.tags, { Env = var.env }), cidrsubnet(...)`.",
+              "Inspect the typical pitfall developers hit here: Hand-writing raw multiline JSON IAM policies instead of jsonencode({...}).",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "// Built-in HCL functions: merge(var.tags, { Env = var.env }), cidrsubnet(...)",
+            "examples": [
+              {
+                "title": "Applied Dynamic Blocks & Built-in Functions & Verification in HCL",
+                "lang": "HCL",
+                "code": "// Built-in HCL functions: merge(var.tags, { Env = var.env }), cidrsubnet(...)\n// dynamic \"ingress\" { for_each = var.ports ... }\n\n# Applied check from practice:\njsonencode(...)",
+                "output": "Avoids repeating 5 identical ingress rule blocks.",
+                "lineByLine": [
+                  "Demonstrates combining the core Dynamic Blocks & Built-in Functions pattern with verified practice logic.",
+                  "Avoids pitfall: Hand-writing raw multiline JSON IAM policies instead of jsonencode({...}).",
+                  "Applies best practice cleanly: Prefer jsonencode() over heredoc JSON strings for IAM policies."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Dynamic Blocks & Built-in Functions in day-to-day HCL development",
+              "Provisioning reproducible cloud infrastructure safely using declarative config and least-privilege IAM",
+              "Deploying scalable web apps, storage buckets, and serverless handlers with cost-aware defaults"
+            ],
+            "commonErrors": [
+              "Hand-writing raw multiline JSON IAM policies instead of jsonencode({...}).",
+              "Forgetting to re-test Dynamic Blocks & Built-in Functions behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Prefer jsonencode() over heredoc JSON strings for IAM policies.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Dynamic Blocks & Built-in Functions syntax with defensive checks, you make your HCL code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In HCL (Dynamic Blocks & Built-in Functions), which practice should you follow to avoid common mistakes?",
             "solution": "jsonencode(...)"
           }
         ],
@@ -9347,6 +15152,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Lifecycle Rules (prevent_destroy & create_before_destroy) lets you protect critical databases from accidental deletion in HCL. Key rule to remember: Use create_before_destroy = true for zero-downtime replacement of load-balanced instances.",
             "practice": "Lifecycle flag blocking accidental deletion?",
+            "solution": "prevent_destroy = true"
+          },
+          {
+            "title": "Lifecycle Rules (prevent_destroy & create_before_destroy): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Lifecycle Rules (prevent_destroy & create_before_destroy). Here you practice applying Lifecycle Rules (prevent_destroy & create_before_destroy) reliably in HCL, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real HCL projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Lifecycle Rules (prevent_destroy & create_before_destroy)) in this module",
+              "Basic familiarity with running or testing HCL snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `lifecycle {`.",
+              "Inspect the typical pitfall developers hit here: Leaving stateful production RDS databases unprotected. Fix: Use create_before_destroy = true for zero-downtime replacement of load-balanced instances.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "lifecycle {",
+            "examples": [
+              {
+                "title": "Applied Lifecycle Rules (prevent_destroy & create_before_destroy) & Verification in HCL",
+                "lang": "HCL",
+                "code": "lifecycle {\n  prevent_destroy = true\n}\n\n# Applied check from practice:\nprevent_destroy = true",
+                "output": "Blocks terraform destroy from wiping production databases or stateful storage.",
+                "lineByLine": [
+                  "Demonstrates combining the core Lifecycle Rules (prevent_destroy & create_before_destroy) pattern with verified practice logic.",
+                  "Avoids pitfall: Leaving stateful production RDS databases unprotected. Fix: Use create_before_destroy = true for zero-downtime replacement of load-balanced instances.",
+                  "Applies best practice cleanly: Use create_before_destroy = true for zero-downtime replacement of load-balanced instances."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Lifecycle Rules (prevent_destroy & create_before_destroy) in day-to-day HCL development",
+              "Provisioning reproducible cloud infrastructure safely using declarative config and least-privilege IAM",
+              "Deploying scalable web apps, storage buckets, and serverless handlers with cost-aware defaults"
+            ],
+            "commonErrors": [
+              "Leaving stateful production RDS databases unprotected. Fix: Use create_before_destroy = true for zero-downtime replacement of load-balanced instances.",
+              "Forgetting to re-test Lifecycle Rules (prevent_destroy & create_before_destroy) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use create_before_destroy = true for zero-downtime replacement of load-balanced instances.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Lifecycle Rules (prevent_destroy & create_before_destroy) syntax with defensive checks, you make your HCL code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In HCL (Lifecycle Rules (prevent_destroy & create_before_destroy)), which practice should you follow to avoid common mistakes?",
             "solution": "prevent_destroy = true"
           }
         ],
@@ -9419,6 +15269,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Reusable Terraform Modules lets you package vpc + subnets + security groups into clean local or registry modules in HCL. Key rule to remember: Keep modules focused and document inputs/outputs clearly.",
             "practice": "Block keyword invoking a reusable module?",
             "solution": "module"
+          },
+          {
+            "title": "Reusable Terraform Modules: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Reusable Terraform Modules. Here you practice applying Reusable Terraform Modules reliably in HCL, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real HCL projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Reusable Terraform Modules) in this module",
+              "Basic familiarity with running or testing HCL snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `module \"vpc\" {`.",
+              "Inspect the typical pitfall developers hit here: Copy-pasting 400 lines of identical networking HCL across dev/staging/prod folders. Fix: Keep modules focused and document inputs/outputs clearly.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "module \"vpc\" {",
+            "examples": [
+              {
+                "title": "Applied Reusable Terraform Modules & Verification in HCL",
+                "lang": "HCL",
+                "code": "module \"vpc\" {\n  source = \"./modules/vpc\"\n  cidr   = \"10.0.0.0/16\"\n}\n# Key takeaway verified: module",
+                "output": "Encapsulates repeated cloud patterns behind clean variables and outputs.",
+                "lineByLine": [
+                  "Demonstrates combining the core Reusable Terraform Modules pattern with verified practice logic.",
+                  "Avoids pitfall: Copy-pasting 400 lines of identical networking HCL across dev/staging/prod folders. Fix: Keep modules focused and document inputs/outputs clearly.",
+                  "Applies best practice cleanly: Keep modules focused and document inputs/outputs clearly."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Reusable Terraform Modules in day-to-day HCL development",
+              "Provisioning reproducible cloud infrastructure safely using declarative config and least-privilege IAM",
+              "Deploying scalable web apps, storage buckets, and serverless handlers with cost-aware defaults"
+            ],
+            "commonErrors": [
+              "Copy-pasting 400 lines of identical networking HCL across dev/staging/prod folders. Fix: Keep modules focused and document inputs/outputs clearly.",
+              "Forgetting to re-test Reusable Terraform Modules behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Keep modules focused and document inputs/outputs clearly.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Reusable Terraform Modules syntax with defensive checks, you make your HCL code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In HCL (Reusable Terraform Modules), which practice should you follow to avoid common mistakes?",
+            "solution": "module"
           }
         ],
         "practicalTask": {
@@ -9489,6 +15384,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "State Management & Remote Backends lets you store terraform.tfstate remotely with locking—never in git! in HCL. Key rule to remember: Never edit terraform.tfstate manually by hand.",
             "practice": "Why must remote state support locking?",
             "solution": "Prevents concurrent applies from corrupting infrastructure state."
+          },
+          {
+            "title": "State Management & Remote Backends: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind State Management & Remote Backends. Here you practice applying State Management & Remote Backends reliably in HCL, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real HCL projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (State Management & Remote Backends) in this module",
+              "Basic familiarity with running or testing HCL snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `terraform {`.",
+              "Inspect the typical pitfall developers hit here: Running terraform apply locally from laptop with unshared local state. Fix: Never edit terraform.tfstate manually by hand.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "terraform {",
+            "examples": [
+              {
+                "title": "Applied State Management & Remote Backends & Verification in HCL",
+                "lang": "HCL",
+                "code": "terraform {\n  backend \"s3\" { bucket = \"tf-state-prod\"; key = \"app/terraform.tfstate\"; use_lockfile = true }\n}\n# Key takeaway verified: Prevents concurrent applies from corrupting infrastructure state.",
+                "output": "Prevents two engineers from corrupting state simultaneously.",
+                "lineByLine": [
+                  "Demonstrates combining the core State Management & Remote Backends pattern with verified practice logic.",
+                  "Avoids pitfall: Running terraform apply locally from laptop with unshared local state. Fix: Never edit terraform.tfstate manually by hand.",
+                  "Applies best practice cleanly: Never edit terraform.tfstate manually by hand."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying State Management & Remote Backends in day-to-day HCL development",
+              "Provisioning reproducible cloud infrastructure safely using declarative config and least-privilege IAM",
+              "Deploying scalable web apps, storage buckets, and serverless handlers with cost-aware defaults"
+            ],
+            "commonErrors": [
+              "Running terraform apply locally from laptop with unshared local state. Fix: Never edit terraform.tfstate manually by hand.",
+              "Forgetting to re-test State Management & Remote Backends behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Never edit terraform.tfstate manually by hand.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean State Management & Remote Backends syntax with defensive checks, you make your HCL code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In HCL (State Management & Remote Backends), which practice should you follow to avoid common mistakes?",
+            "solution": "Prevents concurrent applies from corrupting infrastructure state."
           }
         ],
         "practicalTask": {
@@ -9558,6 +15498,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Workspaces & Environment Separation lets you separate dev, staging, and prod cleanly without cross-contamination in HCL. Key rule to remember: Use separate AWS accounts/projects for prod vs dev.",
             "practice": "Expression returning active Terraform workspace name?",
             "solution": "terraform.workspace"
+          },
+          {
+            "title": "Workspaces & Environment Separation: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Workspaces & Environment Separation. Here you practice applying Workspaces & Environment Separation reliably in HCL, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real HCL projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Workspaces & Environment Separation) in this module",
+              "Basic familiarity with running or testing HCL snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `# Separate folders (envs/dev, envs/prod) give stricter isolation than shared workspaces`.",
+              "Inspect the typical pitfall developers hit here: Sharing one state file across dev and production. Fix: Use separate AWS accounts/projects for prod vs dev.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "# Separate folders (envs/dev, envs/prod) give stricter isolation than shared workspaces",
+            "examples": [
+              {
+                "title": "Applied Workspaces & Environment Separation & Verification in HCL",
+                "lang": "HCL",
+                "code": "# Separate folders (envs/dev, envs/prod) give stricter isolation than shared workspaces\n# Check current workspace: terraform.workspace\n# Key takeaway verified: terraform.workspace",
+                "output": "Isolates production credentials and state files cleanly.",
+                "lineByLine": [
+                  "Demonstrates combining the core Workspaces & Environment Separation pattern with verified practice logic.",
+                  "Avoids pitfall: Sharing one state file across dev and production. Fix: Use separate AWS accounts/projects for prod vs dev.",
+                  "Applies best practice cleanly: Use separate AWS accounts/projects for prod vs dev."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Workspaces & Environment Separation in day-to-day HCL development",
+              "Provisioning reproducible cloud infrastructure safely using declarative config and least-privilege IAM",
+              "Deploying scalable web apps, storage buckets, and serverless handlers with cost-aware defaults"
+            ],
+            "commonErrors": [
+              "Sharing one state file across dev and production. Fix: Use separate AWS accounts/projects for prod vs dev.",
+              "Forgetting to re-test Workspaces & Environment Separation behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use separate AWS accounts/projects for prod vs dev.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Workspaces & Environment Separation syntax with defensive checks, you make your HCL code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In HCL (Workspaces & Environment Separation), which practice should you follow to avoid common mistakes?",
+            "solution": "terraform.workspace"
           }
         ],
         "practicalTask": {
@@ -9625,6 +15610,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Workflow: fmt, validate, plan & apply lets you run the safe 4-step hcl lifecycle on every change in HCL. Key rule to remember: Always inspect 'Plan: X to add, Y to change, Z to destroy'—especially destroys!",
             "practice": "Command fixing HCL indentation automatically?",
+            "solution": "terraform fmt"
+          },
+          {
+            "title": "Workflow: fmt, validate, plan & apply: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Workflow: fmt, validate, plan & apply. Here you practice applying Workflow: fmt, validate, plan & apply reliably in HCL, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real HCL projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Workflow: fmt, validate, plan & apply) in this module",
+              "Basic familiarity with running or testing HCL snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `# terraform fmt -check && terraform validate && terraform plan -out=tfplan`.",
+              "Inspect the typical pitfall developers hit here: Running terraform apply -auto-approve blindly without reading the plan!. Fix: Always inspect 'Plan: X to add, Y to change, Z to destroy'—especially destroys!",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "# terraform fmt -check && terraform validate && terraform plan -out=tfplan",
+            "examples": [
+              {
+                "title": "Applied Workflow: fmt, validate, plan & apply & Verification in HCL",
+                "lang": "HCL",
+                "code": "# terraform fmt -check && terraform validate && terraform plan -out=tfplan\n# Key takeaway verified: terraform fmt",
+                "output": "Catches formatting, syntax, and unexpected deletions before applying.",
+                "lineByLine": [
+                  "Demonstrates combining the core Workflow: fmt, validate, plan & apply pattern with verified practice logic.",
+                  "Avoids pitfall: Running terraform apply -auto-approve blindly without reading the plan!. Fix: Always inspect 'Plan: X to add, Y to change, Z to destroy'—especially destroys!",
+                  "Applies best practice cleanly: Always inspect 'Plan: X to add, Y to change, Z to destroy'—especially destroys!"
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Workflow: fmt, validate, plan & apply in day-to-day HCL development",
+              "Provisioning reproducible cloud infrastructure safely using declarative config and least-privilege IAM",
+              "Deploying scalable web apps, storage buckets, and serverless handlers with cost-aware defaults"
+            ],
+            "commonErrors": [
+              "Running terraform apply -auto-approve blindly without reading the plan!. Fix: Always inspect 'Plan: X to add, Y to change, Z to destroy'—especially destroys!",
+              "Forgetting to re-test Workflow: fmt, validate, plan & apply behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Always inspect 'Plan: X to add, Y to change, Z to destroy'—especially destroys!",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Workflow: fmt, validate, plan & apply syntax with defensive checks, you make your HCL code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In HCL (Workflow: fmt, validate, plan & apply), which practice should you follow to avoid common mistakes?",
             "solution": "terraform fmt"
           }
         ],
@@ -9694,6 +15724,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "IaC Security Scanning & Policy Checks lets you scan hcl for public buckets and open 0.0.0.0/0 ports with tfsec/checkov in HCL. Key rule to remember: Run trivy config / checkov in GitHub Actions alongside terraform validate.",
             "practice": "Open-source tool scanning Terraform HCL for security flaws?",
+            "solution": "Trivy / Checkov / tfsec"
+          },
+          {
+            "title": "IaC Security Scanning & Policy Checks: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind IaC Security Scanning & Policy Checks. Here you practice applying IaC Security Scanning & Policy Checks reliably in HCL, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real HCL projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (IaC Security Scanning & Policy Checks) in this module",
+              "Basic familiarity with running or testing HCL snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `# checkov -d .  |  trivy config .`.",
+              "Inspect the typical pitfall developers hit here: Checking security only after deploying infrastructure to AWS. Fix: Run trivy config / checkov in GitHub Actions alongside terraform validate.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "# checkov -d .  |  trivy config .",
+            "examples": [
+              {
+                "title": "Applied IaC Security Scanning & Policy Checks & Verification in HCL",
+                "lang": "HCL",
+                "code": "# checkov -d .  |  trivy config .\n# Flags unencrypted S3, open SSH 0.0.0.0/0 before cloud deploy!\n# Key takeaway verified: Trivy / Checkov / tfsec",
+                "output": "Catches cloud misconfigurations inside pull requests.",
+                "lineByLine": [
+                  "Demonstrates combining the core IaC Security Scanning & Policy Checks pattern with verified practice logic.",
+                  "Avoids pitfall: Checking security only after deploying infrastructure to AWS. Fix: Run trivy config / checkov in GitHub Actions alongside terraform validate.",
+                  "Applies best practice cleanly: Run trivy config / checkov in GitHub Actions alongside terraform validate."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying IaC Security Scanning & Policy Checks in day-to-day HCL development",
+              "Provisioning reproducible cloud infrastructure safely using declarative config and least-privilege IAM",
+              "Deploying scalable web apps, storage buckets, and serverless handlers with cost-aware defaults"
+            ],
+            "commonErrors": [
+              "Checking security only after deploying infrastructure to AWS. Fix: Run trivy config / checkov in GitHub Actions alongside terraform validate.",
+              "Forgetting to re-test IaC Security Scanning & Policy Checks behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Run trivy config / checkov in GitHub Actions alongside terraform validate.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean IaC Security Scanning & Policy Checks syntax with defensive checks, you make your HCL code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In HCL (IaC Security Scanning & Policy Checks), which practice should you follow to avoid common mistakes?",
             "solution": "Trivy / Checkov / tfsec"
           }
         ],
@@ -9807,6 +15882,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Containers vs Virtual Machines lets you understand lightweight linux namespaces, cgroups, and shared kernel isolation in Docker. Key rule to remember: Design containers to be ephemeral and disposable.",
             "practice": "Key difference between VMs and Docker containers?",
             "solution": "VMs virtualize an entire OS kernel; containers share the host OS kernel."
+          },
+          {
+            "title": "Containers vs Virtual Machines: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Containers vs Virtual Machines. Here you practice applying Containers vs Virtual Machines reliably in Docker, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Docker projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Containers vs Virtual Machines) in this module",
+              "Basic familiarity with running or testing Docker snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `docker --version`.",
+              "Inspect the typical pitfall developers hit here: Treating a container like a permanent stateful VM. Fix: Design containers to be ephemeral and disposable.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "docker --version",
+            "examples": [
+              {
+                "title": "Applied Containers vs Virtual Machines & Verification in Docker",
+                "lang": "Docker",
+                "code": "docker --version\ndocker info\n\n# Applied check from practice:\nVMs virtualize an entire OS kernel; containers share the host OS kernel.",
+                "output": "Starts isolated app containers in milliseconds using host kernel.",
+                "lineByLine": [
+                  "Demonstrates combining the core Containers vs Virtual Machines pattern with verified practice logic.",
+                  "Avoids pitfall: Treating a container like a permanent stateful VM. Fix: Design containers to be ephemeral and disposable.",
+                  "Applies best practice cleanly: Design containers to be ephemeral and disposable."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Containers vs Virtual Machines in day-to-day Docker development",
+              "Packaging applications cleanly inside reproducible containers and automated CI/CD workflows",
+              "Managing branches, configuration manifests, and server services without manual fragile edits"
+            ],
+            "commonErrors": [
+              "Treating a container like a permanent stateful VM. Fix: Design containers to be ephemeral and disposable.",
+              "Forgetting to re-test Containers vs Virtual Machines behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Design containers to be ephemeral and disposable.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Containers vs Virtual Machines syntax with defensive checks, you make your Docker code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Docker (Containers vs Virtual Machines), which practice should you follow to avoid common mistakes?",
+            "solution": "VMs virtualize an entire OS kernel; containers share the host OS kernel."
           }
         ],
         "practicalTask": {
@@ -9874,6 +15994,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Images vs Containers & Docker Hub lets you pull verified official images and run isolated processes in Docker. Key rule to remember: Pin exact image tags (node:20.18-alpine), never vague ':latest'.",
             "practice": "Flag automatically deleting a container when it exits?",
+            "solution": "--rm"
+          },
+          {
+            "title": "Images vs Containers & Docker Hub: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Images vs Containers & Docker Hub. Here you practice applying Images vs Containers & Docker Hub reliably in Docker, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Docker projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Images vs Containers & Docker Hub) in this module",
+              "Basic familiarity with running or testing Docker snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `docker run --rm hello-world`.",
+              "Inspect the typical pitfall developers hit here: Leaving hundreds of stopped exited containers piling up on disk. Fix: Pin exact image tags (node:20.18-alpine), never vague ':latest'.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "docker run --rm hello-world",
+            "examples": [
+              {
+                "title": "Applied Images vs Containers & Docker Hub & Verification in Docker",
+                "lang": "Docker",
+                "code": "docker run --rm hello-world\n# Key takeaway verified: --rm",
+                "output": "Downloads hello-world image, runs it once, and auto-removes container.",
+                "lineByLine": [
+                  "Demonstrates combining the core Images vs Containers & Docker Hub pattern with verified practice logic.",
+                  "Avoids pitfall: Leaving hundreds of stopped exited containers piling up on disk. Fix: Pin exact image tags (node:20.18-alpine), never vague ':latest'.",
+                  "Applies best practice cleanly: Pin exact image tags (node:20.18-alpine), never vague ':latest'."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Images vs Containers & Docker Hub in day-to-day Docker development",
+              "Packaging applications cleanly inside reproducible containers and automated CI/CD workflows",
+              "Managing branches, configuration manifests, and server services without manual fragile edits"
+            ],
+            "commonErrors": [
+              "Leaving hundreds of stopped exited containers piling up on disk. Fix: Pin exact image tags (node:20.18-alpine), never vague ':latest'.",
+              "Forgetting to re-test Images vs Containers & Docker Hub behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Pin exact image tags (node:20.18-alpine), never vague ':latest'.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Images vs Containers & Docker Hub syntax with defensive checks, you make your Docker code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Docker (Images vs Containers & Docker Hub), which practice should you follow to avoid common mistakes?",
             "solution": "--rm"
           }
         ],
@@ -9945,6 +16110,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Essential Container Lifecycle Commands lets you run, inspect logs, exec into, stop, and remove containers in Docker. Key rule to remember: Clean unused images periodically with docker system prune.",
             "practice": "Command to run an interactive shell inside running container 'app'?",
             "solution": "docker exec -it app sh"
+          },
+          {
+            "title": "Essential Container Lifecycle Commands: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Essential Container Lifecycle Commands. Here you practice applying Essential Container Lifecycle Commands reliably in Docker, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Docker projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Essential Container Lifecycle Commands) in this module",
+              "Basic familiarity with running or testing Docker snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `docker ps -a`.",
+              "Inspect the typical pitfall developers hit here: Logging app errors inside files hidden inside a container instead of stdout.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "docker ps -a",
+            "examples": [
+              {
+                "title": "Applied Essential Container Lifecycle Commands & Verification in Docker",
+                "lang": "Docker",
+                "code": "docker ps -a\ndocker logs -f my_api\ndocker exec -it my_api sh\n# Key takeaway verified: docker exec -it app sh",
+                "output": "Follows live container logs and opens an interactive shell.",
+                "lineByLine": [
+                  "Demonstrates combining the core Essential Container Lifecycle Commands pattern with verified practice logic.",
+                  "Avoids pitfall: Logging app errors inside files hidden inside a container instead of stdout.",
+                  "Applies best practice cleanly: Clean unused images periodically with docker system prune."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Essential Container Lifecycle Commands in day-to-day Docker development",
+              "Packaging applications cleanly inside reproducible containers and automated CI/CD workflows",
+              "Managing branches, configuration manifests, and server services without manual fragile edits"
+            ],
+            "commonErrors": [
+              "Logging app errors inside files hidden inside a container instead of stdout.",
+              "Forgetting to re-test Essential Container Lifecycle Commands behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Clean unused images periodically with docker system prune.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Essential Container Lifecycle Commands syntax with defensive checks, you make your Docker code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Docker (Essential Container Lifecycle Commands), which practice should you follow to avoid common mistakes?",
+            "solution": "docker exec -it app sh"
           }
         ],
         "practicalTask": {
@@ -10013,6 +16223,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Ports, Environment Vars & Interactive Mode lets you map host ports (-p 8080:80) and pass runtime env config (-e) in Docker. Key rule to remember: Pass secrets via --env-file .env (never bake secrets into ENV inside Dockerfile!).",
             "practice": "Why never put API keys inside Dockerfile ENV?",
             "solution": "Anyone running 'docker history' or pulling the image can read baked layers."
+          },
+          {
+            "title": "Ports, Environment Vars & Interactive Mode: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Ports, Environment Vars & Interactive Mode. Here you practice applying Ports, Environment Vars & Interactive Mode reliably in Docker, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Docker projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Ports, Environment Vars & Interactive Mode) in this module",
+              "Basic familiarity with running or testing Docker snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `docker run -d --name web -p 8080:80 nginx:alpine`.",
+              "Inspect the typical pitfall developers hit here: Forgetting -d (blocks terminal) or mixing up host:container port order. Fix: Pass secrets via --env-file .env (never bake secrets into ENV inside Dockerfile!).",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "docker run -d --name web -p 8080:80 nginx:alpine",
+            "examples": [
+              {
+                "title": "Applied Ports, Environment Vars & Interactive Mode & Verification in Docker",
+                "lang": "Docker",
+                "code": "docker run -d --name web -p 8080:80 nginx:alpine\n# Key takeaway verified: Anyone running 'docker history' or pulling the image can read baked layers.",
+                "output": "Runs nginx detached in background reachable at http://localhost:8080.",
+                "lineByLine": [
+                  "Demonstrates combining the core Ports, Environment Vars & Interactive Mode pattern with verified practice logic.",
+                  "Avoids pitfall: Forgetting -d (blocks terminal) or mixing up host:container port order. Fix: Pass secrets via --env-file .env (never bake secrets into ENV inside Dockerfile!).",
+                  "Applies best practice cleanly: Pass secrets via --env-file .env (never bake secrets into ENV inside Dockerfile!)."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Ports, Environment Vars & Interactive Mode in day-to-day Docker development",
+              "Packaging applications cleanly inside reproducible containers and automated CI/CD workflows",
+              "Managing branches, configuration manifests, and server services without manual fragile edits"
+            ],
+            "commonErrors": [
+              "Forgetting -d (blocks terminal) or mixing up host:container port order. Fix: Pass secrets via --env-file .env (never bake secrets into ENV inside Dockerfile!).",
+              "Forgetting to re-test Ports, Environment Vars & Interactive Mode behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Pass secrets via --env-file .env (never bake secrets into ENV inside Dockerfile!).",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Ports, Environment Vars & Interactive Mode syntax with defensive checks, you make your Docker code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Docker (Ports, Environment Vars & Interactive Mode), which practice should you follow to avoid common mistakes?",
+            "solution": "Anyone running 'docker history' or pulling the image can read baked layers."
           }
         ],
         "practicalTask": {
@@ -10079,6 +16334,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Layer order, .dockerignore, slim bases, and 0.0.0.0 binding make Docker containers fast and secure.",
             "practice": "Why should COPY package.json precede COPY . . in a Dockerfile?",
+            "solution": "So Docker caches npm install unless dependencies change, instead of reinstalling on every code edit."
+          },
+          {
+            "title": "Writing Clean Dockerfiles & Layer Caching: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Writing Clean Multi-Stage Dockerfiles. Here you practice applying Writing Clean Dockerfiles & Layer Caching reliably in Docker, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Docker projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Writing Clean Multi-Stage Dockerfiles) in this module",
+              "Basic familiarity with running or testing Docker snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `FROM node:20-alpine`.",
+              "Inspect the typical pitfall developers hit here: Binding to 127.0.0.1 inside a container instead of 0.0.0.0, making -p 8000:8000 unreachable.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "FROM node:20-alpine\nWORKDIR /app\nCOPY package*.json ./\nRUN npm ci --omit=dev\nCOPY . .\nCMD [\"node\", \"server.js\"]",
+            "examples": [
+              {
+                "title": "Applied Writing Clean Dockerfiles & Layer Caching & Verification in Docker",
+                "lang": "Docker",
+                "code": "FROM python:3.12-slim\nWORKDIR /app\nCOPY requirements.txt .\nRUN pip install --no-cache-dir -r requirements.txt\nCOPY . .\nUSER nobody\nEXPOSE 8000\nCMD [\"uvicorn\", \"main:app\", \"--host\", \"0.0.0.0\", \"--port\", \"8000\"]\n# Key takeaway verified: So Docker caches npm install unless dependencies change, instead of reinstalling on every code edit.",
+                "output": "docker build -t my-api . produces a clean non-root container listening on port 8000.",
+                "lineByLine": [
+                  "Demonstrates combining the core Writing Clean Multi-Stage Dockerfiles pattern with verified practice logic.",
+                  "Avoids pitfall: Binding to 127.0.0.1 inside a container instead of 0.0.0.0, making -p 8000:8000 unreachable.",
+                  "Applies best practice cleanly: Always include a .dockerignore excluding node_modules, .git, and .env."
+                ]
+              }
+            ],
+            "useCases": [
+              "Consistent dev/prod environments",
+              "Microservices & Kubernetes",
+              "Isolated CI test runners"
+            ],
+            "commonErrors": [
+              "Binding to 127.0.0.1 inside a container instead of 0.0.0.0, making -p 8000:8000 unreachable.",
+              "Forgetting to re-test Writing Clean Dockerfiles & Layer Caching behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Always include a .dockerignore excluding node_modules, .git, and .env.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Writing Clean Dockerfiles & Layer Caching syntax with defensive checks, you make your Docker code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Docker (Writing Clean Dockerfiles & Layer Caching), which practice should you follow to avoid common mistakes?",
             "solution": "So Docker caches npm install unless dependencies change, instead of reinstalling on every code edit."
           }
         ],
@@ -10151,6 +16451,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "WORKDIR, COPY vs ADD & .dockerignore lets you keep build contexts lean and fast in Docker. Key rule to remember: Always create .dockerignore right beside Dockerfile.",
             "practice": "Instruction preferred over ADD for copying local files?",
             "solution": "COPY"
+          },
+          {
+            "title": "WORKDIR, COPY vs ADD & .dockerignore: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind WORKDIR, COPY vs ADD & .dockerignore. Here you practice applying WORKDIR, COPY vs ADD & .dockerignore reliably in Docker, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Docker projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (WORKDIR, COPY vs ADD & .dockerignore) in this module",
+              "Basic familiarity with running or testing Docker snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `# .dockerignore:`.",
+              "Inspect the typical pitfall developers hit here: Copying .env into an image via `COPY . .` without .dockerignore. Fix: Always create .dockerignore right beside Dockerfile.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "# .dockerignore:",
+            "examples": [
+              {
+                "title": "Applied WORKDIR, COPY vs ADD & .dockerignore & Verification in Docker",
+                "lang": "Docker",
+                "code": "# .dockerignore:\nnode_modules\n.git\n.env\n# Key takeaway verified: COPY",
+                "output": "Excludes huge node_modules and secret .env files from build context.",
+                "lineByLine": [
+                  "Demonstrates combining the core WORKDIR, COPY vs ADD & .dockerignore pattern with verified practice logic.",
+                  "Avoids pitfall: Copying .env into an image via `COPY . .` without .dockerignore. Fix: Always create .dockerignore right beside Dockerfile.",
+                  "Applies best practice cleanly: Always create .dockerignore right beside Dockerfile."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying WORKDIR, COPY vs ADD & .dockerignore in day-to-day Docker development",
+              "Packaging applications cleanly inside reproducible containers and automated CI/CD workflows",
+              "Managing branches, configuration manifests, and server services without manual fragile edits"
+            ],
+            "commonErrors": [
+              "Copying .env into an image via `COPY . .` without .dockerignore. Fix: Always create .dockerignore right beside Dockerfile.",
+              "Forgetting to re-test WORKDIR, COPY vs ADD & .dockerignore behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Always create .dockerignore right beside Dockerfile.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean WORKDIR, COPY vs ADD & .dockerignore syntax with defensive checks, you make your Docker code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Docker (WORKDIR, COPY vs ADD & .dockerignore), which practice should you follow to avoid common mistakes?",
+            "solution": "COPY"
           }
         ],
         "practicalTask": {
@@ -10219,6 +16564,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "CMD vs ENTRYPOINT lets you combine fixed executable entrypoint with overridable default cmd flags in Docker. Key rule to remember: Prefer JSON array exec form for CMD and ENTRYPOINT.",
             "practice": "Why use exec form [\"node\", \"app.js\"] instead of string shell form?",
+            "solution": "So PID 1 receives OS stop signals directly for graceful shutdown."
+          },
+          {
+            "title": "CMD vs ENTRYPOINT: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind CMD vs ENTRYPOINT. Here you practice applying CMD vs ENTRYPOINT reliably in Docker, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Docker projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (CMD vs ENTRYPOINT) in this module",
+              "Basic familiarity with running or testing Docker snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `ENTRYPOINT [\"python\", \"app.py\"]`.",
+              "Inspect the typical pitfall developers hit here: Using shell form `CMD node server.js` (ignores SIGTERM graceful shutdown!). Fix: Prefer JSON array exec form for CMD and ENTRYPOINT.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "ENTRYPOINT [\"python\", \"app.py\"]",
+            "examples": [
+              {
+                "title": "Applied CMD vs ENTRYPOINT & Verification in Docker",
+                "lang": "Docker",
+                "code": "ENTRYPOINT [\"python\", \"app.py\"]\nCMD [\"--port\", \"8000\"]\n# Key takeaway verified: So PID 1 receives OS stop signals directly for graceful shutdown.",
+                "output": "Allows `docker run img --port 9000` to override only flags cleanly.",
+                "lineByLine": [
+                  "Demonstrates combining the core CMD vs ENTRYPOINT pattern with verified practice logic.",
+                  "Avoids pitfall: Using shell form `CMD node server.js` (ignores SIGTERM graceful shutdown!). Fix: Prefer JSON array exec form for CMD and ENTRYPOINT.",
+                  "Applies best practice cleanly: Prefer JSON array exec form for CMD and ENTRYPOINT."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying CMD vs ENTRYPOINT in day-to-day Docker development",
+              "Packaging applications cleanly inside reproducible containers and automated CI/CD workflows",
+              "Managing branches, configuration manifests, and server services without manual fragile edits"
+            ],
+            "commonErrors": [
+              "Using shell form `CMD node server.js` (ignores SIGTERM graceful shutdown!). Fix: Prefer JSON array exec form for CMD and ENTRYPOINT.",
+              "Forgetting to re-test CMD vs ENTRYPOINT behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Prefer JSON array exec form for CMD and ENTRYPOINT.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean CMD vs ENTRYPOINT syntax with defensive checks, you make your Docker code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Docker (CMD vs ENTRYPOINT), which practice should you follow to avoid common mistakes?",
             "solution": "So PID 1 receives OS stop signals directly for graceful shutdown."
           }
         ],
@@ -10293,6 +16683,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Multi-Stage Builds (Tiny Production Images) lets you compile in a full sdk stage, copy only binaries/dist into a slim runtime in Docker. Key rule to remember: Use multi-stage builds for Go, Rust, Java, React/Vite, and TypeScript apps.",
             "practice": "Flag in COPY pulling artifacts from an earlier stage?",
             "solution": "--from=stage_name"
+          },
+          {
+            "title": "Multi-Stage Builds (Tiny Production Images): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Multi-Stage Builds (Tiny Production Images). Here you practice applying Multi-Stage Builds (Tiny Production Images) reliably in Docker, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Docker projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Multi-Stage Builds (Tiny Production Images)) in this module",
+              "Basic familiarity with running or testing Docker snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `FROM node:20-alpine AS build`.",
+              "Inspect the typical pitfall developers hit here: Shipping entire compilers and source code inside production containers. Fix: Use multi-stage builds for Go, Rust, Java, React/Vite, and TypeScript apps.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "FROM node:20-alpine AS build",
+            "examples": [
+              {
+                "title": "Applied Multi-Stage Builds (Tiny Production Images) & Verification in Docker",
+                "lang": "Docker",
+                "code": "FROM node:20-alpine AS build\nWORKDIR /app\nCOPY . .\nRUN npm ci && npm run build\nFROM nginx:alpine\nCOPY --from=build /app/dist /usr/share/nginx/html\n\n# Applied check from practice:\n--from=stage_name",
+                "output": "Shrinks final image from ~1GB down to ~25MB!",
+                "lineByLine": [
+                  "Demonstrates combining the core Multi-Stage Builds (Tiny Production Images) pattern with verified practice logic.",
+                  "Avoids pitfall: Shipping entire compilers and source code inside production containers. Fix: Use multi-stage builds for Go, Rust, Java, React/Vite, and TypeScript apps.",
+                  "Applies best practice cleanly: Use multi-stage builds for Go, Rust, Java, React/Vite, and TypeScript apps."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Multi-Stage Builds (Tiny Production Images) in day-to-day Docker development",
+              "Packaging applications cleanly inside reproducible containers and automated CI/CD workflows",
+              "Managing branches, configuration manifests, and server services without manual fragile edits"
+            ],
+            "commonErrors": [
+              "Shipping entire compilers and source code inside production containers. Fix: Use multi-stage builds for Go, Rust, Java, React/Vite, and TypeScript apps.",
+              "Forgetting to re-test Multi-Stage Builds (Tiny Production Images) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use multi-stage builds for Go, Rust, Java, React/Vite, and TypeScript apps.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Multi-Stage Builds (Tiny Production Images) syntax with defensive checks, you make your Docker code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Docker (Multi-Stage Builds (Tiny Production Images)), which practice should you follow to avoid common mistakes?",
+            "solution": "--from=stage_name"
           }
         ],
         "practicalTask": {
@@ -10362,6 +16797,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Persistent Storage: Volumes vs Bind Mounts lets you keep database files safe across container restarts in Docker. Key rule to remember: Never store critical database data inside the writable container layer.",
             "practice": "Storage type preferred for production database persistence?",
             "solution": "Named Docker Volumes"
+          },
+          {
+            "title": "Persistent Storage: Volumes vs Bind Mounts: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Persistent Storage: Volumes vs Bind Mounts. Here you practice applying Persistent Storage: Volumes vs Bind Mounts reliably in Docker, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Docker projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Persistent Storage: Volumes vs Bind Mounts) in this module",
+              "Basic familiarity with running or testing Docker snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `docker volume create pgdata`.",
+              "Inspect the typical pitfall developers hit here: Running a database container with no volume (destroys all data on container remove!). Fix: Never store critical database data inside the writable container layer.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "docker volume create pgdata",
+            "examples": [
+              {
+                "title": "Applied Persistent Storage: Volumes vs Bind Mounts & Verification in Docker",
+                "lang": "Docker",
+                "code": "docker volume create pgdata\ndocker run -v pgdata:/var/lib/postgresql/data postgres:16-alpine\n# Key takeaway verified: Named Docker Volumes",
+                "output": "Persists Postgres data safely in Docker-managed volume pgdata.",
+                "lineByLine": [
+                  "Demonstrates combining the core Persistent Storage: Volumes vs Bind Mounts pattern with verified practice logic.",
+                  "Avoids pitfall: Running a database container with no volume (destroys all data on container remove!). Fix: Never store critical database data inside the writable container layer.",
+                  "Applies best practice cleanly: Never store critical database data inside the writable container layer."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Persistent Storage: Volumes vs Bind Mounts in day-to-day Docker development",
+              "Packaging applications cleanly inside reproducible containers and automated CI/CD workflows",
+              "Managing branches, configuration manifests, and server services without manual fragile edits"
+            ],
+            "commonErrors": [
+              "Running a database container with no volume (destroys all data on container remove!). Fix: Never store critical database data inside the writable container layer.",
+              "Forgetting to re-test Persistent Storage: Volumes vs Bind Mounts behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Never store critical database data inside the writable container layer.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Persistent Storage: Volumes vs Bind Mounts syntax with defensive checks, you make your Docker code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Docker (Persistent Storage: Volumes vs Bind Mounts), which practice should you follow to avoid common mistakes?",
+            "solution": "Named Docker Volumes"
           }
         ],
         "practicalTask": {
@@ -10430,6 +16910,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Bridge Networking & Container DNS lets you let containers talk by service name on user-defined bridge networks in Docker. Key rule to remember: Use the service/container name (db:5432) instead of localhost across containers.",
             "practice": "Why doesn't localhost inside the API container reach a separate Postgres container?",
+            "solution": "Each container has its own network namespace, so localhost points only to itself."
+          },
+          {
+            "title": "Bridge Networking & Container DNS: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Bridge Networking & Container DNS. Here you practice applying Bridge Networking & Container DNS reliably in Docker, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Docker projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Bridge Networking & Container DNS) in this module",
+              "Basic familiarity with running or testing Docker snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `docker network create appnet`.",
+              "Inspect the typical pitfall developers hit here: Trying to connect an API container to 'localhost:5432' when Postgres runs in a separate container. Fix: Use the service/container name (db:5432) instead of localhost across containers.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "docker network create appnet",
+            "examples": [
+              {
+                "title": "Applied Bridge Networking & Container DNS & Verification in Docker",
+                "lang": "Docker",
+                "code": "docker network create appnet\n# Containers on appnet resolve each other by container name (e.g., postgres://db:5432)\n# Key takeaway verified: Each container has its own network namespace, so localhost points only to itself.",
+                "output": "Automatic internal DNS resolution between containers.",
+                "lineByLine": [
+                  "Demonstrates combining the core Bridge Networking & Container DNS pattern with verified practice logic.",
+                  "Avoids pitfall: Trying to connect an API container to 'localhost:5432' when Postgres runs in a separate container. Fix: Use the service/container name (db:5432) instead of localhost across containers.",
+                  "Applies best practice cleanly: Use the service/container name (db:5432) instead of localhost across containers."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Bridge Networking & Container DNS in day-to-day Docker development",
+              "Packaging applications cleanly inside reproducible containers and automated CI/CD workflows",
+              "Managing branches, configuration manifests, and server services without manual fragile edits"
+            ],
+            "commonErrors": [
+              "Trying to connect an API container to 'localhost:5432' when Postgres runs in a separate container. Fix: Use the service/container name (db:5432) instead of localhost across containers.",
+              "Forgetting to re-test Bridge Networking & Container DNS behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use the service/container name (db:5432) instead of localhost across containers.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Bridge Networking & Container DNS syntax with defensive checks, you make your Docker code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Docker (Bridge Networking & Container DNS), which practice should you follow to avoid common mistakes?",
             "solution": "Each container has its own network namespace, so localhost points only to itself."
           }
         ],
@@ -10502,6 +17027,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Multi-Container Stacks with Docker Compose lets you orchestrate web, api, and database in one declarative compose.yaml in Docker. Key rule to remember: Add healthcheck + depends_on condition: service_healthy for DB startup ordering.",
             "practice": "Command stopping and removing Compose containers while preserving named volumes?",
             "solution": "docker compose down"
+          },
+          {
+            "title": "Multi-Container Stacks with Docker Compose: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Multi-Container Stacks with Docker Compose. Here you practice applying Multi-Container Stacks with Docker Compose reliably in Docker, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Docker projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Multi-Container Stacks with Docker Compose) in this module",
+              "Basic familiarity with running or testing Docker snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `services:`.",
+              "Inspect the typical pitfall developers hit here: Forgetting `docker compose up --build` after editing Dockerfile. Fix: Add healthcheck + depends_on condition: service_healthy for DB startup ordering.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "services:",
+            "examples": [
+              {
+                "title": "Applied Multi-Container Stacks with Docker Compose & Verification in Docker",
+                "lang": "Docker",
+                "code": "services:\n  web:\n    image: nginx:alpine\n    ports: [\"8080:80\"]\n# Key takeaway verified: docker compose down",
+                "output": "Starts entire multi-service app via `docker compose up -d`.",
+                "lineByLine": [
+                  "Demonstrates combining the core Multi-Container Stacks with Docker Compose pattern with verified practice logic.",
+                  "Avoids pitfall: Forgetting `docker compose up --build` after editing Dockerfile. Fix: Add healthcheck + depends_on condition: service_healthy for DB startup ordering.",
+                  "Applies best practice cleanly: Add healthcheck + depends_on condition: service_healthy for DB startup ordering."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Multi-Container Stacks with Docker Compose in day-to-day Docker development",
+              "Packaging applications cleanly inside reproducible containers and automated CI/CD workflows",
+              "Managing branches, configuration manifests, and server services without manual fragile edits"
+            ],
+            "commonErrors": [
+              "Forgetting `docker compose up --build` after editing Dockerfile. Fix: Add healthcheck + depends_on condition: service_healthy for DB startup ordering.",
+              "Forgetting to re-test Multi-Container Stacks with Docker Compose behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Add healthcheck + depends_on condition: service_healthy for DB startup ordering.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Multi-Container Stacks with Docker Compose syntax with defensive checks, you make your Docker code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Docker (Multi-Container Stacks with Docker Compose), which practice should you follow to avoid common mistakes?",
+            "solution": "docker compose down"
           }
         ],
         "practicalTask": {
@@ -10569,6 +17139,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Container Healthchecks & Restart Policies lets you let docker detect hung apps and recover cleanly in Docker. Key rule to remember: Set restart: unless-stopped on production Compose services.",
             "practice": "HTTP status expected by healthchecks?",
+            "solution": "200 OK (exit code 0)"
+          },
+          {
+            "title": "Container Healthchecks & Restart Policies: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Container Healthchecks & Restart Policies. Here you practice applying Container Healthchecks & Restart Policies reliably in Docker, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Docker projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Container Healthchecks & Restart Policies) in this module",
+              "Basic familiarity with running or testing Docker snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `HEALTHCHECK --interval=30s --timeout=3s CMD curl -f http://localhost:8000/health || exit 1`.",
+              "Inspect the typical pitfall developers hit here: Assuming a running PID means the HTTP server is actually ready. Fix: Set restart: unless-stopped on production Compose services.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "HEALTHCHECK --interval=30s --timeout=3s CMD curl -f http://localhost:8000/health || exit 1",
+            "examples": [
+              {
+                "title": "Applied Container Healthchecks & Restart Policies & Verification in Docker",
+                "lang": "Docker",
+                "code": "HEALTHCHECK --interval=30s --timeout=3s CMD curl -f http://localhost:8000/health || exit 1\n\n# Applied check from practice:\n200 OK (exit code 0)",
+                "output": "Marks container healthy only when HTTP /health responds 200.",
+                "lineByLine": [
+                  "Demonstrates combining the core Container Healthchecks & Restart Policies pattern with verified practice logic.",
+                  "Avoids pitfall: Assuming a running PID means the HTTP server is actually ready. Fix: Set restart: unless-stopped on production Compose services.",
+                  "Applies best practice cleanly: Set restart: unless-stopped on production Compose services."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Container Healthchecks & Restart Policies in day-to-day Docker development",
+              "Packaging applications cleanly inside reproducible containers and automated CI/CD workflows",
+              "Managing branches, configuration manifests, and server services without manual fragile edits"
+            ],
+            "commonErrors": [
+              "Assuming a running PID means the HTTP server is actually ready. Fix: Set restart: unless-stopped on production Compose services.",
+              "Forgetting to re-test Container Healthchecks & Restart Policies behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Set restart: unless-stopped on production Compose services.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Container Healthchecks & Restart Policies syntax with defensive checks, you make your Docker code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Docker (Container Healthchecks & Restart Policies), which practice should you follow to avoid common mistakes?",
             "solution": "200 OK (exit code 0)"
           }
         ],
@@ -10640,6 +17255,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Container Security (Non-Root & Minimal Images) lets you run as non-root user and drop unnecessary capabilities in Docker. Key rule to remember: Scan images with `docker scout` or `trivy image` for OS CVEs.",
             "practice": "Dockerfile instruction switching away from root?",
             "solution": "USER"
+          },
+          {
+            "title": "Container Security (Non-Root & Minimal Images): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Container Security (Non-Root & Minimal Images). Here you practice applying Container Security (Non-Root & Minimal Images) reliably in Docker, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Docker projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Container Security (Non-Root & Minimal Images)) in this module",
+              "Basic familiarity with running or testing Docker snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `FROM python:3.12-slim`.",
+              "Inspect the typical pitfall developers hit here: Running Node/Python web apps as UID 0 (root) inside containers. Fix: Scan images with `docker scout` or `trivy image` for OS CVEs.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "FROM python:3.12-slim",
+            "examples": [
+              {
+                "title": "Applied Container Security (Non-Root & Minimal Images) & Verification in Docker",
+                "lang": "Docker",
+                "code": "FROM python:3.12-slim\nRUN useradd -m appuser\nUSER appuser\n# Key takeaway verified: USER",
+                "output": "Even if app code has a flaw, attacker does not gain container root.",
+                "lineByLine": [
+                  "Demonstrates combining the core Container Security (Non-Root & Minimal Images) pattern with verified practice logic.",
+                  "Avoids pitfall: Running Node/Python web apps as UID 0 (root) inside containers. Fix: Scan images with `docker scout` or `trivy image` for OS CVEs.",
+                  "Applies best practice cleanly: Scan images with `docker scout` or `trivy image` for OS CVEs."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Container Security (Non-Root & Minimal Images) in day-to-day Docker development",
+              "Packaging applications cleanly inside reproducible containers and automated CI/CD workflows",
+              "Managing branches, configuration manifests, and server services without manual fragile edits"
+            ],
+            "commonErrors": [
+              "Running Node/Python web apps as UID 0 (root) inside containers. Fix: Scan images with `docker scout` or `trivy image` for OS CVEs.",
+              "Forgetting to re-test Container Security (Non-Root & Minimal Images) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Scan images with `docker scout` or `trivy image` for OS CVEs.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Container Security (Non-Root & Minimal Images) syntax with defensive checks, you make your Docker code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Docker (Container Security (Non-Root & Minimal Images)), which practice should you follow to avoid common mistakes?",
+            "solution": "USER"
           }
         ],
         "practicalTask": {
@@ -10707,6 +17367,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Debugging & Resource Limits (--memory, --cpus) lets you cap memory/cpu usage and inspect stats cleanly in Docker. Key rule to remember: Set deploy.resources.limits in Compose or requests/limits in Kubernetes.",
             "practice": "Command showing live container CPU & RAM usage?",
+            "solution": "docker stats"
+          },
+          {
+            "title": "Debugging & Resource Limits (--memory, --cpus): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Debugging & Resource Limits (--memory, --cpus). Here you practice applying Debugging & Resource Limits (--memory, --cpus) reliably in Docker, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Docker projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Debugging & Resource Limits (--memory, --cpus)) in this module",
+              "Basic familiarity with running or testing Docker snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `docker stats --no-stream`.",
+              "Inspect the typical pitfall developers hit here: Deploying containers with zero memory limits. Fix: Set deploy.resources.limits in Compose or requests/limits in Kubernetes.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "docker stats --no-stream",
+            "examples": [
+              {
+                "title": "Applied Debugging & Resource Limits (--memory, --cpus) & Verification in Docker",
+                "lang": "Docker",
+                "code": "docker stats --no-stream\n# Key takeaway verified: docker stats",
+                "output": "Displays live CPU %, memory, and network I/O per container.",
+                "lineByLine": [
+                  "Demonstrates combining the core Debugging & Resource Limits (--memory, --cpus) pattern with verified practice logic.",
+                  "Avoids pitfall: Deploying containers with zero memory limits. Fix: Set deploy.resources.limits in Compose or requests/limits in Kubernetes.",
+                  "Applies best practice cleanly: Set deploy.resources.limits in Compose or requests/limits in Kubernetes."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Debugging & Resource Limits (--memory, --cpus) in day-to-day Docker development",
+              "Packaging applications cleanly inside reproducible containers and automated CI/CD workflows",
+              "Managing branches, configuration manifests, and server services without manual fragile edits"
+            ],
+            "commonErrors": [
+              "Deploying containers with zero memory limits. Fix: Set deploy.resources.limits in Compose or requests/limits in Kubernetes.",
+              "Forgetting to re-test Debugging & Resource Limits (--memory, --cpus) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Set deploy.resources.limits in Compose or requests/limits in Kubernetes.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Debugging & Resource Limits (--memory, --cpus) syntax with defensive checks, you make your Docker code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Docker (Debugging & Resource Limits (--memory, --cpus)), which practice should you follow to avoid common mistakes?",
             "solution": "docker stats"
           }
         ],
@@ -10776,6 +17481,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Pushing Images to Registries (GHCR / Docker Hub) lets you tag and push signed images in ci/cd cleanly in Docker. Key rule to remember: Tag every release with semantic version or git commit SHA.",
             "practice": "Why tag images with git SHA or semver instead of only :latest?",
+            "solution": "Enables exact rollbacks and guarantees reproducible deployments."
+          },
+          {
+            "title": "Pushing Images to Registries (GHCR / Docker Hub): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Pushing Images to Registries (GHCR / Docker Hub). Here you practice applying Pushing Images to Registries (GHCR / Docker Hub) reliably in Docker, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Docker projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Pushing Images to Registries (GHCR / Docker Hub)) in this module",
+              "Basic familiarity with running or testing Docker snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `# docker build -t ghcr.io/user/app:v1.0.0 .`.",
+              "Inspect the typical pitfall developers hit here: Overwriting ':latest' blindly without immutable version/git-SHA tags. Fix: Tag every release with semantic version or git commit SHA.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "# docker build -t ghcr.io/user/app:v1.0.0 .",
+            "examples": [
+              {
+                "title": "Applied Pushing Images to Registries (GHCR / Docker Hub) & Verification in Docker",
+                "lang": "Docker",
+                "code": "# docker build -t ghcr.io/user/app:v1.0.0 .\n# docker push ghcr.io/user/app:v1.0.0\n# Key takeaway verified: Enables exact rollbacks and guarantees reproducible deployments.",
+                "output": "Publishes reproducible versioned artifacts ready for cloud pull.",
+                "lineByLine": [
+                  "Demonstrates combining the core Pushing Images to Registries (GHCR / Docker Hub) pattern with verified practice logic.",
+                  "Avoids pitfall: Overwriting ':latest' blindly without immutable version/git-SHA tags. Fix: Tag every release with semantic version or git commit SHA.",
+                  "Applies best practice cleanly: Tag every release with semantic version or git commit SHA."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Pushing Images to Registries (GHCR / Docker Hub) in day-to-day Docker development",
+              "Packaging applications cleanly inside reproducible containers and automated CI/CD workflows",
+              "Managing branches, configuration manifests, and server services without manual fragile edits"
+            ],
+            "commonErrors": [
+              "Overwriting ':latest' blindly without immutable version/git-SHA tags. Fix: Tag every release with semantic version or git commit SHA.",
+              "Forgetting to re-test Pushing Images to Registries (GHCR / Docker Hub) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Tag every release with semantic version or git commit SHA.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Pushing Images to Registries (GHCR / Docker Hub) syntax with defensive checks, you make your Docker code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Docker (Pushing Images to Registries (GHCR / Docker Hub)), which practice should you follow to avoid common mistakes?",
             "solution": "Enables exact rollbacks and guarantees reproducible deployments."
           }
         ],
@@ -10892,6 +17642,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Kubernetes Architecture (Control Plane & Nodes) lets you understand api server, etcd, scheduler, kubelet, and worker nodes in Kubernetes. Key rule to remember: Practice locally with kind or minikube before touching paid cloud clusters.",
             "practice": "Control-plane key-value store holding cluster state?",
             "solution": "etcd"
+          },
+          {
+            "title": "Kubernetes Architecture (Control Plane & Nodes): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Kubernetes Architecture (Control Plane & Nodes). Here you practice applying Kubernetes Architecture (Control Plane & Nodes) reliably in Kubernetes, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Kubernetes projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Kubernetes Architecture (Control Plane & Nodes)) in this module",
+              "Basic familiarity with running or testing Kubernetes snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `kubectl cluster-info`.",
+              "Inspect the typical pitfall developers hit here: Treating Kubernetes like Docker Compose on a single small hobby app when Compose suffices. Fix: Practice locally with kind or minikube before touching paid cloud clusters.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "kubectl cluster-info",
+            "examples": [
+              {
+                "title": "Applied Kubernetes Architecture (Control Plane & Nodes) & Verification in Kubernetes",
+                "lang": "Kubernetes",
+                "code": "kubectl cluster-info\nkubectl get nodes\n# Key takeaway verified: etcd",
+                "output": "Lists healthy cluster nodes managed by the control plane.",
+                "lineByLine": [
+                  "Demonstrates combining the core Kubernetes Architecture (Control Plane & Nodes) pattern with verified practice logic.",
+                  "Avoids pitfall: Treating Kubernetes like Docker Compose on a single small hobby app when Compose suffices. Fix: Practice locally with kind or minikube before touching paid cloud clusters.",
+                  "Applies best practice cleanly: Practice locally with kind or minikube before touching paid cloud clusters."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Kubernetes Architecture (Control Plane & Nodes) in day-to-day Kubernetes development",
+              "Provisioning reproducible cloud infrastructure safely using declarative config and least-privilege IAM",
+              "Deploying scalable web apps, storage buckets, and serverless handlers with cost-aware defaults"
+            ],
+            "commonErrors": [
+              "Treating Kubernetes like Docker Compose on a single small hobby app when Compose suffices. Fix: Practice locally with kind or minikube before touching paid cloud clusters.",
+              "Forgetting to re-test Kubernetes Architecture (Control Plane & Nodes) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Practice locally with kind or minikube before touching paid cloud clusters.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Kubernetes Architecture (Control Plane & Nodes) syntax with defensive checks, you make your Kubernetes code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Kubernetes (Kubernetes Architecture (Control Plane & Nodes)), which practice should you follow to avoid common mistakes?",
+            "solution": "etcd"
           }
         ],
         "practicalTask": {
@@ -10960,6 +17755,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Namespaces & Contexts lets you isolate environments and projects cleanly with namespaces in Kubernetes. Key rule to remember: Create separate namespaces per team/app (kubectl create ns staging).",
             "practice": "Command checking which cluster kubectl currently targets?",
+            "solution": "kubectl config current-context"
+          },
+          {
+            "title": "Namespaces & Contexts: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Namespaces & Contexts. Here you practice applying Namespaces & Contexts reliably in Kubernetes, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Kubernetes projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Namespaces & Contexts) in this module",
+              "Basic familiarity with running or testing Kubernetes snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `kubectl get namespaces`.",
+              "Inspect the typical pitfall developers hit here: Deploying everything into the 'default' namespace. Fix: Create separate namespaces per team/app (kubectl create ns staging).",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "kubectl get namespaces",
+            "examples": [
+              {
+                "title": "Applied Namespaces & Contexts & Verification in Kubernetes",
+                "lang": "Kubernetes",
+                "code": "kubectl get namespaces\nkubectl config current-context\n# Key takeaway verified: kubectl config current-context",
+                "output": "Displays active cluster context and isolated namespaces.",
+                "lineByLine": [
+                  "Demonstrates combining the core Namespaces & Contexts pattern with verified practice logic.",
+                  "Avoids pitfall: Deploying everything into the 'default' namespace. Fix: Create separate namespaces per team/app (kubectl create ns staging).",
+                  "Applies best practice cleanly: Create separate namespaces per team/app (kubectl create ns staging)."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Namespaces & Contexts in day-to-day Kubernetes development",
+              "Provisioning reproducible cloud infrastructure safely using declarative config and least-privilege IAM",
+              "Deploying scalable web apps, storage buckets, and serverless handlers with cost-aware defaults"
+            ],
+            "commonErrors": [
+              "Deploying everything into the 'default' namespace. Fix: Create separate namespaces per team/app (kubectl create ns staging).",
+              "Forgetting to re-test Namespaces & Contexts behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Create separate namespaces per team/app (kubectl create ns staging).",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Namespaces & Contexts syntax with defensive checks, you make your Kubernetes code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Kubernetes (Namespaces & Contexts), which practice should you follow to avoid common mistakes?",
             "solution": "kubectl config current-context"
           }
         ],
@@ -11030,6 +17870,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Pods: The Smallest Deployable Unit lets you understand pods sharing localhost network & volumes across tightly coupled containers in Kubernetes. Key rule to remember: Use `kubectl describe` + `kubectl logs` as your first two debugging steps.",
             "practice": "Command showing why a Pod failed to schedule or pull an image?",
             "solution": "kubectl describe pod <name>"
+          },
+          {
+            "title": "Pods: The Smallest Deployable Unit: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Pods: The Smallest Deployable Unit. Here you practice applying Pods: The Smallest Deployable Unit reliably in Kubernetes, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Kubernetes projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Pods: The Smallest Deployable Unit) in this module",
+              "Basic familiarity with running or testing Kubernetes snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `kubectl get pods -A`.",
+              "Inspect the typical pitfall developers hit here: Creating bare Pods directly in production instead of Deployments.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "kubectl get pods -A",
+            "examples": [
+              {
+                "title": "Applied Pods: The Smallest Deployable Unit & Verification in Kubernetes",
+                "lang": "Kubernetes",
+                "code": "kubectl get pods -A\nkubectl describe pod my-pod\n\n# Applied check from practice:\nkubectl describe pod <name>",
+                "output": "Shows Pod phase, events, and exact reason if Pending/CrashLoopBackOff.",
+                "lineByLine": [
+                  "Demonstrates combining the core Pods: The Smallest Deployable Unit pattern with verified practice logic.",
+                  "Avoids pitfall: Creating bare Pods directly in production instead of Deployments.",
+                  "Applies best practice cleanly: Use `kubectl describe` + `kubectl logs` as your first two debugging steps."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Pods: The Smallest Deployable Unit in day-to-day Kubernetes development",
+              "Provisioning reproducible cloud infrastructure safely using declarative config and least-privilege IAM",
+              "Deploying scalable web apps, storage buckets, and serverless handlers with cost-aware defaults"
+            ],
+            "commonErrors": [
+              "Creating bare Pods directly in production instead of Deployments.",
+              "Forgetting to re-test Pods: The Smallest Deployable Unit behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use `kubectl describe` + `kubectl logs` as your first two debugging steps.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Pods: The Smallest Deployable Unit syntax with defensive checks, you make your Kubernetes code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Kubernetes (Pods: The Smallest Deployable Unit), which practice should you follow to avoid common mistakes?",
+            "solution": "kubectl describe pod <name>"
           }
         ],
         "practicalTask": {
@@ -11096,6 +17981,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Deployments keep desired Pod counts healthy; Services route traffic cleanly via label selectors.",
             "practice": "What is the difference between a livenessProbe and a readinessProbe?",
+            "solution": "livenessProbe restarts a stuck container; readinessProbe temporarily removes an unready Pod from Service load balancing."
+          },
+          {
+            "title": "Deployments & ReplicaSets: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Deployment & Service Manifests. Here you practice applying Deployments & ReplicaSets reliably in Kubernetes, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Kubernetes projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Deployment & Service Manifests) in this module",
+              "Basic familiarity with running or testing Kubernetes snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `kubectl apply -f deployment.yaml`.",
+              "Inspect the typical pitfall developers hit here: Mismatched Service selector labels so the Service routes to 0 endpoints. Fix: Never use :latest image tags in production manifests; pin semantic versions or digests.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "kubectl apply -f deployment.yaml\nkubectl get pods",
+            "examples": [
+              {
+                "title": "Applied Deployments & ReplicaSets & Verification in Kubernetes",
+                "lang": "Kubernetes",
+                "code": "apiVersion: apps/v1\nkind: Deployment\nmetadata:\n  name: web-api\nspec:\n  replicas: 2\n  selector:\n    matchLabels:\n      app: web-api\n  template:\n    metadata:\n      labels:\n        app: web-api\n    spec:\n      containers:\n        - name: api\n          image: nginx:alpine\n          ports:\n            - containerPort: 80\n          resources:\n            requests: { cpu: \"100m\", memory: \"128Mi\" }\n            limits: { cpu: \"250m\", memory: \"256Mi\" }\n\n# Applied check from practice:\nlivenessProbe restarts a stuck container; readinessProbe temporarily removes an unready Pod from Service load balancing.",
+                "output": "deployment.apps/web-api created (2 healthy Pods maintained automatically)",
+                "lineByLine": [
+                  "Demonstrates combining the core Deployment & Service Manifests pattern with verified practice logic.",
+                  "Avoids pitfall: Mismatched Service selector labels so the Service routes to 0 endpoints. Fix: Never use :latest image tags in production manifests; pin semantic versions or digests.",
+                  "Applies best practice cleanly: Never use :latest image tags in production manifests; pin semantic versions or digests."
+                ]
+              }
+            ],
+            "useCases": [
+              "Zero-downtime rolling deployments",
+              "Auto-scaling microservices",
+              "Multi-cloud workloads"
+            ],
+            "commonErrors": [
+              "Mismatched Service selector labels so the Service routes to 0 endpoints. Fix: Never use :latest image tags in production manifests; pin semantic versions or digests.",
+              "Forgetting to re-test Deployments & ReplicaSets behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Never use :latest image tags in production manifests; pin semantic versions or digests.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Deployments & ReplicaSets syntax with defensive checks, you make your Kubernetes code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Kubernetes (Deployments & ReplicaSets), which practice should you follow to avoid common mistakes?",
             "solution": "livenessProbe restarts a stuck container; readinessProbe temporarily removes an unready Pod from Service load balancing."
           }
         ],
@@ -11165,6 +18095,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Rolling Updates & Instant Rollbacks lets you ship new versions gradually and roll back broken releases in 1 command in Kubernetes. Key rule to remember: Always bump immutable version tags (v1.0.2) on image updates.",
             "practice": "Command reverting a Deployment to its prior revision?",
+            "solution": "kubectl rollout undo deployment/<name>"
+          },
+          {
+            "title": "Rolling Updates & Instant Rollbacks: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Rolling Updates & Instant Rollbacks. Here you practice applying Rolling Updates & Instant Rollbacks reliably in Kubernetes, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Kubernetes projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Rolling Updates & Instant Rollbacks) in this module",
+              "Basic familiarity with running or testing Kubernetes snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `kubectl rollout status deployment/web-api`.",
+              "Inspect the typical pitfall developers hit here: Using mutable ':latest' image tags (K8s won't know the image changed!). Fix: Always bump immutable version tags (v1.0.2) on image updates.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "kubectl rollout status deployment/web-api",
+            "examples": [
+              {
+                "title": "Applied Rolling Updates & Instant Rollbacks & Verification in Kubernetes",
+                "lang": "Kubernetes",
+                "code": "kubectl rollout status deployment/web-api\nkubectl rollout undo deployment/web-api\n\n# Applied check from practice:\nkubectl rollout undo deployment/<name>",
+                "output": "Reverts cleanly to the previous healthy ReplicaSet.",
+                "lineByLine": [
+                  "Demonstrates combining the core Rolling Updates & Instant Rollbacks pattern with verified practice logic.",
+                  "Avoids pitfall: Using mutable ':latest' image tags (K8s won't know the image changed!). Fix: Always bump immutable version tags (v1.0.2) on image updates.",
+                  "Applies best practice cleanly: Always bump immutable version tags (v1.0.2) on image updates."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Rolling Updates & Instant Rollbacks in day-to-day Kubernetes development",
+              "Provisioning reproducible cloud infrastructure safely using declarative config and least-privilege IAM",
+              "Deploying scalable web apps, storage buckets, and serverless handlers with cost-aware defaults"
+            ],
+            "commonErrors": [
+              "Using mutable ':latest' image tags (K8s won't know the image changed!). Fix: Always bump immutable version tags (v1.0.2) on image updates.",
+              "Forgetting to re-test Rolling Updates & Instant Rollbacks behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Always bump immutable version tags (v1.0.2) on image updates.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Rolling Updates & Instant Rollbacks syntax with defensive checks, you make your Kubernetes code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Kubernetes (Rolling Updates & Instant Rollbacks), which practice should you follow to avoid common mistakes?",
             "solution": "kubectl rollout undo deployment/<name>"
           }
         ],
@@ -11239,6 +18214,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Services: ClusterIP, NodePort & LoadBalancer lets you route stable virtual ip/dns traffic across ephemeral pods in Kubernetes. Key rule to remember: Verify endpoints exist via `kubectl get endpoints api-svc`.",
             "practice": "Default Kubernetes Service type for internal cluster traffic?",
             "solution": "ClusterIP"
+          },
+          {
+            "title": "Services: ClusterIP, NodePort & LoadBalancer: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Services: ClusterIP, NodePort & LoadBalancer. Here you practice applying Services: ClusterIP, NodePort & LoadBalancer reliably in Kubernetes, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Kubernetes projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Services: ClusterIP, NodePort & LoadBalancer) in this module",
+              "Basic familiarity with running or testing Kubernetes snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `apiVersion: v1`.",
+              "Inspect the typical pitfall developers hit here: Exposing internal databases as LoadBalancer publicly instead of ClusterIP.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "apiVersion: v1",
+            "examples": [
+              {
+                "title": "Applied Services: ClusterIP, NodePort & LoadBalancer & Verification in Kubernetes",
+                "lang": "Kubernetes",
+                "code": "apiVersion: v1\nkind: Service\nmetadata: { name: api-svc }\nspec:\n  selector: { app: web-api }\n  ports: [{ port: 80, targetPort: 8000 }]\n# Key takeaway verified: ClusterIP",
+                "output": "Routes internal cluster traffic from api-svc:80 to Pods on port 8000.",
+                "lineByLine": [
+                  "Demonstrates combining the core Services: ClusterIP, NodePort & LoadBalancer pattern with verified practice logic.",
+                  "Avoids pitfall: Exposing internal databases as LoadBalancer publicly instead of ClusterIP.",
+                  "Applies best practice cleanly: Verify endpoints exist via `kubectl get endpoints api-svc`."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Services: ClusterIP, NodePort & LoadBalancer in day-to-day Kubernetes development",
+              "Provisioning reproducible cloud infrastructure safely using declarative config and least-privilege IAM",
+              "Deploying scalable web apps, storage buckets, and serverless handlers with cost-aware defaults"
+            ],
+            "commonErrors": [
+              "Exposing internal databases as LoadBalancer publicly instead of ClusterIP.",
+              "Forgetting to re-test Services: ClusterIP, NodePort & LoadBalancer behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Verify endpoints exist via `kubectl get endpoints api-svc`.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Services: ClusterIP, NodePort & LoadBalancer syntax with defensive checks, you make your Kubernetes code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Kubernetes (Services: ClusterIP, NodePort & LoadBalancer), which practice should you follow to avoid common mistakes?",
+            "solution": "ClusterIP"
           }
         ],
         "practicalTask": {
@@ -11308,6 +18328,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Ingress & Gateway Routing lets you expose http/https domains cleanly through one ingress controller in Kubernetes. Key rule to remember: Use cert-manager for automated Let's Encrypt HTTPS certificates.",
             "practice": "Resource routing external hostnames/paths to internal Services?",
             "solution": "Ingress (or Gateway API HTTPRoute)"
+          },
+          {
+            "title": "Ingress & Gateway Routing: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Ingress & Gateway Routing. Here you practice applying Ingress & Gateway Routing reliably in Kubernetes, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Kubernetes projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Ingress & Gateway Routing) in this module",
+              "Basic familiarity with running or testing Kubernetes snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `# Routes api.example.com -> api-svc and app.example.com -> web-svc`.",
+              "Inspect the typical pitfall developers hit here: Creating 10 separate LoadBalancer Services for 10 internal APIs. Fix: Use cert-manager for automated Let's Encrypt HTTPS certificates.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "# Routes api.example.com -> api-svc and app.example.com -> web-svc",
+            "examples": [
+              {
+                "title": "Applied Ingress & Gateway Routing & Verification in Kubernetes",
+                "lang": "Kubernetes",
+                "code": "# Routes api.example.com -> api-svc and app.example.com -> web-svc\n# Terminates TLS certificates cleanly at the edge\n\n# Applied check from practice:\nIngress (or Gateway API HTTPRoute)",
+                "output": "Consolidates multiple backend services under one public IP and HTTPS cert.",
+                "lineByLine": [
+                  "Demonstrates combining the core Ingress & Gateway Routing pattern with verified practice logic.",
+                  "Avoids pitfall: Creating 10 separate LoadBalancer Services for 10 internal APIs. Fix: Use cert-manager for automated Let's Encrypt HTTPS certificates.",
+                  "Applies best practice cleanly: Use cert-manager for automated Let's Encrypt HTTPS certificates."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Ingress & Gateway Routing in day-to-day Kubernetes development",
+              "Provisioning reproducible cloud infrastructure safely using declarative config and least-privilege IAM",
+              "Deploying scalable web apps, storage buckets, and serverless handlers with cost-aware defaults"
+            ],
+            "commonErrors": [
+              "Creating 10 separate LoadBalancer Services for 10 internal APIs. Fix: Use cert-manager for automated Let's Encrypt HTTPS certificates.",
+              "Forgetting to re-test Ingress & Gateway Routing behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use cert-manager for automated Let's Encrypt HTTPS certificates.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Ingress & Gateway Routing syntax with defensive checks, you make your Kubernetes code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Kubernetes (Ingress & Gateway Routing), which practice should you follow to avoid common mistakes?",
+            "solution": "Ingress (or Gateway API HTTPRoute)"
           }
         ],
         "practicalTask": {
@@ -11375,6 +18440,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "ConfigMaps & Secrets Management lets you decouple environment config and credentials from container images in Kubernetes. Key rule to remember: Use External Secrets Operator / Sealed Secrets / cloud KMS in production.",
             "practice": "Are default Kubernetes Secret values encrypted or Base64-encoded in YAML?",
+            "solution": "Base64-encoded (not encrypted unless etcd encryption-at-rest is enabled)."
+          },
+          {
+            "title": "ConfigMaps & Secrets Management: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind ConfigMaps & Secrets Management. Here you practice applying ConfigMaps & Secrets Management reliably in Kubernetes, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Kubernetes projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (ConfigMaps & Secrets Management) in this module",
+              "Basic familiarity with running or testing Kubernetes snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `kubectl create configmap app-cfg --from-literal=LOG_LEVEL=info`.",
+              "Inspect the typical pitfall developers hit here: Committing raw Secret YAML containing base64 passwords to Git!. Fix: Use External Secrets Operator / Sealed Secrets / cloud KMS in production.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "kubectl create configmap app-cfg --from-literal=LOG_LEVEL=info",
+            "examples": [
+              {
+                "title": "Applied ConfigMaps & Secrets Management & Verification in Kubernetes",
+                "lang": "Kubernetes",
+                "code": "kubectl create configmap app-cfg --from-literal=LOG_LEVEL=info\n\n# Applied check from practice:\nBase64-encoded (not encrypted unless etcd encryption-at-rest is enabled).",
+                "output": "Injects non-secret config as env vars or mounted files.",
+                "lineByLine": [
+                  "Demonstrates combining the core ConfigMaps & Secrets Management pattern with verified practice logic.",
+                  "Avoids pitfall: Committing raw Secret YAML containing base64 passwords to Git!. Fix: Use External Secrets Operator / Sealed Secrets / cloud KMS in production.",
+                  "Applies best practice cleanly: Use External Secrets Operator / Sealed Secrets / cloud KMS in production."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying ConfigMaps & Secrets Management in day-to-day Kubernetes development",
+              "Provisioning reproducible cloud infrastructure safely using declarative config and least-privilege IAM",
+              "Deploying scalable web apps, storage buckets, and serverless handlers with cost-aware defaults"
+            ],
+            "commonErrors": [
+              "Committing raw Secret YAML containing base64 passwords to Git!. Fix: Use External Secrets Operator / Sealed Secrets / cloud KMS in production.",
+              "Forgetting to re-test ConfigMaps & Secrets Management behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use External Secrets Operator / Sealed Secrets / cloud KMS in production.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean ConfigMaps & Secrets Management syntax with defensive checks, you make your Kubernetes code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Kubernetes (ConfigMaps & Secrets Management), which practice should you follow to avoid common mistakes?",
             "solution": "Base64-encoded (not encrypted unless etcd encryption-at-rest is enabled)."
           }
         ],
@@ -11446,6 +18556,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Health Probes (Readiness, Liveness & Startup) lets you stop traffic to booting pods and restart deadlocked containers in Kubernetes. Key rule to remember: Keep liveness lightweight (process alive) and check dependencies in readiness.",
             "practice": "Which probe removes a busy/booting Pod from Service endpoints without killing it?",
             "solution": "readinessProbe"
+          },
+          {
+            "title": "Health Probes (Readiness, Liveness & Startup): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Health Probes (Readiness, Liveness & Startup). Here you practice applying Health Probes (Readiness, Liveness & Startup) reliably in Kubernetes, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Kubernetes projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Health Probes (Readiness, Liveness & Startup)) in this module",
+              "Basic familiarity with running or testing Kubernetes snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `readinessProbe:`.",
+              "Inspect the typical pitfall developers hit here: Pointing livenessProbe at a database dependency (DB hiccup restarts all your API Pods!). Fix: Keep liveness lightweight (process alive) and check dependencies in readiness.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "readinessProbe:",
+            "examples": [
+              {
+                "title": "Applied Health Probes (Readiness, Liveness & Startup) & Verification in Kubernetes",
+                "lang": "Kubernetes",
+                "code": "readinessProbe:\n  httpGet: { path: /health, port: 8000 }\n  initialDelaySeconds: 5\n# Key takeaway verified: readinessProbe",
+                "output": "Only routes Service traffic once /health returns 200.",
+                "lineByLine": [
+                  "Demonstrates combining the core Health Probes (Readiness, Liveness & Startup) pattern with verified practice logic.",
+                  "Avoids pitfall: Pointing livenessProbe at a database dependency (DB hiccup restarts all your API Pods!). Fix: Keep liveness lightweight (process alive) and check dependencies in readiness.",
+                  "Applies best practice cleanly: Keep liveness lightweight (process alive) and check dependencies in readiness."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Health Probes (Readiness, Liveness & Startup) in day-to-day Kubernetes development",
+              "Provisioning reproducible cloud infrastructure safely using declarative config and least-privilege IAM",
+              "Deploying scalable web apps, storage buckets, and serverless handlers with cost-aware defaults"
+            ],
+            "commonErrors": [
+              "Pointing livenessProbe at a database dependency (DB hiccup restarts all your API Pods!). Fix: Keep liveness lightweight (process alive) and check dependencies in readiness.",
+              "Forgetting to re-test Health Probes (Readiness, Liveness & Startup) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Keep liveness lightweight (process alive) and check dependencies in readiness.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Health Probes (Readiness, Liveness & Startup) syntax with defensive checks, you make your Kubernetes code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Kubernetes (Health Probes (Readiness, Liveness & Startup)), which practice should you follow to avoid common mistakes?",
+            "solution": "readinessProbe"
           }
         ],
         "practicalTask": {
@@ -11516,6 +18671,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Resource Requests, Limits & QoS lets you prevent noisy neighbors from starving cluster nodes in Kubernetes. Key rule to remember: Set CPU limits thoughtfully or monitor throttling in Prometheus.",
             "practice": "What happens when a container exceeds its memory limit?",
             "solution": "OOMKilled (exit code 137)"
+          },
+          {
+            "title": "Resource Requests, Limits & QoS: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Resource Requests, Limits & QoS. Here you practice applying Resource Requests, Limits & QoS reliably in Kubernetes, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Kubernetes projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Resource Requests, Limits & QoS) in this module",
+              "Basic familiarity with running or testing Kubernetes snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `resources:`.",
+              "Inspect the typical pitfall developers hit here: Deploying Pods without memory requests/limits in multi-tenant clusters. Fix: Set CPU limits thoughtfully or monitor throttling in Prometheus.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "resources:",
+            "examples": [
+              {
+                "title": "Applied Resource Requests, Limits & QoS & Verification in Kubernetes",
+                "lang": "Kubernetes",
+                "code": "resources:\n  requests: { cpu: \"100m\", memory: \"128Mi\" }\n  limits:   { cpu: \"500m\", memory: \"256Mi\" }\n\n# Applied check from practice:\nOOMKilled (exit code 137)",
+                "output": "Scheduler reserves 128Mi reliably; OOMKills container if it exceeds 256Mi.",
+                "lineByLine": [
+                  "Demonstrates combining the core Resource Requests, Limits & QoS pattern with verified practice logic.",
+                  "Avoids pitfall: Deploying Pods without memory requests/limits in multi-tenant clusters. Fix: Set CPU limits thoughtfully or monitor throttling in Prometheus.",
+                  "Applies best practice cleanly: Set CPU limits thoughtfully or monitor throttling in Prometheus."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Resource Requests, Limits & QoS in day-to-day Kubernetes development",
+              "Provisioning reproducible cloud infrastructure safely using declarative config and least-privilege IAM",
+              "Deploying scalable web apps, storage buckets, and serverless handlers with cost-aware defaults"
+            ],
+            "commonErrors": [
+              "Deploying Pods without memory requests/limits in multi-tenant clusters. Fix: Set CPU limits thoughtfully or monitor throttling in Prometheus.",
+              "Forgetting to re-test Resource Requests, Limits & QoS behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Set CPU limits thoughtfully or monitor throttling in Prometheus.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Resource Requests, Limits & QoS syntax with defensive checks, you make your Kubernetes code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Kubernetes (Resource Requests, Limits & QoS), which practice should you follow to avoid common mistakes?",
+            "solution": "OOMKilled (exit code 137)"
           }
         ],
         "practicalTask": {
@@ -11584,6 +18784,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Horizontal Pod Autoscaling (HPA) lets you scale pod replicas automatically based on cpu or custom metrics in Kubernetes. Key rule to remember: Test scale-up and graceful Pod termination (SIGTERM) under load.",
             "practice": "Requirement for CPU-based HPA to calculate utilization %?",
             "solution": "Pods must define resources.requests.cpu"
+          },
+          {
+            "title": "Horizontal Pod Autoscaling (HPA): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Horizontal Pod Autoscaling (HPA). Here you practice applying Horizontal Pod Autoscaling (HPA) reliably in Kubernetes, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Kubernetes projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Horizontal Pod Autoscaling (HPA)) in this module",
+              "Basic familiarity with running or testing Kubernetes snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `kubectl autoscale deployment web-api --min=2 --max=10 --cpu-percent=70`.",
+              "Inspect the typical pitfall developers hit here: Using HPA on Pods with no CPU `requests` defined (HPA cannot compute %!). Fix: Test scale-up and graceful Pod termination (SIGTERM) under load.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "kubectl autoscale deployment web-api --min=2 --max=10 --cpu-percent=70",
+            "examples": [
+              {
+                "title": "Applied Horizontal Pod Autoscaling (HPA) & Verification in Kubernetes",
+                "lang": "Kubernetes",
+                "code": "kubectl autoscale deployment web-api --min=2 --max=10 --cpu-percent=70\n# Key takeaway verified: Pods must define resources.requests.cpu",
+                "output": "Adds Pods when average CPU exceeds 70%, scales back down when traffic drops.",
+                "lineByLine": [
+                  "Demonstrates combining the core Horizontal Pod Autoscaling (HPA) pattern with verified practice logic.",
+                  "Avoids pitfall: Using HPA on Pods with no CPU `requests` defined (HPA cannot compute %!). Fix: Test scale-up and graceful Pod termination (SIGTERM) under load.",
+                  "Applies best practice cleanly: Test scale-up and graceful Pod termination (SIGTERM) under load."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Horizontal Pod Autoscaling (HPA) in day-to-day Kubernetes development",
+              "Provisioning reproducible cloud infrastructure safely using declarative config and least-privilege IAM",
+              "Deploying scalable web apps, storage buckets, and serverless handlers with cost-aware defaults"
+            ],
+            "commonErrors": [
+              "Using HPA on Pods with no CPU `requests` defined (HPA cannot compute %!). Fix: Test scale-up and graceful Pod termination (SIGTERM) under load.",
+              "Forgetting to re-test Horizontal Pod Autoscaling (HPA) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Test scale-up and graceful Pod termination (SIGTERM) under load.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Horizontal Pod Autoscaling (HPA) syntax with defensive checks, you make your Kubernetes code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Kubernetes (Horizontal Pod Autoscaling (HPA)), which practice should you follow to avoid common mistakes?",
+            "solution": "Pods must define resources.requests.cpu"
           }
         ],
         "practicalTask": {
@@ -11651,6 +18896,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "PersistentVolumes & StatefulSets lets you run stateful workloads safely with stable network ids and pvcs in Kubernetes. Key rule to remember: Use managed cloud databases (RDS/Cloud SQL) unless self-hosting is truly needed.",
             "practice": "Object a Pod uses to request durable storage?",
+            "solution": "PersistentVolumeClaim (PVC)"
+          },
+          {
+            "title": "PersistentVolumes & StatefulSets: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind PersistentVolumes & StatefulSets. Here you practice applying PersistentVolumes & StatefulSets reliably in Kubernetes, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Kubernetes projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (PersistentVolumes & StatefulSets) in this module",
+              "Basic familiarity with running or testing Kubernetes snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `// PersistentVolumeClaim requests durable disk storage surviving Pod restarts`.",
+              "Inspect the typical pitfall developers hit here: Storing database files in emptyDir (lost forever when Pod restarts!). Fix: Use managed cloud databases (RDS/Cloud SQL) unless self-hosting is truly needed.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "// PersistentVolumeClaim requests durable disk storage surviving Pod restarts",
+            "examples": [
+              {
+                "title": "Applied PersistentVolumes & StatefulSets & Verification in Kubernetes",
+                "lang": "Kubernetes",
+                "code": "// PersistentVolumeClaim requests durable disk storage surviving Pod restarts\n\n# Applied check from practice:\nPersistentVolumeClaim (PVC)",
+                "output": "Binds durable cloud EBS/PD disk across Pod reschedules.",
+                "lineByLine": [
+                  "Demonstrates combining the core PersistentVolumes & StatefulSets pattern with verified practice logic.",
+                  "Avoids pitfall: Storing database files in emptyDir (lost forever when Pod restarts!). Fix: Use managed cloud databases (RDS/Cloud SQL) unless self-hosting is truly needed.",
+                  "Applies best practice cleanly: Use managed cloud databases (RDS/Cloud SQL) unless self-hosting is truly needed."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying PersistentVolumes & StatefulSets in day-to-day Kubernetes development",
+              "Provisioning reproducible cloud infrastructure safely using declarative config and least-privilege IAM",
+              "Deploying scalable web apps, storage buckets, and serverless handlers with cost-aware defaults"
+            ],
+            "commonErrors": [
+              "Storing database files in emptyDir (lost forever when Pod restarts!). Fix: Use managed cloud databases (RDS/Cloud SQL) unless self-hosting is truly needed.",
+              "Forgetting to re-test PersistentVolumes & StatefulSets behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use managed cloud databases (RDS/Cloud SQL) unless self-hosting is truly needed.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean PersistentVolumes & StatefulSets syntax with defensive checks, you make your Kubernetes code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Kubernetes (PersistentVolumes & StatefulSets), which practice should you follow to avoid common mistakes?",
             "solution": "PersistentVolumeClaim (PVC)"
           }
         ],
@@ -11723,6 +19013,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Jobs & CronJobs lets you run one-off database migrations and scheduled batch tasks in Kubernetes. Key rule to remember: Set activeDeadlineSeconds and ttlSecondsAfterFinished so old Jobs clean up.",
             "practice": "CronJob policy preventing a new job if the previous one is still running?",
             "solution": "concurrencyPolicy: Forbid"
+          },
+          {
+            "title": "Jobs & CronJobs: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Jobs & CronJobs. Here you practice applying Jobs & CronJobs reliably in Kubernetes, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Kubernetes projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Jobs & CronJobs) in this module",
+              "Basic familiarity with running or testing Kubernetes snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `apiVersion: batch/v1`.",
+              "Inspect the typical pitfall developers hit here: Running scheduled tasks inside infinite sleep loops in web Pods. Fix: Set activeDeadlineSeconds and ttlSecondsAfterFinished so old Jobs clean up.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "apiVersion: batch/v1",
+            "examples": [
+              {
+                "title": "Applied Jobs & CronJobs & Verification in Kubernetes",
+                "lang": "Kubernetes",
+                "code": "apiVersion: batch/v1\nkind: CronJob\nspec:\n  schedule: \"0 3 * * *\"\n# Key takeaway verified: concurrencyPolicy: Forbid",
+                "output": "Runs cleanup job reliably every day at 3:00 AM.",
+                "lineByLine": [
+                  "Demonstrates combining the core Jobs & CronJobs pattern with verified practice logic.",
+                  "Avoids pitfall: Running scheduled tasks inside infinite sleep loops in web Pods. Fix: Set activeDeadlineSeconds and ttlSecondsAfterFinished so old Jobs clean up.",
+                  "Applies best practice cleanly: Set activeDeadlineSeconds and ttlSecondsAfterFinished so old Jobs clean up."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Jobs & CronJobs in day-to-day Kubernetes development",
+              "Provisioning reproducible cloud infrastructure safely using declarative config and least-privilege IAM",
+              "Deploying scalable web apps, storage buckets, and serverless handlers with cost-aware defaults"
+            ],
+            "commonErrors": [
+              "Running scheduled tasks inside infinite sleep loops in web Pods. Fix: Set activeDeadlineSeconds and ttlSecondsAfterFinished so old Jobs clean up.",
+              "Forgetting to re-test Jobs & CronJobs behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Set activeDeadlineSeconds and ttlSecondsAfterFinished so old Jobs clean up.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Jobs & CronJobs syntax with defensive checks, you make your Kubernetes code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Kubernetes (Jobs & CronJobs), which practice should you follow to avoid common mistakes?",
+            "solution": "concurrencyPolicy: Forbid"
           }
         ],
         "practicalTask": {
@@ -11793,6 +19128,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "RBAC & Pod Security Context lets you enforce least privilege for users, serviceaccounts, and containers in Kubernetes. Key rule to remember: Add NetworkPolicies to block unauthorized Pod-to-Pod traffic.",
             "practice": "SecurityContext setting blocking UID 0 root inside container?",
             "solution": "runAsNonRoot: true"
+          },
+          {
+            "title": "RBAC & Pod Security Context: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind RBAC & Pod Security Context. Here you practice applying RBAC & Pod Security Context reliably in Kubernetes, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Kubernetes projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (RBAC & Pod Security Context) in this module",
+              "Basic familiarity with running or testing Kubernetes snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `securityContext:`.",
+              "Inspect the typical pitfall developers hit here: Granting cluster-admin ServiceAccounts to ordinary application Pods. Fix: Add NetworkPolicies to block unauthorized Pod-to-Pod traffic.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "securityContext:",
+            "examples": [
+              {
+                "title": "Applied RBAC & Pod Security Context & Verification in Kubernetes",
+                "lang": "Kubernetes",
+                "code": "securityContext:\n  runAsNonRoot: true\n  allowPrivilegeEscalation: false\n# Key takeaway verified: runAsNonRoot: true",
+                "output": "Blocks containers from running as root inside the cluster.",
+                "lineByLine": [
+                  "Demonstrates combining the core RBAC & Pod Security Context pattern with verified practice logic.",
+                  "Avoids pitfall: Granting cluster-admin ServiceAccounts to ordinary application Pods. Fix: Add NetworkPolicies to block unauthorized Pod-to-Pod traffic.",
+                  "Applies best practice cleanly: Add NetworkPolicies to block unauthorized Pod-to-Pod traffic."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying RBAC & Pod Security Context in day-to-day Kubernetes development",
+              "Provisioning reproducible cloud infrastructure safely using declarative config and least-privilege IAM",
+              "Deploying scalable web apps, storage buckets, and serverless handlers with cost-aware defaults"
+            ],
+            "commonErrors": [
+              "Granting cluster-admin ServiceAccounts to ordinary application Pods. Fix: Add NetworkPolicies to block unauthorized Pod-to-Pod traffic.",
+              "Forgetting to re-test RBAC & Pod Security Context behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Add NetworkPolicies to block unauthorized Pod-to-Pod traffic.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean RBAC & Pod Security Context syntax with defensive checks, you make your Kubernetes code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Kubernetes (RBAC & Pod Security Context), which practice should you follow to avoid common mistakes?",
+            "solution": "runAsNonRoot: true"
           }
         ],
         "practicalTask": {
@@ -11861,6 +19241,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Debugging & Helm / Kustomize lets you package multi-environment manifests cleanly and troubleshoot quickly in Kubernetes. Key rule to remember: Use `kubectl get events --sort-by=.lastTimestamp` on cluster issues.",
             "practice": "Built-in kubectl command tunneling a local port to a cluster Service?",
+            "solution": "kubectl port-forward"
+          },
+          {
+            "title": "Debugging & Helm / Kustomize: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Debugging & Helm / Kustomize. Here you practice applying Debugging & Helm / Kustomize reliably in Kubernetes, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Kubernetes projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Debugging & Helm / Kustomize) in this module",
+              "Basic familiarity with running or testing Kubernetes snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `kubectl logs -l app=web-api --tail=50`.",
+              "Inspect the typical pitfall developers hit here: Debugging blind without checking Events, Pod status, and Endpoints. Fix: Use `kubectl get events --sort-by=.lastTimestamp` on cluster issues.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "kubectl logs -l app=web-api --tail=50",
+            "examples": [
+              {
+                "title": "Applied Debugging & Helm / Kustomize & Verification in Kubernetes",
+                "lang": "Kubernetes",
+                "code": "kubectl logs -l app=web-api --tail=50\nkubectl port-forward svc/api-svc 8080:80\n# Key takeaway verified: kubectl port-forward",
+                "output": "Inspects logs across matching Pods and tunnels localhost:8080 straight to Service.",
+                "lineByLine": [
+                  "Demonstrates combining the core Debugging & Helm / Kustomize pattern with verified practice logic.",
+                  "Avoids pitfall: Debugging blind without checking Events, Pod status, and Endpoints. Fix: Use `kubectl get events --sort-by=.lastTimestamp` on cluster issues.",
+                  "Applies best practice cleanly: Use `kubectl get events --sort-by=.lastTimestamp` on cluster issues."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Debugging & Helm / Kustomize in day-to-day Kubernetes development",
+              "Provisioning reproducible cloud infrastructure safely using declarative config and least-privilege IAM",
+              "Deploying scalable web apps, storage buckets, and serverless handlers with cost-aware defaults"
+            ],
+            "commonErrors": [
+              "Debugging blind without checking Events, Pod status, and Endpoints. Fix: Use `kubectl get events --sort-by=.lastTimestamp` on cluster issues.",
+              "Forgetting to re-test Debugging & Helm / Kustomize behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use `kubectl get events --sort-by=.lastTimestamp` on cluster issues.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Debugging & Helm / Kustomize syntax with defensive checks, you make your Kubernetes code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Kubernetes (Debugging & Helm / Kustomize), which practice should you follow to avoid common mistakes?",
             "solution": "kubectl port-forward"
           }
         ],
@@ -11976,6 +19401,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "AWS Global Infrastructure (Regions & AZs) lets you design fault-tolerant architectures across availability zones in AWS Cloud. Key rule to remember: Pick regions close to your users (e.g., ap-south-1 Mumbai) for low latency.",
             "practice": "What is an Availability Zone (AZ)?",
             "solution": "One or more discrete data centers with independent power/cooling inside a Region."
+          },
+          {
+            "title": "AWS Global Infrastructure (Regions & AZs): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind AWS Global Infrastructure (Regions & AZs). Here you practice applying AWS Global Infrastructure (Regions & AZs) reliably in AWS Cloud, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real AWS Cloud projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (AWS Global Infrastructure (Regions & AZs)) in this module",
+              "Basic familiarity with running or testing AWS Cloud snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `console.log('Region (e.g. ap-south-1) -> 3+ isolated Availability Zones');`.",
+              "Inspect the typical pitfall developers hit here: Putting all servers and database in a single AZ. Fix: Pick regions close to your users (e.g., ap-south-1 Mumbai) for low latency.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "console.log('Region (e.g. ap-south-1) -> 3+ isolated Availability Zones');",
+            "examples": [
+              {
+                "title": "Applied AWS Global Infrastructure (Regions & AZs) & Verification in AWS Cloud",
+                "lang": "AWS Cloud",
+                "code": "console.log('Region (e.g. ap-south-1) -> 3+ isolated Availability Zones');\n// Key takeaway verified: One or more discrete data centers with independent power/cooling inside a Region.",
+                "output": "Region (e.g. ap-south-1) -> 3+ isolated Availability Zones",
+                "lineByLine": [
+                  "Demonstrates combining the core AWS Global Infrastructure (Regions & AZs) pattern with verified practice logic.",
+                  "Avoids pitfall: Putting all servers and database in a single AZ. Fix: Pick regions close to your users (e.g., ap-south-1 Mumbai) for low latency.",
+                  "Applies best practice cleanly: Pick regions close to your users (e.g., ap-south-1 Mumbai) for low latency."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying AWS Global Infrastructure (Regions & AZs) in day-to-day AWS Cloud development",
+              "Provisioning reproducible cloud infrastructure safely using declarative config and least-privilege IAM",
+              "Deploying scalable web apps, storage buckets, and serverless handlers with cost-aware defaults"
+            ],
+            "commonErrors": [
+              "Putting all servers and database in a single AZ. Fix: Pick regions close to your users (e.g., ap-south-1 Mumbai) for low latency.",
+              "Forgetting to re-test AWS Global Infrastructure (Regions & AZs) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Pick regions close to your users (e.g., ap-south-1 Mumbai) for low latency.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean AWS Global Infrastructure (Regions & AZs) syntax with defensive checks, you make your AWS Cloud code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In AWS Cloud (AWS Global Infrastructure (Regions & AZs)), which practice should you follow to avoid common mistakes?",
+            "solution": "One or more discrete data centers with independent power/cooling inside a Region."
           }
         ],
         "practicalTask": {
@@ -12048,6 +19518,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "IAM Users, Groups, Roles & Policies lets you apply least privilege and abolish long-lived static root keys in AWS Cloud. Key rule to remember: Enable MFA immediately on root and IAM accounts.",
             "practice": "Why prefer IAM Roles over IAM Access Keys on EC2?",
             "solution": "Roles rotate short-lived credentials automatically with zero keys stored on disk."
+          },
+          {
+            "title": "IAM Users, Groups, Roles & Policies: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind IAM Users, Groups, Roles & Policies. Here you practice applying IAM Users, Groups, Roles & Policies reliably in AWS Cloud, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real AWS Cloud projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (IAM Users, Groups, Roles & Policies) in this module",
+              "Basic familiarity with running or testing AWS Cloud snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `{`.",
+              "Inspect the typical pitfall developers hit here: Using the AWS root account for daily development or sharing access keys. Fix: Enable MFA immediately on root and IAM accounts.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "{",
+            "examples": [
+              {
+                "title": "Applied IAM Users, Groups, Roles & Policies & Verification in AWS Cloud",
+                "lang": "AWS Cloud",
+                "code": "{\n  \"Effect\": \"Allow\",\n  \"Action\": [\"s3:GetObject\"],\n  \"Resource\": \"arn:aws:s3:::my-bucket/*\"\n}\n// Key takeaway verified: Roles rotate short-lived credentials automatically with zero keys stored on disk.",
+                "output": "Grants read-only access strictly to objects inside my-bucket.",
+                "lineByLine": [
+                  "Demonstrates combining the core IAM Users, Groups, Roles & Policies pattern with verified practice logic.",
+                  "Avoids pitfall: Using the AWS root account for daily development or sharing access keys. Fix: Enable MFA immediately on root and IAM accounts.",
+                  "Applies best practice cleanly: Enable MFA immediately on root and IAM accounts."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying IAM Users, Groups, Roles & Policies in day-to-day AWS Cloud development",
+              "Provisioning reproducible cloud infrastructure safely using declarative config and least-privilege IAM",
+              "Deploying scalable web apps, storage buckets, and serverless handlers with cost-aware defaults"
+            ],
+            "commonErrors": [
+              "Using the AWS root account for daily development or sharing access keys. Fix: Enable MFA immediately on root and IAM accounts.",
+              "Forgetting to re-test IAM Users, Groups, Roles & Policies behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Enable MFA immediately on root and IAM accounts.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean IAM Users, Groups, Roles & Policies syntax with defensive checks, you make your AWS Cloud code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In AWS Cloud (IAM Users, Groups, Roles & Policies), which practice should you follow to avoid common mistakes?",
+            "solution": "Roles rotate short-lived credentials automatically with zero keys stored on disk."
           }
         ],
         "practicalTask": {
@@ -12115,6 +19630,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "AWS CLI & Billing Alarms lets you automate aws checks safely and prevent surprise cloud bills in AWS Cloud. Key rule to remember: Create an AWS Budgets zero-spend / $5 threshold alarm on day one.",
             "practice": "Command confirming active AWS CLI account & user?",
+            "solution": "aws sts get-caller-identity"
+          },
+          {
+            "title": "AWS CLI & Billing Alarms: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind AWS CLI & Billing Alarms. Here you practice applying AWS CLI & Billing Alarms reliably in AWS Cloud, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real AWS Cloud projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (AWS CLI & Billing Alarms) in this module",
+              "Basic familiarity with running or testing AWS Cloud snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `aws sts get-caller-identity`.",
+              "Inspect the typical pitfall developers hit here: Leaving unused NAT Gateways or large RDS instances running idle for a month. Fix: Create an AWS Budgets zero-spend / $5 threshold alarm on day one.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "aws sts get-caller-identity",
+            "examples": [
+              {
+                "title": "Applied AWS CLI & Billing Alarms & Verification in AWS Cloud",
+                "lang": "AWS Cloud",
+                "code": "aws sts get-caller-identity\n// Key takeaway verified: aws sts get-caller-identity",
+                "output": "Confirms exact AWS Account ID and IAM principal before running changes.",
+                "lineByLine": [
+                  "Demonstrates combining the core AWS CLI & Billing Alarms pattern with verified practice logic.",
+                  "Avoids pitfall: Leaving unused NAT Gateways or large RDS instances running idle for a month. Fix: Create an AWS Budgets zero-spend / $5 threshold alarm on day one.",
+                  "Applies best practice cleanly: Create an AWS Budgets zero-spend / $5 threshold alarm on day one."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying AWS CLI & Billing Alarms in day-to-day AWS Cloud development",
+              "Provisioning reproducible cloud infrastructure safely using declarative config and least-privilege IAM",
+              "Deploying scalable web apps, storage buckets, and serverless handlers with cost-aware defaults"
+            ],
+            "commonErrors": [
+              "Leaving unused NAT Gateways or large RDS instances running idle for a month. Fix: Create an AWS Budgets zero-spend / $5 threshold alarm on day one.",
+              "Forgetting to re-test AWS CLI & Billing Alarms behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Create an AWS Budgets zero-spend / $5 threshold alarm on day one.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean AWS CLI & Billing Alarms syntax with defensive checks, you make your AWS Cloud code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In AWS Cloud (AWS CLI & Billing Alarms), which practice should you follow to avoid common mistakes?",
             "solution": "aws sts get-caller-identity"
           }
         ],
@@ -12184,6 +19744,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Amazon S3 (Object Storage & Security) lets you store static assets, backups, and media durably (11 9s durability) in AWS Cloud. Key rule to remember: Enable versioning and lifecycle rules to transition old backups to Glacier.",
             "practice": "S3 durability design target?",
             "solution": "99.999999999% (11 nines)"
+          },
+          {
+            "title": "Amazon S3 (Object Storage & Security): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Amazon S3 (Object Storage & Security). Here you practice applying Amazon S3 (Object Storage & Security) reliably in AWS Cloud, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real AWS Cloud projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Amazon S3 (Object Storage & Security)) in this module",
+              "Basic familiarity with running or testing AWS Cloud snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `aws s3 ls s3://my-bucket/`.",
+              "Inspect the typical pitfall developers hit here: Making S3 buckets publicly writable/listable. Fix: Enable versioning and lifecycle rules to transition old backups to Glacier.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "aws s3 ls s3://my-bucket/",
+            "examples": [
+              {
+                "title": "Applied Amazon S3 (Object Storage & Security) & Verification in AWS Cloud",
+                "lang": "AWS Cloud",
+                "code": "aws s3 ls s3://my-bucket/\n\n// Applied check from practice:\n99.999999999% (11 nines)",
+                "output": "Lists objects inside S3 bucket cleanly.",
+                "lineByLine": [
+                  "Demonstrates combining the core Amazon S3 (Object Storage & Security) pattern with verified practice logic.",
+                  "Avoids pitfall: Making S3 buckets publicly writable/listable. Fix: Enable versioning and lifecycle rules to transition old backups to Glacier.",
+                  "Applies best practice cleanly: Enable versioning and lifecycle rules to transition old backups to Glacier."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Amazon S3 (Object Storage & Security) in day-to-day AWS Cloud development",
+              "Provisioning reproducible cloud infrastructure safely using declarative config and least-privilege IAM",
+              "Deploying scalable web apps, storage buckets, and serverless handlers with cost-aware defaults"
+            ],
+            "commonErrors": [
+              "Making S3 buckets publicly writable/listable. Fix: Enable versioning and lifecycle rules to transition old backups to Glacier.",
+              "Forgetting to re-test Amazon S3 (Object Storage & Security) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Enable versioning and lifecycle rules to transition old backups to Glacier.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Amazon S3 (Object Storage & Security) syntax with defensive checks, you make your AWS Cloud code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In AWS Cloud (Amazon S3 (Object Storage & Security)), which practice should you follow to avoid common mistakes?",
+            "solution": "99.999999999% (11 nines)"
           }
         ],
         "practicalTask": {
@@ -12252,6 +19857,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "CloudFront CDN & Route 53 DNS lets you deliver sites globally over https with edge caching in AWS Cloud. Key rule to remember: Use Origin Access Control (OAC) between CloudFront and S3.",
             "practice": "Free AWS service issuing HTTPS SSL/TLS certificates?",
             "solution": "AWS Certificate Manager (ACM)"
+          },
+          {
+            "title": "CloudFront CDN & Route 53 DNS: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind CloudFront CDN & Route 53 DNS. Here you practice applying CloudFront CDN & Route 53 DNS reliably in AWS Cloud, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real AWS Cloud projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (CloudFront CDN & Route 53 DNS) in this module",
+              "Basic familiarity with running or testing AWS Cloud snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `console.log('User -> Route 53 -> CloudFront (HTTPS Edge) -> Private S3');`.",
+              "Inspect the typical pitfall developers hit here: Serving S3 website endpoints over plain HTTP without CloudFront TLS. Fix: Use Origin Access Control (OAC) between CloudFront and S3.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "console.log('User -> Route 53 -> CloudFront (HTTPS Edge) -> Private S3');",
+            "examples": [
+              {
+                "title": "Applied CloudFront CDN & Route 53 DNS & Verification in AWS Cloud",
+                "lang": "AWS Cloud",
+                "code": "console.log('User -> Route 53 -> CloudFront (HTTPS Edge) -> Private S3');\n\n// Applied check from practice:\nAWS Certificate Manager (ACM)",
+                "output": "User -> Route 53 -> CloudFront (HTTPS Edge) -> Private S3",
+                "lineByLine": [
+                  "Demonstrates combining the core CloudFront CDN & Route 53 DNS pattern with verified practice logic.",
+                  "Avoids pitfall: Serving S3 website endpoints over plain HTTP without CloudFront TLS. Fix: Use Origin Access Control (OAC) between CloudFront and S3.",
+                  "Applies best practice cleanly: Use Origin Access Control (OAC) between CloudFront and S3."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying CloudFront CDN & Route 53 DNS in day-to-day AWS Cloud development",
+              "Provisioning reproducible cloud infrastructure safely using declarative config and least-privilege IAM",
+              "Deploying scalable web apps, storage buckets, and serverless handlers with cost-aware defaults"
+            ],
+            "commonErrors": [
+              "Serving S3 website endpoints over plain HTTP without CloudFront TLS. Fix: Use Origin Access Control (OAC) between CloudFront and S3.",
+              "Forgetting to re-test CloudFront CDN & Route 53 DNS behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use Origin Access Control (OAC) between CloudFront and S3.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean CloudFront CDN & Route 53 DNS syntax with defensive checks, you make your AWS Cloud code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In AWS Cloud (CloudFront CDN & Route 53 DNS), which practice should you follow to avoid common mistakes?",
+            "solution": "AWS Certificate Manager (ACM)"
           }
         ],
         "practicalTask": {
@@ -12319,6 +19969,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "VPC Networking (Subnets, IGW & NAT) lets you isolate public load balancers from private backend/db subnets in AWS Cloud. Key rule to remember: Put databases strictly inside private subnets.",
             "practice": "Where should RDS databases live in a VPC?",
+            "solution": "Private subnets"
+          },
+          {
+            "title": "VPC Networking (Subnets, IGW & NAT): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind VPC Networking (Subnets, IGW & NAT). Here you practice applying VPC Networking (Subnets, IGW & NAT) reliably in AWS Cloud, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real AWS Cloud projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (VPC Networking (Subnets, IGW & NAT)) in this module",
+              "Basic familiarity with running or testing AWS Cloud snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `console.log('Public Subnet (ALB) -> Private Subnet (App + RDS)');`.",
+              "Inspect the typical pitfall developers hit here: Launching RDS databases inside public subnets with 0.0.0.0/0 access. Fix: Put databases strictly inside private subnets.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "console.log('Public Subnet (ALB) -> Private Subnet (App + RDS)');",
+            "examples": [
+              {
+                "title": "Applied VPC Networking (Subnets, IGW & NAT) & Verification in AWS Cloud",
+                "lang": "AWS Cloud",
+                "code": "console.log('Public Subnet (ALB) -> Private Subnet (App + RDS)');\n// Key takeaway verified: Private subnets",
+                "output": "Public Subnet (ALB) -> Private Subnet (App + RDS)",
+                "lineByLine": [
+                  "Demonstrates combining the core VPC Networking (Subnets, IGW & NAT) pattern with verified practice logic.",
+                  "Avoids pitfall: Launching RDS databases inside public subnets with 0.0.0.0/0 access. Fix: Put databases strictly inside private subnets.",
+                  "Applies best practice cleanly: Put databases strictly inside private subnets."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying VPC Networking (Subnets, IGW & NAT) in day-to-day AWS Cloud development",
+              "Provisioning reproducible cloud infrastructure safely using declarative config and least-privilege IAM",
+              "Deploying scalable web apps, storage buckets, and serverless handlers with cost-aware defaults"
+            ],
+            "commonErrors": [
+              "Launching RDS databases inside public subnets with 0.0.0.0/0 access. Fix: Put databases strictly inside private subnets.",
+              "Forgetting to re-test VPC Networking (Subnets, IGW & NAT) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Put databases strictly inside private subnets.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean VPC Networking (Subnets, IGW & NAT) syntax with defensive checks, you make your AWS Cloud code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In AWS Cloud (VPC Networking (Subnets, IGW & NAT)), which practice should you follow to avoid common mistakes?",
             "solution": "Private subnets"
           }
         ],
@@ -12389,6 +20084,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Security Groups vs NACLs lets you filter traffic cleanly using stateful security groups in AWS Cloud. Key rule to remember: Use AWS Systems Manager Session Manager to access EC2 without opening SSH port 22 at all.",
             "practice": "Key difference between Security Groups and NACLs?",
             "solution": "Security Groups are stateful (allow-only); NACLs are stateless (allow + deny)."
+          },
+          {
+            "title": "Security Groups vs NACLs: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Security Groups vs NACLs. Here you practice applying Security Groups vs NACLs reliably in AWS Cloud, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real AWS Cloud projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Security Groups vs NACLs) in this module",
+              "Basic familiarity with running or testing AWS Cloud snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `// Security Group: Stateful (allows return traffic automatically), Allow-only rules`.",
+              "Inspect the typical pitfall developers hit here: Opening port 22 SSH to 0.0.0.0/0 instead of Session Manager or bastion.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "// Security Group: Stateful (allows return traffic automatically), Allow-only rules",
+            "examples": [
+              {
+                "title": "Applied Security Groups vs NACLs & Verification in AWS Cloud",
+                "lang": "AWS Cloud",
+                "code": "// Security Group: Stateful (allows return traffic automatically), Allow-only rules\nconsole.log('Reference ALB Security Group ID as source on App/DB SG!');\n\n// Applied check from practice:\nSecurity Groups are stateful (allow-only); NACLs are stateless (allow + deny).",
+                "output": "Reference ALB Security Group ID as source on App/DB SG!",
+                "lineByLine": [
+                  "Demonstrates combining the core Security Groups vs NACLs pattern with verified practice logic.",
+                  "Avoids pitfall: Opening port 22 SSH to 0.0.0.0/0 instead of Session Manager or bastion.",
+                  "Applies best practice cleanly: Use AWS Systems Manager Session Manager to access EC2 without opening SSH port 22 at all."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Security Groups vs NACLs in day-to-day AWS Cloud development",
+              "Provisioning reproducible cloud infrastructure safely using declarative config and least-privilege IAM",
+              "Deploying scalable web apps, storage buckets, and serverless handlers with cost-aware defaults"
+            ],
+            "commonErrors": [
+              "Opening port 22 SSH to 0.0.0.0/0 instead of Session Manager or bastion.",
+              "Forgetting to re-test Security Groups vs NACLs behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use AWS Systems Manager Session Manager to access EC2 without opening SSH port 22 at all.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Security Groups vs NACLs syntax with defensive checks, you make your AWS Cloud code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In AWS Cloud (Security Groups vs NACLs), which practice should you follow to avoid common mistakes?",
+            "solution": "Security Groups are stateful (allow-only); NACLs are stateless (allow + deny)."
           }
         ],
         "practicalTask": {
@@ -12456,6 +20196,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Amazon EC2 & Auto Scaling lets you run linux virtual servers and scale horizontally behind an alb in AWS Cloud. Key rule to remember: Use Launch Templates + User Data / AMIs for reproducible instances.",
             "practice": "Service distributing HTTP traffic across EC2 instances?",
+            "solution": "Application Load Balancer (ALB)"
+          },
+          {
+            "title": "Amazon EC2 & Auto Scaling: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Amazon EC2 & Auto Scaling. Here you practice applying Amazon EC2 & Auto Scaling reliably in AWS Cloud, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real AWS Cloud projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Amazon EC2 & Auto Scaling) in this module",
+              "Basic familiarity with running or testing AWS Cloud snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `console.log('ALB -> Auto Scaling Group (2+ AZs) -> EC2');`.",
+              "Inspect the typical pitfall developers hit here: Running a single pet EC2 instance manually configured via SSH. Fix: Use Launch Templates + User Data / AMIs for reproducible instances.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "console.log('ALB -> Auto Scaling Group (2+ AZs) -> EC2');",
+            "examples": [
+              {
+                "title": "Applied Amazon EC2 & Auto Scaling & Verification in AWS Cloud",
+                "lang": "AWS Cloud",
+                "code": "console.log('ALB -> Auto Scaling Group (2+ AZs) -> EC2');\n\n// Applied check from practice:\nApplication Load Balancer (ALB)",
+                "output": "ALB -> Auto Scaling Group (2+ AZs) -> EC2",
+                "lineByLine": [
+                  "Demonstrates combining the core Amazon EC2 & Auto Scaling pattern with verified practice logic.",
+                  "Avoids pitfall: Running a single pet EC2 instance manually configured via SSH. Fix: Use Launch Templates + User Data / AMIs for reproducible instances.",
+                  "Applies best practice cleanly: Use Launch Templates + User Data / AMIs for reproducible instances."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Amazon EC2 & Auto Scaling in day-to-day AWS Cloud development",
+              "Provisioning reproducible cloud infrastructure safely using declarative config and least-privilege IAM",
+              "Deploying scalable web apps, storage buckets, and serverless handlers with cost-aware defaults"
+            ],
+            "commonErrors": [
+              "Running a single pet EC2 instance manually configured via SSH. Fix: Use Launch Templates + User Data / AMIs for reproducible instances.",
+              "Forgetting to re-test Amazon EC2 & Auto Scaling behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use Launch Templates + User Data / AMIs for reproducible instances.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Amazon EC2 & Auto Scaling syntax with defensive checks, you make your AWS Cloud code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In AWS Cloud (Amazon EC2 & Auto Scaling), which practice should you follow to avoid common mistakes?",
             "solution": "Application Load Balancer (ALB)"
           }
         ],
@@ -12528,6 +20313,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Serverless Compute (AWS Lambda) lets you run event-driven python/node functions paying only per millisecond in AWS Cloud. Key rule to remember: Keep Lambda deployment packages lean for fast cold starts.",
             "practice": "Event source exposing Lambda over HTTPS?",
             "solution": "API Gateway / Lambda Function URL"
+          },
+          {
+            "title": "Serverless Compute (AWS Lambda): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Serverless Compute (AWS Lambda). Here you practice applying Serverless Compute (AWS Lambda) reliably in AWS Cloud, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real AWS Cloud projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Serverless Compute (AWS Lambda)) in this module",
+              "Basic familiarity with running or testing AWS Cloud snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `export const handler = async (event) => ({`.",
+              "Inspect the typical pitfall developers hit here: Putting secrets directly in code instead of SSM Parameter Store / Secrets Manager.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "export const handler = async (event) => ({",
+            "examples": [
+              {
+                "title": "Applied Serverless Compute (AWS Lambda) & Verification in AWS Cloud",
+                "lang": "AWS Cloud",
+                "code": "export const handler = async (event) => ({\n  statusCode: 200,\n  body: JSON.stringify({ ok: true })\n});\n// Key takeaway verified: API Gateway / Lambda Function URL",
+                "output": "Returns HTTP 200 JSON through API Gateway with zero idle server cost.",
+                "lineByLine": [
+                  "Demonstrates combining the core Serverless Compute (AWS Lambda) pattern with verified practice logic.",
+                  "Avoids pitfall: Putting secrets directly in code instead of SSM Parameter Store / Secrets Manager.",
+                  "Applies best practice cleanly: Keep Lambda deployment packages lean for fast cold starts."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Serverless Compute (AWS Lambda) in day-to-day AWS Cloud development",
+              "Provisioning reproducible cloud infrastructure safely using declarative config and least-privilege IAM",
+              "Deploying scalable web apps, storage buckets, and serverless handlers with cost-aware defaults"
+            ],
+            "commonErrors": [
+              "Putting secrets directly in code instead of SSM Parameter Store / Secrets Manager.",
+              "Forgetting to re-test Serverless Compute (AWS Lambda) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Keep Lambda deployment packages lean for fast cold starts.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Serverless Compute (AWS Lambda) syntax with defensive checks, you make your AWS Cloud code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In AWS Cloud (Serverless Compute (AWS Lambda)), which practice should you follow to avoid common mistakes?",
+            "solution": "API Gateway / Lambda Function URL"
           }
         ],
         "practicalTask": {
@@ -12597,6 +20427,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "API Gateway & DynamoDB Serverless Stack lets you build ultra-fast single-digit-ms nosql serverless apis in AWS Cloud. Key rule to remember: Design Partition/Sort keys around exact access patterns.",
             "practice": "Difference between DynamoDB Query and Scan?",
             "solution": "Query targets specific Partition Key efficiently; Scan reads every item in the table."
+          },
+          {
+            "title": "API Gateway & DynamoDB Serverless Stack: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind API Gateway & DynamoDB Serverless Stack. Here you practice applying API Gateway & DynamoDB Serverless Stack reliably in AWS Cloud, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real AWS Cloud projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (API Gateway & DynamoDB Serverless Stack) in this module",
+              "Basic familiarity with running or testing AWS Cloud snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `// DynamoDB: Partition Key (PK) + Sort Key (SK) for O(1) lookups`.",
+              "Inspect the typical pitfall developers hit here: Using expensive DynamoDB Scan operations across huge tables instead of Query.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "// DynamoDB: Partition Key (PK) + Sort Key (SK) for O(1) lookups",
+            "examples": [
+              {
+                "title": "Applied API Gateway & DynamoDB Serverless Stack & Verification in AWS Cloud",
+                "lang": "AWS Cloud",
+                "code": "// DynamoDB: Partition Key (PK) + Sort Key (SK) for O(1) lookups\nconsole.log('Pay-per-request On-Demand billing fits spiky student/startup apps');\n\n// Applied check from practice:\nQuery targets specific Partition Key efficiently; Scan reads every item in the table.",
+                "output": "Pay-per-request On-Demand billing fits spiky student/startup apps",
+                "lineByLine": [
+                  "Demonstrates combining the core API Gateway & DynamoDB Serverless Stack pattern with verified practice logic.",
+                  "Avoids pitfall: Using expensive DynamoDB Scan operations across huge tables instead of Query.",
+                  "Applies best practice cleanly: Design Partition/Sort keys around exact access patterns."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying API Gateway & DynamoDB Serverless Stack in day-to-day AWS Cloud development",
+              "Provisioning reproducible cloud infrastructure safely using declarative config and least-privilege IAM",
+              "Deploying scalable web apps, storage buckets, and serverless handlers with cost-aware defaults"
+            ],
+            "commonErrors": [
+              "Using expensive DynamoDB Scan operations across huge tables instead of Query.",
+              "Forgetting to re-test API Gateway & DynamoDB Serverless Stack behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Design Partition/Sort keys around exact access patterns.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean API Gateway & DynamoDB Serverless Stack syntax with defensive checks, you make your AWS Cloud code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In AWS Cloud (API Gateway & DynamoDB Serverless Stack), which practice should you follow to avoid common mistakes?",
+            "solution": "Query targets specific Partition Key efficiently; Scan reads every item in the table."
           }
         ],
         "practicalTask": {
@@ -12664,6 +20539,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Managed Relational Databases (Amazon RDS) lets you run postgresql/mysql with automated backups and multi-az failover in AWS Cloud. Key rule to remember: Use RDS Proxy for serverless Lambda functions connecting to Postgres.",
             "practice": "Feature providing automatic standby failover in RDS?",
+            "solution": "Multi-AZ deployment"
+          },
+          {
+            "title": "Managed Relational Databases (Amazon RDS): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Managed Relational Databases (Amazon RDS). Here you practice applying Managed Relational Databases (Amazon RDS) reliably in AWS Cloud, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real AWS Cloud projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Managed Relational Databases (Amazon RDS)) in this module",
+              "Basic familiarity with running or testing AWS Cloud snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `console.log('Enable automated backups + Multi-AZ + private subnet for RDS');`.",
+              "Inspect the typical pitfall developers hit here: Turning off automated backups or skipping encryption at rest. Fix: Use RDS Proxy for serverless Lambda functions connecting to Postgres.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "console.log('Enable automated backups + Multi-AZ + private subnet for RDS');",
+            "examples": [
+              {
+                "title": "Applied Managed Relational Databases (Amazon RDS) & Verification in AWS Cloud",
+                "lang": "AWS Cloud",
+                "code": "console.log('Enable automated backups + Multi-AZ + private subnet for RDS');\n// Key takeaway verified: Multi-AZ deployment",
+                "output": "Enable automated backups + Multi-AZ + private subnet for RDS",
+                "lineByLine": [
+                  "Demonstrates combining the core Managed Relational Databases (Amazon RDS) pattern with verified practice logic.",
+                  "Avoids pitfall: Turning off automated backups or skipping encryption at rest. Fix: Use RDS Proxy for serverless Lambda functions connecting to Postgres.",
+                  "Applies best practice cleanly: Use RDS Proxy for serverless Lambda functions connecting to Postgres."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Managed Relational Databases (Amazon RDS) in day-to-day AWS Cloud development",
+              "Provisioning reproducible cloud infrastructure safely using declarative config and least-privilege IAM",
+              "Deploying scalable web apps, storage buckets, and serverless handlers with cost-aware defaults"
+            ],
+            "commonErrors": [
+              "Turning off automated backups or skipping encryption at rest. Fix: Use RDS Proxy for serverless Lambda functions connecting to Postgres.",
+              "Forgetting to re-test Managed Relational Databases (Amazon RDS) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use RDS Proxy for serverless Lambda functions connecting to Postgres.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Managed Relational Databases (Amazon RDS) syntax with defensive checks, you make your AWS Cloud code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In AWS Cloud (Managed Relational Databases (Amazon RDS)), which practice should you follow to avoid common mistakes?",
             "solution": "Multi-AZ deployment"
           }
         ],
@@ -12733,6 +20653,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Containers on AWS (ECS Fargate & ECR) lets you run docker containers without managing underlying ec2 servers in AWS Cloud. Key rule to remember: Scan ECR images automatically on push for vulnerabilities.",
             "practice": "Private AWS Docker image registry service?",
             "solution": "Amazon ECR"
+          },
+          {
+            "title": "Containers on AWS (ECS Fargate & ECR): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Containers on AWS (ECS Fargate & ECR). Here you practice applying Containers on AWS (ECS Fargate & ECR) reliably in AWS Cloud, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real AWS Cloud projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Containers on AWS (ECS Fargate & ECR)) in this module",
+              "Basic familiarity with running or testing AWS Cloud snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `console.log('Push image to ECR -> Run Tasks on serverless ECS Fargate');`.",
+              "Inspect the typical pitfall developers hit here: Spinning up complex EKS clusters when simple ECS Fargate fits cleanly. Fix: Scan ECR images automatically on push for vulnerabilities.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "console.log('Push image to ECR -> Run Tasks on serverless ECS Fargate');",
+            "examples": [
+              {
+                "title": "Applied Containers on AWS (ECS Fargate & ECR) & Verification in AWS Cloud",
+                "lang": "AWS Cloud",
+                "code": "console.log('Push image to ECR -> Run Tasks on serverless ECS Fargate');\n// Key takeaway verified: Amazon ECR",
+                "output": "Push image to ECR -> Run Tasks on serverless ECS Fargate",
+                "lineByLine": [
+                  "Demonstrates combining the core Containers on AWS (ECS Fargate & ECR) pattern with verified practice logic.",
+                  "Avoids pitfall: Spinning up complex EKS clusters when simple ECS Fargate fits cleanly. Fix: Scan ECR images automatically on push for vulnerabilities.",
+                  "Applies best practice cleanly: Scan ECR images automatically on push for vulnerabilities."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Containers on AWS (ECS Fargate & ECR) in day-to-day AWS Cloud development",
+              "Provisioning reproducible cloud infrastructure safely using declarative config and least-privilege IAM",
+              "Deploying scalable web apps, storage buckets, and serverless handlers with cost-aware defaults"
+            ],
+            "commonErrors": [
+              "Spinning up complex EKS clusters when simple ECS Fargate fits cleanly. Fix: Scan ECR images automatically on push for vulnerabilities.",
+              "Forgetting to re-test Containers on AWS (ECS Fargate & ECR) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Scan ECR images automatically on push for vulnerabilities.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Containers on AWS (ECS Fargate & ECR) syntax with defensive checks, you make your AWS Cloud code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In AWS Cloud (Containers on AWS (ECS Fargate & ECR)), which practice should you follow to avoid common mistakes?",
+            "solution": "Amazon ECR"
           }
         ],
         "practicalTask": {
@@ -12800,6 +20765,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Queues & Event-Driven Decoupling (SQS & SNS) lets you buffer traffic spikes and process slow work asynchronously in AWS Cloud. Key rule to remember: Configure a Dead-Letter Queue (DLQ) for failed messages.",
             "practice": "SQS vs SNS?",
+            "solution": "SQS is a pull-based message queue; SNS is push-based pub/sub fan-out."
+          },
+          {
+            "title": "Queues & Event-Driven Decoupling (SQS & SNS): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Queues & Event-Driven Decoupling (SQS & SNS). Here you practice applying Queues & Event-Driven Decoupling (SQS & SNS) reliably in AWS Cloud, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real AWS Cloud projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Queues & Event-Driven Decoupling (SQS & SNS)) in this module",
+              "Basic familiarity with running or testing AWS Cloud snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `console.log('API -> SQS Queue -> Worker Lambda/ECS');`.",
+              "Inspect the typical pitfall developers hit here: Calling slow external webhooks synchronously inside user checkout requests. Fix: Configure a Dead-Letter Queue (DLQ) for failed messages.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "console.log('API -> SQS Queue -> Worker Lambda/ECS');",
+            "examples": [
+              {
+                "title": "Applied Queues & Event-Driven Decoupling (SQS & SNS) & Verification in AWS Cloud",
+                "lang": "AWS Cloud",
+                "code": "console.log('API -> SQS Queue -> Worker Lambda/ECS');\n\n// Applied check from practice:\nSQS is a pull-based message queue; SNS is push-based pub/sub fan-out.",
+                "output": "API -> SQS Queue -> Worker Lambda/ECS",
+                "lineByLine": [
+                  "Demonstrates combining the core Queues & Event-Driven Decoupling (SQS & SNS) pattern with verified practice logic.",
+                  "Avoids pitfall: Calling slow external webhooks synchronously inside user checkout requests. Fix: Configure a Dead-Letter Queue (DLQ) for failed messages.",
+                  "Applies best practice cleanly: Configure a Dead-Letter Queue (DLQ) for failed messages."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Queues & Event-Driven Decoupling (SQS & SNS) in day-to-day AWS Cloud development",
+              "Provisioning reproducible cloud infrastructure safely using declarative config and least-privilege IAM",
+              "Deploying scalable web apps, storage buckets, and serverless handlers with cost-aware defaults"
+            ],
+            "commonErrors": [
+              "Calling slow external webhooks synchronously inside user checkout requests. Fix: Configure a Dead-Letter Queue (DLQ) for failed messages.",
+              "Forgetting to re-test Queues & Event-Driven Decoupling (SQS & SNS) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Configure a Dead-Letter Queue (DLQ) for failed messages.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Queues & Event-Driven Decoupling (SQS & SNS) syntax with defensive checks, you make your AWS Cloud code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In AWS Cloud (Queues & Event-Driven Decoupling (SQS & SNS)), which practice should you follow to avoid common mistakes?",
             "solution": "SQS is a pull-based message queue; SNS is push-based pub/sub fan-out."
           }
         ],
@@ -12869,6 +20879,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Observability: CloudWatch Logs, Metrics & Alarms lets you monitor latency, 5xx errors, and set proactive alerts in AWS Cloud. Key rule to remember: Set 14–30 day log retention on dev CloudWatch Log Groups.",
             "practice": "Service analyzing CloudWatch logs with SQL-like queries?",
             "solution": "CloudWatch Logs Insights"
+          },
+          {
+            "title": "Observability: CloudWatch Logs, Metrics & Alarms: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Observability: CloudWatch Logs, Metrics & Alarms. Here you practice applying Observability: CloudWatch Logs, Metrics & Alarms reliably in AWS Cloud, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real AWS Cloud projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Observability: CloudWatch Logs, Metrics & Alarms) in this module",
+              "Basic familiarity with running or testing AWS Cloud snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `console.log('Structured JSON logs in CloudWatch enable fast Logs Insights queries');`.",
+              "Inspect the typical pitfall developers hit here: Setting no log retention policy (logs pile up forever costing storage!). Fix: Set 14–30 day log retention on dev CloudWatch Log Groups.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "console.log('Structured JSON logs in CloudWatch enable fast Logs Insights queries');",
+            "examples": [
+              {
+                "title": "Applied Observability: CloudWatch Logs, Metrics & Alarms & Verification in AWS Cloud",
+                "lang": "AWS Cloud",
+                "code": "console.log('Structured JSON logs in CloudWatch enable fast Logs Insights queries');\n// Key takeaway verified: CloudWatch Logs Insights",
+                "output": "Structured JSON logs in CloudWatch enable fast Logs Insights queries",
+                "lineByLine": [
+                  "Demonstrates combining the core Observability: CloudWatch Logs, Metrics & Alarms pattern with verified practice logic.",
+                  "Avoids pitfall: Setting no log retention policy (logs pile up forever costing storage!). Fix: Set 14–30 day log retention on dev CloudWatch Log Groups.",
+                  "Applies best practice cleanly: Set 14–30 day log retention on dev CloudWatch Log Groups."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Observability: CloudWatch Logs, Metrics & Alarms in day-to-day AWS Cloud development",
+              "Provisioning reproducible cloud infrastructure safely using declarative config and least-privilege IAM",
+              "Deploying scalable web apps, storage buckets, and serverless handlers with cost-aware defaults"
+            ],
+            "commonErrors": [
+              "Setting no log retention policy (logs pile up forever costing storage!). Fix: Set 14–30 day log retention on dev CloudWatch Log Groups.",
+              "Forgetting to re-test Observability: CloudWatch Logs, Metrics & Alarms behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Set 14–30 day log retention on dev CloudWatch Log Groups.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Observability: CloudWatch Logs, Metrics & Alarms syntax with defensive checks, you make your AWS Cloud code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In AWS Cloud (Observability: CloudWatch Logs, Metrics & Alarms), which practice should you follow to avoid common mistakes?",
+            "solution": "CloudWatch Logs Insights"
           }
         ],
         "practicalTask": {
@@ -12936,6 +20991,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Infrastructure as Code & Well-Architected lets you deploy repeatable aws stacks via terraform/cdk/sam, never manual clicks in AWS Cloud. Key rule to remember: Tag every resource with Project and Environment for cost tracking.",
             "practice": "Tooling natively generating AWS CloudFormation from TypeScript/Python?",
+            "solution": "AWS CDK (or SAM / Terraform)"
+          },
+          {
+            "title": "Infrastructure as Code & Well-Architected: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Infrastructure as Code & Well-Architected. Here you practice applying Infrastructure as Code & Well-Architected reliably in AWS Cloud, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real AWS Cloud projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Infrastructure as Code & Well-Architected) in this module",
+              "Basic familiarity with running or testing AWS Cloud snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `console.log('Security, Reliability, Performance, Cost, Operational Excellence, Sustainability');`.",
+              "Inspect the typical pitfall developers hit here: Leaving unmonitored manual resources running after testing. Fix: Tag every resource with Project and Environment for cost tracking.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "console.log('Security, Reliability, Performance, Cost, Operational Excellence, Sustainability');",
+            "examples": [
+              {
+                "title": "Applied Infrastructure as Code & Well-Architected & Verification in AWS Cloud",
+                "lang": "AWS Cloud",
+                "code": "console.log('Security, Reliability, Performance, Cost, Operational Excellence, Sustainability');\n\n// Applied check from practice:\nAWS CDK (or SAM / Terraform)",
+                "output": "Security, Reliability, Performance, Cost, Operational Excellence, Sustainability",
+                "lineByLine": [
+                  "Demonstrates combining the core Infrastructure as Code & Well-Architected pattern with verified practice logic.",
+                  "Avoids pitfall: Leaving unmonitored manual resources running after testing. Fix: Tag every resource with Project and Environment for cost tracking.",
+                  "Applies best practice cleanly: Tag every resource with Project and Environment for cost tracking."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Infrastructure as Code & Well-Architected in day-to-day AWS Cloud development",
+              "Provisioning reproducible cloud infrastructure safely using declarative config and least-privilege IAM",
+              "Deploying scalable web apps, storage buckets, and serverless handlers with cost-aware defaults"
+            ],
+            "commonErrors": [
+              "Leaving unmonitored manual resources running after testing. Fix: Tag every resource with Project and Environment for cost tracking.",
+              "Forgetting to re-test Infrastructure as Code & Well-Architected behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Tag every resource with Project and Environment for cost tracking.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Infrastructure as Code & Well-Architected syntax with defensive checks, you make your AWS Cloud code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In AWS Cloud (Infrastructure as Code & Well-Architected), which practice should you follow to avoid common mistakes?",
             "solution": "AWS CDK (or SAM / Terraform)"
           }
         ],
@@ -13052,6 +21152,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "What is Git & Local Initialization lets you track every file snapshot cleanly in .git history in Git & GitHub. Key rule to remember: Check `git status` before running adds/commits.",
             "practice": "Command checking current modified and untracked files?",
             "solution": "git status"
+          },
+          {
+            "title": "What is Git & Local Initialization: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind What is Git & Local Initialization. Here you practice applying What is Git & Local Initialization reliably in Git & GitHub, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Git & GitHub projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (What is Git & Local Initialization) in this module",
+              "Basic familiarity with running or testing Git & GitHub snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `git init`.",
+              "Inspect the typical pitfall developers hit here: Initializing git inside your whole User/Desktop folder by mistake. Fix: Check `git status` before running adds/commits.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "git init",
+            "examples": [
+              {
+                "title": "Applied What is Git & Local Initialization & Verification in Git & GitHub",
+                "lang": "Git & GitHub",
+                "code": "git init\ngit config --global user.name \"Asha\"\ngit config --global user.email \"asha@example.com\"\n# Key takeaway verified: git status",
+                "output": "Initializes local repository with author identity configured.",
+                "lineByLine": [
+                  "Demonstrates combining the core What is Git & Local Initialization pattern with verified practice logic.",
+                  "Avoids pitfall: Initializing git inside your whole User/Desktop folder by mistake. Fix: Check `git status` before running adds/commits.",
+                  "Applies best practice cleanly: Check `git status` before running adds/commits."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying What is Git & Local Initialization in day-to-day Git & GitHub development",
+              "Packaging applications cleanly inside reproducible containers and automated CI/CD workflows",
+              "Managing branches, configuration manifests, and server services without manual fragile edits"
+            ],
+            "commonErrors": [
+              "Initializing git inside your whole User/Desktop folder by mistake. Fix: Check `git status` before running adds/commits.",
+              "Forgetting to re-test What is Git & Local Initialization behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Check `git status` before running adds/commits.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean What is Git & Local Initialization syntax with defensive checks, you make your Git & GitHub code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Git & GitHub (What is Git & Local Initialization), which practice should you follow to avoid common mistakes?",
+            "solution": "git status"
           }
         ],
         "practicalTask": {
@@ -13120,6 +21265,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Working Tree, Staging Area & Commits lets you understand the 3-stage git flow: edit -> git add -> git commit in Git & GitHub. Key rule to remember: Review staged diff with `git diff --staged` before committing.",
             "practice": "Command showing exact changes already staged for commit?",
+            "solution": "git diff --staged"
+          },
+          {
+            "title": "Working Tree, Staging Area & Commits: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Working Tree, Staging Area & Commits. Here you practice applying Working Tree, Staging Area & Commits reliably in Git & GitHub, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Git & GitHub projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Working Tree, Staging Area & Commits) in this module",
+              "Basic familiarity with running or testing Git & GitHub snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `git add index.html`.",
+              "Inspect the typical pitfall developers hit here: Running `git add . && git commit -m 'fix'` dumping 20 unrelated files and secrets. Fix: Review staged diff with `git diff --staged` before committing.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "git add index.html",
+            "examples": [
+              {
+                "title": "Applied Working Tree, Staging Area & Commits & Verification in Git & GitHub",
+                "lang": "Git & GitHub",
+                "code": "git add index.html\ngit commit -m \"Add responsive hero section\"\n# Key takeaway verified: git diff --staged",
+                "output": "Creates a clean atomic commit snapshot.",
+                "lineByLine": [
+                  "Demonstrates combining the core Working Tree, Staging Area & Commits pattern with verified practice logic.",
+                  "Avoids pitfall: Running `git add . && git commit -m 'fix'` dumping 20 unrelated files and secrets. Fix: Review staged diff with `git diff --staged` before committing.",
+                  "Applies best practice cleanly: Review staged diff with `git diff --staged` before committing."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Working Tree, Staging Area & Commits in day-to-day Git & GitHub development",
+              "Packaging applications cleanly inside reproducible containers and automated CI/CD workflows",
+              "Managing branches, configuration manifests, and server services without manual fragile edits"
+            ],
+            "commonErrors": [
+              "Running `git add . && git commit -m 'fix'` dumping 20 unrelated files and secrets. Fix: Review staged diff with `git diff --staged` before committing.",
+              "Forgetting to re-test Working Tree, Staging Area & Commits behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Review staged diff with `git diff --staged` before committing.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Working Tree, Staging Area & Commits syntax with defensive checks, you make your Git & GitHub code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Git & GitHub (Working Tree, Staging Area & Commits), which practice should you follow to avoid common mistakes?",
             "solution": "git diff --staged"
           }
         ],
@@ -13193,6 +21383,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": ".gitignore & Protecting Secrets lets you keep node_modules, .env, venv/, and os junk out of git forever in Git & GitHub. Key rule to remember: Always create .gitignore before your very first commit.",
             "practice": "Command untrack a file already committed without deleting it locally?",
             "solution": "git rm --cached <file>"
+          },
+          {
+            "title": ".gitignore & Protecting Secrets: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind .gitignore & Protecting Secrets. Here you practice applying .gitignore & Protecting Secrets reliably in Git & GitHub, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Git & GitHub projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (.gitignore & Protecting Secrets) in this module",
+              "Basic familiarity with running or testing Git & GitHub snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `# .gitignore`.",
+              "Inspect the typical pitfall developers hit here: Creating .gitignore AFTER committing node_modules/ (must also run `git rm -r --cached node_modules`). Fix: Always create .gitignore before your very first commit.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "# .gitignore",
+            "examples": [
+              {
+                "title": "Applied .gitignore & Protecting Secrets & Verification in Git & GitHub",
+                "lang": "Git & GitHub",
+                "code": "# .gitignore\nnode_modules/\n.env\nvenv/\n.DS_Store\n\n# Applied check from practice:\ngit rm --cached <file>",
+                "output": "Prevents sensitive or generated files from ever entering commits.",
+                "lineByLine": [
+                  "Demonstrates combining the core .gitignore & Protecting Secrets pattern with verified practice logic.",
+                  "Avoids pitfall: Creating .gitignore AFTER committing node_modules/ (must also run `git rm -r --cached node_modules`). Fix: Always create .gitignore before your very first commit.",
+                  "Applies best practice cleanly: Always create .gitignore before your very first commit."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying .gitignore & Protecting Secrets in day-to-day Git & GitHub development",
+              "Packaging applications cleanly inside reproducible containers and automated CI/CD workflows",
+              "Managing branches, configuration manifests, and server services without manual fragile edits"
+            ],
+            "commonErrors": [
+              "Creating .gitignore AFTER committing node_modules/ (must also run `git rm -r --cached node_modules`). Fix: Always create .gitignore before your very first commit.",
+              "Forgetting to re-test .gitignore & Protecting Secrets behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Always create .gitignore before your very first commit.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean .gitignore & Protecting Secrets syntax with defensive checks, you make your Git & GitHub code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Git & GitHub (.gitignore & Protecting Secrets), which practice should you follow to avoid common mistakes?",
+            "solution": "git rm --cached <file>"
           }
         ],
         "practicalTask": {
@@ -13261,6 +21496,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Inspecting History (git log & git show) lets you search commits cleanly with --oneline --graph in Git & GitHub. Key rule to remember: Write imperative commit titles like 'Fix mobile navbar overflow'.",
             "practice": "Flag showing concise 1-line-per-commit history?",
             "solution": "--oneline"
+          },
+          {
+            "title": "Inspecting History (git log & git show): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Inspecting History (git log & git show). Here you practice applying Inspecting History (git log & git show) reliably in Git & GitHub, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Git & GitHub projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Inspecting History (git log & git show)) in this module",
+              "Basic familiarity with running or testing Git & GitHub snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `git log -n 5 --oneline --graph --decorate`.",
+              "Inspect the typical pitfall developers hit here: Writing vague commit messages like 'update', 'asdf', or 'final2'. Fix: Write imperative commit titles like 'Fix mobile navbar overflow'.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "git log -n 5 --oneline --graph --decorate",
+            "examples": [
+              {
+                "title": "Applied Inspecting History (git log & git show) & Verification in Git & GitHub",
+                "lang": "Git & GitHub",
+                "code": "git log -n 5 --oneline --graph --decorate\n# Key takeaway verified: --oneline",
+                "output": "Shows concise commit graph, branches, and messages.",
+                "lineByLine": [
+                  "Demonstrates combining the core Inspecting History (git log & git show) pattern with verified practice logic.",
+                  "Avoids pitfall: Writing vague commit messages like 'update', 'asdf', or 'final2'. Fix: Write imperative commit titles like 'Fix mobile navbar overflow'.",
+                  "Applies best practice cleanly: Write imperative commit titles like 'Fix mobile navbar overflow'."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Inspecting History (git log & git show) in day-to-day Git & GitHub development",
+              "Packaging applications cleanly inside reproducible containers and automated CI/CD workflows",
+              "Managing branches, configuration manifests, and server services without manual fragile edits"
+            ],
+            "commonErrors": [
+              "Writing vague commit messages like 'update', 'asdf', or 'final2'. Fix: Write imperative commit titles like 'Fix mobile navbar overflow'.",
+              "Forgetting to re-test Inspecting History (git log & git show) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Write imperative commit titles like 'Fix mobile navbar overflow'.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Inspecting History (git log & git show) syntax with defensive checks, you make your Git & GitHub code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Git & GitHub (Inspecting History (git log & git show)), which practice should you follow to avoid common mistakes?",
+            "solution": "--oneline"
           }
         ],
         "practicalTask": {
@@ -13327,6 +21607,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Branch -> Commit -> Push -> Pull Request keeps repositories clean and collaborative.",
             "practice": "Which command shows unstaged line-by-line changes in your working tree?",
+            "solution": "git diff"
+          },
+          {
+            "title": "Branching & Switching Safely: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Daily Git Workflow & Branching. Here you practice applying Branching & Switching Safely reliably in Git & GitHub, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Git & GitHub projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Daily Git Workflow & Branching) in this module",
+              "Basic familiarity with running or testing Git & GitHub snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `git switch -c feat/search`.",
+              "Inspect the typical pitfall developers hit here: Committing .env or API keys—even deleting them in a later commit leaves them in git history!. Fix: Pull latest main before starting a new branch; keep commits small and focused.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "git switch -c feat/search\ngit add .\ngit commit -m \"Add live technology search\"\ngit push -u origin feat/search",
+            "examples": [
+              {
+                "title": "Applied Branching & Switching Safely & Verification in Git & GitHub",
+                "lang": "Git & GitHub",
+                "code": "git status\ngit switch -c fix/broken-link\n# edit index.html\ngit diff\ngit add index.html\ngit commit -m \"Fix broken course link in catalog\"\ngit push -u origin fix/broken-link\n# Key takeaway verified: git diff",
+                "output": "[fix/broken-link a1b2c3d] Fix broken course link in catalog\n 1 file changed, 2 insertions(+), 2 deletions(-)",
+                "lineByLine": [
+                  "Demonstrates combining the core Daily Git Workflow & Branching pattern with verified practice logic.",
+                  "Avoids pitfall: Committing .env or API keys—even deleting them in a later commit leaves them in git history!. Fix: Pull latest main before starting a new branch; keep commits small and focused.",
+                  "Applies best practice cleanly: Pull latest main before starting a new branch; keep commits small and focused."
+                ]
+              }
+            ],
+            "useCases": [
+              "Every software team",
+              "Open-source contributions",
+              "Hosting portfolios via GitHub Pages"
+            ],
+            "commonErrors": [
+              "Committing .env or API keys—even deleting them in a later commit leaves them in git history!. Fix: Pull latest main before starting a new branch; keep commits small and focused.",
+              "Forgetting to re-test Branching & Switching Safely behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Pull latest main before starting a new branch; keep commits small and focused.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Branching & Switching Safely syntax with defensive checks, you make your Git & GitHub code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Git & GitHub (Branching & Switching Safely), which practice should you follow to avoid common mistakes?",
             "solution": "git diff"
           }
         ],
@@ -13396,6 +21721,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Merging vs Rebasing lets you combine branches cleanly and understand linear vs merge history in Git & GitHub. Key rule to remember: Use `git pull --rebase` on your own local unpushed feature work if desired.",
             "practice": "Golden rule of git rebase?",
+            "solution": "Never rebase shared/public branches others have pulled."
+          },
+          {
+            "title": "Merging vs Rebasing: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Merging vs Rebasing. Here you practice applying Merging vs Rebasing reliably in Git & GitHub, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Git & GitHub projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Merging vs Rebasing) in this module",
+              "Basic familiarity with running or testing Git & GitHub snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `git switch main`.",
+              "Inspect the typical pitfall developers hit here: Rebasing main after pushing publicly and force-pushing over teammates' commits. Fix: Use `git pull --rebase` on your own local unpushed feature work if desired.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "git switch main",
+            "examples": [
+              {
+                "title": "Applied Merging vs Rebasing & Verification in Git & GitHub",
+                "lang": "Git & GitHub",
+                "code": "git switch main\ngit merge feat/search\n# Key takeaway verified: Never rebase shared/public branches others have pulled.",
+                "output": "Integrates feat/search commits onto main.",
+                "lineByLine": [
+                  "Demonstrates combining the core Merging vs Rebasing pattern with verified practice logic.",
+                  "Avoids pitfall: Rebasing main after pushing publicly and force-pushing over teammates' commits. Fix: Use `git pull --rebase` on your own local unpushed feature work if desired.",
+                  "Applies best practice cleanly: Use `git pull --rebase` on your own local unpushed feature work if desired."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Merging vs Rebasing in day-to-day Git & GitHub development",
+              "Packaging applications cleanly inside reproducible containers and automated CI/CD workflows",
+              "Managing branches, configuration manifests, and server services without manual fragile edits"
+            ],
+            "commonErrors": [
+              "Rebasing main after pushing publicly and force-pushing over teammates' commits. Fix: Use `git pull --rebase` on your own local unpushed feature work if desired.",
+              "Forgetting to re-test Merging vs Rebasing behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use `git pull --rebase` on your own local unpushed feature work if desired.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Merging vs Rebasing syntax with defensive checks, you make your Git & GitHub code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Git & GitHub (Merging vs Rebasing), which practice should you follow to avoid common mistakes?",
             "solution": "Never rebase shared/public branches others have pulled."
           }
         ],
@@ -13467,6 +21837,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Resolving Merge Conflicts Calmly lets you understand conflict markers <<<<<<<, =======, >>>>>>> in Git & GitHub. Key rule to remember: Run your tests after resolving any merge conflict.",
             "practice": "How do you abort a messy merge mid-way?",
             "solution": "git merge --abort"
+          },
+          {
+            "title": "Resolving Merge Conflicts Calmly: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Resolving Merge Conflicts Calmly. Here you practice applying Resolving Merge Conflicts Calmly reliably in Git & GitHub, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Git & GitHub projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Resolving Merge Conflicts Calmly) in this module",
+              "Basic familiarity with running or testing Git & GitHub snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `// 1. Open conflicted file`.",
+              "Inspect the typical pitfall developers hit here: Committing files with literal `<<<<<<< HEAD` markers still inside!. Fix: Run your tests after resolving any merge conflict.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "// 1. Open conflicted file",
+            "examples": [
+              {
+                "title": "Applied Resolving Merge Conflicts Calmly & Verification in Git & GitHub",
+                "lang": "Git & GitHub",
+                "code": "// 1. Open conflicted file\n// 2. Keep desired code and remove <<<, ===, >>> markers\n// 3. git add <file> && git commit\n# Key takeaway verified: git merge --abort",
+                "output": "Completes the merge cleanly with zero broken markers left behind.",
+                "lineByLine": [
+                  "Demonstrates combining the core Resolving Merge Conflicts Calmly pattern with verified practice logic.",
+                  "Avoids pitfall: Committing files with literal `<<<<<<< HEAD` markers still inside!. Fix: Run your tests after resolving any merge conflict.",
+                  "Applies best practice cleanly: Run your tests after resolving any merge conflict."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Resolving Merge Conflicts Calmly in day-to-day Git & GitHub development",
+              "Packaging applications cleanly inside reproducible containers and automated CI/CD workflows",
+              "Managing branches, configuration manifests, and server services without manual fragile edits"
+            ],
+            "commonErrors": [
+              "Committing files with literal `<<<<<<< HEAD` markers still inside!. Fix: Run your tests after resolving any merge conflict.",
+              "Forgetting to re-test Resolving Merge Conflicts Calmly behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Run your tests after resolving any merge conflict.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Resolving Merge Conflicts Calmly syntax with defensive checks, you make your Git & GitHub code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Git & GitHub (Resolving Merge Conflicts Calmly), which practice should you follow to avoid common mistakes?",
+            "solution": "git merge --abort"
           }
         ],
         "practicalTask": {
@@ -13535,6 +21950,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Undoing Mistakes Safely (restore, revert, reset) lets you undo unstaged edits with git restore and public commits with git revert in Git & GitHub. Key rule to remember: Prefer `git revert` for commits already pushed to GitHub.",
             "practice": "Safe undo command for commits already pushed to GitHub?",
+            "solution": "git revert <sha>"
+          },
+          {
+            "title": "Undoing Mistakes Safely (restore, revert, reset): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Undoing Mistakes Safely (restore, revert, reset). Here you practice applying Undoing Mistakes Safely (restore, revert, reset) reliably in Git & GitHub, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Git & GitHub projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Undoing Mistakes Safely (restore, revert, reset)) in this module",
+              "Basic familiarity with running or testing Git & GitHub snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `git restore file.js        # discard unstaged local edits`.",
+              "Inspect the typical pitfall developers hit here: Running `git reset --hard` blindly and losing hours of unsaved edits. Fix: Prefer `git revert` for commits already pushed to GitHub.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "git restore file.js        # discard unstaged local edits",
+            "examples": [
+              {
+                "title": "Applied Undoing Mistakes Safely (restore, revert, reset) & Verification in Git & GitHub",
+                "lang": "Git & GitHub",
+                "code": "git restore file.js        # discard unstaged local edits\ngit revert a1b2c3d         # safe undo on pushed branch\n\n# Applied check from practice:\ngit revert <sha>",
+                "output": "revert creates a new inverse commit without rewriting shared history.",
+                "lineByLine": [
+                  "Demonstrates combining the core Undoing Mistakes Safely (restore, revert, reset) pattern with verified practice logic.",
+                  "Avoids pitfall: Running `git reset --hard` blindly and losing hours of unsaved edits. Fix: Prefer `git revert` for commits already pushed to GitHub.",
+                  "Applies best practice cleanly: Prefer `git revert` for commits already pushed to GitHub."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Undoing Mistakes Safely (restore, revert, reset) in day-to-day Git & GitHub development",
+              "Packaging applications cleanly inside reproducible containers and automated CI/CD workflows",
+              "Managing branches, configuration manifests, and server services without manual fragile edits"
+            ],
+            "commonErrors": [
+              "Running `git reset --hard` blindly and losing hours of unsaved edits. Fix: Prefer `git revert` for commits already pushed to GitHub.",
+              "Forgetting to re-test Undoing Mistakes Safely (restore, revert, reset) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Prefer `git revert` for commits already pushed to GitHub.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Undoing Mistakes Safely (restore, revert, reset) syntax with defensive checks, you make your Git & GitHub code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Git & GitHub (Undoing Mistakes Safely (restore, revert, reset)), which practice should you follow to avoid common mistakes?",
             "solution": "git revert <sha>"
           }
         ],
@@ -13606,6 +22066,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Stashing Temporary Work (git stash) lets you switch branches cleanly mid-task without committing half-done code in Git & GitHub. Key rule to remember: Use `git stash list` to inspect saved stashes.",
             "practice": "Restore and remove the most recent stash?",
             "solution": "git stash pop"
+          },
+          {
+            "title": "Stashing Temporary Work (git stash): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Stashing Temporary Work (git stash). Here you practice applying Stashing Temporary Work (git stash) reliably in Git & GitHub, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Git & GitHub projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Stashing Temporary Work (git stash)) in this module",
+              "Basic familiarity with running or testing Git & GitHub snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `git stash push -m \"wip search\"`.",
+              "Inspect the typical pitfall developers hit here: Forgetting you have 10 old forgotten stashes piled up. Fix: Use `git stash list` to inspect saved stashes.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "git stash push -m \"wip search\"",
+            "examples": [
+              {
+                "title": "Applied Stashing Temporary Work (git stash) & Verification in Git & GitHub",
+                "lang": "Git & GitHub",
+                "code": "git stash push -m \"wip search\"\n# switch branch, fix bug, switch back\ngit stash pop\n# Key takeaway verified: git stash pop",
+                "output": "Saves and restores uncommitted changes cleanly.",
+                "lineByLine": [
+                  "Demonstrates combining the core Stashing Temporary Work (git stash) pattern with verified practice logic.",
+                  "Avoids pitfall: Forgetting you have 10 old forgotten stashes piled up. Fix: Use `git stash list` to inspect saved stashes.",
+                  "Applies best practice cleanly: Use `git stash list` to inspect saved stashes."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Stashing Temporary Work (git stash) in day-to-day Git & GitHub development",
+              "Packaging applications cleanly inside reproducible containers and automated CI/CD workflows",
+              "Managing branches, configuration manifests, and server services without manual fragile edits"
+            ],
+            "commonErrors": [
+              "Forgetting you have 10 old forgotten stashes piled up. Fix: Use `git stash list` to inspect saved stashes.",
+              "Forgetting to re-test Stashing Temporary Work (git stash) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use `git stash list` to inspect saved stashes.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Stashing Temporary Work (git stash) syntax with defensive checks, you make your Git & GitHub code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Git & GitHub (Stashing Temporary Work (git stash)), which practice should you follow to avoid common mistakes?",
+            "solution": "git stash pop"
           }
         ],
         "practicalTask": {
@@ -13675,6 +22180,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Remotes, Fetch, Pull & Push lets you sync local repos with github using origin, fetch, pull, and push in Git & GitHub. Key rule to remember: Set upstream once with `-u` so future `git push` stays short.",
             "practice": "Safer alternative to git push --force?",
+            "solution": "git push --force-with-lease"
+          },
+          {
+            "title": "Remotes, Fetch, Pull & Push: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Remotes, Fetch, Pull & Push. Here you practice applying Remotes, Fetch, Pull & Push reliably in Git & GitHub, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Git & GitHub projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Remotes, Fetch, Pull & Push) in this module",
+              "Basic familiarity with running or testing Git & GitHub snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `git fetch origin`.",
+              "Inspect the typical pitfall developers hit here: Force-pushing (`git push -f`) to main! (use `--force-with-lease` only on personal PR branches).",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "git fetch origin",
+            "examples": [
+              {
+                "title": "Applied Remotes, Fetch, Pull & Push & Verification in Git & GitHub",
+                "lang": "Git & GitHub",
+                "code": "git fetch origin\ngit pull origin main\ngit push -u origin main\n# Key takeaway verified: git push --force-with-lease",
+                "output": "Downloads remote updates and pushes local branch safely.",
+                "lineByLine": [
+                  "Demonstrates combining the core Remotes, Fetch, Pull & Push pattern with verified practice logic.",
+                  "Avoids pitfall: Force-pushing (`git push -f`) to main! (use `--force-with-lease` only on personal PR branches).",
+                  "Applies best practice cleanly: Set upstream once with `-u` so future `git push` stays short."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Remotes, Fetch, Pull & Push in day-to-day Git & GitHub development",
+              "Packaging applications cleanly inside reproducible containers and automated CI/CD workflows",
+              "Managing branches, configuration manifests, and server services without manual fragile edits"
+            ],
+            "commonErrors": [
+              "Force-pushing (`git push -f`) to main! (use `--force-with-lease` only on personal PR branches).",
+              "Forgetting to re-test Remotes, Fetch, Pull & Push behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Set upstream once with `-u` so future `git push` stays short.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Remotes, Fetch, Pull & Push syntax with defensive checks, you make your Git & GitHub code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Git & GitHub (Remotes, Fetch, Pull & Push), which practice should you follow to avoid common mistakes?",
             "solution": "git push --force-with-lease"
           }
         ],
@@ -13746,6 +22296,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Pull Requests & Code Reviews lets you collaborate cleanly with focused prs, screenshots, and reviews in Git & GitHub. Key rule to remember: Include test results and before/after screenshots in UI PRs.",
             "practice": "Why keep Pull Requests small and focused?",
             "solution": "Easier to review thoroughly, fewer merge conflicts, safer rollbacks."
+          },
+          {
+            "title": "Pull Requests & Code Reviews: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Pull Requests & Code Reviews. Here you practice applying Pull Requests & Code Reviews reliably in Git & GitHub, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Git & GitHub projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Pull Requests & Code Reviews) in this module",
+              "Basic familiarity with running or testing Git & GitHub snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `// 1. Push feature branch`.",
+              "Inspect the typical pitfall developers hit here: Opening massive PRs mixing formatting, refactoring, and 4 unrelated features. Fix: Include test results and before/after screenshots in UI PRs.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "// 1. Push feature branch",
+            "examples": [
+              {
+                "title": "Applied Pull Requests & Code Reviews & Verification in Git & GitHub",
+                "lang": "Git & GitHub",
+                "code": "// 1. Push feature branch\n// 2. Open PR against main\n// 3. Review diff -> Fix comments -> Merge\n# Key takeaway verified: Easier to review thoroughly, fewer merge conflicts, safer rollbacks.",
+                "output": "Catches bugs and spreads knowledge across the team.",
+                "lineByLine": [
+                  "Demonstrates combining the core Pull Requests & Code Reviews pattern with verified practice logic.",
+                  "Avoids pitfall: Opening massive PRs mixing formatting, refactoring, and 4 unrelated features. Fix: Include test results and before/after screenshots in UI PRs.",
+                  "Applies best practice cleanly: Include test results and before/after screenshots in UI PRs."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Pull Requests & Code Reviews in day-to-day Git & GitHub development",
+              "Packaging applications cleanly inside reproducible containers and automated CI/CD workflows",
+              "Managing branches, configuration manifests, and server services without manual fragile edits"
+            ],
+            "commonErrors": [
+              "Opening massive PRs mixing formatting, refactoring, and 4 unrelated features. Fix: Include test results and before/after screenshots in UI PRs.",
+              "Forgetting to re-test Pull Requests & Code Reviews behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Include test results and before/after screenshots in UI PRs.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Pull Requests & Code Reviews syntax with defensive checks, you make your Git & GitHub code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Git & GitHub (Pull Requests & Code Reviews), which practice should you follow to avoid common mistakes?",
+            "solution": "Easier to review thoroughly, fewer merge conflicts, safer rollbacks."
           }
         ],
         "practicalTask": {
@@ -13814,6 +22409,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Forking & Open-Source Workflow lets you contribute to external repos using fork + upstream remote in Git & GitHub. Key rule to remember: Read CONTRIBUTING.md before opening open-source PRs.",
             "practice": "Conventional remote name for the original repo you forked?",
+            "solution": "upstream"
+          },
+          {
+            "title": "Forking & Open-Source Workflow: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Forking & Open-Source Workflow. Here you practice applying Forking & Open-Source Workflow reliably in Git & GitHub, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Git & GitHub projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Forking & Open-Source Workflow) in this module",
+              "Basic familiarity with running or testing Git & GitHub snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `git remote add upstream https://github.com/org/repo.git`.",
+              "Inspect the typical pitfall developers hit here: Opening PRs from your fork's `main` branch. Fix: Read CONTRIBUTING.md before opening open-source PRs.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "git remote add upstream https://github.com/org/repo.git",
+            "examples": [
+              {
+                "title": "Applied Forking & Open-Source Workflow & Verification in Git & GitHub",
+                "lang": "Git & GitHub",
+                "code": "git remote add upstream https://github.com/org/repo.git\ngit fetch upstream\n# Key takeaway verified: upstream",
+                "output": "Keeps your fork synced with the original upstream repository.",
+                "lineByLine": [
+                  "Demonstrates combining the core Forking & Open-Source Workflow pattern with verified practice logic.",
+                  "Avoids pitfall: Opening PRs from your fork's `main` branch. Fix: Read CONTRIBUTING.md before opening open-source PRs.",
+                  "Applies best practice cleanly: Read CONTRIBUTING.md before opening open-source PRs."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Forking & Open-Source Workflow in day-to-day Git & GitHub development",
+              "Packaging applications cleanly inside reproducible containers and automated CI/CD workflows",
+              "Managing branches, configuration manifests, and server services without manual fragile edits"
+            ],
+            "commonErrors": [
+              "Opening PRs from your fork's `main` branch. Fix: Read CONTRIBUTING.md before opening open-source PRs.",
+              "Forgetting to re-test Forking & Open-Source Workflow behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Read CONTRIBUTING.md before opening open-source PRs.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Forking & Open-Source Workflow syntax with defensive checks, you make your Git & GitHub code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Git & GitHub (Forking & Open-Source Workflow), which practice should you follow to avoid common mistakes?",
             "solution": "upstream"
           }
         ],
@@ -13884,6 +22524,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "GitHub Issues, Releases & Semantic Versioning lets you track bugs, tag releases (v1.2.0), and document changelogs in Git & GitHub. Key rule to remember: Link PRs to Issues with `Fixes #12` to auto-close on merge.",
             "practice": "In SemVer 2.4.1, which number bumps for backwards-compatible new features?",
             "solution": "MINOR (2.5.0)"
+          },
+          {
+            "title": "GitHub Issues, Releases & Semantic Versioning: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind GitHub Issues, Releases & Semantic Versioning. Here you practice applying GitHub Issues, Releases & Semantic Versioning reliably in Git & GitHub, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Git & GitHub projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (GitHub Issues, Releases & Semantic Versioning) in this module",
+              "Basic familiarity with running or testing Git & GitHub snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `git tag -a v1.0.0 -m \"Release 1.0.0\"`.",
+              "Inspect the typical pitfall developers hit here: Shipping releases with no tags or release notes. Fix: Link PRs to Issues with `Fixes #12` to auto-close on merge.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "git tag -a v1.0.0 -m \"Release 1.0.0\"",
+            "examples": [
+              {
+                "title": "Applied GitHub Issues, Releases & Semantic Versioning & Verification in Git & GitHub",
+                "lang": "Git & GitHub",
+                "code": "git tag -a v1.0.0 -m \"Release 1.0.0\"\ngit push origin v1.0.0\n\n# Applied check from practice:\nMINOR (2.5.0)",
+                "output": "Publishes an immutable version tag and GitHub Release.",
+                "lineByLine": [
+                  "Demonstrates combining the core GitHub Issues, Releases & Semantic Versioning pattern with verified practice logic.",
+                  "Avoids pitfall: Shipping releases with no tags or release notes. Fix: Link PRs to Issues with `Fixes #12` to auto-close on merge.",
+                  "Applies best practice cleanly: Link PRs to Issues with `Fixes #12` to auto-close on merge."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying GitHub Issues, Releases & Semantic Versioning in day-to-day Git & GitHub development",
+              "Packaging applications cleanly inside reproducible containers and automated CI/CD workflows",
+              "Managing branches, configuration manifests, and server services without manual fragile edits"
+            ],
+            "commonErrors": [
+              "Shipping releases with no tags or release notes. Fix: Link PRs to Issues with `Fixes #12` to auto-close on merge.",
+              "Forgetting to re-test GitHub Issues, Releases & Semantic Versioning behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Link PRs to Issues with `Fixes #12` to auto-close on merge.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean GitHub Issues, Releases & Semantic Versioning syntax with defensive checks, you make your Git & GitHub code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Git & GitHub (GitHub Issues, Releases & Semantic Versioning), which practice should you follow to avoid common mistakes?",
+            "solution": "MINOR (2.5.0)"
           }
         ],
         "practicalTask": {
@@ -13951,6 +22636,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "GitHub Actions CI Basics lets you run automated tests and linters automatically on every pr in Git & GitHub. Key rule to remember: Require passing CI status checks on branch protection rules.",
             "practice": "Where do encrypted CI keys live in GitHub?",
+            "solution": "Repository Settings -> Secrets and variables -> Actions"
+          },
+          {
+            "title": "GitHub Actions CI Basics: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind GitHub Actions CI Basics. Here you practice applying GitHub Actions CI Basics reliably in Git & GitHub, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Git & GitHub projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (GitHub Actions CI Basics) in this module",
+              "Basic familiarity with running or testing Git & GitHub snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `// .github/workflows/ci.yml runs npm test / pytest on every push`.",
+              "Inspect the typical pitfall developers hit here: Storing API secrets hardcoded inside workflow YAML instead of GitHub Secrets.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "// .github/workflows/ci.yml runs npm test / pytest on every push",
+            "examples": [
+              {
+                "title": "Applied GitHub Actions CI Basics & Verification in Git & GitHub",
+                "lang": "Git & GitHub",
+                "code": "// .github/workflows/ci.yml runs npm test / pytest on every push\n\n# Applied check from practice:\nRepository Settings -> Secrets and variables -> Actions",
+                "output": "Prevents broken code from ever merging to main.",
+                "lineByLine": [
+                  "Demonstrates combining the core GitHub Actions CI Basics pattern with verified practice logic.",
+                  "Avoids pitfall: Storing API secrets hardcoded inside workflow YAML instead of GitHub Secrets.",
+                  "Applies best practice cleanly: Require passing CI status checks on branch protection rules."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying GitHub Actions CI Basics in day-to-day Git & GitHub development",
+              "Packaging applications cleanly inside reproducible containers and automated CI/CD workflows",
+              "Managing branches, configuration manifests, and server services without manual fragile edits"
+            ],
+            "commonErrors": [
+              "Storing API secrets hardcoded inside workflow YAML instead of GitHub Secrets.",
+              "Forgetting to re-test GitHub Actions CI Basics behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Require passing CI status checks on branch protection rules.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean GitHub Actions CI Basics syntax with defensive checks, you make your Git & GitHub code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Git & GitHub (GitHub Actions CI Basics), which practice should you follow to avoid common mistakes?",
             "solution": "Repository Settings -> Secrets and variables -> Actions"
           }
         ],
@@ -14020,6 +22750,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "GitHub Pages Hosting & Deployment lets you publish static websites free over https directly from github in Git & GitHub. Key rule to remember: Always test static sites with relative paths and add `.nojekyll` if serving underscore folders.",
             "practice": "Why avoid leading '/' on href/src in GitHub Pages project sites?",
+            "solution": "Project sites live under /repo-name/, so leading '/' points to the root domain and 404s."
+          },
+          {
+            "title": "GitHub Pages Hosting & Deployment: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind GitHub Pages Hosting & Deployment. Here you practice applying GitHub Pages Hosting & Deployment reliably in Git & GitHub, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Git & GitHub projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (GitHub Pages Hosting & Deployment) in this module",
+              "Basic familiarity with running or testing Git & GitHub snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `// Settings -> Pages -> Deploy from branch: main / (root)`.",
+              "Inspect the typical pitfall developers hit here: Using `/css/styles.css` leading slash (404s under `/<repo>/`!). Fix: Always test static sites with relative paths and add `.nojekyll` if serving underscore folders.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "// Settings -> Pages -> Deploy from branch: main / (root)",
+            "examples": [
+              {
+                "title": "Applied GitHub Pages Hosting & Deployment & Verification in Git & GitHub",
+                "lang": "Git & GitHub",
+                "code": "// Settings -> Pages -> Deploy from branch: main / (root)\n// Always use relative asset paths like css/styles.css!\n# Key takeaway verified: Project sites live under /repo-name/, so leading '/' points to the root domain and 404s.",
+                "output": "Live HTTPS site at https://<user>.github.io/<repo>/",
+                "lineByLine": [
+                  "Demonstrates combining the core GitHub Pages Hosting & Deployment pattern with verified practice logic.",
+                  "Avoids pitfall: Using `/css/styles.css` leading slash (404s under `/<repo>/`!). Fix: Always test static sites with relative paths and add `.nojekyll` if serving underscore folders.",
+                  "Applies best practice cleanly: Always test static sites with relative paths and add `.nojekyll` if serving underscore folders."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying GitHub Pages Hosting & Deployment in day-to-day Git & GitHub development",
+              "Packaging applications cleanly inside reproducible containers and automated CI/CD workflows",
+              "Managing branches, configuration manifests, and server services without manual fragile edits"
+            ],
+            "commonErrors": [
+              "Using `/css/styles.css` leading slash (404s under `/<repo>/`!). Fix: Always test static sites with relative paths and add `.nojekyll` if serving underscore folders.",
+              "Forgetting to re-test GitHub Pages Hosting & Deployment behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Always test static sites with relative paths and add `.nojekyll` if serving underscore folders.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean GitHub Pages Hosting & Deployment syntax with defensive checks, you make your Git & GitHub code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Git & GitHub (GitHub Pages Hosting & Deployment), which practice should you follow to avoid common mistakes?",
             "solution": "Project sites live under /repo-name/, so leading '/' points to the root domain and 404s."
           }
         ],
@@ -14136,6 +22911,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Linux Filesystem Hierarchy lets you navigate /, /etc, /var/log, /home, /tmp, and /usr/bin confidently in Linux Administration. Key rule to remember: Keep custom apps under /opt or /srv and configs in /etc.",
             "practice": "Directory storing system and service log files?",
             "solution": "/var/log"
+          },
+          {
+            "title": "Linux Filesystem Hierarchy: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Linux Filesystem Hierarchy. Here you practice applying Linux Filesystem Hierarchy reliably in Linux Administration, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Linux Administration projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Linux Filesystem Hierarchy) in this module",
+              "Basic familiarity with running or testing Linux Administration snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `pwd`.",
+              "Inspect the typical pitfall developers hit here: Storing permanent app data inside /tmp (cleared on reboot!). Fix: Keep custom apps under /opt or /srv and configs in /etc.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "pwd",
+            "examples": [
+              {
+                "title": "Applied Linux Filesystem Hierarchy & Verification in Linux Administration",
+                "lang": "Linux Administration",
+                "code": "pwd\nls -la /\necho \"Configs live in /etc, logs in /var/log\"\n# Key takeaway verified: /var/log",
+                "output": "Displays root directories cleanly.",
+                "lineByLine": [
+                  "Demonstrates combining the core Linux Filesystem Hierarchy pattern with verified practice logic.",
+                  "Avoids pitfall: Storing permanent app data inside /tmp (cleared on reboot!). Fix: Keep custom apps under /opt or /srv and configs in /etc.",
+                  "Applies best practice cleanly: Keep custom apps under /opt or /srv and configs in /etc."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Linux Filesystem Hierarchy in day-to-day Linux Administration development",
+              "Packaging applications cleanly inside reproducible containers and automated CI/CD workflows",
+              "Managing branches, configuration manifests, and server services without manual fragile edits"
+            ],
+            "commonErrors": [
+              "Storing permanent app data inside /tmp (cleared on reboot!). Fix: Keep custom apps under /opt or /srv and configs in /etc.",
+              "Forgetting to re-test Linux Filesystem Hierarchy behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Keep custom apps under /opt or /srv and configs in /etc.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Linux Filesystem Hierarchy syntax with defensive checks, you make your Linux Administration code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Linux Administration (Linux Filesystem Hierarchy), which practice should you follow to avoid common mistakes?",
+            "solution": "/var/log"
           }
         ],
         "practicalTask": {
@@ -14206,6 +23026,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Users, Groups & sudo Privilege lets you manage accounts safely with useradd, usermod, and sudo in Linux Administration. Key rule to remember: Lock down SSH root login (`PermitRootLogin no`) after verifying sudo.",
             "practice": "Command showing UID, GID, and groups?",
             "solution": "id"
+          },
+          {
+            "title": "Users, Groups & sudo Privilege: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Users, Groups & sudo Privilege. Here you practice applying Users, Groups & sudo Privilege reliably in Linux Administration, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Linux Administration projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Users, Groups & sudo Privilege) in this module",
+              "Basic familiarity with running or testing Linux Administration snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `whoami`.",
+              "Inspect the typical pitfall developers hit here: Running everyday scripts and web servers as root. Fix: Lock down SSH root login (`PermitRootLogin no`) after verifying sudo.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "whoami",
+            "examples": [
+              {
+                "title": "Applied Users, Groups & sudo Privilege & Verification in Linux Administration",
+                "lang": "Linux Administration",
+                "code": "whoami\nid\n# sudo usermod -aG sudo asha\n# Key takeaway verified: id",
+                "output": "Shows current username, UID, and group memberships.",
+                "lineByLine": [
+                  "Demonstrates combining the core Users, Groups & sudo Privilege pattern with verified practice logic.",
+                  "Avoids pitfall: Running everyday scripts and web servers as root. Fix: Lock down SSH root login (`PermitRootLogin no`) after verifying sudo.",
+                  "Applies best practice cleanly: Lock down SSH root login (`PermitRootLogin no`) after verifying sudo."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Users, Groups & sudo Privilege in day-to-day Linux Administration development",
+              "Packaging applications cleanly inside reproducible containers and automated CI/CD workflows",
+              "Managing branches, configuration manifests, and server services without manual fragile edits"
+            ],
+            "commonErrors": [
+              "Running everyday scripts and web servers as root. Fix: Lock down SSH root login (`PermitRootLogin no`) after verifying sudo.",
+              "Forgetting to re-test Users, Groups & sudo Privilege behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Lock down SSH root login (`PermitRootLogin no`) after verifying sudo.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Users, Groups & sudo Privilege syntax with defensive checks, you make your Linux Administration code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Linux Administration (Users, Groups & sudo Privilege), which practice should you follow to avoid common mistakes?",
+            "solution": "id"
           }
         ],
         "practicalTask": {
@@ -14272,6 +23137,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Linux permissions, ss, systemctl, and journalctl form the core admin toolkit.",
             "practice": "What numeric chmod value gives owner rwx (7) and group/others r-x (5)?",
+            "solution": "chmod 755 <file>"
+          },
+          {
+            "title": "Permissions (chmod, chown) & Port Checks: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Permissions (chmod/chown), systemd & Networking. Here you practice applying Permissions (chmod, chown) & Port Checks reliably in Linux Administration, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Linux Administration projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Permissions (chmod/chown), systemd & Networking) in this module",
+              "Basic familiarity with running or testing Linux Administration snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `chmod 755 script.sh`.",
+              "Inspect the typical pitfall developers hit here: Running chmod 777 on web folders—making every file world-writable and executable. Fix: Use sudo only when needed; never log in routinely as root over SSH.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "chmod 755 script.sh\nchmod 600 secret.env\nss -tulnp",
+            "examples": [
+              {
+                "title": "Applied Permissions (chmod, chown) & Port Checks & Verification in Linux Administration",
+                "lang": "Linux Administration",
+                "code": "# List listening TCP/UDP sockets and owning processes\nss -tulnp\n\n# Check last 20 lines of nginx service logs\njournalctl -u nginx -n 20 --no-pager\n\n# Applied check from practice:\nchmod 755 <file>",
+                "output": "tcp   LISTEN 0  511  0.0.0.0:80  0.0.0.0:*  users:((\"nginx\",pid=1024,fd=6))",
+                "lineByLine": [
+                  "Demonstrates combining the core Permissions (chmod/chown), systemd & Networking pattern with verified practice logic.",
+                  "Avoids pitfall: Running chmod 777 on web folders—making every file world-writable and executable. Fix: Use sudo only when needed; never log in routinely as root over SSH.",
+                  "Applies best practice cleanly: Use sudo only when needed; never log in routinely as root over SSH."
+                ]
+              }
+            ],
+            "useCases": [
+              "Cloud VPS & AWS EC2 administration",
+              "Container debugging",
+              "Security hardening"
+            ],
+            "commonErrors": [
+              "Running chmod 777 on web folders—making every file world-writable and executable. Fix: Use sudo only when needed; never log in routinely as root over SSH.",
+              "Forgetting to re-test Permissions (chmod, chown) & Port Checks behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use sudo only when needed; never log in routinely as root over SSH.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Permissions (chmod, chown) & Port Checks syntax with defensive checks, you make your Linux Administration code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Linux Administration (Permissions (chmod, chown) & Port Checks), which practice should you follow to avoid common mistakes?",
             "solution": "chmod 755 <file>"
           }
         ],
@@ -14342,6 +23252,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Process Monitoring (ps, top, htop, kill) lets you inspect cpu/ram hogs and stop stuck processes gracefully in Linux Administration. Key rule to remember: Always try SIGTERM before resorting to SIGKILL (-9).",
             "practice": "Default polite termination signal sent by `kill <pid>`?",
             "solution": "SIGTERM (15)"
+          },
+          {
+            "title": "Process Monitoring (ps, top, htop, kill): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Process Monitoring (ps, top, htop, kill). Here you practice applying Process Monitoring (ps, top, htop, kill) reliably in Linux Administration, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Linux Administration projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Process Monitoring (ps, top, htop, kill)) in this module",
+              "Basic familiarity with running or testing Linux Administration snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `ps aux | head -5`.",
+              "Inspect the typical pitfall developers hit here: Using `kill -9` on databases as your first option (can corrupt uncommitted state!). Fix: Always try SIGTERM before resorting to SIGKILL (-9).",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "ps aux | head -5",
+            "examples": [
+              {
+                "title": "Applied Process Monitoring (ps, top, htop, kill) & Verification in Linux Administration",
+                "lang": "Linux Administration",
+                "code": "ps aux | head -5\n# kill -TERM <pid>   (prefer SIGTERM before SIGKILL -9!)\n\n# Applied check from practice:\nSIGTERM (15)",
+                "output": "Shows running processes and sends clean shutdown signal.",
+                "lineByLine": [
+                  "Demonstrates combining the core Process Monitoring (ps, top, htop, kill) pattern with verified practice logic.",
+                  "Avoids pitfall: Using `kill -9` on databases as your first option (can corrupt uncommitted state!). Fix: Always try SIGTERM before resorting to SIGKILL (-9).",
+                  "Applies best practice cleanly: Always try SIGTERM before resorting to SIGKILL (-9)."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Process Monitoring (ps, top, htop, kill) in day-to-day Linux Administration development",
+              "Packaging applications cleanly inside reproducible containers and automated CI/CD workflows",
+              "Managing branches, configuration manifests, and server services without manual fragile edits"
+            ],
+            "commonErrors": [
+              "Using `kill -9` on databases as your first option (can corrupt uncommitted state!). Fix: Always try SIGTERM before resorting to SIGKILL (-9).",
+              "Forgetting to re-test Process Monitoring (ps, top, htop, kill) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Always try SIGTERM before resorting to SIGKILL (-9).",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Process Monitoring (ps, top, htop, kill) syntax with defensive checks, you make your Linux Administration code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Linux Administration (Process Monitoring (ps, top, htop, kill)), which practice should you follow to avoid common mistakes?",
+            "solution": "SIGTERM (15)"
           }
         ],
         "practicalTask": {
@@ -14410,6 +23365,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Package Management (apt / dnf) lets you install, update, and clean system software securely in Linux Administration. Key rule to remember: Verify repository signatures and enable unattended-upgrades for security patches.",
             "practice": "Command updating Ubuntu/Debian package index first?",
+            "solution": "sudo apt update"
+          },
+          {
+            "title": "Package Management (apt / dnf): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Package Management (apt / dnf). Here you practice applying Package Management (apt / dnf) reliably in Linux Administration, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Linux Administration projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Package Management (apt / dnf)) in this module",
+              "Basic familiarity with running or testing Linux Administration snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `# sudo apt update && sudo apt upgrade -y`.",
+              "Inspect the typical pitfall developers hit here: Installing random curl | bash scripts as root without inspecting them. Fix: Verify repository signatures and enable unattended-upgrades for security patches.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "# sudo apt update && sudo apt upgrade -y",
+            "examples": [
+              {
+                "title": "Applied Package Management (apt / dnf) & Verification in Linux Administration",
+                "lang": "Linux Administration",
+                "code": "# sudo apt update && sudo apt upgrade -y\n# apt search nginx\n# Key takeaway verified: sudo apt update",
+                "output": "Refreshes package index and applies security patches.",
+                "lineByLine": [
+                  "Demonstrates combining the core Package Management (apt / dnf) pattern with verified practice logic.",
+                  "Avoids pitfall: Installing random curl | bash scripts as root without inspecting them. Fix: Verify repository signatures and enable unattended-upgrades for security patches.",
+                  "Applies best practice cleanly: Verify repository signatures and enable unattended-upgrades for security patches."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Package Management (apt / dnf) in day-to-day Linux Administration development",
+              "Packaging applications cleanly inside reproducible containers and automated CI/CD workflows",
+              "Managing branches, configuration manifests, and server services without manual fragile edits"
+            ],
+            "commonErrors": [
+              "Installing random curl | bash scripts as root without inspecting them. Fix: Verify repository signatures and enable unattended-upgrades for security patches.",
+              "Forgetting to re-test Package Management (apt / dnf) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Verify repository signatures and enable unattended-upgrades for security patches.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Package Management (apt / dnf) syntax with defensive checks, you make your Linux Administration code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Linux Administration (Package Management (apt / dnf)), which practice should you follow to avoid common mistakes?",
             "solution": "sudo apt update"
           }
         ],
@@ -14481,6 +23481,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Disk, Filesystem & Memory Checks (df, du, free) lets you diagnose full disks and memory pressure in seconds in Linux Administration. Key rule to remember: Check `df -i` too if small temp files exhaust inodes.",
             "practice": "Command showing directory disk usage summary?",
             "solution": "du -sh <dir>"
+          },
+          {
+            "title": "Disk, Filesystem & Memory Checks (df, du, free): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Disk, Filesystem & Memory Checks (df, du, free). Here you practice applying Disk, Filesystem & Memory Checks (df, du, free) reliably in Linux Administration, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Linux Administration projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Disk, Filesystem & Memory Checks (df, du, free)) in this module",
+              "Basic familiarity with running or testing Linux Administration snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `df -h`.",
+              "Inspect the typical pitfall developers hit here: Deleting a giant open log file with `rm` (space isn't freed until the process closes it—truncate with `: > big.log` or restart!). Fix: Check `df -i` too if small temp files exhaust inodes.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "df -h",
+            "examples": [
+              {
+                "title": "Applied Disk, Filesystem & Memory Checks (df, du, free) & Verification in Linux Administration",
+                "lang": "Linux Administration",
+                "code": "df -h\nfree -h\n# du -sh /var/log/*\n\n# Applied check from practice:\ndu -sh <dir>",
+                "output": "Displays human-readable disk usage and RAM/swap availability.",
+                "lineByLine": [
+                  "Demonstrates combining the core Disk, Filesystem & Memory Checks (df, du, free) pattern with verified practice logic.",
+                  "Avoids pitfall: Deleting a giant open log file with `rm` (space isn't freed until the process closes it—truncate with `: > big.log` or restart!). Fix: Check `df -i` too if small temp files exhaust inodes.",
+                  "Applies best practice cleanly: Check `df -i` too if small temp files exhaust inodes."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Disk, Filesystem & Memory Checks (df, du, free) in day-to-day Linux Administration development",
+              "Packaging applications cleanly inside reproducible containers and automated CI/CD workflows",
+              "Managing branches, configuration manifests, and server services without manual fragile edits"
+            ],
+            "commonErrors": [
+              "Deleting a giant open log file with `rm` (space isn't freed until the process closes it—truncate with `: > big.log` or restart!). Fix: Check `df -i` too if small temp files exhaust inodes.",
+              "Forgetting to re-test Disk, Filesystem & Memory Checks (df, du, free) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Check `df -i` too if small temp files exhaust inodes.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Disk, Filesystem & Memory Checks (df, du, free) syntax with defensive checks, you make your Linux Administration code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Linux Administration (Disk, Filesystem & Memory Checks (df, du, free)), which practice should you follow to avoid common mistakes?",
+            "solution": "du -sh <dir>"
           }
         ],
         "practicalTask": {
@@ -14549,6 +23594,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Managing Services with systemd lets you start, enable on boot, and inspect daemon units in Linux Administration. Key rule to remember: Configure `Restart=on-failure` and non-root `User=` in systemd service files.",
             "practice": "systemctl command both enabling on boot and starting now?",
+            "solution": "systemctl enable --now <service>"
+          },
+          {
+            "title": "Managing Services with systemd: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Managing Services with systemd. Here you practice applying Managing Services with systemd reliably in Linux Administration, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Linux Administration projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Managing Services with systemd) in this module",
+              "Basic familiarity with running or testing Linux Administration snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `# sudo systemctl status nginx`.",
+              "Inspect the typical pitfall developers hit here: Running web apps inside raw `nohup ... &` background shells in production. Fix: Configure `Restart=on-failure` and non-root `User=` in systemd service files.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "# sudo systemctl status nginx",
+            "examples": [
+              {
+                "title": "Applied Managing Services with systemd & Verification in Linux Administration",
+                "lang": "Linux Administration",
+                "code": "# sudo systemctl status nginx\n# sudo systemctl enable --now nginx\n\n# Applied check from practice:\nsystemctl enable --now <service>",
+                "output": "Starts nginx immediately and enables auto-start on boot.",
+                "lineByLine": [
+                  "Demonstrates combining the core Managing Services with systemd pattern with verified practice logic.",
+                  "Avoids pitfall: Running web apps inside raw `nohup ... &` background shells in production. Fix: Configure `Restart=on-failure` and non-root `User=` in systemd service files.",
+                  "Applies best practice cleanly: Configure `Restart=on-failure` and non-root `User=` in systemd service files."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Managing Services with systemd in day-to-day Linux Administration development",
+              "Packaging applications cleanly inside reproducible containers and automated CI/CD workflows",
+              "Managing branches, configuration manifests, and server services without manual fragile edits"
+            ],
+            "commonErrors": [
+              "Running web apps inside raw `nohup ... &` background shells in production. Fix: Configure `Restart=on-failure` and non-root `User=` in systemd service files.",
+              "Forgetting to re-test Managing Services with systemd behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Configure `Restart=on-failure` and non-root `User=` in systemd service files.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Managing Services with systemd syntax with defensive checks, you make your Linux Administration code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Linux Administration (Managing Services with systemd), which practice should you follow to avoid common mistakes?",
             "solution": "systemctl enable --now <service>"
           }
         ],
@@ -14619,6 +23709,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Reading System Logs with journalctl lets you filter service crashes by unit and time window cleanly in Linux Administration. Key rule to remember: Configure journald SystemMaxUse so logs don't fill small VPS disks.",
             "practice": "journalctl flag following live incoming logs?",
             "solution": "-f"
+          },
+          {
+            "title": "Reading System Logs with journalctl: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Reading System Logs with journalctl. Here you practice applying Reading System Logs with journalctl reliably in Linux Administration, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Linux Administration projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Reading System Logs with journalctl) in this module",
+              "Basic familiarity with running or testing Linux Administration snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `# journalctl -u myapp.service --since '1 hour ago' -p err`.",
+              "Inspect the typical pitfall developers hit here: Checking only `systemctl status` 10-line preview without full journalctl logs. Fix: Configure journald SystemMaxUse so logs don't fill small VPS disks.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "# journalctl -u myapp.service --since '1 hour ago' -p err",
+            "examples": [
+              {
+                "title": "Applied Reading System Logs with journalctl & Verification in Linux Administration",
+                "lang": "Linux Administration",
+                "code": "# journalctl -u myapp.service --since '1 hour ago' -p err\n# journalctl -f\n# Key takeaway verified: -f",
+                "output": "Shows recent error logs for myapp in real time.",
+                "lineByLine": [
+                  "Demonstrates combining the core Reading System Logs with journalctl pattern with verified practice logic.",
+                  "Avoids pitfall: Checking only `systemctl status` 10-line preview without full journalctl logs. Fix: Configure journald SystemMaxUse so logs don't fill small VPS disks.",
+                  "Applies best practice cleanly: Configure journald SystemMaxUse so logs don't fill small VPS disks."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Reading System Logs with journalctl in day-to-day Linux Administration development",
+              "Packaging applications cleanly inside reproducible containers and automated CI/CD workflows",
+              "Managing branches, configuration manifests, and server services without manual fragile edits"
+            ],
+            "commonErrors": [
+              "Checking only `systemctl status` 10-line preview without full journalctl logs. Fix: Configure journald SystemMaxUse so logs don't fill small VPS disks.",
+              "Forgetting to re-test Reading System Logs with journalctl behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Configure journald SystemMaxUse so logs don't fill small VPS disks.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Reading System Logs with journalctl syntax with defensive checks, you make your Linux Administration code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Linux Administration (Reading System Logs with journalctl), which practice should you follow to avoid common mistakes?",
+            "solution": "-f"
           }
         ],
         "practicalTask": {
@@ -14687,6 +23822,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "SSH Keys & Server Hardening lets you replace weak ssh passwords with ed25519 key pairs in Linux Administration. Key rule to remember: Keep private keys strictly chmod 600 and never copy them onto remote servers.",
             "practice": "Modern recommended SSH key algorithm?",
+            "solution": "ed25519"
+          },
+          {
+            "title": "SSH Keys & Server Hardening: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind SSH Keys & Server Hardening. Here you practice applying SSH Keys & Server Hardening reliably in Linux Administration, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Linux Administration projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (SSH Keys & Server Hardening) in this module",
+              "Basic familiarity with running or testing Linux Administration snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `# ssh-keygen -t ed25519 -C 'admin@techspace'`.",
+              "Inspect the typical pitfall developers hit here: Leaving ~/.ssh/authorized_keys world-readable or chmod 777 (SSH ignores it!). Fix: Keep private keys strictly chmod 600 and never copy them onto remote servers.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "# ssh-keygen -t ed25519 -C 'admin@techspace'",
+            "examples": [
+              {
+                "title": "Applied SSH Keys & Server Hardening & Verification in Linux Administration",
+                "lang": "Linux Administration",
+                "code": "# ssh-keygen -t ed25519 -C 'admin@techspace'\n# Permissions: ~/.ssh = 700, authorized_keys = 600\n# Key takeaway verified: ed25519",
+                "output": "Creates strong fast Ed25519 SSH authentication keys.",
+                "lineByLine": [
+                  "Demonstrates combining the core SSH Keys & Server Hardening pattern with verified practice logic.",
+                  "Avoids pitfall: Leaving ~/.ssh/authorized_keys world-readable or chmod 777 (SSH ignores it!). Fix: Keep private keys strictly chmod 600 and never copy them onto remote servers.",
+                  "Applies best practice cleanly: Keep private keys strictly chmod 600 and never copy them onto remote servers."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying SSH Keys & Server Hardening in day-to-day Linux Administration development",
+              "Packaging applications cleanly inside reproducible containers and automated CI/CD workflows",
+              "Managing branches, configuration manifests, and server services without manual fragile edits"
+            ],
+            "commonErrors": [
+              "Leaving ~/.ssh/authorized_keys world-readable or chmod 777 (SSH ignores it!). Fix: Keep private keys strictly chmod 600 and never copy them onto remote servers.",
+              "Forgetting to re-test SSH Keys & Server Hardening behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Keep private keys strictly chmod 600 and never copy them onto remote servers.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean SSH Keys & Server Hardening syntax with defensive checks, you make your Linux Administration code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Linux Administration (SSH Keys & Server Hardening), which practice should you follow to avoid common mistakes?",
             "solution": "ed25519"
           }
         ],
@@ -14758,6 +23938,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Firewalls with UFW & nftables lets you block unwanted ports while keeping ssh/https open in Linux Administration. Key rule to remember: Always allow SSH first and verify `ufw status numbered`.",
             "practice": "Check active UFW firewall rules?",
             "solution": "sudo ufw status"
+          },
+          {
+            "title": "Firewalls with UFW & nftables: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Firewalls with UFW & nftables. Here you practice applying Firewalls with UFW & nftables reliably in Linux Administration, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Linux Administration projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Firewalls with UFW & nftables) in this module",
+              "Basic familiarity with running or testing Linux Administration snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `# sudo ufw allow 22/tcp`.",
+              "Inspect the typical pitfall developers hit here: Enabling UFW BEFORE adding `allow 22/tcp` (locks you out of remote servers!). Fix: Always allow SSH first and verify `ufw status numbered`.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "# sudo ufw allow 22/tcp",
+            "examples": [
+              {
+                "title": "Applied Firewalls with UFW & nftables & Verification in Linux Administration",
+                "lang": "Linux Administration",
+                "code": "# sudo ufw allow 22/tcp\n# sudo ufw allow 80,443/tcp\n# sudo ufw --force enable\n# Key takeaway verified: sudo ufw status",
+                "output": "Allows only SSH, HTTP, and HTTPS inbound.",
+                "lineByLine": [
+                  "Demonstrates combining the core Firewalls with UFW & nftables pattern with verified practice logic.",
+                  "Avoids pitfall: Enabling UFW BEFORE adding `allow 22/tcp` (locks you out of remote servers!). Fix: Always allow SSH first and verify `ufw status numbered`.",
+                  "Applies best practice cleanly: Always allow SSH first and verify `ufw status numbered`."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Firewalls with UFW & nftables in day-to-day Linux Administration development",
+              "Packaging applications cleanly inside reproducible containers and automated CI/CD workflows",
+              "Managing branches, configuration manifests, and server services without manual fragile edits"
+            ],
+            "commonErrors": [
+              "Enabling UFW BEFORE adding `allow 22/tcp` (locks you out of remote servers!). Fix: Always allow SSH first and verify `ufw status numbered`.",
+              "Forgetting to re-test Firewalls with UFW & nftables behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Always allow SSH first and verify `ufw status numbered`.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Firewalls with UFW & nftables syntax with defensive checks, you make your Linux Administration code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Linux Administration (Firewalls with UFW & nftables), which practice should you follow to avoid common mistakes?",
+            "solution": "sudo ufw status"
           }
         ],
         "practicalTask": {
@@ -14828,6 +24053,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Networking Diagnostics (ip, ss, curl, dig) lets you trace dns resolution, routing, interfaces, and http headers in Linux Administration. Key rule to remember: Use `curl -v` to inspect TLS handshakes and response headers.",
             "practice": "Modern replacement for netstat on Linux?",
             "solution": "ss"
+          },
+          {
+            "title": "Networking Diagnostics (ip, ss, curl, dig): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Networking Diagnostics (ip, ss, curl, dig). Here you practice applying Networking Diagnostics (ip, ss, curl, dig) reliably in Linux Administration, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Linux Administration projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Networking Diagnostics (ip, ss, curl, dig)) in this module",
+              "Basic familiarity with running or testing Linux Administration snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `ip -brief addr`.",
+              "Inspect the typical pitfall developers hit here: Using deprecated ifconfig/netstat on modern Linux where ip/ss ship built-in. Fix: Use `curl -v` to inspect TLS handshakes and response headers.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "ip -brief addr",
+            "examples": [
+              {
+                "title": "Applied Networking Diagnostics (ip, ss, curl, dig) & Verification in Linux Administration",
+                "lang": "Linux Administration",
+                "code": "ip -brief addr\n# ss -tulnp\n# curl -I https://example.com\n# Key takeaway verified: ss",
+                "output": "Displays active IP interfaces concisely.",
+                "lineByLine": [
+                  "Demonstrates combining the core Networking Diagnostics (ip, ss, curl, dig) pattern with verified practice logic.",
+                  "Avoids pitfall: Using deprecated ifconfig/netstat on modern Linux where ip/ss ship built-in. Fix: Use `curl -v` to inspect TLS handshakes and response headers.",
+                  "Applies best practice cleanly: Use `curl -v` to inspect TLS handshakes and response headers."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Networking Diagnostics (ip, ss, curl, dig) in day-to-day Linux Administration development",
+              "Packaging applications cleanly inside reproducible containers and automated CI/CD workflows",
+              "Managing branches, configuration manifests, and server services without manual fragile edits"
+            ],
+            "commonErrors": [
+              "Using deprecated ifconfig/netstat on modern Linux where ip/ss ship built-in. Fix: Use `curl -v` to inspect TLS handshakes and response headers.",
+              "Forgetting to re-test Networking Diagnostics (ip, ss, curl, dig) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use `curl -v` to inspect TLS handshakes and response headers.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Networking Diagnostics (ip, ss, curl, dig) syntax with defensive checks, you make your Linux Administration code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Linux Administration (Networking Diagnostics (ip, ss, curl, dig)), which practice should you follow to avoid common mistakes?",
+            "solution": "ss"
           }
         ],
         "practicalTask": {
@@ -14897,6 +24167,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Scheduling Jobs (cron & systemd timers) lets you run automated maintenance reliably on schedule in Linux Administration. Key rule to remember: Always verify cron output logs after creating a schedule.",
             "practice": "Command editing the current user's crontab?",
             "solution": "crontab -e"
+          },
+          {
+            "title": "Scheduling Jobs (cron & systemd timers): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Scheduling Jobs (cron & systemd timers). Here you practice applying Scheduling Jobs (cron & systemd timers) reliably in Linux Administration, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Linux Administration projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Scheduling Jobs (cron & systemd timers)) in this module",
+              "Basic familiarity with running or testing Linux Administration snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `# crontab -e  ->  0 3 * * 0 /usr/local/bin/cleanup.sh`.",
+              "Inspect the typical pitfall developers hit here: Forgetting that cron jobs have minimal environment variables. Fix: Always verify cron output logs after creating a schedule.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "# crontab -e  ->  0 3 * * 0 /usr/local/bin/cleanup.sh",
+            "examples": [
+              {
+                "title": "Applied Scheduling Jobs (cron & systemd timers) & Verification in Linux Administration",
+                "lang": "Linux Administration",
+                "code": "# crontab -e  ->  0 3 * * 0 /usr/local/bin/cleanup.sh\n# Or systemd .timer units for randomized logging & dependency ordering\n# Key takeaway verified: crontab -e",
+                "output": "Runs weekly Sunday 3:00 AM cleanup.",
+                "lineByLine": [
+                  "Demonstrates combining the core Scheduling Jobs (cron & systemd timers) pattern with verified practice logic.",
+                  "Avoids pitfall: Forgetting that cron jobs have minimal environment variables. Fix: Always verify cron output logs after creating a schedule.",
+                  "Applies best practice cleanly: Always verify cron output logs after creating a schedule."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Scheduling Jobs (cron & systemd timers) in day-to-day Linux Administration development",
+              "Packaging applications cleanly inside reproducible containers and automated CI/CD workflows",
+              "Managing branches, configuration manifests, and server services without manual fragile edits"
+            ],
+            "commonErrors": [
+              "Forgetting that cron jobs have minimal environment variables. Fix: Always verify cron output logs after creating a schedule.",
+              "Forgetting to re-test Scheduling Jobs (cron & systemd timers) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Always verify cron output logs after creating a schedule.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Scheduling Jobs (cron & systemd timers) syntax with defensive checks, you make your Linux Administration code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Linux Administration (Scheduling Jobs (cron & systemd timers)), which practice should you follow to avoid common mistakes?",
+            "solution": "crontab -e"
           }
         ],
         "practicalTask": {
@@ -14965,6 +24280,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Archiving & Remote Sync (tar & rsync) lets you back up directories efficiently over ssh using delta transfers in Linux Administration. Key rule to remember: Always run `rsync -avzn` dry-run before `--delete`.",
             "practice": "rsync flag previewing file changes without modifying anything?",
+            "solution": "-n (--dry-run)"
+          },
+          {
+            "title": "Archiving & Remote Sync (tar & rsync): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Archiving & Remote Sync (tar & rsync). Here you practice applying Archiving & Remote Sync (tar & rsync) reliably in Linux Administration, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Linux Administration projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Archiving & Remote Sync (tar & rsync)) in this module",
+              "Basic familiarity with running or testing Linux Administration snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `# tar -czf backup.tar.gz ./site`.",
+              "Inspect the typical pitfall developers hit here: Using `rsync --delete` without testing `--dry-run` (`-n`) first!. Fix: Always run `rsync -avzn` dry-run before `--delete`.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "# tar -czf backup.tar.gz ./site",
+            "examples": [
+              {
+                "title": "Applied Archiving & Remote Sync (tar & rsync) & Verification in Linux Administration",
+                "lang": "Linux Administration",
+                "code": "# tar -czf backup.tar.gz ./site\n# rsync -avz --delete ./dist/ user@server:/var/www/site/\n\n# Applied check from practice:\n-n (--dry-run)",
+                "output": "Compresses archives and transfers only changed file chunks via rsync.",
+                "lineByLine": [
+                  "Demonstrates combining the core Archiving & Remote Sync (tar & rsync) pattern with verified practice logic.",
+                  "Avoids pitfall: Using `rsync --delete` without testing `--dry-run` (`-n`) first!. Fix: Always run `rsync -avzn` dry-run before `--delete`.",
+                  "Applies best practice cleanly: Always run `rsync -avzn` dry-run before `--delete`."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Archiving & Remote Sync (tar & rsync) in day-to-day Linux Administration development",
+              "Packaging applications cleanly inside reproducible containers and automated CI/CD workflows",
+              "Managing branches, configuration manifests, and server services without manual fragile edits"
+            ],
+            "commonErrors": [
+              "Using `rsync --delete` without testing `--dry-run` (`-n`) first!. Fix: Always run `rsync -avzn` dry-run before `--delete`.",
+              "Forgetting to re-test Archiving & Remote Sync (tar & rsync) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Always run `rsync -avzn` dry-run before `--delete`.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Archiving & Remote Sync (tar & rsync) syntax with defensive checks, you make your Linux Administration code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Linux Administration (Archiving & Remote Sync (tar & rsync)), which practice should you follow to avoid common mistakes?",
             "solution": "-n (--dry-run)"
           }
         ],
@@ -15037,6 +24397,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Reverse Proxies with Nginx lets you terminate https and proxy traffic safely to local node/python apps in Linux Administration. Key rule to remember: Test config syntax with `sudo nginx -t` before `systemctl reload nginx`.",
             "practice": "Command testing Nginx config before reloading?",
             "solution": "sudo nginx -t"
+          },
+          {
+            "title": "Reverse Proxies with Nginx: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Reverse Proxies with Nginx. Here you practice applying Reverse Proxies with Nginx reliably in Linux Administration, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Linux Administration projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Reverse Proxies with Nginx) in this module",
+              "Basic familiarity with running or testing Linux Administration snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `# location /api/ {`.",
+              "Inspect the typical pitfall developers hit here: Exposing raw unencrypted dev ports publicly without TLS or Nginx. Fix: Test config syntax with `sudo nginx -t` before `systemctl reload nginx`.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "# location /api/ {",
+            "examples": [
+              {
+                "title": "Applied Reverse Proxies with Nginx & Verification in Linux Administration",
+                "lang": "Linux Administration",
+                "code": "# location /api/ {\n#   proxy_pass http://127.0.0.1:3001;\n#   proxy_set_header Host $host;\n# }\n# Key takeaway verified: sudo nginx -t",
+                "output": "Forwards external port 443 traffic securely to internal app port 3001.",
+                "lineByLine": [
+                  "Demonstrates combining the core Reverse Proxies with Nginx pattern with verified practice logic.",
+                  "Avoids pitfall: Exposing raw unencrypted dev ports publicly without TLS or Nginx. Fix: Test config syntax with `sudo nginx -t` before `systemctl reload nginx`.",
+                  "Applies best practice cleanly: Test config syntax with `sudo nginx -t` before `systemctl reload nginx`."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Reverse Proxies with Nginx in day-to-day Linux Administration development",
+              "Packaging applications cleanly inside reproducible containers and automated CI/CD workflows",
+              "Managing branches, configuration manifests, and server services without manual fragile edits"
+            ],
+            "commonErrors": [
+              "Exposing raw unencrypted dev ports publicly without TLS or Nginx. Fix: Test config syntax with `sudo nginx -t` before `systemctl reload nginx`.",
+              "Forgetting to re-test Reverse Proxies with Nginx behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Test config syntax with `sudo nginx -t` before `systemctl reload nginx`.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Reverse Proxies with Nginx syntax with defensive checks, you make your Linux Administration code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Linux Administration (Reverse Proxies with Nginx), which practice should you follow to avoid common mistakes?",
+            "solution": "sudo nginx -t"
           }
         ],
         "practicalTask": {
@@ -15105,6 +24510,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Troubleshooting & Performance Triage (USE Method) lets you diagnose cpu, memory, disk i/o, and network bottlenecks systematically in Linux Administration. Key rule to remember: Document incidents and automate fixes so the same outage never repeats.",
             "practice": "Kernel ring buffer command revealing OOM-killer events?",
+            "solution": "dmesg -T"
+          },
+          {
+            "title": "Troubleshooting & Performance Triage (USE Method): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Troubleshooting & Performance Triage (USE Method). Here you practice applying Troubleshooting & Performance Triage (USE Method) reliably in Linux Administration, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Linux Administration projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Troubleshooting & Performance Triage (USE Method)) in this module",
+              "Basic familiarity with running or testing Linux Administration snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `# uptime (load avg) | vmstat 1 | iostat -xz 1 | dmesg -T | tail -20`.",
+              "Inspect the typical pitfall developers hit here: Guessing and rebooting servers before checking `dmesg`, `df -h`, and `free -h`. Fix: Document incidents and automate fixes so the same outage never repeats.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "# uptime (load avg) | vmstat 1 | iostat -xz 1 | dmesg -T | tail -20",
+            "examples": [
+              {
+                "title": "Applied Troubleshooting & Performance Triage (USE Method) & Verification in Linux Administration",
+                "lang": "Linux Administration",
+                "code": "# uptime (load avg) | vmstat 1 | iostat -xz 1 | dmesg -T | tail -20\n# Check Utilization, Saturation, and Errors across CPU/RAM/Disk/Net\n# Key takeaway verified: dmesg -T",
+                "output": "Pinpoints root causes quickly during live incidents.",
+                "lineByLine": [
+                  "Demonstrates combining the core Troubleshooting & Performance Triage (USE Method) pattern with verified practice logic.",
+                  "Avoids pitfall: Guessing and rebooting servers before checking `dmesg`, `df -h`, and `free -h`. Fix: Document incidents and automate fixes so the same outage never repeats.",
+                  "Applies best practice cleanly: Document incidents and automate fixes so the same outage never repeats."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Troubleshooting & Performance Triage (USE Method) in day-to-day Linux Administration development",
+              "Packaging applications cleanly inside reproducible containers and automated CI/CD workflows",
+              "Managing branches, configuration manifests, and server services without manual fragile edits"
+            ],
+            "commonErrors": [
+              "Guessing and rebooting servers before checking `dmesg`, `df -h`, and `free -h`. Fix: Document incidents and automate fixes so the same outage never repeats.",
+              "Forgetting to re-test Troubleshooting & Performance Triage (USE Method) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Document incidents and automate fixes so the same outage never repeats.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Troubleshooting & Performance Triage (USE Method) syntax with defensive checks, you make your Linux Administration code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Linux Administration (Troubleshooting & Performance Triage (USE Method)), which practice should you follow to avoid common mistakes?",
             "solution": "dmesg -T"
           }
         ],

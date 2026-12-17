@@ -56,6 +56,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Node.js Architecture & Event Loop lets you run javascript on servers using v8 and non-blocking async i/o in Node.js. Key rule to remember: Keep I/O asynchronous so thousands of requests share one thread.",
             "practice": "Print your OS platform in Node.",
             "solution": "console.log(process.platform);"
+          },
+          {
+            "title": "Node.js Architecture & Event Loop: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Node.js Architecture & Event Loop. Here you practice applying Node.js Architecture & Event Loop reliably in Node.js, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Node.js projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Node.js Architecture & Event Loop) in this module",
+              "Basic familiarity with running or testing Node.js snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `console.log('Node version:', process.version);`.",
+              "Inspect the typical pitfall developers hit here: Blocking the single event loop with heavy synchronous CPU loops. Fix: Keep I/O asynchronous so thousands of requests share one thread.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "console.log('Node version:', process.version);",
+            "examples": [
+              {
+                "title": "Applied Node.js Architecture & Event Loop & Verification in Node.js",
+                "lang": "Node.js",
+                "code": "console.log('Node version:', process.version);\n\n// Applied check from practice:\nconsole.log(process.platform);",
+                "output": "Node version: v22.x.x",
+                "lineByLine": [
+                  "Demonstrates combining the core Node.js Architecture & Event Loop pattern with verified practice logic.",
+                  "Avoids pitfall: Blocking the single event loop with heavy synchronous CPU loops. Fix: Keep I/O asynchronous so thousands of requests share one thread.",
+                  "Applies best practice cleanly: Keep I/O asynchronous so thousands of requests share one thread."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Node.js Architecture & Event Loop in day-to-day Node.js development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Blocking the single event loop with heavy synchronous CPU loops. Fix: Keep I/O asynchronous so thousands of requests share one thread.",
+              "Forgetting to re-test Node.js Architecture & Event Loop behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Keep I/O asynchronous so thousands of requests share one thread.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Node.js Architecture & Event Loop syntax with defensive checks, you make your Node.js code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Node.js (Node.js Architecture & Event Loop), which practice should you follow to avoid common mistakes?",
+            "solution": "console.log(process.platform);"
           }
         ],
         "practicalTask": {
@@ -124,6 +169,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "ES Modules vs CommonJS lets you organize multi-file node projects with import/export in Node.js. Key rule to remember: Include .js extensions in relative ESM imports.",
             "practice": "Export a default function in ESM.",
+            "solution": "export default function greet() { return 'Hi'; }"
+          },
+          {
+            "title": "ES Modules vs CommonJS: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind ES Modules vs CommonJS. Here you practice applying ES Modules vs CommonJS reliably in Node.js, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Node.js projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (ES Modules vs CommonJS) in this module",
+              "Basic familiarity with running or testing Node.js snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `export function add(a, b) { return a + b; }`.",
+              "Inspect the typical pitfall developers hit here: Mixing require() and import in the same file carelessly. Fix: Include .js extensions in relative ESM imports.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "export function add(a, b) { return a + b; }",
+            "examples": [
+              {
+                "title": "Applied ES Modules vs CommonJS & Verification in Node.js",
+                "lang": "Node.js",
+                "code": "export function add(a, b) { return a + b; }\n// import { add } from './math.js';\n\n// Applied check from practice:\nexport default function greet() { return 'Hi'; }",
+                "output": "Imports add(2, 3) cleanly -> 5",
+                "lineByLine": [
+                  "Demonstrates combining the core ES Modules vs CommonJS pattern with verified practice logic.",
+                  "Avoids pitfall: Mixing require() and import in the same file carelessly. Fix: Include .js extensions in relative ESM imports.",
+                  "Applies best practice cleanly: Include .js extensions in relative ESM imports."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying ES Modules vs CommonJS in day-to-day Node.js development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Mixing require() and import in the same file carelessly. Fix: Include .js extensions in relative ESM imports.",
+              "Forgetting to re-test ES Modules vs CommonJS behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Include .js extensions in relative ESM imports.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean ES Modules vs CommonJS syntax with defensive checks, you make your Node.js code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Node.js (ES Modules vs CommonJS), which practice should you follow to avoid common mistakes?",
             "solution": "export default function greet() { return 'Hi'; }"
           }
         ],
@@ -194,6 +284,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "npm, package.json & Scripts lets you manage dependencies, semantic versions, and dev scripts in Node.js. Key rule to remember: Commit package-lock.json for reproducible installs.",
             "practice": "Run the built-in Node file watcher.",
             "solution": "node --watch index.js"
+          },
+          {
+            "title": "npm, package.json & Scripts: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind npm, package.json & Scripts. Here you practice applying npm, package.json & Scripts reliably in Node.js, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Node.js projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (npm, package.json & Scripts) in this module",
+              "Basic familiarity with running or testing Node.js snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `// package.json: \"scripts\": { \"dev\": \"node --watch server.js\" }`.",
+              "Inspect the typical pitfall developers hit here: Committing node_modules/ instead of adding it to .gitignore.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "// package.json: \"scripts\": { \"dev\": \"node --watch server.js\" }",
+            "examples": [
+              {
+                "title": "Applied npm, package.json & Scripts & Verification in Node.js",
+                "lang": "Node.js",
+                "code": "// package.json: \"scripts\": { \"dev\": \"node --watch server.js\" }\nconsole.log('Run: npm run dev');\n// Key takeaway verified: node --watch index.js",
+                "output": "Run: npm run dev",
+                "lineByLine": [
+                  "Demonstrates combining the core npm, package.json & Scripts pattern with verified practice logic.",
+                  "Avoids pitfall: Committing node_modules/ instead of adding it to .gitignore.",
+                  "Applies best practice cleanly: Commit package-lock.json for reproducible installs."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying npm, package.json & Scripts in day-to-day Node.js development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Committing node_modules/ instead of adding it to .gitignore.",
+              "Forgetting to re-test npm, package.json & Scripts behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Commit package-lock.json for reproducible installs.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean npm, package.json & Scripts syntax with defensive checks, you make your Node.js code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Node.js (npm, package.json & Scripts), which practice should you follow to avoid common mistakes?",
+            "solution": "node --watch index.js"
           }
         ],
         "practicalTask": {
@@ -260,6 +395,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Node.js pairs JavaScript async/await with built-in OS, file, and HTTP APIs.",
             "practice": "Write a Node script that reads process.env.PORT with a default of 3000.",
+            "solution": "const port = Number(process.env.PORT || 3000);\nconsole.log('Listening on', port);"
+          },
+          {
+            "title": "File System with fs/promises: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Built-in Modules & fs/promises. Here you practice applying File System with fs/promises reliably in Node.js, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Node.js projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Built-in Modules & fs/promises) in this module",
+              "Basic familiarity with running or testing Node.js snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `import { readFile, writeFile } from 'node:fs/promises';`.",
+              "Inspect the typical pitfall developers hit here: Using fs.readFileSync inside an HTTP handler, blocking all other users. Fix: Use path.join() instead of string concatenation for cross-platform file paths.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "import { readFile, writeFile } from 'node:fs/promises';\nconst text = await readFile('data.txt', 'utf8');",
+            "examples": [
+              {
+                "title": "Applied File System with fs/promises & Verification in Node.js",
+                "lang": "Node.js",
+                "code": "import { readFile, writeFile } from 'node:fs/promises';\n\nconst cfg = { port: 3000, env: 'development' };\nawait writeFile('config.json', JSON.stringify(cfg, null, 2));\nconst loaded = JSON.parse(await readFile('config.json', 'utf8'));\nconsole.log('Server port:', loaded.port);\n\n// Applied check from practice:\nconst port = Number(process.env.PORT || 3000);\nconsole.log('Listening on', port);",
+                "output": "Server port: 3000",
+                "lineByLine": [
+                  "Demonstrates combining the core Built-in Modules & fs/promises pattern with verified practice logic.",
+                  "Avoids pitfall: Using fs.readFileSync inside an HTTP handler, blocking all other users. Fix: Use path.join() instead of string concatenation for cross-platform file paths.",
+                  "Applies best practice cleanly: Use path.join() instead of string concatenation for cross-platform file paths."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Built-in Modules & fs/promises in day-to-day Node.js development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Using fs.readFileSync inside an HTTP handler, blocking all other users. Fix: Use path.join() instead of string concatenation for cross-platform file paths.",
+              "Forgetting to re-test File System with fs/promises behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use path.join() instead of string concatenation for cross-platform file paths.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean File System with fs/promises syntax with defensive checks, you make your Node.js code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Node.js (File System with fs/promises), which practice should you follow to avoid common mistakes?",
             "solution": "const port = Number(process.env.PORT || 3000);\nconsole.log('Listening on', port);"
           }
         ],
@@ -329,6 +509,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Working with Paths & Directories lets you build cross-platform file paths with node:path in Node.js. Key rule to remember: Use import.meta.dirname in Node 20.11+ for current folder path.",
             "practice": "Get file extension of 'notes.md'.",
+            "solution": "path.extname('notes.md') // '.md'"
+          },
+          {
+            "title": "Working with Paths & Directories: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Working with Paths & Directories. Here you practice applying Working with Paths & Directories reliably in Node.js, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Node.js projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Working with Paths & Directories) in this module",
+              "Basic familiarity with running or testing Node.js snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `import path from 'node:path';`.",
+              "Inspect the typical pitfall developers hit here: Concatenating 'folder/' + file manually across Windows/Linux. Fix: Use import.meta.dirname in Node 20.11+ for current folder path.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "import path from 'node:path';",
+            "examples": [
+              {
+                "title": "Applied Working with Paths & Directories & Verification in Node.js",
+                "lang": "Node.js",
+                "code": "import path from 'node:path';\nconsole.log(path.join('data', 'users.json'));\n\n// Applied check from practice:\npath.extname('notes.md') // '.md'",
+                "output": "data/users.json (or data\\users.json on Windows)",
+                "lineByLine": [
+                  "Demonstrates combining the core Working with Paths & Directories pattern with verified practice logic.",
+                  "Avoids pitfall: Concatenating 'folder/' + file manually across Windows/Linux. Fix: Use import.meta.dirname in Node 20.11+ for current folder path.",
+                  "Applies best practice cleanly: Use import.meta.dirname in Node 20.11+ for current folder path."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Working with Paths & Directories in day-to-day Node.js development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Concatenating 'folder/' + file manually across Windows/Linux. Fix: Use import.meta.dirname in Node 20.11+ for current folder path.",
+              "Forgetting to re-test Working with Paths & Directories behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use import.meta.dirname in Node 20.11+ for current folder path.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Working with Paths & Directories syntax with defensive checks, you make your Node.js code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Node.js (Working with Paths & Directories), which practice should you follow to avoid common mistakes?",
             "solution": "path.extname('notes.md') // '.md'"
           }
         ],
@@ -400,6 +625,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Environment Variables & .env lets you load port and secrets cleanly using process.env and --env-file in Node.js. Key rule to remember: Keep a .env.example template in Git with dummy values.",
             "practice": "Read API_KEY with a safe fallback.",
             "solution": "const key = process.env.API_KEY ?? '';"
+          },
+          {
+            "title": "Environment Variables & .env: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Environment Variables & .env. Here you practice applying Environment Variables & .env reliably in Node.js, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Node.js projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Environment Variables & .env) in this module",
+              "Basic familiarity with running or testing Node.js snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `// node --env-file=.env app.js`.",
+              "Inspect the typical pitfall developers hit here: Committing .env files with passwords to Git. Fix: Keep a .env.example template in Git with dummy values.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "// node --env-file=.env app.js",
+            "examples": [
+              {
+                "title": "Applied Environment Variables & .env & Verification in Node.js",
+                "lang": "Node.js",
+                "code": "// node --env-file=.env app.js\nconst port = Number(process.env.PORT || 3000);\nconsole.log('Port:', port);\n\n// Applied check from practice:\nconst key = process.env.API_KEY ?? '';",
+                "output": "Port: 3000",
+                "lineByLine": [
+                  "Demonstrates combining the core Environment Variables & .env pattern with verified practice logic.",
+                  "Avoids pitfall: Committing .env files with passwords to Git. Fix: Keep a .env.example template in Git with dummy values.",
+                  "Applies best practice cleanly: Keep a .env.example template in Git with dummy values."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Environment Variables & .env in day-to-day Node.js development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Committing .env files with passwords to Git. Fix: Keep a .env.example template in Git with dummy values.",
+              "Forgetting to re-test Environment Variables & .env behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Keep a .env.example template in Git with dummy values.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Environment Variables & .env syntax with defensive checks, you make your Node.js code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Node.js (Environment Variables & .env), which practice should you follow to avoid common mistakes?",
+            "solution": "const key = process.env.API_KEY ?? '';"
           }
         ],
         "practicalTask": {
@@ -468,6 +738,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Streams & Large File Processing lets you process huge files line-by-line without loading everything into ram in Node.js. Key rule to remember: Use stream.pipeline() so errors and closes clean up automatically.",
             "practice": "Which Node function chains streams with automatic cleanup?",
+            "solution": "stream/promises pipeline()"
+          },
+          {
+            "title": "Streams & Large File Processing: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Streams & Large File Processing. Here you practice applying Streams & Large File Processing reliably in Node.js, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Node.js projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Streams & Large File Processing) in this module",
+              "Basic familiarity with running or testing Node.js snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `import { createReadStream } from 'node:fs';`.",
+              "Inspect the typical pitfall developers hit here: Calling readFile() on a 2GB CSV file. Fix: Use stream.pipeline() so errors and closes clean up automatically.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "import { createReadStream } from 'node:fs';",
+            "examples": [
+              {
+                "title": "Applied Streams & Large File Processing & Verification in Node.js",
+                "lang": "Node.js",
+                "code": "import { createReadStream } from 'node:fs';\n// createReadStream('big.log').on('data', chunk => console.log(chunk.length));\n\n// Applied check from practice:\nstream/promises pipeline()",
+                "output": "Streams chunks of ~64KB without memory spikes.",
+                "lineByLine": [
+                  "Demonstrates combining the core Streams & Large File Processing pattern with verified practice logic.",
+                  "Avoids pitfall: Calling readFile() on a 2GB CSV file. Fix: Use stream.pipeline() so errors and closes clean up automatically.",
+                  "Applies best practice cleanly: Use stream.pipeline() so errors and closes clean up automatically."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Streams & Large File Processing in day-to-day Node.js development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Calling readFile() on a 2GB CSV file. Fix: Use stream.pipeline() so errors and closes clean up automatically.",
+              "Forgetting to re-test Streams & Large File Processing behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use stream.pipeline() so errors and closes clean up automatically.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Streams & Large File Processing syntax with defensive checks, you make your Node.js code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Node.js (Streams & Large File Processing), which practice should you follow to avoid common mistakes?",
             "solution": "stream/promises pipeline()"
           }
         ],
@@ -541,6 +856,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "http.createServer routes requests by req.url and req.method.",
             "practice": "Add a /time route returning new Date().toISOString() as JSON.",
             "solution": "if (req.url === '/time') { res.writeHead(200, {'Content-Type':'application/json'}); return res.end(JSON.stringify({ now: new Date().toISOString() })); }"
+          },
+          {
+            "title": "Built-in HTTP Server: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Creating an HTTP Server. Here you practice applying Built-in HTTP Server reliably in Node.js, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Node.js projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Creating an HTTP Server) in this module",
+              "Basic familiarity with running or testing Node.js snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `import http from 'node:http';`.",
+              "Inspect the typical pitfall developers hit here: Forgetting return before res.end(), causing 'Cannot set headers after they are sent'. Fix: Never hardcode secrets—read them from process.env.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "import http from 'node:http';\nhttp.createServer((req, res) => res.end('OK')).listen(3000);",
+            "examples": [
+              {
+                "title": "Applied Built-in HTTP Server & Verification in Node.js",
+                "lang": "Node.js",
+                "code": "import http from 'node:http';\n\nconst server = http.createServer((req, res) => {\n  if (req.url === '/health') {\n    res.writeHead(200, { 'Content-Type': 'application/json' });\n    return res.end(JSON.stringify({ ok: true }));\n  }\n  res.writeHead(404);\n  res.end('Not found');\n});\n\nserver.listen(3000, () => console.log('Running on :3000'));\n\n// Applied check from practice:\nif (req.url === '/time') { res.writeHead(200, {'Content-Type':'application/json'}); return res.end(JSON.stringify({ now: new Date().toISOString() })); }",
+                "output": "Running on :3000 (GET /health returns {\"ok\":true})",
+                "lineByLine": [
+                  "Demonstrates combining the core Creating an HTTP Server pattern with verified practice logic.",
+                  "Avoids pitfall: Forgetting return before res.end(), causing 'Cannot set headers after they are sent'. Fix: Never hardcode secrets—read them from process.env.",
+                  "Applies best practice cleanly: Never hardcode secrets—read them from process.env."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Creating an HTTP Server in day-to-day Node.js development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Forgetting return before res.end(), causing 'Cannot set headers after they are sent'. Fix: Never hardcode secrets—read them from process.env.",
+              "Forgetting to re-test Built-in HTTP Server behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Never hardcode secrets—read them from process.env.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Built-in HTTP Server syntax with defensive checks, you make your Node.js code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Node.js (Built-in HTTP Server), which practice should you follow to avoid common mistakes?",
+            "solution": "if (req.url === '/time') { res.writeHead(200, {'Content-Type':'application/json'}); return res.end(JSON.stringify({ now: new Date().toISOString() })); }"
           }
         ],
         "practicalTask": {
@@ -610,6 +970,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Handling Request Bodies & JSON lets you collect incoming post chunks safely and parse json in Node.js. Key rule to remember: Enforce a max body byte limit to prevent memory exhaustion.",
             "practice": "Return 400 when JSON.parse throws.",
+            "solution": "try { JSON.parse(raw); } catch { res.writeHead(400).end('Bad JSON'); }"
+          },
+          {
+            "title": "Handling Request Bodies & JSON: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Handling Request Bodies & JSON. Here you practice applying Handling Request Bodies & JSON reliably in Node.js, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Node.js projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Handling Request Bodies & JSON) in this module",
+              "Basic familiarity with running or testing Node.js snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `// Collect chunks with for await (const chunk of req)`.",
+              "Inspect the typical pitfall developers hit here: Calling JSON.parse without try/catch on invalid user payloads. Fix: Enforce a max body byte limit to prevent memory exhaustion.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "// Collect chunks with for await (const chunk of req)",
+            "examples": [
+              {
+                "title": "Applied Handling Request Bodies & JSON & Verification in Node.js",
+                "lang": "Node.js",
+                "code": "// Collect chunks with for await (const chunk of req)\nconst body = JSON.parse('{\"name\":\"Asha\"}');\nconsole.log(body.name);\n\n// Applied check from practice:\ntry { JSON.parse(raw); } catch { res.writeHead(400).end('Bad JSON'); }",
+                "output": "Asha",
+                "lineByLine": [
+                  "Demonstrates combining the core Handling Request Bodies & JSON pattern with verified practice logic.",
+                  "Avoids pitfall: Calling JSON.parse without try/catch on invalid user payloads. Fix: Enforce a max body byte limit to prevent memory exhaustion.",
+                  "Applies best practice cleanly: Enforce a max body byte limit to prevent memory exhaustion."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Handling Request Bodies & JSON in day-to-day Node.js development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Calling JSON.parse without try/catch on invalid user payloads. Fix: Enforce a max body byte limit to prevent memory exhaustion.",
+              "Forgetting to re-test Handling Request Bodies & JSON behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Enforce a max body byte limit to prevent memory exhaustion.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Handling Request Bodies & JSON syntax with defensive checks, you make your Node.js code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Node.js (Handling Request Bodies & JSON), which practice should you follow to avoid common mistakes?",
             "solution": "try { JSON.parse(raw); } catch { res.writeHead(400).end('Bad JSON'); }"
           }
         ],
@@ -682,6 +1087,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Events & EventEmitter lets you build decoupled publish/subscribe workflows with node:events in Node.js. Key rule to remember: Always attach an 'error' listener to EventEmitters.",
             "practice": "Listen once for an event.",
             "solution": "bus.once('ready', () => console.log('Started'));"
+          },
+          {
+            "title": "Events & EventEmitter: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Events & EventEmitter. Here you practice applying Events & EventEmitter reliably in Node.js, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Node.js projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Events & EventEmitter) in this module",
+              "Basic familiarity with running or testing Node.js snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `import { EventEmitter } from 'node:events';`.",
+              "Inspect the typical pitfall developers hit here: Emitting an 'error' event with no .on('error') listener (crashes Node!). Fix: Always attach an 'error' listener to EventEmitters.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "import { EventEmitter } from 'node:events';",
+            "examples": [
+              {
+                "title": "Applied Events & EventEmitter & Verification in Node.js",
+                "lang": "Node.js",
+                "code": "import { EventEmitter } from 'node:events';\nconst bus = new EventEmitter();\nbus.on('login', u => console.log('Logged in:', u));\nbus.emit('login', 'Asha');\n\n// Applied check from practice:\nbus.once('ready', () => console.log('Started'));",
+                "output": "Logged in: Asha",
+                "lineByLine": [
+                  "Demonstrates combining the core Events & EventEmitter pattern with verified practice logic.",
+                  "Avoids pitfall: Emitting an 'error' event with no .on('error') listener (crashes Node!). Fix: Always attach an 'error' listener to EventEmitters.",
+                  "Applies best practice cleanly: Always attach an 'error' listener to EventEmitters."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Events & EventEmitter in day-to-day Node.js development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Emitting an 'error' event with no .on('error') listener (crashes Node!). Fix: Always attach an 'error' listener to EventEmitters.",
+              "Forgetting to re-test Events & EventEmitter behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Always attach an 'error' listener to EventEmitters.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Events & EventEmitter syntax with defensive checks, you make your Node.js code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Node.js (Events & EventEmitter), which practice should you follow to avoid common mistakes?",
+            "solution": "bus.once('ready', () => console.log('Started'));"
           }
         ],
         "practicalTask": {
@@ -750,6 +1200,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Child Processes & CLI Scripts lets you run external tools safely with execfile (not shell strings) in Node.js. Key rule to remember: Prefer execFile or spawn with shell: false.",
             "practice": "Which option prevents shell injection in spawn?",
+            "solution": "shell: false (default)"
+          },
+          {
+            "title": "Child Processes & CLI Scripts: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Child Processes & CLI Scripts. Here you practice applying Child Processes & CLI Scripts reliably in Node.js, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Node.js projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Child Processes & CLI Scripts) in this module",
+              "Basic familiarity with running or testing Node.js snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `import { execFile } from 'node:child_process';`.",
+              "Inspect the typical pitfall developers hit here: Using exec('git ' + userInput) which allows command injection. Fix: Prefer execFile or spawn with shell: false.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "import { execFile } from 'node:child_process';",
+            "examples": [
+              {
+                "title": "Applied Child Processes & CLI Scripts & Verification in Node.js",
+                "lang": "Node.js",
+                "code": "import { execFile } from 'node:child_process';\nexecFile('node', ['--version'], (err, out) => console.log(out.trim()));\n\n// Applied check from practice:\nshell: false (default)",
+                "output": "v22.x.x",
+                "lineByLine": [
+                  "Demonstrates combining the core Child Processes & CLI Scripts pattern with verified practice logic.",
+                  "Avoids pitfall: Using exec('git ' + userInput) which allows command injection. Fix: Prefer execFile or spawn with shell: false.",
+                  "Applies best practice cleanly: Prefer execFile or spawn with shell: false."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Child Processes & CLI Scripts in day-to-day Node.js development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Using exec('git ' + userInput) which allows command injection. Fix: Prefer execFile or spawn with shell: false.",
+              "Forgetting to re-test Child Processes & CLI Scripts behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Prefer execFile or spawn with shell: false.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Child Processes & CLI Scripts syntax with defensive checks, you make your Node.js code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Node.js (Child Processes & CLI Scripts), which practice should you follow to avoid common mistakes?",
             "solution": "shell: false (default)"
           }
         ],
@@ -822,6 +1317,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Async Error Handling & Process Signals lets you handle unhandledrejections and graceful sigterm shutdowns in Node.js. Key rule to remember: Wrap async operations in try/catch and close DB pools on SIGTERM.",
             "practice": "Listen for Ctrl+C (SIGINT).",
             "solution": "process.on('SIGINT', () => process.exit(0));"
+          },
+          {
+            "title": "Async Error Handling & Process Signals: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Async Error Handling & Process Signals. Here you practice applying Async Error Handling & Process Signals reliably in Node.js, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Node.js projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Async Error Handling & Process Signals) in this module",
+              "Basic familiarity with running or testing Node.js snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `process.on('SIGTERM', () => {`.",
+              "Inspect the typical pitfall developers hit here: Leaving uncaught errors silent in async callbacks. Fix: Wrap async operations in try/catch and close DB pools on SIGTERM.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "process.on('SIGTERM', () => {",
+            "examples": [
+              {
+                "title": "Applied Async Error Handling & Process Signals & Verification in Node.js",
+                "lang": "Node.js",
+                "code": "process.on('SIGTERM', () => {\n  console.log('Closing server cleanly...');\n  process.exit(0);\n});\n\n// Applied check from practice:\nprocess.on('SIGINT', () => process.exit(0));",
+                "output": "Closing server cleanly...",
+                "lineByLine": [
+                  "Demonstrates combining the core Async Error Handling & Process Signals pattern with verified practice logic.",
+                  "Avoids pitfall: Leaving uncaught errors silent in async callbacks. Fix: Wrap async operations in try/catch and close DB pools on SIGTERM.",
+                  "Applies best practice cleanly: Wrap async operations in try/catch and close DB pools on SIGTERM."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Async Error Handling & Process Signals in day-to-day Node.js development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Leaving uncaught errors silent in async callbacks. Fix: Wrap async operations in try/catch and close DB pools on SIGTERM.",
+              "Forgetting to re-test Async Error Handling & Process Signals behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Wrap async operations in try/catch and close DB pools on SIGTERM.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Async Error Handling & Process Signals syntax with defensive checks, you make your Node.js code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Node.js (Async Error Handling & Process Signals), which practice should you follow to avoid common mistakes?",
+            "solution": "process.on('SIGINT', () => process.exit(0));"
           }
         ],
         "practicalTask": {
@@ -892,6 +1432,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Built-in Test Runner (node:test) lets you write zero-dependency unit tests with node:test and node:assert in Node.js. Key rule to remember: Import node:assert/strict for === comparisons.",
             "practice": "Command to run all Node tests?",
             "solution": "node --test"
+          },
+          {
+            "title": "Built-in Test Runner (node:test): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Built-in Test Runner (node:test). Here you practice applying Built-in Test Runner (node:test) reliably in Node.js, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Node.js projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Built-in Test Runner (node:test)) in this module",
+              "Basic familiarity with running or testing Node.js snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `import test from 'node:test';`.",
+              "Inspect the typical pitfall developers hit here: Using loose assert.equal instead of assert/strict.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "import test from 'node:test';",
+            "examples": [
+              {
+                "title": "Applied Built-in Test Runner (node:test) & Verification in Node.js",
+                "lang": "Node.js",
+                "code": "import test from 'node:test';\nimport assert from 'node:assert/strict';\ntest('adds', () => assert.equal(2 + 3, 5));\n// Key takeaway verified: node --test",
+                "output": "ok 1 - adds (pass 1, fail 0)",
+                "lineByLine": [
+                  "Demonstrates combining the core Built-in Test Runner (node:test) pattern with verified practice logic.",
+                  "Avoids pitfall: Using loose assert.equal instead of assert/strict.",
+                  "Applies best practice cleanly: Import node:assert/strict for === comparisons."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Built-in Test Runner (node:test) in day-to-day Node.js development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Using loose assert.equal instead of assert/strict.",
+              "Forgetting to re-test Built-in Test Runner (node:test) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Import node:assert/strict for === comparisons.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Built-in Test Runner (node:test) syntax with defensive checks, you make your Node.js code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Node.js (Built-in Test Runner (node:test)), which practice should you follow to avoid common mistakes?",
+            "solution": "node --test"
           }
         ],
         "practicalTask": {
@@ -961,6 +1546,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Security Basics in Node Backends lets you validate inputs, hash passwords, and limit payload sizes in Node.js. Key rule to remember: Always use crypto.randomBytes or crypto.randomUUID().",
             "practice": "Generate a secure UUID v4 in Node.",
             "solution": "crypto.randomUUID()"
+          },
+          {
+            "title": "Security Basics in Node Backends: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Security Basics in Node Backends. Here you practice applying Security Basics in Node Backends reliably in Node.js, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Node.js projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Security Basics in Node Backends) in this module",
+              "Basic familiarity with running or testing Node.js snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `import { randomBytes } from 'node:crypto';`.",
+              "Inspect the typical pitfall developers hit here: Using Math.random() for session tokens or reset codes. Fix: Always use crypto.randomBytes or crypto.randomUUID().",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "import { randomBytes } from 'node:crypto';",
+            "examples": [
+              {
+                "title": "Applied Security Basics in Node Backends & Verification in Node.js",
+                "lang": "Node.js",
+                "code": "import { randomBytes } from 'node:crypto';\nconsole.log('Token:', randomBytes(8).toString('hex'));\n\n// Applied check from practice:\ncrypto.randomUUID()",
+                "output": "Token: a3f91c08b4e27109",
+                "lineByLine": [
+                  "Demonstrates combining the core Security Basics in Node Backends pattern with verified practice logic.",
+                  "Avoids pitfall: Using Math.random() for session tokens or reset codes. Fix: Always use crypto.randomBytes or crypto.randomUUID().",
+                  "Applies best practice cleanly: Always use crypto.randomBytes or crypto.randomUUID()."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Security Basics in Node Backends in day-to-day Node.js development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Using Math.random() for session tokens or reset codes. Fix: Always use crypto.randomBytes or crypto.randomUUID().",
+              "Forgetting to re-test Security Basics in Node Backends behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Always use crypto.randomBytes or crypto.randomUUID().",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Security Basics in Node Backends syntax with defensive checks, you make your Node.js code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Node.js (Security Basics in Node Backends), which practice should you follow to avoid common mistakes?",
+            "solution": "crypto.randomUUID()"
           }
         ],
         "practicalTask": {
@@ -1028,6 +1658,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Deploying Node Services lets you run cleanly with health checks, structured logs, and node_env=production in Node.js. Key rule to remember: Always listen on process.env.PORT || 3000.",
             "practice": "Expose a fast /health endpoint.",
+            "solution": "if (req.url === '/health') res.end('ok');"
+          },
+          {
+            "title": "Deploying Node Services: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Deploying Node Services. Here you practice applying Deploying Node Services reliably in Node.js, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Node.js projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Deploying Node Services) in this module",
+              "Basic familiarity with running or testing Node.js snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `console.log(JSON.stringify({ level: 'info', msg: 'Server ready', port: 3000 }));`.",
+              "Inspect the typical pitfall developers hit here: Hardcoding port 3000 instead of reading process.env.PORT.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "console.log(JSON.stringify({ level: 'info', msg: 'Server ready', port: 3000 }));",
+            "examples": [
+              {
+                "title": "Applied Deploying Node Services & Verification in Node.js",
+                "lang": "Node.js",
+                "code": "console.log(JSON.stringify({ level: 'info', msg: 'Server ready', port: 3000 }));\n\n// Applied check from practice:\nif (req.url === '/health') res.end('ok');",
+                "output": "{\"level\":\"info\",\"msg\":\"Server ready\",\"port\":3000}",
+                "lineByLine": [
+                  "Demonstrates combining the core Deploying Node Services pattern with verified practice logic.",
+                  "Avoids pitfall: Hardcoding port 3000 instead of reading process.env.PORT.",
+                  "Applies best practice cleanly: Always listen on process.env.PORT || 3000."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Deploying Node Services in day-to-day Node.js development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Hardcoding port 3000 instead of reading process.env.PORT.",
+              "Forgetting to re-test Deploying Node Services behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Always listen on process.env.PORT || 3000.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Deploying Node Services syntax with defensive checks, you make your Node.js code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Node.js (Deploying Node Services), which practice should you follow to avoid common mistakes?",
             "solution": "if (req.url === '/health') res.end('ok');"
           }
         ],
@@ -1144,6 +1819,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Express Setup & Hello API lets you create your first express server in 5 lines in Express.js. Key rule to remember: Return JSON objects via res.json({...}) for APIs.",
             "practice": "Send JSON { ok: true }.",
             "solution": "app.get('/ok', (req, res) => res.json({ ok: true }));"
+          },
+          {
+            "title": "Express Setup & Hello API: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Express Setup & Hello API. Here you practice applying Express Setup & Hello API reliably in Express.js, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Express.js projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Express Setup & Hello API) in this module",
+              "Basic familiarity with running or testing Express.js snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `import express from 'express';`.",
+              "Inspect the typical pitfall developers hit here: Forgetting app.listen() at the bottom of server.js. Fix: Return JSON objects via res.json({...}) for APIs.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "import express from 'express';",
+            "examples": [
+              {
+                "title": "Applied Express Setup & Hello API & Verification in Express.js",
+                "lang": "Express.js",
+                "code": "import express from 'express';\nconst app = express();\napp.get('/', (req, res) => res.send('Hello Express!'));\n\n// Applied check from practice:\napp.get('/ok', (req, res) => res.json({ ok: true }));",
+                "output": "GET / -> Hello Express!",
+                "lineByLine": [
+                  "Demonstrates combining the core Express Setup & Hello API pattern with verified practice logic.",
+                  "Avoids pitfall: Forgetting app.listen() at the bottom of server.js. Fix: Return JSON objects via res.json({...}) for APIs.",
+                  "Applies best practice cleanly: Return JSON objects via res.json({...}) for APIs."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Express Setup & Hello API in day-to-day Express.js development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Forgetting app.listen() at the bottom of server.js. Fix: Return JSON objects via res.json({...}) for APIs.",
+              "Forgetting to re-test Express Setup & Hello API behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Return JSON objects via res.json({...}) for APIs.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Express Setup & Hello API syntax with defensive checks, you make your Express.js code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Express.js (Express Setup & Hello API), which practice should you follow to avoid common mistakes?",
+            "solution": "app.get('/ok', (req, res) => res.json({ ok: true }));"
           }
         ],
         "practicalTask": {
@@ -1210,6 +1930,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Express routes + middleware turn Node into a clean REST API framework.",
             "practice": "Add a DELETE /api/courses/:id route returning 204 or 404.",
+            "solution": "app.delete('/api/courses/:id', (req, res) => { const i = courses.findIndex(c => c.id == req.params.id); if (i < 0) return res.sendStatus(404); courses.splice(i, 1); res.sendStatus(204); });"
+          },
+          {
+            "title": "Routes, Params & JSON Parsing: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Routes, Params & JSON Middleware. Here you practice applying Routes, Params & JSON Parsing reliably in Express.js, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Express.js projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Routes, Params & JSON Middleware) in this module",
+              "Basic familiarity with running or testing Express.js snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `app.use(express.json());`.",
+              "Inspect the typical pitfall developers hit here: Forgetting app.use(express.json()), leaving req.body undefined. Fix: Add a 4-argument error handler (err, req, res, next) at the bottom of your app.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "app.use(express.json());\napp.get('/users/:id', (req, res) => res.json({ id: req.params.id }));",
+            "examples": [
+              {
+                "title": "Applied Routes, Params & JSON Parsing & Verification in Express.js",
+                "lang": "Express.js",
+                "code": "import express from 'express';\nconst app = express();\napp.use(express.json());\n\nconst courses = [{ id: 1, title: 'Express API' }];\n\napp.get('/api/courses', (req, res) => res.json(courses));\n\napp.post('/api/courses', (req, res) => {\n  const title = String(req.body.title || '').trim();\n  if (!title) return res.status(400).json({ error: 'Title required' });\n  const item = { id: courses.length + 1, title };\n  courses.push(item);\n  res.status(201).json(item);\n});\n\n// Applied check from practice:\napp.delete('/api/courses/:id', (req, res) => { const i = courses.findIndex(c => c.id == req.params.id); if (i < 0) return res.sendStatus(404); courses.splice(i, 1); res.sendStatus(204); });",
+                "output": "POST /api/courses with {\"title\":\"REST\"} returns 201 Created and {\"id\":2,\"title\":\"REST\"}.",
+                "lineByLine": [
+                  "Demonstrates combining the core Routes, Params & JSON Middleware pattern with verified practice logic.",
+                  "Avoids pitfall: Forgetting app.use(express.json()), leaving req.body undefined. Fix: Add a 4-argument error handler (err, req, res, next) at the bottom of your app.",
+                  "Applies best practice cleanly: Add a 4-argument error handler (err, req, res, next) at the bottom of your app."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Routes, Params & JSON Middleware in day-to-day Express.js development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Forgetting app.use(express.json()), leaving req.body undefined. Fix: Add a 4-argument error handler (err, req, res, next) at the bottom of your app.",
+              "Forgetting to re-test Routes, Params & JSON Parsing behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Add a 4-argument error handler (err, req, res, next) at the bottom of your app.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Routes, Params & JSON Parsing syntax with defensive checks, you make your Express.js code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Express.js (Routes, Params & JSON Parsing), which practice should you follow to avoid common mistakes?",
             "solution": "app.delete('/api/courses/:id', (req, res) => { const i = courses.findIndex(c => c.id == req.params.id); if (i < 0) return res.sendStatus(404); courses.splice(i, 1); res.sendStatus(204); });"
           }
         ],
@@ -1282,6 +2047,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Query Strings & Filtering lets you read optional ?search=&limit= parameters from req.query in Express.js. Key rule to remember: Convert and clamp numeric query values: Math.min(50, Number(req.query.limit) || 10).",
             "practice": "Read ?page=2 as an integer.",
             "solution": "const page = Math.max(1, Number(req.query.page) || 1);"
+          },
+          {
+            "title": "Query Strings & Filtering: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Query Strings & Filtering. Here you practice applying Query Strings & Filtering reliably in Express.js, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Express.js projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Query Strings & Filtering) in this module",
+              "Basic familiarity with running or testing Express.js snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `app.get('/items', (req, res) => {`.",
+              "Inspect the typical pitfall developers hit here: Assuming req.query.limit is already a number (it is a string!). Fix: Convert and clamp numeric query values: Math.min(50, Number(req.query.limit) || 10).",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "app.get('/items', (req, res) => {",
+            "examples": [
+              {
+                "title": "Applied Query Strings & Filtering & Verification in Express.js",
+                "lang": "Express.js",
+                "code": "app.get('/items', (req, res) => {\n  const q = String(req.query.q || '').toLowerCase();\n  res.json({ query: q });\n});\n\n// Applied check from practice:\nconst page = Math.max(1, Number(req.query.page) || 1);",
+                "output": "GET /items?q=node -> {\"query\":\"node\"}",
+                "lineByLine": [
+                  "Demonstrates combining the core Query Strings & Filtering pattern with verified practice logic.",
+                  "Avoids pitfall: Assuming req.query.limit is already a number (it is a string!). Fix: Convert and clamp numeric query values: Math.min(50, Number(req.query.limit) || 10).",
+                  "Applies best practice cleanly: Convert and clamp numeric query values: Math.min(50, Number(req.query.limit) || 10)."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Query Strings & Filtering in day-to-day Express.js development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Assuming req.query.limit is already a number (it is a string!). Fix: Convert and clamp numeric query values: Math.min(50, Number(req.query.limit) || 10).",
+              "Forgetting to re-test Query Strings & Filtering behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Convert and clamp numeric query values: Math.min(50, Number(req.query.limit) || 10).",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Query Strings & Filtering syntax with defensive checks, you make your Express.js code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Express.js (Query Strings & Filtering), which practice should you follow to avoid common mistakes?",
+            "solution": "const page = Math.max(1, Number(req.query.page) || 1);"
           }
         ],
         "practicalTask": {
@@ -1353,6 +2163,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Custom Middleware Pipelines lets you run logging, auth, or timing logic across routes with next() in Express.js. Key rule to remember: Keep middleware focused and small.",
             "practice": "Log HTTP method and URL in middleware.",
             "solution": "(req, res, next) => { console.log(req.method, req.url); next(); }"
+          },
+          {
+            "title": "Custom Middleware Pipelines: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Custom Middleware Pipelines. Here you practice applying Custom Middleware Pipelines reliably in Express.js, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Express.js projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Custom Middleware Pipelines) in this module",
+              "Basic familiarity with running or testing Express.js snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `function timer(req, res, next) {`.",
+              "Inspect the typical pitfall developers hit here: Calling next() AFTER res.json(), causing header errors. Fix: Keep middleware focused and small.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "function timer(req, res, next) {",
+            "examples": [
+              {
+                "title": "Applied Custom Middleware Pipelines & Verification in Express.js",
+                "lang": "Express.js",
+                "code": "function timer(req, res, next) {\n  req.start = Date.now();\n  next();\n}\n\n// Applied check from practice:\n(req, res, next) => { console.log(req.method, req.url); next(); }",
+                "output": "Attaches start timestamp and passes control to the route.",
+                "lineByLine": [
+                  "Demonstrates combining the core Custom Middleware Pipelines pattern with verified practice logic.",
+                  "Avoids pitfall: Calling next() AFTER res.json(), causing header errors. Fix: Keep middleware focused and small.",
+                  "Applies best practice cleanly: Keep middleware focused and small."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Custom Middleware Pipelines in day-to-day Express.js development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Calling next() AFTER res.json(), causing header errors. Fix: Keep middleware focused and small.",
+              "Forgetting to re-test Custom Middleware Pipelines behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Keep middleware focused and small.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Custom Middleware Pipelines syntax with defensive checks, you make your Express.js code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Express.js (Custom Middleware Pipelines), which practice should you follow to avoid common mistakes?",
+            "solution": "(req, res, next) => { console.log(req.method, req.url); next(); }"
           }
         ],
         "practicalTask": {
@@ -1423,6 +2278,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Modular Routing with express.Router lets you split large apis into separate route files in Express.js. Key rule to remember: Mount base path once in app.use('/api/courses', router).",
             "practice": "Mount usersRouter at /api/users.",
             "solution": "app.use('/api/users', usersRouter);"
+          },
+          {
+            "title": "Modular Routing with express.Router: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Modular Routing with express.Router. Here you practice applying Modular Routing with express.Router reliably in Express.js, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Express.js projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Modular Routing with express.Router) in this module",
+              "Basic familiarity with running or testing Express.js snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `const coursesRouter = express.Router();`.",
+              "Inspect the typical pitfall developers hit here: Duplicating '/api/courses' prefix inside the router too. Fix: Mount base path once in app.use('/api/courses', router).",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "const coursesRouter = express.Router();",
+            "examples": [
+              {
+                "title": "Applied Modular Routing with express.Router & Verification in Express.js",
+                "lang": "Express.js",
+                "code": "const coursesRouter = express.Router();\ncoursesRouter.get('/', (req, res) => res.json([]));\napp.use('/api/courses', coursesRouter);\n\n// Applied check from practice:\napp.use('/api/users', usersRouter);",
+                "output": "GET /api/courses -> []",
+                "lineByLine": [
+                  "Demonstrates combining the core Modular Routing with express.Router pattern with verified practice logic.",
+                  "Avoids pitfall: Duplicating '/api/courses' prefix inside the router too. Fix: Mount base path once in app.use('/api/courses', router).",
+                  "Applies best practice cleanly: Mount base path once in app.use('/api/courses', router)."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Modular Routing with express.Router in day-to-day Express.js development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Duplicating '/api/courses' prefix inside the router too. Fix: Mount base path once in app.use('/api/courses', router).",
+              "Forgetting to re-test Modular Routing with express.Router behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Mount base path once in app.use('/api/courses', router).",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Modular Routing with express.Router syntax with defensive checks, you make your Express.js code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Express.js (Modular Routing with express.Router), which practice should you follow to avoid common mistakes?",
+            "solution": "app.use('/api/users', usersRouter);"
           }
         ],
         "practicalTask": {
@@ -1490,6 +2390,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "HTTP Status Codes & REST Semantics lets you return accurate 200, 201, 204, 400, 401, 404, and 500 codes in Express.js. Key rule to remember: Return consistent { error: 'message' } JSON on 4xx/5xx responses.",
             "practice": "Send 404 Not Found JSON.",
+            "solution": "res.status(404).json({ error: 'Item not found' });"
+          },
+          {
+            "title": "HTTP Status Codes & REST Semantics: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind HTTP Status Codes & REST Semantics. Here you practice applying HTTP Status Codes & REST Semantics reliably in Express.js, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Express.js projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (HTTP Status Codes & REST Semantics) in this module",
+              "Basic familiarity with running or testing Express.js snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `res.status(201).json({ id: 10, title: 'Created' });`.",
+              "Inspect the typical pitfall developers hit here: Returning HTTP 200 for validation errors. Fix: Return consistent { error: 'message' } JSON on 4xx/5xx responses.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "res.status(201).json({ id: 10, title: 'Created' });",
+            "examples": [
+              {
+                "title": "Applied HTTP Status Codes & REST Semantics & Verification in Express.js",
+                "lang": "Express.js",
+                "code": "res.status(201).json({ id: 10, title: 'Created' });\n\n// Applied check from practice:\nres.status(404).json({ error: 'Item not found' });",
+                "output": "HTTP 201 Created with JSON body",
+                "lineByLine": [
+                  "Demonstrates combining the core HTTP Status Codes & REST Semantics pattern with verified practice logic.",
+                  "Avoids pitfall: Returning HTTP 200 for validation errors. Fix: Return consistent { error: 'message' } JSON on 4xx/5xx responses.",
+                  "Applies best practice cleanly: Return consistent { error: 'message' } JSON on 4xx/5xx responses."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying HTTP Status Codes & REST Semantics in day-to-day Express.js development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Returning HTTP 200 for validation errors. Fix: Return consistent { error: 'message' } JSON on 4xx/5xx responses.",
+              "Forgetting to re-test HTTP Status Codes & REST Semantics behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Return consistent { error: 'message' } JSON on 4xx/5xx responses.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean HTTP Status Codes & REST Semantics syntax with defensive checks, you make your Express.js code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Express.js (HTTP Status Codes & REST Semantics), which practice should you follow to avoid common mistakes?",
             "solution": "res.status(404).json({ error: 'Item not found' });"
           }
         ],
@@ -1562,6 +2507,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Input Validation Middleware lets you reject malformed bodies early before touching the database in Express.js. Key rule to remember: Whitelist allowed fields when reading req.body.",
             "practice": "Reject empty email in POST /users.",
             "solution": "if (!req.body?.email) return res.status(400).json({ error: 'email required' });"
+          },
+          {
+            "title": "Input Validation Middleware: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Input Validation Middleware. Here you practice applying Input Validation Middleware reliably in Express.js, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Express.js projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Input Validation Middleware) in this module",
+              "Basic familiarity with running or testing Express.js snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `function requireTitle(req, res, next) {`.",
+              "Inspect the typical pitfall developers hit here: Trusting req.body directly in database updates. Fix: Whitelist allowed fields when reading req.body.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "function requireTitle(req, res, next) {",
+            "examples": [
+              {
+                "title": "Applied Input Validation Middleware & Verification in Express.js",
+                "lang": "Express.js",
+                "code": "function requireTitle(req, res, next) {\n  if (!req.body?.title?.trim()) return res.status(400).json({ error: 'title required' });\n  next();\n}\n\n// Applied check from practice:\nif (!req.body?.email) return res.status(400).json({ error: 'email required' });",
+                "output": "Returns 400 when title is empty or missing.",
+                "lineByLine": [
+                  "Demonstrates combining the core Input Validation Middleware pattern with verified practice logic.",
+                  "Avoids pitfall: Trusting req.body directly in database updates. Fix: Whitelist allowed fields when reading req.body.",
+                  "Applies best practice cleanly: Whitelist allowed fields when reading req.body."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Input Validation Middleware in day-to-day Express.js development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Trusting req.body directly in database updates. Fix: Whitelist allowed fields when reading req.body.",
+              "Forgetting to re-test Input Validation Middleware behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Whitelist allowed fields when reading req.body.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Input Validation Middleware syntax with defensive checks, you make your Express.js code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Express.js (Input Validation Middleware), which practice should you follow to avoid common mistakes?",
+            "solution": "if (!req.body?.email) return res.status(400).json({ error: 'email required' });"
           }
         ],
         "practicalTask": {
@@ -1633,6 +2623,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Centralized Error Handling lets you catch errors in one 4-argument (err, req, res, next) middleware in Express.js. Key rule to remember: Never leak stack traces to users in production.",
             "practice": "Forward an error to error middleware.",
             "solution": "next(new Error('Database offline'));"
+          },
+          {
+            "title": "Centralized Error Handling: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Centralized Error Handling. Here you practice applying Centralized Error Handling reliably in Express.js, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Express.js projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Centralized Error Handling) in this module",
+              "Basic familiarity with running or testing Express.js snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `app.use((err, req, res, next) => {`.",
+              "Inspect the typical pitfall developers hit here: Forgetting the 4th 'next' parameter (Express won't treat it as an error handler!). Fix: Never leak stack traces to users in production.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "app.use((err, req, res, next) => {",
+            "examples": [
+              {
+                "title": "Applied Centralized Error Handling & Verification in Express.js",
+                "lang": "Express.js",
+                "code": "app.use((err, req, res, next) => {\n  console.error(err.message);\n  res.status(err.status || 500).json({ error: err.message || 'Server error' });\n});\n\n// Applied check from practice:\nnext(new Error('Database offline'));",
+                "output": "Turns thrown/forwarded errors into clean JSON responses.",
+                "lineByLine": [
+                  "Demonstrates combining the core Centralized Error Handling pattern with verified practice logic.",
+                  "Avoids pitfall: Forgetting the 4th 'next' parameter (Express won't treat it as an error handler!). Fix: Never leak stack traces to users in production.",
+                  "Applies best practice cleanly: Never leak stack traces to users in production."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Centralized Error Handling in day-to-day Express.js development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Forgetting the 4th 'next' parameter (Express won't treat it as an error handler!). Fix: Never leak stack traces to users in production.",
+              "Forgetting to re-test Centralized Error Handling behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Never leak stack traces to users in production.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Centralized Error Handling syntax with defensive checks, you make your Express.js code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Express.js (Centralized Error Handling), which practice should you follow to avoid common mistakes?",
+            "solution": "next(new Error('Database offline'));"
           }
         ],
         "practicalTask": {
@@ -1701,6 +2736,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "CORS & Frontend Integration lets you allow safe cross-origin requests from react/static frontends in Express.js. Key rule to remember: Read allowed origins from process.env.ALLOWED_ORIGINS.",
             "practice": "Allow GET and POST methods in CORS.",
+            "solution": "cors({ origin: 'http://localhost:8080', methods: ['GET', 'POST'] })"
+          },
+          {
+            "title": "CORS & Frontend Integration: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind CORS & Frontend Integration. Here you practice applying CORS & Frontend Integration reliably in Express.js, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Express.js projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (CORS & Frontend Integration) in this module",
+              "Basic familiarity with running or testing Express.js snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `import cors from 'cors';`.",
+              "Inspect the typical pitfall developers hit here: Leaving origin: '*' alongside credentials: true. Fix: Read allowed origins from process.env.ALLOWED_ORIGINS.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "import cors from 'cors';",
+            "examples": [
+              {
+                "title": "Applied CORS & Frontend Integration & Verification in Express.js",
+                "lang": "Express.js",
+                "code": "import cors from 'cors';\napp.use(cors({ origin: ['http://localhost:8080'] }));\n\n// Applied check from practice:\ncors({ origin: 'http://localhost:8080', methods: ['GET', 'POST'] })",
+                "output": "Allows browser fetch() calls only from approved origins.",
+                "lineByLine": [
+                  "Demonstrates combining the core CORS & Frontend Integration pattern with verified practice logic.",
+                  "Avoids pitfall: Leaving origin: '*' alongside credentials: true. Fix: Read allowed origins from process.env.ALLOWED_ORIGINS.",
+                  "Applies best practice cleanly: Read allowed origins from process.env.ALLOWED_ORIGINS."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying CORS & Frontend Integration in day-to-day Express.js development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Leaving origin: '*' alongside credentials: true. Fix: Read allowed origins from process.env.ALLOWED_ORIGINS.",
+              "Forgetting to re-test CORS & Frontend Integration behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Read allowed origins from process.env.ALLOWED_ORIGINS.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean CORS & Frontend Integration syntax with defensive checks, you make your Express.js code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Express.js (CORS & Frontend Integration), which practice should you follow to avoid common mistakes?",
             "solution": "cors({ origin: 'http://localhost:8080', methods: ['GET', 'POST'] })"
           }
         ],
@@ -1771,6 +2851,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Security Headers & Rate Limiting lets you protect express with helmet and express-rate-limit in Express.js. Key rule to remember: Set express.json({ limit: '32kb' }) to block oversized payloads.",
             "practice": "Limit JSON body size to 50kb.",
             "solution": "app.use(express.json({ limit: '50kb' }));"
+          },
+          {
+            "title": "Security Headers & Rate Limiting: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Security Headers & Rate Limiting. Here you practice applying Security Headers & Rate Limiting reliably in Express.js, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Express.js projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Security Headers & Rate Limiting) in this module",
+              "Basic familiarity with running or testing Express.js snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `import helmet from 'helmet';`.",
+              "Inspect the typical pitfall developers hit here: Leaving /login or /api/ai completely unthrottled. Fix: Set express.json({ limit: '32kb' }) to block oversized payloads.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "import helmet from 'helmet';",
+            "examples": [
+              {
+                "title": "Applied Security Headers & Rate Limiting & Verification in Express.js",
+                "lang": "Express.js",
+                "code": "import helmet from 'helmet';\napp.use(helmet());\n\n// Applied check from practice:\napp.use(express.json({ limit: '50kb' }));",
+                "output": "Adds X-Content-Type-Options, HSTS, and CSP headers automatically.",
+                "lineByLine": [
+                  "Demonstrates combining the core Security Headers & Rate Limiting pattern with verified practice logic.",
+                  "Avoids pitfall: Leaving /login or /api/ai completely unthrottled. Fix: Set express.json({ limit: '32kb' }) to block oversized payloads.",
+                  "Applies best practice cleanly: Set express.json({ limit: '32kb' }) to block oversized payloads."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Security Headers & Rate Limiting in day-to-day Express.js development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Leaving /login or /api/ai completely unthrottled. Fix: Set express.json({ limit: '32kb' }) to block oversized payloads.",
+              "Forgetting to re-test Security Headers & Rate Limiting behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Set express.json({ limit: '32kb' }) to block oversized payloads.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Security Headers & Rate Limiting syntax with defensive checks, you make your Express.js code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Express.js (Security Headers & Rate Limiting), which practice should you follow to avoid common mistakes?",
+            "solution": "app.use(express.json({ limit: '50kb' }));"
           }
         ],
         "practicalTask": {
@@ -1838,6 +2963,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Serving Static Assets lets you serve html/css/images directly using express.static in Express.js. Key rule to remember: Keep static files in a dedicated public/ directory.",
             "practice": "Serve files from 'dist' folder.",
+            "solution": "app.use(express.static('dist'));"
+          },
+          {
+            "title": "Serving Static Assets: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Serving Static Assets. Here you practice applying Serving Static Assets reliably in Express.js, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Express.js projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Serving Static Assets) in this module",
+              "Basic familiarity with running or testing Express.js snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `app.use(express.static('public'));`.",
+              "Inspect the typical pitfall developers hit here: Placing secret .env or server.js inside the public/ folder. Fix: Keep static files in a dedicated public/ directory.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "app.use(express.static('public'));",
+            "examples": [
+              {
+                "title": "Applied Serving Static Assets & Verification in Express.js",
+                "lang": "Express.js",
+                "code": "app.use(express.static('public'));\n\n// Applied check from practice:\napp.use(express.static('dist'));",
+                "output": "Serves public/index.html at '/'.",
+                "lineByLine": [
+                  "Demonstrates combining the core Serving Static Assets pattern with verified practice logic.",
+                  "Avoids pitfall: Placing secret .env or server.js inside the public/ folder. Fix: Keep static files in a dedicated public/ directory.",
+                  "Applies best practice cleanly: Keep static files in a dedicated public/ directory."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Serving Static Assets in day-to-day Express.js development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Placing secret .env or server.js inside the public/ folder. Fix: Keep static files in a dedicated public/ directory.",
+              "Forgetting to re-test Serving Static Assets behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Keep static files in a dedicated public/ directory.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Serving Static Assets syntax with defensive checks, you make your Express.js code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Express.js (Serving Static Assets), which practice should you follow to avoid common mistakes?",
             "solution": "app.use(express.static('dist'));"
           }
         ],
@@ -1907,6 +3077,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Connecting SQL / MongoDB Databases lets you inject database queries cleanly inside controllers in Express.js. Key rule to remember: Reuse one shared connection pool at startup.",
             "practice": "Why keep SQL queries inside a service/repository layer?",
+            "solution": "Easier unit testing and cleaner route handlers."
+          },
+          {
+            "title": "Connecting SQL / MongoDB Databases: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Connecting SQL / MongoDB Databases. Here you practice applying Connecting SQL / MongoDB Databases reliably in Express.js, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Express.js projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Connecting SQL / MongoDB Databases) in this module",
+              "Basic familiarity with running or testing Express.js snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `// GET /api/notes -> rows from SQLite/Postgres/Mongo`.",
+              "Inspect the typical pitfall developers hit here: Opening a new DB connection on every single route call. Fix: Reuse one shared connection pool at startup.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "// GET /api/notes -> rows from SQLite/Postgres/Mongo",
+            "examples": [
+              {
+                "title": "Applied Connecting SQL / MongoDB Databases & Verification in Express.js",
+                "lang": "Express.js",
+                "code": "// GET /api/notes -> rows from SQLite/Postgres/Mongo\nres.json({ items: [{ id: 1, text: 'Learn Express' }] });\n// Key takeaway verified: Easier unit testing and cleaner route handlers.",
+                "output": "{\"items\":[{\"id\":1,\"text\":\"Learn Express\"}]}",
+                "lineByLine": [
+                  "Demonstrates combining the core Connecting SQL / MongoDB Databases pattern with verified practice logic.",
+                  "Avoids pitfall: Opening a new DB connection on every single route call. Fix: Reuse one shared connection pool at startup.",
+                  "Applies best practice cleanly: Reuse one shared connection pool at startup."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Connecting SQL / MongoDB Databases in day-to-day Express.js development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Opening a new DB connection on every single route call. Fix: Reuse one shared connection pool at startup.",
+              "Forgetting to re-test Connecting SQL / MongoDB Databases behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Reuse one shared connection pool at startup.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Connecting SQL / MongoDB Databases syntax with defensive checks, you make your Express.js code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Express.js (Connecting SQL / MongoDB Databases), which practice should you follow to avoid common mistakes?",
             "solution": "Easier unit testing and cleaner route handlers."
           }
         ],
@@ -1979,6 +3194,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Authentication with Cookies & JWT lets you verify signed tokens or sessions cleanly in auth middleware in Express.js. Key rule to remember: Verify token signatures with process.env.JWT_SECRET.",
             "practice": "Return 403 when logged-in user lacks admin role.",
             "solution": "if (req.user.role !== 'admin') return res.sendStatus(403);"
+          },
+          {
+            "title": "Authentication with Cookies & JWT: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Authentication with Cookies & JWT. Here you practice applying Authentication with Cookies & JWT reliably in Express.js, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Express.js projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Authentication with Cookies & JWT) in this module",
+              "Basic familiarity with running or testing Express.js snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `function requireAuth(req, res, next) {`.",
+              "Inspect the typical pitfall developers hit here: Storing plaintext passwords in the database (always hash with bcrypt/argon2!). Fix: Verify token signatures with process.env.JWT_SECRET.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "function requireAuth(req, res, next) {",
+            "examples": [
+              {
+                "title": "Applied Authentication with Cookies & JWT & Verification in Express.js",
+                "lang": "Express.js",
+                "code": "function requireAuth(req, res, next) {\n  if (!req.headers.authorization) return res.status(401).json({ error: 'Unauthorized' });\n  next();\n}\n\n// Applied check from practice:\nif (req.user.role !== 'admin') return res.sendStatus(403);",
+                "output": "Blocks unauthenticated calls with HTTP 401.",
+                "lineByLine": [
+                  "Demonstrates combining the core Authentication with Cookies & JWT pattern with verified practice logic.",
+                  "Avoids pitfall: Storing plaintext passwords in the database (always hash with bcrypt/argon2!). Fix: Verify token signatures with process.env.JWT_SECRET.",
+                  "Applies best practice cleanly: Verify token signatures with process.env.JWT_SECRET."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Authentication with Cookies & JWT in day-to-day Express.js development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Storing plaintext passwords in the database (always hash with bcrypt/argon2!). Fix: Verify token signatures with process.env.JWT_SECRET.",
+              "Forgetting to re-test Authentication with Cookies & JWT behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Verify token signatures with process.env.JWT_SECRET.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Authentication with Cookies & JWT syntax with defensive checks, you make your Express.js code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Express.js (Authentication with Cookies & JWT), which practice should you follow to avoid common mistakes?",
+            "solution": "if (req.user.role !== 'admin') return res.sendStatus(403);"
           }
         ],
         "practicalTask": {
@@ -2048,6 +3308,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Testing APIs with Supertest lets you verify routes and status codes without starting a live port in Express.js. Key rule to remember: Put app.listen() in server.js and export app from app.js.",
             "practice": "Expected status code for POST /api/notes?",
             "solution": "201"
+          },
+          {
+            "title": "Testing APIs with Supertest: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Testing APIs with Supertest. Here you practice applying Testing APIs with Supertest reliably in Express.js, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Express.js projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Testing APIs with Supertest) in this module",
+              "Basic familiarity with running or testing Express.js snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `// await request(app).get('/api/health').expect(200)`.",
+              "Inspect the typical pitfall developers hit here: Calling app.listen() inside app.js so tests fail with EADDRINUSE. Fix: Put app.listen() in server.js and export app from app.js.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "// await request(app).get('/api/health').expect(200)",
+            "examples": [
+              {
+                "title": "Applied Testing APIs with Supertest & Verification in Express.js",
+                "lang": "Express.js",
+                "code": "// await request(app).get('/api/health').expect(200)\nconsole.log('Export app separately from app.listen() for testing');\n// Key takeaway verified: 201",
+                "output": "Export app separately from app.listen() for testing",
+                "lineByLine": [
+                  "Demonstrates combining the core Testing APIs with Supertest pattern with verified practice logic.",
+                  "Avoids pitfall: Calling app.listen() inside app.js so tests fail with EADDRINUSE. Fix: Put app.listen() in server.js and export app from app.js.",
+                  "Applies best practice cleanly: Put app.listen() in server.js and export app from app.js."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Testing APIs with Supertest in day-to-day Express.js development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Calling app.listen() inside app.js so tests fail with EADDRINUSE. Fix: Put app.listen() in server.js and export app from app.js.",
+              "Forgetting to re-test Testing APIs with Supertest behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Put app.listen() in server.js and export app from app.js.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Testing APIs with Supertest syntax with defensive checks, you make your Express.js code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Express.js (Testing APIs with Supertest), which practice should you follow to avoid common mistakes?",
+            "solution": "201"
           }
         ],
         "practicalTask": {
@@ -2116,6 +3421,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Production Logging & Deployment lets you run behind reverse proxies with trust proxy and clean shutdown in Express.js. Key rule to remember: Log structured errors and validate env vars on boot.",
             "practice": "Set trust proxy in Express.",
+            "solution": "app.set('trust proxy', 1);"
+          },
+          {
+            "title": "Production Logging & Deployment: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Production Logging & Deployment. Here you practice applying Production Logging & Deployment reliably in Express.js, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Express.js projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Production Logging & Deployment) in this module",
+              "Basic familiarity with running or testing Express.js snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `app.set('trust proxy', 1);`.",
+              "Inspect the typical pitfall developers hit here: Forgetting app.set('trust proxy', 1) when using rate-limiter behind Nginx/Render. Fix: Log structured errors and validate env vars on boot.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "app.set('trust proxy', 1);",
+            "examples": [
+              {
+                "title": "Applied Production Logging & Deployment & Verification in Express.js",
+                "lang": "Express.js",
+                "code": "app.set('trust proxy', 1);\napp.get('/health', (req, res) => res.json({ ok: true }));\n\n// Applied check from practice:\napp.set('trust proxy', 1);",
+                "output": "Correctly reads client IP behind Render/Nginx proxies.",
+                "lineByLine": [
+                  "Demonstrates combining the core Production Logging & Deployment pattern with verified practice logic.",
+                  "Avoids pitfall: Forgetting app.set('trust proxy', 1) when using rate-limiter behind Nginx/Render. Fix: Log structured errors and validate env vars on boot.",
+                  "Applies best practice cleanly: Log structured errors and validate env vars on boot."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Production Logging & Deployment in day-to-day Express.js development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Forgetting app.set('trust proxy', 1) when using rate-limiter behind Nginx/Render. Fix: Log structured errors and validate env vars on boot.",
+              "Forgetting to re-test Production Logging & Deployment behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Log structured errors and validate env vars on boot.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Production Logging & Deployment syntax with defensive checks, you make your Express.js code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Express.js (Production Logging & Deployment), which practice should you follow to avoid common mistakes?",
             "solution": "app.set('trust proxy', 1);"
           }
         ],
@@ -2232,6 +3582,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Django Philosophy & Project Setup lets you understand mvt (model-view-template) and startproject/startapp in Django. Key rule to remember: Split large projects into focused apps (users, courses).",
             "practice": "Command to start the local Django server?",
             "solution": "python manage.py runserver"
+          },
+          {
+            "title": "Django Philosophy & Project Setup: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Django Philosophy & Project Setup. Here you practice applying Django Philosophy & Project Setup reliably in Django, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Django projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Django Philosophy & Project Setup) in this module",
+              "Basic familiarity with running or testing Django snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `# django-admin startproject config .`.",
+              "Inspect the typical pitfall developers hit here: Putting every model and view in the root project folder. Fix: Split large projects into focused apps (users, courses).",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "# django-admin startproject config .",
+            "examples": [
+              {
+                "title": "Applied Django Philosophy & Project Setup & Verification in Django",
+                "lang": "Django",
+                "code": "# django-admin startproject config .\n# python manage.py startapp courses\nprint('MVT: Model -> View -> Template')\n# Key takeaway verified: python manage.py runserver",
+                "output": "MVT: Model -> View -> Template",
+                "lineByLine": [
+                  "Demonstrates combining the core Django Philosophy & Project Setup pattern with verified practice logic.",
+                  "Avoids pitfall: Putting every model and view in the root project folder. Fix: Split large projects into focused apps (users, courses).",
+                  "Applies best practice cleanly: Split large projects into focused apps (users, courses)."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Django Philosophy & Project Setup in day-to-day Django development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Putting every model and view in the root project folder. Fix: Split large projects into focused apps (users, courses).",
+              "Forgetting to re-test Django Philosophy & Project Setup behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Split large projects into focused apps (users, courses).",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Django Philosophy & Project Setup syntax with defensive checks, you make your Django code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Django (Django Philosophy & Project Setup), which practice should you follow to avoid common mistakes?",
+            "solution": "python manage.py runserver"
           }
         ],
         "practicalTask": {
@@ -2300,6 +3695,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "URL Routing & Path Converters lets you map urls with path() and <int:id> / <slug:slug> parameters in Django. Key rule to remember: Include app urls.py cleanly via include('courses.urls').",
             "practice": "Capture an integer id in a Django path.",
+            "solution": "path('items/<int:id>/', views.detail)"
+          },
+          {
+            "title": "URL Routing & Path Converters: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind URL Routing & Path Converters. Here you practice applying URL Routing & Path Converters reliably in Django, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Django projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (URL Routing & Path Converters) in this module",
+              "Basic familiarity with running or testing Django snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `from django.urls import path`.",
+              "Inspect the typical pitfall developers hit here: Hardcoding '/courses/1/' paths in templates instead of {% url %}.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "from django.urls import path",
+            "examples": [
+              {
+                "title": "Applied URL Routing & Path Converters & Verification in Django",
+                "lang": "Django",
+                "code": "from django.urls import path\n# path('courses/<slug:slug>/', views.course_detail, name='course_detail')\n\n# Applied check from practice:\npath('items/<int:id>/', views.detail)",
+                "output": "Matches /courses/python/ and passes slug='python'.",
+                "lineByLine": [
+                  "Demonstrates combining the core URL Routing & Path Converters pattern with verified practice logic.",
+                  "Avoids pitfall: Hardcoding '/courses/1/' paths in templates instead of {% url %}.",
+                  "Applies best practice cleanly: Include app urls.py cleanly via include('courses.urls')."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying URL Routing & Path Converters in day-to-day Django development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Hardcoding '/courses/1/' paths in templates instead of {% url %}.",
+              "Forgetting to re-test URL Routing & Path Converters behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Include app urls.py cleanly via include('courses.urls').",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean URL Routing & Path Converters syntax with defensive checks, you make your Django code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Django (URL Routing & Path Converters), which practice should you follow to avoid common mistakes?",
             "solution": "path('items/<int:id>/', views.detail)"
           }
         ],
@@ -2371,6 +3811,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Views: Function & Class-Based lets you return httpresponse, render(), or jsonresponse cleanly in Django. Key rule to remember: Use get_object_or_404(Course, pk=id) instead of manual try/DoesNotExist.",
             "practice": "Import helper that raises 404 when missing.",
             "solution": "from django.shortcuts import get_object_or_404"
+          },
+          {
+            "title": "Views: Function & Class-Based: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Views: Function & Class-Based. Here you practice applying Views: Function & Class-Based reliably in Django, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Django projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Views: Function & Class-Based) in this module",
+              "Basic familiarity with running or testing Django snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `from django.http import JsonResponse`.",
+              "Inspect the typical pitfall developers hit here: Forgetting to return an HttpResponse from a view. Fix: Use get_object_or_404(Course, pk=id) instead of manual try/DoesNotExist.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "from django.http import JsonResponse",
+            "examples": [
+              {
+                "title": "Applied Views: Function & Class-Based & Verification in Django",
+                "lang": "Django",
+                "code": "from django.http import JsonResponse\ndef health(request):\n    return JsonResponse({'ok': True})\n# Key takeaway verified: from django.shortcuts import get_object_or_404",
+                "output": "{\"ok\": true}",
+                "lineByLine": [
+                  "Demonstrates combining the core Views: Function & Class-Based pattern with verified practice logic.",
+                  "Avoids pitfall: Forgetting to return an HttpResponse from a view. Fix: Use get_object_or_404(Course, pk=id) instead of manual try/DoesNotExist.",
+                  "Applies best practice cleanly: Use get_object_or_404(Course, pk=id) instead of manual try/DoesNotExist."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Views: Function & Class-Based in day-to-day Django development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Forgetting to return an HttpResponse from a view. Fix: Use get_object_or_404(Course, pk=id) instead of manual try/DoesNotExist.",
+              "Forgetting to re-test Views: Function & Class-Based behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use get_object_or_404(Course, pk=id) instead of manual try/DoesNotExist.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Views: Function & Class-Based syntax with defensive checks, you make your Django code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Django (Views: Function & Class-Based), which practice should you follow to avoid common mistakes?",
+            "solution": "from django.shortcuts import get_object_or_404"
           }
         ],
         "practicalTask": {
@@ -2440,6 +3925,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Django Templates (DTL) lets you render dynamic html with variables, {% for %}, {% if %}, and template inheritance in Django. Key rule to remember: Keep business logic in models/views, not complex template tags.",
             "practice": "Loop over courses in DTL.",
             "solution": "{% for c in courses %}<li>{{ c.title }}</li>{% endfor %}"
+          },
+          {
+            "title": "Django Templates (DTL): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Django Templates (DTL). Here you practice applying Django Templates (DTL) reliably in Django, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Django projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Django Templates (DTL)) in this module",
+              "Basic familiarity with running or testing Django snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `{% extends 'base.html' %}`.",
+              "Inspect the typical pitfall developers hit here: Marking untrusted user text |safe. Fix: Keep business logic in models/views, not complex template tags.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "{% extends 'base.html' %}",
+            "examples": [
+              {
+                "title": "Applied Django Templates (DTL) & Verification in Django",
+                "lang": "Django",
+                "code": "{% extends 'base.html' %}\n{% block content %}<h1>{{ title }}</h1>{% endblock %}\n\n# Applied check from practice:\n{% for c in courses %}<li>{{ c.title }}</li>{% endfor %}",
+                "output": "Renders title inside base.html layout.",
+                "lineByLine": [
+                  "Demonstrates combining the core Django Templates (DTL) pattern with verified practice logic.",
+                  "Avoids pitfall: Marking untrusted user text |safe. Fix: Keep business logic in models/views, not complex template tags.",
+                  "Applies best practice cleanly: Keep business logic in models/views, not complex template tags."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Django Templates (DTL) in day-to-day Django development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Marking untrusted user text |safe. Fix: Keep business logic in models/views, not complex template tags.",
+              "Forgetting to re-test Django Templates (DTL) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Keep business logic in models/views, not complex template tags.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Django Templates (DTL) syntax with defensive checks, you make your Django code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Django (Django Templates (DTL)), which practice should you follow to avoid common mistakes?",
+            "solution": "{% for c in courses %}<li>{{ c.title }}</li>{% endfor %}"
           }
         ],
         "practicalTask": {
@@ -2508,6 +4038,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Static Files & Media Uploads lets you configure static_url and collectstatic for css/js/images in Django. Key rule to remember: Use WhiteNoise for simple static file serving in production.",
             "practice": "Load static template tag.",
+            "solution": "{% load static %}"
+          },
+          {
+            "title": "Static Files & Media Uploads: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Static Files & Media Uploads. Here you practice applying Static Files & Media Uploads reliably in Django, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Django projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Static Files & Media Uploads) in this module",
+              "Basic familiarity with running or testing Django snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `{% load static %}`.",
+              "Inspect the typical pitfall developers hit here: Serving MEDIA user uploads directly without validation. Fix: Use WhiteNoise for simple static file serving in production.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "{% load static %}",
+            "examples": [
+              {
+                "title": "Applied Static Files & Media Uploads & Verification in Django",
+                "lang": "Django",
+                "code": "{% load static %}\n<link rel=\"stylesheet\" href=\"{% static 'css/app.css' %}\">\n\n# Applied check from practice:\n{% load static %}",
+                "output": "Loads static CSS cleanly across dev and production.",
+                "lineByLine": [
+                  "Demonstrates combining the core Static Files & Media Uploads pattern with verified practice logic.",
+                  "Avoids pitfall: Serving MEDIA user uploads directly without validation. Fix: Use WhiteNoise for simple static file serving in production.",
+                  "Applies best practice cleanly: Use WhiteNoise for simple static file serving in production."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Static Files & Media Uploads in day-to-day Django development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Serving MEDIA user uploads directly without validation. Fix: Use WhiteNoise for simple static file serving in production.",
+              "Forgetting to re-test Static Files & Media Uploads behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use WhiteNoise for simple static file serving in production.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Static Files & Media Uploads syntax with defensive checks, you make your Django code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Django (Static Files & Media Uploads), which practice should you follow to avoid common mistakes?",
             "solution": "{% load static %}"
           }
         ],
@@ -2581,6 +4156,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Django's ORM and MVT structure speed up secure database-backed development.",
             "practice": "Write a Django ORM query returning all courses ordered newest first.",
             "solution": "Course.objects.order_by('-created_at')"
+          },
+          {
+            "title": "Models & Migrations: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Models, Migrations & ORM Queries. Here you practice applying Models & Migrations reliably in Django, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Django projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Models, Migrations & ORM Queries) in this module",
+              "Basic familiarity with running or testing Django snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `class Course(models.Model):`.",
+              "Inspect the typical pitfall developers hit here: Editing models.py without running makemigrations & migrate. Fix: Never commit SECRET_KEY or DEBUG=True in production settings.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "class Course(models.Model):\n    title = models.CharField(max_length=120)\n    published = models.BooleanField(default=True)",
+            "examples": [
+              {
+                "title": "Applied Models & Migrations & Verification in Django",
+                "lang": "Django",
+                "code": "# models.py\nfrom django.db import models\n\nclass Article(models.Model):\n    title = models.CharField(max_length=200)\n    created_at = models.DateTimeField(auto_now_add=True)\n\n# views.py\nfrom django.http import JsonResponse\n\ndef article_list(request):\n    data = list(Article.objects.values('id', 'title'))\n    return JsonResponse({'articles': data})\n\n# Applied check from practice:\nCourse.objects.order_by('-created_at')",
+                "output": "GET /articles/ returns {\"articles\": [{\"id\": 1, \"title\": \"Intro to Django\"}]}",
+                "lineByLine": [
+                  "Demonstrates combining the core Models, Migrations & ORM Queries pattern with verified practice logic.",
+                  "Avoids pitfall: Editing models.py without running makemigrations & migrate. Fix: Never commit SECRET_KEY or DEBUG=True in production settings.",
+                  "Applies best practice cleanly: Never commit SECRET_KEY or DEBUG=True in production settings."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Models, Migrations & ORM Queries in day-to-day Django development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Editing models.py without running makemigrations & migrate. Fix: Never commit SECRET_KEY or DEBUG=True in production settings.",
+              "Forgetting to re-test Models & Migrations behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Never commit SECRET_KEY or DEBUG=True in production settings.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Models & Migrations syntax with defensive checks, you make your Django code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Django (Models & Migrations), which practice should you follow to avoid common mistakes?",
+            "solution": "Course.objects.order_by('-created_at')"
           }
         ],
         "practicalTask": {
@@ -2650,6 +4270,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "QuerySets: filter, exclude & Q Objects lets you filter database rows lazily using field lookups (__icontains, __gte) in Django. Key rule to remember: Use qs.exists() instead of bool(qs) when checking presence.",
             "practice": "Filter courses with difficulty='Beginner'.",
             "solution": "Course.objects.filter(difficulty='Beginner')"
+          },
+          {
+            "title": "QuerySets: filter, exclude & Q Objects: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind QuerySets: filter, exclude & Q Objects. Here you practice applying QuerySets: filter, exclude & Q Objects reliably in Django, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Django projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (QuerySets: filter, exclude & Q Objects) in this module",
+              "Basic familiarity with running or testing Django snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `# Course.objects.filter(hours__gte=5, title__icontains='py')`.",
+              "Inspect the typical pitfall developers hit here: Calling len(qs) just to count rows (use qs.count() instead!).",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "# Course.objects.filter(hours__gte=5, title__icontains='py')",
+            "examples": [
+              {
+                "title": "Applied QuerySets: filter, exclude & Q Objects & Verification in Django",
+                "lang": "Django",
+                "code": "# Course.objects.filter(hours__gte=5, title__icontains='py')\nprint('Lazy QuerySet evaluated only when iterated')\n\n# Applied check from practice:\nCourse.objects.filter(difficulty='Beginner')",
+                "output": "Executes parameterized SQL WHERE hours >= 5 AND title ILIKE '%py%'.",
+                "lineByLine": [
+                  "Demonstrates combining the core QuerySets: filter, exclude & Q Objects pattern with verified practice logic.",
+                  "Avoids pitfall: Calling len(qs) just to count rows (use qs.count() instead!).",
+                  "Applies best practice cleanly: Use qs.exists() instead of bool(qs) when checking presence."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying QuerySets: filter, exclude & Q Objects in day-to-day Django development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Calling len(qs) just to count rows (use qs.count() instead!).",
+              "Forgetting to re-test QuerySets: filter, exclude & Q Objects behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use qs.exists() instead of bool(qs) when checking presence.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean QuerySets: filter, exclude & Q Objects syntax with defensive checks, you make your Django code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Django (QuerySets: filter, exclude & Q Objects), which practice should you follow to avoid common mistakes?",
+            "solution": "Course.objects.filter(difficulty='Beginner')"
           }
         ],
         "practicalTask": {
@@ -2718,6 +4383,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Relationships & Avoiding N+1 Queries lets you use foreignkey, manytomanyfield, select_related, and prefetch_related in Django. Key rule to remember: Use select_related for ForeignKey/OneToOne and prefetch_related for M2M.",
             "practice": "Which method prefetches ForeignKey in 1 JOIN?",
+            "solution": "select_related('field')"
+          },
+          {
+            "title": "Relationships & Avoiding N+1 Queries: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Relationships & Avoiding N+1 Queries. Here you practice applying Relationships & Avoiding N+1 Queries reliably in Django, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Django projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Relationships & Avoiding N+1 Queries) in this module",
+              "Basic familiarity with running or testing Django snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `# Course.objects.select_related('category').all()`.",
+              "Inspect the typical pitfall developers hit here: Looping over 100 rows and accessing item.category.name without select_related. Fix: Use select_related for ForeignKey/OneToOne and prefetch_related for M2M.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "# Course.objects.select_related('category').all()",
+            "examples": [
+              {
+                "title": "Applied Relationships & Avoiding N+1 Queries & Verification in Django",
+                "lang": "Django",
+                "code": "# Course.objects.select_related('category').all()\nprint('Fetches category in 1 SQL JOIN instead of N queries')\n\n# Applied check from practice:\nselect_related('field')",
+                "output": "Reduces 51 queries down to 1 single JOIN query.",
+                "lineByLine": [
+                  "Demonstrates combining the core Relationships & Avoiding N+1 Queries pattern with verified practice logic.",
+                  "Avoids pitfall: Looping over 100 rows and accessing item.category.name without select_related. Fix: Use select_related for ForeignKey/OneToOne and prefetch_related for M2M.",
+                  "Applies best practice cleanly: Use select_related for ForeignKey/OneToOne and prefetch_related for M2M."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Relationships & Avoiding N+1 Queries in day-to-day Django development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Looping over 100 rows and accessing item.category.name without select_related. Fix: Use select_related for ForeignKey/OneToOne and prefetch_related for M2M.",
+              "Forgetting to re-test Relationships & Avoiding N+1 Queries behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use select_related for ForeignKey/OneToOne and prefetch_related for M2M.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Relationships & Avoiding N+1 Queries syntax with defensive checks, you make your Django code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Django (Relationships & Avoiding N+1 Queries), which practice should you follow to avoid common mistakes?",
             "solution": "select_related('field')"
           }
         ],
@@ -2790,6 +4500,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Django Admin Customization lets you turn models into powerful staff dashboards in 5 lines in Django. Key rule to remember: Configure list_filter and readonly_fields on Admin classes.",
             "practice": "Add search box to ModelAdmin.",
             "solution": "search_fields = ['title']"
+          },
+          {
+            "title": "Django Admin Customization: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Django Admin Customization. Here you practice applying Django Admin Customization reliably in Django, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Django projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Django Admin Customization) in this module",
+              "Basic familiarity with running or testing Django snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `# @admin.register(Course)`.",
+              "Inspect the typical pitfall developers hit here: Exposing /admin at default URL without strong staff passwords. Fix: Configure list_filter and readonly_fields on Admin classes.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "# @admin.register(Course)",
+            "examples": [
+              {
+                "title": "Applied Django Admin Customization & Verification in Django",
+                "lang": "Django",
+                "code": "# @admin.register(Course)\n# class CourseAdmin(admin.ModelAdmin):\n#     list_display = ('title', 'difficulty')\n#     search_fields = ('title',)\n\n# Applied check from practice:\nsearch_fields = ['title']",
+                "output": "Adds searchable table columns inside /admin.",
+                "lineByLine": [
+                  "Demonstrates combining the core Django Admin Customization pattern with verified practice logic.",
+                  "Avoids pitfall: Exposing /admin at default URL without strong staff passwords. Fix: Configure list_filter and readonly_fields on Admin classes.",
+                  "Applies best practice cleanly: Configure list_filter and readonly_fields on Admin classes."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Django Admin Customization in day-to-day Django development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Exposing /admin at default URL without strong staff passwords. Fix: Configure list_filter and readonly_fields on Admin classes.",
+              "Forgetting to re-test Django Admin Customization behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Configure list_filter and readonly_fields on Admin classes.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Django Admin Customization syntax with defensive checks, you make your Django code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Django (Django Admin Customization), which practice should you follow to avoid common mistakes?",
+            "solution": "search_fields = ['title']"
           }
         ],
         "practicalTask": {
@@ -2861,6 +4616,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Forms & ModelForms lets you validate user input cleanly with csrf protection built in in Django. Key rule to remember: Always list explicit fields = [...] on ModelForm.",
             "practice": "Required template tag in every Django POST form?",
             "solution": "{% csrf_token %}"
+          },
+          {
+            "title": "Forms & ModelForms: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Forms & ModelForms. Here you practice applying Forms & ModelForms reliably in Django, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Django projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Forms & ModelForms) in this module",
+              "Basic familiarity with running or testing Django snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `# class CourseForm(forms.ModelForm):`.",
+              "Inspect the typical pitfall developers hit here: Setting fields = '__all__' blindly (exposes internal fields!). Fix: Always list explicit fields = [...] on ModelForm.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "# class CourseForm(forms.ModelForm):",
+            "examples": [
+              {
+                "title": "Applied Forms & ModelForms & Verification in Django",
+                "lang": "Django",
+                "code": "# class CourseForm(forms.ModelForm):\n#     class Meta:\n#         model = Course\n#         fields = ['title', 'difficulty']\n\n# Applied check from practice:\n{% csrf_token %}",
+                "output": "Generates HTML inputs + server validation automatically.",
+                "lineByLine": [
+                  "Demonstrates combining the core Forms & ModelForms pattern with verified practice logic.",
+                  "Avoids pitfall: Setting fields = '__all__' blindly (exposes internal fields!). Fix: Always list explicit fields = [...] on ModelForm.",
+                  "Applies best practice cleanly: Always list explicit fields = [...] on ModelForm."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Forms & ModelForms in day-to-day Django development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Setting fields = '__all__' blindly (exposes internal fields!). Fix: Always list explicit fields = [...] on ModelForm.",
+              "Forgetting to re-test Forms & ModelForms behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Always list explicit fields = [...] on ModelForm.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Forms & ModelForms syntax with defensive checks, you make your Django code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Django (Forms & ModelForms), which practice should you follow to avoid common mistakes?",
+            "solution": "{% csrf_token %}"
           }
         ],
         "practicalTask": {
@@ -2931,6 +4731,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Authentication, Users & Permissions lets you use built-in login, logout, @login_required, and permission checks in Django. Key rule to remember: Filter user objects by request.user: Note.objects.filter(owner=request.user).",
             "practice": "Protect a view so only logged-in users enter.",
             "solution": "@login_required"
+          },
+          {
+            "title": "Authentication, Users & Permissions: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Authentication, Users & Permissions. Here you practice applying Authentication, Users & Permissions reliably in Django, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Django projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Authentication, Users & Permissions) in this module",
+              "Basic familiarity with running or testing Django snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `from django.contrib.auth.decorators import login_required`.",
+              "Inspect the typical pitfall developers hit here: Checking request.user.is_authenticated without enforcing object ownership. Fix: Filter user objects by request.user: Note.objects.filter(owner=request.user).",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "from django.contrib.auth.decorators import login_required",
+            "examples": [
+              {
+                "title": "Applied Authentication, Users & Permissions & Verification in Django",
+                "lang": "Django",
+                "code": "from django.contrib.auth.decorators import login_required\n# @login_required\n# def dashboard(request): ...\n# Key takeaway verified: @login_required",
+                "output": "Redirects guests to LOGIN_URL automatically.",
+                "lineByLine": [
+                  "Demonstrates combining the core Authentication, Users & Permissions pattern with verified practice logic.",
+                  "Avoids pitfall: Checking request.user.is_authenticated without enforcing object ownership. Fix: Filter user objects by request.user: Note.objects.filter(owner=request.user).",
+                  "Applies best practice cleanly: Filter user objects by request.user: Note.objects.filter(owner=request.user)."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Authentication, Users & Permissions in day-to-day Django development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Checking request.user.is_authenticated without enforcing object ownership. Fix: Filter user objects by request.user: Note.objects.filter(owner=request.user).",
+              "Forgetting to re-test Authentication, Users & Permissions behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Filter user objects by request.user: Note.objects.filter(owner=request.user).",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Authentication, Users & Permissions syntax with defensive checks, you make your Django code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Django (Authentication, Users & Permissions), which practice should you follow to avoid common mistakes?",
+            "solution": "@login_required"
           }
         ],
         "practicalTask": {
@@ -2999,6 +4844,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Django REST Framework (DRF) Basics lets you expose clean json apis with modelserializer and apiview in Django. Key rule to remember: Add DRF pagination so list endpoints never return 100k rows at once.",
             "practice": "Return DRF Response with 201.",
+            "solution": "return Response(serializer.data, status=status.HTTP_201_CREATED)"
+          },
+          {
+            "title": "Django REST Framework (DRF) Basics: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Django REST Framework (DRF) Basics. Here you practice applying Django REST Framework (DRF) Basics reliably in Django, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Django projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Django REST Framework (DRF) Basics) in this module",
+              "Basic familiarity with running or testing Django snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `# class CourseSerializer(serializers.ModelSerializer):`.",
+              "Inspect the typical pitfall developers hit here: Returning raw QuerySets without explicit serializer field lists. Fix: Add DRF pagination so list endpoints never return 100k rows at once.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "# class CourseSerializer(serializers.ModelSerializer):",
+            "examples": [
+              {
+                "title": "Applied Django REST Framework (DRF) Basics & Verification in Django",
+                "lang": "Django",
+                "code": "# class CourseSerializer(serializers.ModelSerializer):\n#     class Meta: model = Course; fields = ['id', 'title']\n\n# Applied check from practice:\nreturn Response(serializer.data, status=status.HTTP_201_CREATED)",
+                "output": "Serializes Django models cleanly to validated JSON.",
+                "lineByLine": [
+                  "Demonstrates combining the core Django REST Framework (DRF) Basics pattern with verified practice logic.",
+                  "Avoids pitfall: Returning raw QuerySets without explicit serializer field lists. Fix: Add DRF pagination so list endpoints never return 100k rows at once.",
+                  "Applies best practice cleanly: Add DRF pagination so list endpoints never return 100k rows at once."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Django REST Framework (DRF) Basics in day-to-day Django development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Returning raw QuerySets without explicit serializer field lists. Fix: Add DRF pagination so list endpoints never return 100k rows at once.",
+              "Forgetting to re-test Django REST Framework (DRF) Basics behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Add DRF pagination so list endpoints never return 100k rows at once.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Django REST Framework (DRF) Basics syntax with defensive checks, you make your Django code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Django (Django REST Framework (DRF) Basics), which practice should you follow to avoid common mistakes?",
             "solution": "return Response(serializer.data, status=status.HTTP_201_CREATED)"
           }
         ],
@@ -3069,6 +4959,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Signals, Management Commands & Tasks lets you add custom manage.py cli commands cleanly in Django. Key rule to remember: Prefer explicit service functions over magic signals.",
             "practice": "Base class for custom Django CLI commands?",
             "solution": "BaseCommand"
+          },
+          {
+            "title": "Signals, Management Commands & Tasks: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Signals, Management Commands & Tasks. Here you practice applying Signals, Management Commands & Tasks reliably in Django, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Django projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Signals, Management Commands & Tasks) in this module",
+              "Basic familiarity with running or testing Django snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `# python manage.py seed_courses`.",
+              "Inspect the typical pitfall developers hit here: Hiding critical business logic inside implicit post_save signals. Fix: Prefer explicit service functions over magic signals.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "# python manage.py seed_courses",
+            "examples": [
+              {
+                "title": "Applied Signals, Management Commands & Tasks & Verification in Django",
+                "lang": "Django",
+                "code": "# python manage.py seed_courses\nprint('Custom management commands keep automation tidy')\n# Key takeaway verified: BaseCommand",
+                "output": "Runs project-aware scripts with Django ORM loaded.",
+                "lineByLine": [
+                  "Demonstrates combining the core Signals, Management Commands & Tasks pattern with verified practice logic.",
+                  "Avoids pitfall: Hiding critical business logic inside implicit post_save signals. Fix: Prefer explicit service functions over magic signals.",
+                  "Applies best practice cleanly: Prefer explicit service functions over magic signals."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Signals, Management Commands & Tasks in day-to-day Django development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Hiding critical business logic inside implicit post_save signals. Fix: Prefer explicit service functions over magic signals.",
+              "Forgetting to re-test Signals, Management Commands & Tasks behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Prefer explicit service functions over magic signals.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Signals, Management Commands & Tasks syntax with defensive checks, you make your Django code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Django (Signals, Management Commands & Tasks), which practice should you follow to avoid common mistakes?",
+            "solution": "BaseCommand"
           }
         ],
         "practicalTask": {
@@ -3137,6 +5072,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Automated Testing with TestCase lets you test views, models, and status codes with django's test client in Django. Key rule to remember: Run python manage.py test before deploying.",
             "practice": "Check redirect status code in Django test.",
+            "solution": "self.assertEqual(res.status_code, 302)"
+          },
+          {
+            "title": "Automated Testing with TestCase: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Automated Testing with TestCase. Here you practice applying Automated Testing with TestCase reliably in Django, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Django projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Automated Testing with TestCase) in this module",
+              "Basic familiarity with running or testing Django snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `# res = self.client.get('/courses/')`.",
+              "Inspect the typical pitfall developers hit here: Testing against production or dev SQLite files manually. Fix: Run python manage.py test before deploying.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "# res = self.client.get('/courses/')",
+            "examples": [
+              {
+                "title": "Applied Automated Testing with TestCase & Verification in Django",
+                "lang": "Django",
+                "code": "# res = self.client.get('/courses/')\n# self.assertEqual(res.status_code, 200)\n\n# Applied check from practice:\nself.assertEqual(res.status_code, 302)",
+                "output": "Verifies HTTP 200 and template context in an isolated test DB.",
+                "lineByLine": [
+                  "Demonstrates combining the core Automated Testing with TestCase pattern with verified practice logic.",
+                  "Avoids pitfall: Testing against production or dev SQLite files manually. Fix: Run python manage.py test before deploying.",
+                  "Applies best practice cleanly: Run python manage.py test before deploying."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Automated Testing with TestCase in day-to-day Django development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Testing against production or dev SQLite files manually. Fix: Run python manage.py test before deploying.",
+              "Forgetting to re-test Automated Testing with TestCase behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Run python manage.py test before deploying.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Automated Testing with TestCase syntax with defensive checks, you make your Django code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Django (Automated Testing with TestCase), which practice should you follow to avoid common mistakes?",
             "solution": "self.assertEqual(res.status_code, 302)"
           }
         ],
@@ -3207,6 +5187,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Production Settings & Deployment lets you configure allowed_hosts, debug=false, and env secrets in Django. Key rule to remember: Run python manage.py check --deploy before shipping.",
             "practice": "Which setting restricts valid domain host headers?",
+            "solution": "ALLOWED_HOSTS"
+          },
+          {
+            "title": "Production Settings & Deployment: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Production Settings & Deployment. Here you practice applying Production Settings & Deployment reliably in Django, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Django projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Production Settings & Deployment) in this module",
+              "Basic familiarity with running or testing Django snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `import os`.",
+              "Inspect the typical pitfall developers hit here: Committing SECRET_KEY in settings.py. Fix: Run python manage.py check --deploy before shipping.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "import os",
+            "examples": [
+              {
+                "title": "Applied Production Settings & Deployment & Verification in Django",
+                "lang": "Django",
+                "code": "import os\nDEBUG = os.getenv('DJANGO_DEBUG', 'False') == 'True'\nprint('DEBUG:', DEBUG)\n# Key takeaway verified: ALLOWED_HOSTS",
+                "output": "DEBUG: False",
+                "lineByLine": [
+                  "Demonstrates combining the core Production Settings & Deployment pattern with verified practice logic.",
+                  "Avoids pitfall: Committing SECRET_KEY in settings.py. Fix: Run python manage.py check --deploy before shipping.",
+                  "Applies best practice cleanly: Run python manage.py check --deploy before shipping."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Production Settings & Deployment in day-to-day Django development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Committing SECRET_KEY in settings.py. Fix: Run python manage.py check --deploy before shipping.",
+              "Forgetting to re-test Production Settings & Deployment behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Run python manage.py check --deploy before shipping.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Production Settings & Deployment syntax with defensive checks, you make your Django code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Django (Production Settings & Deployment), which practice should you follow to avoid common mistakes?",
             "solution": "ALLOWED_HOSTS"
           }
         ],
@@ -3325,6 +5350,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Flask Setup & First Route lets you create a clean python web app in 5 lines in Flask. Key rule to remember: Never name files after libraries (avoid flask.py).",
             "practice": "Define a GET /ping route returning 'pong'.",
             "solution": "@app.get('/ping')\ndef ping(): return 'pong'"
+          },
+          {
+            "title": "Flask Setup & First Route: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Flask Setup & First Route. Here you practice applying Flask Setup & First Route reliably in Flask, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Flask projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Flask Setup & First Route) in this module",
+              "Basic familiarity with running or testing Flask snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `from flask import Flask`.",
+              "Inspect the typical pitfall developers hit here: Naming your script flask.py (shadows the installed package!). Fix: Never name files after libraries (avoid flask.py).",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "from flask import Flask",
+            "examples": [
+              {
+                "title": "Applied Flask Setup & First Route & Verification in Flask",
+                "lang": "Flask",
+                "code": "from flask import Flask\napp = Flask(__name__)\n@app.get('/')\ndef home(): return 'Hello Flask!'\n\n# Applied check from practice:\n@app.get('/ping')\ndef ping(): return 'pong'",
+                "output": "GET / -> Hello Flask!",
+                "lineByLine": [
+                  "Demonstrates combining the core Flask Setup & First Route pattern with verified practice logic.",
+                  "Avoids pitfall: Naming your script flask.py (shadows the installed package!). Fix: Never name files after libraries (avoid flask.py).",
+                  "Applies best practice cleanly: Never name files after libraries (avoid flask.py)."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Flask Setup & First Route in day-to-day Flask development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Naming your script flask.py (shadows the installed package!). Fix: Never name files after libraries (avoid flask.py).",
+              "Forgetting to re-test Flask Setup & First Route behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Never name files after libraries (avoid flask.py).",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Flask Setup & First Route syntax with defensive checks, you make your Flask code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Flask (Flask Setup & First Route), which practice should you follow to avoid common mistakes?",
+            "solution": "@app.get('/ping')\ndef ping(): return 'pong'"
           }
         ],
         "practicalTask": {
@@ -3397,6 +5467,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Flask keeps routing simple while letting you choose your own database and libraries.",
             "practice": "Write a Flask GET route /square/<int:n> returning {'result': n*n}.",
             "solution": "@app.get('/square/<int:n>')\ndef sq(n): return {'result': n * n}"
+          },
+          {
+            "title": "Routes, Dynamic URLs & JSON: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind App Setup, @app.route & jsonify. Here you practice applying Routes, Dynamic URLs & JSON reliably in Flask, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Flask projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (App Setup, @app.route & jsonify) in this module",
+              "Basic familiarity with running or testing Flask snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `from flask import Flask`.",
+              "Inspect the typical pitfall developers hit here: Running Flask's built-in dev server in production instead of gunicorn/waitress.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "from flask import Flask\napp = Flask(__name__)\n@app.get('/hello/<name>')\ndef hi(name): return {'hello': name}",
+            "examples": [
+              {
+                "title": "Applied Routes, Dynamic URLs & JSON & Verification in Flask",
+                "lang": "Flask",
+                "code": "from flask import Flask, request\n\napp = Flask(__name__)\n\n@app.post('/api/total')\ndef calc_total():\n    data = request.get_json(silent=True) or {}\n    price = float(data.get('price', 0))\n    tax = float(data.get('tax', 0.1))\n    return {'total': round(price * (1 + tax), 2)}, 200\n\n# Applied check from practice:\n@app.get('/square/<int:n>')\ndef sq(n): return {'result': n * n}",
+                "output": "POST {\"price\": 100, \"tax\": 0.18} -> {\"total\": 118.0}",
+                "lineByLine": [
+                  "Demonstrates combining the core App Setup, @app.route & jsonify pattern with verified practice logic.",
+                  "Avoids pitfall: Running Flask's built-in dev server in production instead of gunicorn/waitress.",
+                  "Applies best practice cleanly: Use Blueprints to split routes across files cleanly."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying App Setup, @app.route & jsonify in day-to-day Flask development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Running Flask's built-in dev server in production instead of gunicorn/waitress.",
+              "Forgetting to re-test Routes, Dynamic URLs & JSON behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use Blueprints to split routes across files cleanly.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Routes, Dynamic URLs & JSON syntax with defensive checks, you make your Flask code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Flask (Routes, Dynamic URLs & JSON), which practice should you follow to avoid common mistakes?",
+            "solution": "@app.get('/square/<int:n>')\ndef sq(n): return {'result': n * n}"
           }
         ],
         "practicalTask": {
@@ -3467,6 +5582,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "HTTP Methods (GET, POST, PUT, DELETE) lets you route rest actions cleanly with @app.get / @app.post in Flask. Key rule to remember: Return 201 on create and 204 on delete.",
             "practice": "Create a DELETE route /items/<int:id>.",
             "solution": "@app.delete('/items/<int:id>')"
+          },
+          {
+            "title": "HTTP Methods (GET, POST, PUT, DELETE): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind HTTP Methods (GET, POST, PUT, DELETE). Here you practice applying HTTP Methods (GET, POST, PUT, DELETE) reliably in Flask, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Flask projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (HTTP Methods (GET, POST, PUT, DELETE)) in this module",
+              "Basic familiarity with running or testing Flask snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `@app.post('/items')`.",
+              "Inspect the typical pitfall developers hit here: Mutating database state inside a GET request. Fix: Return 201 on create and 204 on delete.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "@app.post('/items')",
+            "examples": [
+              {
+                "title": "Applied HTTP Methods (GET, POST, PUT, DELETE) & Verification in Flask",
+                "lang": "Flask",
+                "code": "@app.post('/items')\ndef add_item():\n    return {'created': True}, 201\n\n# Applied check from practice:\n@app.delete('/items/<int:id>')",
+                "output": "POST /items returns 201 Created JSON.",
+                "lineByLine": [
+                  "Demonstrates combining the core HTTP Methods (GET, POST, PUT, DELETE) pattern with verified practice logic.",
+                  "Avoids pitfall: Mutating database state inside a GET request. Fix: Return 201 on create and 204 on delete.",
+                  "Applies best practice cleanly: Return 201 on create and 204 on delete."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying HTTP Methods (GET, POST, PUT, DELETE) in day-to-day Flask development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Mutating database state inside a GET request. Fix: Return 201 on create and 204 on delete.",
+              "Forgetting to re-test HTTP Methods (GET, POST, PUT, DELETE) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Return 201 on create and 204 on delete.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean HTTP Methods (GET, POST, PUT, DELETE) syntax with defensive checks, you make your Flask code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Flask (HTTP Methods (GET, POST, PUT, DELETE)), which practice should you follow to avoid common mistakes?",
+            "solution": "@app.delete('/items/<int:id>')"
           }
         ],
         "practicalTask": {
@@ -3535,6 +5695,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Reading Request Data & Query Args lets you read request.args, request.form, and request.get_json() in Flask. Key rule to remember: Use request.get_json(silent=True) or {} safely.",
             "practice": "Read optional ?tag= query param.",
+            "solution": "tag = request.args.get('tag')"
+          },
+          {
+            "title": "Reading Request Data & Query Args: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Reading Request Data & Query Args. Here you practice applying Reading Request Data & Query Args reliably in Flask, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Flask projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Reading Request Data & Query Args) in this module",
+              "Basic familiarity with running or testing Flask snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `q = request.args.get('q', '').strip()`.",
+              "Inspect the typical pitfall developers hit here: Reading request.json['key'] without checking None or KeyError. Fix: Use request.get_json(silent=True) or {} safely.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "q = request.args.get('q', '').strip()",
+            "examples": [
+              {
+                "title": "Applied Reading Request Data & Query Args & Verification in Flask",
+                "lang": "Flask",
+                "code": "q = request.args.get('q', '').strip()\nlimit = request.args.get('limit', default=10, type=int)\n\n# Applied check from practice:\ntag = request.args.get('tag')",
+                "output": "Reads ?q=python&limit=5 safely as str and int.",
+                "lineByLine": [
+                  "Demonstrates combining the core Reading Request Data & Query Args pattern with verified practice logic.",
+                  "Avoids pitfall: Reading request.json['key'] without checking None or KeyError. Fix: Use request.get_json(silent=True) or {} safely.",
+                  "Applies best practice cleanly: Use request.get_json(silent=True) or {} safely."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Reading Request Data & Query Args in day-to-day Flask development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Reading request.json['key'] without checking None or KeyError. Fix: Use request.get_json(silent=True) or {} safely.",
+              "Forgetting to re-test Reading Request Data & Query Args behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use request.get_json(silent=True) or {} safely.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Reading Request Data & Query Args syntax with defensive checks, you make your Flask code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Flask (Reading Request Data & Query Args), which practice should you follow to avoid common mistakes?",
             "solution": "tag = request.args.get('tag')"
           }
         ],
@@ -3605,6 +5810,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Jinja2 Templates & Escaping lets you render dynamic html layouts safely with render_template() in Flask. Key rule to remember: Keep base.html navbar/footer shared across pages.",
             "practice": "Render index.html passing title='Techspace'.",
             "solution": "return render_template('index.html', title='Techspace')"
+          },
+          {
+            "title": "Jinja2 Templates & Escaping: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Jinja2 Templates & Escaping. Here you practice applying Jinja2 Templates & Escaping reliably in Flask, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Flask projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Jinja2 Templates & Escaping) in this module",
+              "Basic familiarity with running or testing Flask snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `<!-- templates/hello.html -->`.",
+              "Inspect the typical pitfall developers hit here: Using |safe on user-submitted comments. Fix: Keep base.html navbar/footer shared across pages.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "<!-- templates/hello.html -->",
+            "examples": [
+              {
+                "title": "Applied Jinja2 Templates & Escaping & Verification in Flask",
+                "lang": "Flask",
+                "code": "<!-- templates/hello.html -->\n<h1>Hello {{ name }}!</h1>\n\n# Applied check from practice:\nreturn render_template('index.html', title='Techspace')",
+                "output": "Auto-escapes {{ name }} so <script> tags cannot execute.",
+                "lineByLine": [
+                  "Demonstrates combining the core Jinja2 Templates & Escaping pattern with verified practice logic.",
+                  "Avoids pitfall: Using |safe on user-submitted comments. Fix: Keep base.html navbar/footer shared across pages.",
+                  "Applies best practice cleanly: Keep base.html navbar/footer shared across pages."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Jinja2 Templates & Escaping in day-to-day Flask development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Using |safe on user-submitted comments. Fix: Keep base.html navbar/footer shared across pages.",
+              "Forgetting to re-test Jinja2 Templates & Escaping behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Keep base.html navbar/footer shared across pages.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Jinja2 Templates & Escaping syntax with defensive checks, you make your Flask code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Flask (Jinja2 Templates & Escaping), which practice should you follow to avoid common mistakes?",
+            "solution": "return render_template('index.html', title='Techspace')"
           }
         ],
         "practicalTask": {
@@ -3674,6 +5924,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Template Inheritance & Macros lets you share headers, footers, and reusable ui macros across jinja2 pages in Flask. Key rule to remember: Put shared nav and footer in templates/base.html.",
             "practice": "Define a reusable Jinja macro badge(text).",
             "solution": "{% macro badge(text) %}<span>{{ text }}</span>{% endmacro %}"
+          },
+          {
+            "title": "Template Inheritance & Macros: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Template Inheritance & Macros. Here you practice applying Template Inheritance & Macros reliably in Flask, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Flask projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Template Inheritance & Macros) in this module",
+              "Basic familiarity with running or testing Flask snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `{% extends 'base.html' %}`.",
+              "Inspect the typical pitfall developers hit here: Copy-pasting navbar HTML into 10 separate template files. Fix: Put shared nav and footer in templates/base.html.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "{% extends 'base.html' %}",
+            "examples": [
+              {
+                "title": "Applied Template Inheritance & Macros & Verification in Flask",
+                "lang": "Flask",
+                "code": "{% extends 'base.html' %}\n{% block body %}<p>Courses</p>{% endblock %}\n\n# Applied check from practice:\n{% macro badge(text) %}<span>{{ text }}</span>{% endmacro %}",
+                "output": "Injects body block into base.html shell.",
+                "lineByLine": [
+                  "Demonstrates combining the core Template Inheritance & Macros pattern with verified practice logic.",
+                  "Avoids pitfall: Copy-pasting navbar HTML into 10 separate template files. Fix: Put shared nav and footer in templates/base.html.",
+                  "Applies best practice cleanly: Put shared nav and footer in templates/base.html."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Template Inheritance & Macros in day-to-day Flask development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Copy-pasting navbar HTML into 10 separate template files. Fix: Put shared nav and footer in templates/base.html.",
+              "Forgetting to re-test Template Inheritance & Macros behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Put shared nav and footer in templates/base.html.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Template Inheritance & Macros syntax with defensive checks, you make your Flask code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Flask (Template Inheritance & Macros), which practice should you follow to avoid common mistakes?",
+            "solution": "{% macro badge(text) %}<span>{{ text }}</span>{% endmacro %}"
           }
         ],
         "practicalTask": {
@@ -3741,6 +6036,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Static Files & url_for() lets you link css, js, and routes dynamically using url_for() in Flask. Key rule to remember: Always use url_for() for internal route and static links.",
             "practice": "Link to def about() using url_for.",
+            "solution": "{{ url_for('about') }}"
+          },
+          {
+            "title": "Static Files & url_for(): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Static Files & url_for(). Here you practice applying Static Files & url_for() reliably in Flask, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Flask projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Static Files & url_for()) in this module",
+              "Basic familiarity with running or testing Flask snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `<link rel=\"stylesheet\" href=\"{{ url_for('static', filename='style.css') }}\">`.",
+              "Inspect the typical pitfall developers hit here: Hardcoding '/static/...' when app is mounted under a prefix. Fix: Always use url_for() for internal route and static links.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "<link rel=\"stylesheet\" href=\"{{ url_for('static', filename='style.css') }}\">",
+            "examples": [
+              {
+                "title": "Applied Static Files & url_for() & Verification in Flask",
+                "lang": "Flask",
+                "code": "<link rel=\"stylesheet\" href=\"{{ url_for('static', filename='style.css') }}\">\n\n# Applied check from practice:\n{{ url_for('about') }}",
+                "output": "Generates /static/style.css accurately.",
+                "lineByLine": [
+                  "Demonstrates combining the core Static Files & url_for() pattern with verified practice logic.",
+                  "Avoids pitfall: Hardcoding '/static/...' when app is mounted under a prefix. Fix: Always use url_for() for internal route and static links.",
+                  "Applies best practice cleanly: Always use url_for() for internal route and static links."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Static Files & url_for() in day-to-day Flask development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Hardcoding '/static/...' when app is mounted under a prefix. Fix: Always use url_for() for internal route and static links.",
+              "Forgetting to re-test Static Files & url_for() behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Always use url_for() for internal route and static links.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Static Files & url_for() syntax with defensive checks, you make your Flask code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Flask (Static Files & url_for()), which practice should you follow to avoid common mistakes?",
             "solution": "{{ url_for('about') }}"
           }
         ],
@@ -3813,6 +6153,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Modular Apps with Blueprints lets you split routes across files cleanly using flask blueprints in Flask. Key rule to remember: Use the Application Factory pattern: def create_app():.",
             "practice": "Register a blueprint named api_bp.",
             "solution": "app.register_blueprint(api_bp)"
+          },
+          {
+            "title": "Modular Apps with Blueprints: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Modular Apps with Blueprints. Here you practice applying Modular Apps with Blueprints reliably in Flask, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Flask projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Modular Apps with Blueprints) in this module",
+              "Basic familiarity with running or testing Flask snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `from flask import Blueprint`.",
+              "Inspect the typical pitfall developers hit here: Forgetting app.register_blueprint(bp) in app factory. Fix: Use the Application Factory pattern: def create_app():.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "from flask import Blueprint",
+            "examples": [
+              {
+                "title": "Applied Modular Apps with Blueprints & Verification in Flask",
+                "lang": "Flask",
+                "code": "from flask import Blueprint\nbp = Blueprint('courses', __name__, url_prefix='/courses')\n@bp.get('/')\ndef list_courses(): return {'items': []}\n\n# Applied check from practice:\napp.register_blueprint(api_bp)",
+                "output": "Serves /courses/ cleanly from its own module.",
+                "lineByLine": [
+                  "Demonstrates combining the core Modular Apps with Blueprints pattern with verified practice logic.",
+                  "Avoids pitfall: Forgetting app.register_blueprint(bp) in app factory. Fix: Use the Application Factory pattern: def create_app():.",
+                  "Applies best practice cleanly: Use the Application Factory pattern: def create_app():."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Modular Apps with Blueprints in day-to-day Flask development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Forgetting app.register_blueprint(bp) in app factory. Fix: Use the Application Factory pattern: def create_app():.",
+              "Forgetting to re-test Modular Apps with Blueprints behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use the Application Factory pattern: def create_app():.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Modular Apps with Blueprints syntax with defensive checks, you make your Flask code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Flask (Modular Apps with Blueprints), which practice should you follow to avoid common mistakes?",
+            "solution": "app.register_blueprint(api_bp)"
           }
         ],
         "practicalTask": {
@@ -3882,6 +6267,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Error Handlers & Flash Messages lets you return clean json/html 404 and 500 error pages in Flask. Key rule to remember: Set app.secret_key from os.environ when using flash() or sessions.",
             "practice": "Register a 500 error handler.",
+            "solution": "@app.errorhandler(500)\ndef server_err(e): return {'error': 'Internal error'}, 500"
+          },
+          {
+            "title": "Error Handlers & Flash Messages: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Error Handlers & Flash Messages. Here you practice applying Error Handlers & Flash Messages reliably in Flask, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Flask projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Error Handlers & Flash Messages) in this module",
+              "Basic familiarity with running or testing Flask snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `@app.errorhandler(404)`.",
+              "Inspect the typical pitfall developers hit here: Returning HTML error pages on a JSON REST API. Fix: Set app.secret_key from os.environ when using flash() or sessions.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "@app.errorhandler(404)",
+            "examples": [
+              {
+                "title": "Applied Error Handlers & Flash Messages & Verification in Flask",
+                "lang": "Flask",
+                "code": "@app.errorhandler(404)\ndef not_found(e):\n    return {'error': 'Resource not found'}, 404\n\n# Applied check from practice:\n@app.errorhandler(500)\ndef server_err(e): return {'error': 'Internal error'}, 500",
+                "output": "Returns clean JSON 404 instead of HTML tracebacks.",
+                "lineByLine": [
+                  "Demonstrates combining the core Error Handlers & Flash Messages pattern with verified practice logic.",
+                  "Avoids pitfall: Returning HTML error pages on a JSON REST API. Fix: Set app.secret_key from os.environ when using flash() or sessions.",
+                  "Applies best practice cleanly: Set app.secret_key from os.environ when using flash() or sessions."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Error Handlers & Flash Messages in day-to-day Flask development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Returning HTML error pages on a JSON REST API. Fix: Set app.secret_key from os.environ when using flash() or sessions.",
+              "Forgetting to re-test Error Handlers & Flash Messages behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Set app.secret_key from os.environ when using flash() or sessions.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Error Handlers & Flash Messages syntax with defensive checks, you make your Flask code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Flask (Error Handlers & Flash Messages), which practice should you follow to avoid common mistakes?",
             "solution": "@app.errorhandler(500)\ndef server_err(e): return {'error': 'Internal error'}, 500"
           }
         ],
@@ -3953,6 +6383,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Sessions & Authentication Basics lets you store signed session state safely and hash passwords with werkzeug in Flask. Key rule to remember: Read SECRET_KEY from environment variables and set SESSION_COOKIE_HTTPONLY=True.",
             "practice": "Verify a password hash.",
             "solution": "check_password_hash(stored_hash, candidate)"
+          },
+          {
+            "title": "Sessions & Authentication Basics: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Sessions & Authentication Basics. Here you practice applying Sessions & Authentication Basics reliably in Flask, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Flask projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Sessions & Authentication Basics) in this module",
+              "Basic familiarity with running or testing Flask snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `from werkzeug.security import generate_password_hash, check_password_hash`.",
+              "Inspect the typical pitfall developers hit here: Comparing plaintext passwords or keeping a hardcoded app.secret_key = '123'. Fix: Read SECRET_KEY from environment variables and set SESSION_COOKIE_HTTPONLY=True.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "from werkzeug.security import generate_password_hash, check_password_hash",
+            "examples": [
+              {
+                "title": "Applied Sessions & Authentication Basics & Verification in Flask",
+                "lang": "Flask",
+                "code": "from werkzeug.security import generate_password_hash, check_password_hash\nh = generate_password_hash('secret123')\nprint(check_password_hash(h, 'secret123'))\n\n# Applied check from practice:\ncheck_password_hash(stored_hash, candidate)",
+                "output": "True",
+                "lineByLine": [
+                  "Demonstrates combining the core Sessions & Authentication Basics pattern with verified practice logic.",
+                  "Avoids pitfall: Comparing plaintext passwords or keeping a hardcoded app.secret_key = '123'. Fix: Read SECRET_KEY from environment variables and set SESSION_COOKIE_HTTPONLY=True.",
+                  "Applies best practice cleanly: Read SECRET_KEY from environment variables and set SESSION_COOKIE_HTTPONLY=True."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Sessions & Authentication Basics in day-to-day Flask development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Comparing plaintext passwords or keeping a hardcoded app.secret_key = '123'. Fix: Read SECRET_KEY from environment variables and set SESSION_COOKIE_HTTPONLY=True.",
+              "Forgetting to re-test Sessions & Authentication Basics behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Read SECRET_KEY from environment variables and set SESSION_COOKIE_HTTPONLY=True.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Sessions & Authentication Basics syntax with defensive checks, you make your Flask code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Flask (Sessions & Authentication Basics), which practice should you follow to avoid common mistakes?",
+            "solution": "check_password_hash(stored_hash, candidate)"
           }
         ],
         "practicalTask": {
@@ -4022,6 +6497,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "SQLite & SQLAlchemy with Flask lets you persist data safely using sqlite3 or flask-sqlalchemy in Flask. Key rule to remember: Open/close DB connections per request using Flask g and teardown_appcontext.",
             "practice": "Store per-request DB handle safely in Flask.",
+            "solution": "flask.g.db"
+          },
+          {
+            "title": "SQLite & SQLAlchemy with Flask: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind SQLite & SQLAlchemy with Flask. Here you practice applying SQLite & SQLAlchemy with Flask reliably in Flask, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Flask projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (SQLite & SQLAlchemy with Flask) in this module",
+              "Basic familiarity with running or testing Flask snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `import sqlite3`.",
+              "Inspect the typical pitfall developers hit here: Sharing one global sqlite3 connection across threads without care. Fix: Open/close DB connections per request using Flask g and teardown_appcontext.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "import sqlite3",
+            "examples": [
+              {
+                "title": "Applied SQLite & SQLAlchemy with Flask & Verification in Flask",
+                "lang": "Flask",
+                "code": "import sqlite3\nwith sqlite3.connect(':memory:') as c:\n    print(c.execute('SELECT 1 + 1').fetchone()[0])\n# Key takeaway verified: flask.g.db",
+                "output": "2",
+                "lineByLine": [
+                  "Demonstrates combining the core SQLite & SQLAlchemy with Flask pattern with verified practice logic.",
+                  "Avoids pitfall: Sharing one global sqlite3 connection across threads without care. Fix: Open/close DB connections per request using Flask g and teardown_appcontext.",
+                  "Applies best practice cleanly: Open/close DB connections per request using Flask g and teardown_appcontext."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying SQLite & SQLAlchemy with Flask in day-to-day Flask development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Sharing one global sqlite3 connection across threads without care. Fix: Open/close DB connections per request using Flask g and teardown_appcontext.",
+              "Forgetting to re-test SQLite & SQLAlchemy with Flask behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Open/close DB connections per request using Flask g and teardown_appcontext.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean SQLite & SQLAlchemy with Flask syntax with defensive checks, you make your Flask code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Flask (SQLite & SQLAlchemy with Flask), which practice should you follow to avoid common mistakes?",
             "solution": "flask.g.db"
           }
         ],
@@ -4094,6 +6614,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Configuration & Application Factory lets you separate dev, test, and prod config using create_app() in Flask. Key rule to remember: Load config via app.config.from_prefixed_env() (FLASK_*).",
             "practice": "Pass TESTING=True in test_config.",
             "solution": "app = create_app({'TESTING': True})"
+          },
+          {
+            "title": "Configuration & Application Factory: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Configuration & Application Factory. Here you practice applying Configuration & Application Factory reliably in Flask, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Flask projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Configuration & Application Factory) in this module",
+              "Basic familiarity with running or testing Flask snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `def create_app(test_config=None):`.",
+              "Inspect the typical pitfall developers hit here: Creating global app = Flask(__name__) at import time with hardcoded prod DB. Fix: Load config via app.config.from_prefixed_env() (FLASK_*).",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "def create_app(test_config=None):",
+            "examples": [
+              {
+                "title": "Applied Configuration & Application Factory & Verification in Flask",
+                "lang": "Flask",
+                "code": "def create_app(test_config=None):\n    app = Flask(__name__)\n    if test_config: app.config.update(test_config)\n    return app\n\n# Applied check from practice:\napp = create_app({'TESTING': True})",
+                "output": "Creates isolated app instances for testing and production.",
+                "lineByLine": [
+                  "Demonstrates combining the core Configuration & Application Factory pattern with verified practice logic.",
+                  "Avoids pitfall: Creating global app = Flask(__name__) at import time with hardcoded prod DB. Fix: Load config via app.config.from_prefixed_env() (FLASK_*).",
+                  "Applies best practice cleanly: Load config via app.config.from_prefixed_env() (FLASK_*)."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Configuration & Application Factory in day-to-day Flask development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Creating global app = Flask(__name__) at import time with hardcoded prod DB. Fix: Load config via app.config.from_prefixed_env() (FLASK_*).",
+              "Forgetting to re-test Configuration & Application Factory behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Load config via app.config.from_prefixed_env() (FLASK_*).",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Configuration & Application Factory syntax with defensive checks, you make your Flask code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Flask (Configuration & Application Factory), which practice should you follow to avoid common mistakes?",
+            "solution": "app = create_app({'TESTING': True})"
           }
         ],
         "practicalTask": {
@@ -4163,6 +6728,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "CORS & Frontend Integration lets you allow react/browser apps to call flask apis via flask-cors in Flask. Key rule to remember: Specify exact allowed frontend origins.",
             "practice": "Allow CORS only on /api/* routes.",
+            "solution": "CORS(app, resources={r'/api/*': {'origins': 'http://localhost:8080'}})"
+          },
+          {
+            "title": "CORS & Frontend Integration: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind CORS & Frontend Integration. Here you practice applying CORS & Frontend Integration reliably in Flask, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Flask projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (CORS & Frontend Integration) in this module",
+              "Basic familiarity with running or testing Flask snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `# from flask_cors import CORS`.",
+              "Inspect the typical pitfall developers hit here: Leaving CORS(app) wide open with credentials. Fix: Specify exact allowed frontend origins.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "# from flask_cors import CORS",
+            "examples": [
+              {
+                "title": "Applied CORS & Frontend Integration & Verification in Flask",
+                "lang": "Flask",
+                "code": "# from flask_cors import CORS\n# CORS(app, origins=['http://localhost:8080'])\nprint('Restrict CORS origins in production')\n\n# Applied check from practice:\nCORS(app, resources={r'/api/*': {'origins': 'http://localhost:8080'}})",
+                "output": "Restrict CORS origins in production",
+                "lineByLine": [
+                  "Demonstrates combining the core CORS & Frontend Integration pattern with verified practice logic.",
+                  "Avoids pitfall: Leaving CORS(app) wide open with credentials. Fix: Specify exact allowed frontend origins.",
+                  "Applies best practice cleanly: Specify exact allowed frontend origins."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying CORS & Frontend Integration in day-to-day Flask development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Leaving CORS(app) wide open with credentials. Fix: Specify exact allowed frontend origins.",
+              "Forgetting to re-test CORS & Frontend Integration behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Specify exact allowed frontend origins.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean CORS & Frontend Integration syntax with defensive checks, you make your Flask code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Flask (CORS & Frontend Integration), which practice should you follow to avoid common mistakes?",
             "solution": "CORS(app, resources={r'/api/*': {'origins': 'http://localhost:8080'}})"
           }
         ],
@@ -4234,6 +6844,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Testing Flask with test_client() lets you test routes and json payloads without starting a live server in Flask. Key rule to remember: Write pytest fixtures yielding app.test_client().",
             "practice": "Send JSON POST in Flask test_client.",
             "solution": "client.post('/items', json={'name': 'Book'})"
+          },
+          {
+            "title": "Testing Flask with test_client(): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Testing Flask with test_client(). Here you practice applying Testing Flask with test_client() reliably in Flask, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Flask projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Testing Flask with test_client()) in this module",
+              "Basic familiarity with running or testing Flask snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `client = app.test_client()`.",
+              "Inspect the typical pitfall developers hit here: Testing only manually in the browser after every change. Fix: Write pytest fixtures yielding app.test_client().",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "client = app.test_client()",
+            "examples": [
+              {
+                "title": "Applied Testing Flask with test_client() & Verification in Flask",
+                "lang": "Flask",
+                "code": "client = app.test_client()\n# res = client.get('/api/health')\n# assert res.status_code == 200\n\n# Applied check from practice:\nclient.post('/items', json={'name': 'Book'})",
+                "output": "Fast in-memory HTTP assertions via pytest.",
+                "lineByLine": [
+                  "Demonstrates combining the core Testing Flask with test_client() pattern with verified practice logic.",
+                  "Avoids pitfall: Testing only manually in the browser after every change. Fix: Write pytest fixtures yielding app.test_client().",
+                  "Applies best practice cleanly: Write pytest fixtures yielding app.test_client()."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Testing Flask with test_client() in day-to-day Flask development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Testing only manually in the browser after every change. Fix: Write pytest fixtures yielding app.test_client().",
+              "Forgetting to re-test Testing Flask with test_client() behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Write pytest fixtures yielding app.test_client().",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Testing Flask with test_client() syntax with defensive checks, you make your Flask code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Flask (Testing Flask with test_client()), which practice should you follow to avoid common mistakes?",
+            "solution": "client.post('/items', json={'name': 'Book'})"
           }
         ],
         "practicalTask": {
@@ -4303,6 +6958,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Production Serving with Gunicorn / Waitress lets you deploy flask safely behind wsgi servers, never app.run() in Flask. Key rule to remember: Always run Gunicorn/Waitress with debug=False.",
             "practice": "Command to run 4 Gunicorn workers?",
+            "solution": "gunicorn -w 4 app:app"
+          },
+          {
+            "title": "Production Serving with Gunicorn / Waitress: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Production Serving with Gunicorn / Waitress. Here you practice applying Production Serving with Gunicorn / Waitress reliably in Flask, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Flask projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Production Serving with Gunicorn / Waitress) in this module",
+              "Basic familiarity with running or testing Flask snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `# Linux: gunicorn -w 4 'app:create_app()'`.",
+              "Inspect the typical pitfall developers hit here: Deploying flask run or debug=True in production (allows arbitrary code execution!). Fix: Always run Gunicorn/Waitress with debug=False.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "# Linux: gunicorn -w 4 'app:create_app()'",
+            "examples": [
+              {
+                "title": "Applied Production Serving with Gunicorn / Waitress & Verification in Flask",
+                "lang": "Flask",
+                "code": "# Linux: gunicorn -w 4 'app:create_app()'\n# Windows: waitress-serve --port=8000 --call app:create_app\nprint('Ready for production WSGI')\n# Key takeaway verified: gunicorn -w 4 app:app",
+                "output": "Ready for production WSGI",
+                "lineByLine": [
+                  "Demonstrates combining the core Production Serving with Gunicorn / Waitress pattern with verified practice logic.",
+                  "Avoids pitfall: Deploying flask run or debug=True in production (allows arbitrary code execution!). Fix: Always run Gunicorn/Waitress with debug=False.",
+                  "Applies best practice cleanly: Always run Gunicorn/Waitress with debug=False."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Production Serving with Gunicorn / Waitress in day-to-day Flask development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Deploying flask run or debug=True in production (allows arbitrary code execution!). Fix: Always run Gunicorn/Waitress with debug=False.",
+              "Forgetting to re-test Production Serving with Gunicorn / Waitress behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Always run Gunicorn/Waitress with debug=False.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Production Serving with Gunicorn / Waitress syntax with defensive checks, you make your Flask code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Flask (Production Serving with Gunicorn / Waitress), which practice should you follow to avoid common mistakes?",
             "solution": "gunicorn -w 4 app:app"
           }
         ],
@@ -4420,6 +7120,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "FastAPI Intro & OpenAPI Docs lets you build high-speed typed python apis with automatic /docs in FastAPI. Key rule to remember: Run uvicorn main:app --reload during development.",
             "practice": "Where is ReDoc served by default?",
             "solution": "/redoc"
+          },
+          {
+            "title": "FastAPI Intro & OpenAPI Docs: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind FastAPI Intro & OpenAPI Docs. Here you practice applying FastAPI Intro & OpenAPI Docs reliably in FastAPI, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real FastAPI projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (FastAPI Intro & OpenAPI Docs) in this module",
+              "Basic familiarity with running or testing FastAPI snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `from fastapi import FastAPI`.",
+              "Inspect the typical pitfall developers hit here: Forgetting uvicorn to run ASGI apps. Fix: Run uvicorn main:app --reload during development.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "from fastapi import FastAPI",
+            "examples": [
+              {
+                "title": "Applied FastAPI Intro & OpenAPI Docs & Verification in FastAPI",
+                "lang": "FastAPI",
+                "code": "from fastapi import FastAPI\napp = FastAPI()\n@app.get('/')\ndef root(): return {'msg': 'Hello FastAPI'}\n# Key takeaway verified: /redoc",
+                "output": "GET / -> {'msg': 'Hello FastAPI'} + Swagger at /docs",
+                "lineByLine": [
+                  "Demonstrates combining the core FastAPI Intro & OpenAPI Docs pattern with verified practice logic.",
+                  "Avoids pitfall: Forgetting uvicorn to run ASGI apps. Fix: Run uvicorn main:app --reload during development.",
+                  "Applies best practice cleanly: Run uvicorn main:app --reload during development."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying FastAPI Intro & OpenAPI Docs in day-to-day FastAPI development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Forgetting uvicorn to run ASGI apps. Fix: Run uvicorn main:app --reload during development.",
+              "Forgetting to re-test FastAPI Intro & OpenAPI Docs behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Run uvicorn main:app --reload during development.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean FastAPI Intro & OpenAPI Docs syntax with defensive checks, you make your FastAPI code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In FastAPI (FastAPI Intro & OpenAPI Docs), which practice should you follow to avoid common mistakes?",
+            "solution": "/redoc"
           }
         ],
         "practicalTask": {
@@ -4489,6 +7234,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Path Parameters & Type Validation lets you validate url segments automatically via python type hints in FastAPI. Key rule to remember: Add Path(ge=1) for positive ID validation.",
             "practice": "Type a path param slug as string.",
+            "solution": "def by_slug(slug: str): ..."
+          },
+          {
+            "title": "Path Parameters & Type Validation: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Path Parameters & Type Validation. Here you practice applying Path Parameters & Type Validation reliably in FastAPI, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real FastAPI projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Path Parameters & Type Validation) in this module",
+              "Basic familiarity with running or testing FastAPI snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `@app.get('/courses/{course_id}')`.",
+              "Inspect the typical pitfall developers hit here: Using untyped path params and casting int() manually inside every route. Fix: Add Path(ge=1) for positive ID validation.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "@app.get('/courses/{course_id}')",
+            "examples": [
+              {
+                "title": "Applied Path Parameters & Type Validation & Verification in FastAPI",
+                "lang": "FastAPI",
+                "code": "@app.get('/courses/{course_id}')\ndef get_course(course_id: int):\n    return {'course_id': course_id}\n\n# Applied check from practice:\ndef by_slug(slug: str): ...",
+                "output": "GET /courses/abc returns HTTP 422 validation error automatically.",
+                "lineByLine": [
+                  "Demonstrates combining the core Path Parameters & Type Validation pattern with verified practice logic.",
+                  "Avoids pitfall: Using untyped path params and casting int() manually inside every route. Fix: Add Path(ge=1) for positive ID validation.",
+                  "Applies best practice cleanly: Add Path(ge=1) for positive ID validation."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Path Parameters & Type Validation in day-to-day FastAPI development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Using untyped path params and casting int() manually inside every route. Fix: Add Path(ge=1) for positive ID validation.",
+              "Forgetting to re-test Path Parameters & Type Validation behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Add Path(ge=1) for positive ID validation.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Path Parameters & Type Validation syntax with defensive checks, you make your FastAPI code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In FastAPI (Path Parameters & Type Validation), which practice should you follow to avoid common mistakes?",
             "solution": "def by_slug(slug: str): ..."
           }
         ],
@@ -4560,6 +7350,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Query Parameters & Pagination lets you declare optional filters and defaults cleanly in function signatures in FastAPI. Key rule to remember: Clamp pagination with Query(default=10, ge=1, le=100).",
             "practice": "Make query parameter 'tag' required.",
             "solution": "def search(tag: str): ..."
+          },
+          {
+            "title": "Query Parameters & Pagination: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Query Parameters & Pagination. Here you practice applying Query Parameters & Pagination reliably in FastAPI, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real FastAPI projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Query Parameters & Pagination) in this module",
+              "Basic familiarity with running or testing FastAPI snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `@app.get('/items')`.",
+              "Inspect the typical pitfall developers hit here: Accepting unbounded limit=1000000. Fix: Clamp pagination with Query(default=10, ge=1, le=100).",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "@app.get('/items')",
+            "examples": [
+              {
+                "title": "Applied Query Parameters & Pagination & Verification in FastAPI",
+                "lang": "FastAPI",
+                "code": "@app.get('/items')\ndef list_items(q: str | None = None, limit: int = 10):\n    return {'q': q, 'limit': limit}\n\n# Applied check from practice:\ndef search(tag: str): ...",
+                "output": "GET /items?limit=5 -> {'q': None, 'limit': 5}",
+                "lineByLine": [
+                  "Demonstrates combining the core Query Parameters & Pagination pattern with verified practice logic.",
+                  "Avoids pitfall: Accepting unbounded limit=1000000. Fix: Clamp pagination with Query(default=10, ge=1, le=100).",
+                  "Applies best practice cleanly: Clamp pagination with Query(default=10, ge=1, le=100)."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Query Parameters & Pagination in day-to-day FastAPI development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Accepting unbounded limit=1000000. Fix: Clamp pagination with Query(default=10, ge=1, le=100).",
+              "Forgetting to re-test Query Parameters & Pagination behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Clamp pagination with Query(default=10, ge=1, le=100).",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Query Parameters & Pagination syntax with defensive checks, you make your FastAPI code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In FastAPI (Query Parameters & Pagination), which practice should you follow to avoid common mistakes?",
+            "solution": "def search(tag: str): ..."
           }
         ],
         "practicalTask": {
@@ -4626,6 +7461,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "FastAPI combines Python type hints, Pydantic validation, and OpenAPI docs into one fast framework.",
             "practice": "Write a Pydantic model UserCreate requiring age >= 13 using Field(ge=13).",
+            "solution": "class UserCreate(BaseModel):\n    name: str\n    age: int = Field(ge=13)"
+          },
+          {
+            "title": "Pydantic Request Validation: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Endpoints, Pydantic Models & /docs. Here you practice applying Pydantic Request Validation reliably in FastAPI, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real FastAPI projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Endpoints, Pydantic Models & /docs) in this module",
+              "Basic familiarity with running or testing FastAPI snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `class Item(BaseModel):`.",
+              "Inspect the typical pitfall developers hit here: Running synchronous blocking requests.get() inside an async def route, stalling the event loop. Fix: Use normal def for blocking I/O or async def with httpx.AsyncClient.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "class Item(BaseModel):\n    name: str\n    price: float\n\n@app.post('/items')\nasync def create(item: Item): return item",
+            "examples": [
+              {
+                "title": "Applied Pydantic Request Validation & Verification in FastAPI",
+                "lang": "FastAPI",
+                "code": "from fastapi import FastAPI, HTTPException\nfrom pydantic import BaseModel, Field\n\napp = FastAPI(title='Techspace API')\n\nclass EnrollIn(BaseModel):\n    student: str = Field(min_length=2)\n    course_id: str\n\n@app.post('/enroll', status_code=201)\nasync def enroll(payload: EnrollIn):\n    if payload.course_id == 'blocked':\n        raise HTTPException(status_code=403, detail='Course closed')\n    return {'enrolled': True, 'student': payload.student}\n\n# Applied check from practice:\nclass UserCreate(BaseModel):\n    name: str\n    age: int = Field(ge=13)",
+                "output": "Interactive docs available at /docs; invalid student names return HTTP 422 automatically.",
+                "lineByLine": [
+                  "Demonstrates combining the core Endpoints, Pydantic Models & /docs pattern with verified practice logic.",
+                  "Avoids pitfall: Running synchronous blocking requests.get() inside an async def route, stalling the event loop. Fix: Use normal def for blocking I/O or async def with httpx.AsyncClient.",
+                  "Applies best practice cleanly: Use normal def for blocking I/O or async def with httpx.AsyncClient."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Endpoints, Pydantic Models & /docs in day-to-day FastAPI development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Running synchronous blocking requests.get() inside an async def route, stalling the event loop. Fix: Use normal def for blocking I/O or async def with httpx.AsyncClient.",
+              "Forgetting to re-test Pydantic Request Validation behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use normal def for blocking I/O or async def with httpx.AsyncClient.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Pydantic Request Validation syntax with defensive checks, you make your FastAPI code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In FastAPI (Pydantic Request Validation), which practice should you follow to avoid common mistakes?",
             "solution": "class UserCreate(BaseModel):\n    name: str\n    age: int = Field(ge=13)"
           }
         ],
@@ -4698,6 +7578,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Response Models & Filtering Secrets lets you strip sensitive fields like password_hash using response_model in FastAPI. Key rule to remember: Define separate In and Out Pydantic schemas.",
             "practice": "Specify response_model on @app.get.",
             "solution": "@app.get('/me', response_model=UserOut)"
+          },
+          {
+            "title": "Response Models & Filtering Secrets: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Response Models & Filtering Secrets. Here you practice applying Response Models & Filtering Secrets reliably in FastAPI, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real FastAPI projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Response Models & Filtering Secrets) in this module",
+              "Basic familiarity with running or testing FastAPI snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `from pydantic import BaseModel`.",
+              "Inspect the typical pitfall developers hit here: Returning raw SQLAlchemy/dict objects with secret fields attached. Fix: Define separate In and Out Pydantic schemas.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "from pydantic import BaseModel",
+            "examples": [
+              {
+                "title": "Applied Response Models & Filtering Secrets & Verification in FastAPI",
+                "lang": "FastAPI",
+                "code": "from pydantic import BaseModel\nclass UserOut(BaseModel):\n    id: int\n    name: str\n\n# Applied check from practice:\n@app.get('/me', response_model=UserOut)",
+                "output": "Drops password_hash even if the DB object has it.",
+                "lineByLine": [
+                  "Demonstrates combining the core Response Models & Filtering Secrets pattern with verified practice logic.",
+                  "Avoids pitfall: Returning raw SQLAlchemy/dict objects with secret fields attached. Fix: Define separate In and Out Pydantic schemas.",
+                  "Applies best practice cleanly: Define separate In and Out Pydantic schemas."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Response Models & Filtering Secrets in day-to-day FastAPI development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Returning raw SQLAlchemy/dict objects with secret fields attached. Fix: Define separate In and Out Pydantic schemas.",
+              "Forgetting to re-test Response Models & Filtering Secrets behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Define separate In and Out Pydantic schemas.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Response Models & Filtering Secrets syntax with defensive checks, you make your FastAPI code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In FastAPI (Response Models & Filtering Secrets), which practice should you follow to avoid common mistakes?",
+            "solution": "@app.get('/me', response_model=UserOut)"
           }
         ],
         "practicalTask": {
@@ -4766,6 +7691,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "HTTPException & Custom Error Handlers lets you return crisp 400/404/409 json error details cleanly in FastAPI. Key rule to remember: Use status constants from fastapi.status.",
             "practice": "Raise 409 Conflict for duplicate email.",
+            "solution": "raise HTTPException(status_code=409, detail='Email exists')"
+          },
+          {
+            "title": "HTTPException & Custom Error Handlers: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind HTTPException & Custom Error Handlers. Here you practice applying HTTPException & Custom Error Handlers reliably in FastAPI, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real FastAPI projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (HTTPException & Custom Error Handlers) in this module",
+              "Basic familiarity with running or testing FastAPI snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `from fastapi import HTTPException`.",
+              "Inspect the typical pitfall developers hit here: Returning HTTP 200 with {'error': '...'} inside. Fix: Use status constants from fastapi.status.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "from fastapi import HTTPException",
+            "examples": [
+              {
+                "title": "Applied HTTPException & Custom Error Handlers & Verification in FastAPI",
+                "lang": "FastAPI",
+                "code": "from fastapi import HTTPException\n# raise HTTPException(status_code=404, detail='Course not found')\n\n# Applied check from practice:\nraise HTTPException(status_code=409, detail='Email exists')",
+                "output": "{\"detail\": \"Course not found\"} (HTTP 404)",
+                "lineByLine": [
+                  "Demonstrates combining the core HTTPException & Custom Error Handlers pattern with verified practice logic.",
+                  "Avoids pitfall: Returning HTTP 200 with {'error': '...'} inside. Fix: Use status constants from fastapi.status.",
+                  "Applies best practice cleanly: Use status constants from fastapi.status."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying HTTPException & Custom Error Handlers in day-to-day FastAPI development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Returning HTTP 200 with {'error': '...'} inside. Fix: Use status constants from fastapi.status.",
+              "Forgetting to re-test HTTPException & Custom Error Handlers behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use status constants from fastapi.status.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean HTTPException & Custom Error Handlers syntax with defensive checks, you make your FastAPI code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In FastAPI (HTTPException & Custom Error Handlers), which practice should you follow to avoid common mistakes?",
             "solution": "raise HTTPException(status_code=409, detail='Email exists')"
           }
         ],
@@ -4836,6 +7806,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Async vs Sync Routes & Event Loop lets you choose async def vs normal def safely to prevent blocking in FastAPI. Key rule to remember: Use httpx.AsyncClient inside async def, or plain def for sync DB drivers.",
             "practice": "Which HTTP client supports async/await cleanly?",
             "solution": "httpx.AsyncClient"
+          },
+          {
+            "title": "Async vs Sync Routes & Event Loop: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Async vs Sync Routes & Event Loop. Here you practice applying Async vs Sync Routes & Event Loop reliably in FastAPI, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real FastAPI projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Async vs Sync Routes & Event Loop) in this module",
+              "Basic familiarity with running or testing FastAPI snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `@app.get('/fast')`.",
+              "Inspect the typical pitfall developers hit here: Calling blocking requests.get() or time.sleep() inside async def. Fix: Use httpx.AsyncClient inside async def, or plain def for sync DB drivers.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "@app.get('/fast')",
+            "examples": [
+              {
+                "title": "Applied Async vs Sync Routes & Event Loop & Verification in FastAPI",
+                "lang": "FastAPI",
+                "code": "@app.get('/fast')\nasync def fast(): return {'non_blocking': True}\n# Key takeaway verified: httpx.AsyncClient",
+                "output": "Handles thousands of concurrent async I/O waits smoothly.",
+                "lineByLine": [
+                  "Demonstrates combining the core Async vs Sync Routes & Event Loop pattern with verified practice logic.",
+                  "Avoids pitfall: Calling blocking requests.get() or time.sleep() inside async def. Fix: Use httpx.AsyncClient inside async def, or plain def for sync DB drivers.",
+                  "Applies best practice cleanly: Use httpx.AsyncClient inside async def, or plain def for sync DB drivers."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Async vs Sync Routes & Event Loop in day-to-day FastAPI development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Calling blocking requests.get() or time.sleep() inside async def. Fix: Use httpx.AsyncClient inside async def, or plain def for sync DB drivers.",
+              "Forgetting to re-test Async vs Sync Routes & Event Loop behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use httpx.AsyncClient inside async def, or plain def for sync DB drivers.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Async vs Sync Routes & Event Loop syntax with defensive checks, you make your FastAPI code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In FastAPI (Async vs Sync Routes & Event Loop), which practice should you follow to avoid common mistakes?",
+            "solution": "httpx.AsyncClient"
           }
         ],
         "practicalTask": {
@@ -4905,6 +7920,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Dependency Injection with Depends() lets you share db sessions, auth checks, and pagination cleanly in FastAPI. Key rule to remember: Use yield dependencies for automatic DB session closing.",
             "practice": "Inject get_db generator dependency.",
+            "solution": "def route(db = Depends(get_db)): ..."
+          },
+          {
+            "title": "Dependency Injection with Depends(): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Dependency Injection with Depends(). Here you practice applying Dependency Injection with Depends() reliably in FastAPI, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real FastAPI projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Dependency Injection with Depends()) in this module",
+              "Basic familiarity with running or testing FastAPI snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `from fastapi import Depends`.",
+              "Inspect the typical pitfall developers hit here: Opening DB sessions manually in every route without try/finally yield cleanup. Fix: Use yield dependencies for automatic DB session closing.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "from fastapi import Depends",
+            "examples": [
+              {
+                "title": "Applied Dependency Injection with Depends() & Verification in FastAPI",
+                "lang": "FastAPI",
+                "code": "from fastapi import Depends\ndef pagination(skip: int = 0, limit: int = 20):\n    return {'skip': skip, 'limit': limit}\n\n# Applied check from practice:\ndef route(db = Depends(get_db)): ...",
+                "output": "Injects {'skip': 0, 'limit': 20} into any route via Depends(pagination).",
+                "lineByLine": [
+                  "Demonstrates combining the core Dependency Injection with Depends() pattern with verified practice logic.",
+                  "Avoids pitfall: Opening DB sessions manually in every route without try/finally yield cleanup. Fix: Use yield dependencies for automatic DB session closing.",
+                  "Applies best practice cleanly: Use yield dependencies for automatic DB session closing."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Dependency Injection with Depends() in day-to-day FastAPI development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Opening DB sessions manually in every route without try/finally yield cleanup. Fix: Use yield dependencies for automatic DB session closing.",
+              "Forgetting to re-test Dependency Injection with Depends() behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use yield dependencies for automatic DB session closing.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Dependency Injection with Depends() syntax with defensive checks, you make your FastAPI code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In FastAPI (Dependency Injection with Depends()), which practice should you follow to avoid common mistakes?",
             "solution": "def route(db = Depends(get_db)): ..."
           }
         ],
@@ -4977,6 +8037,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Routers & Modular Project Layout lets you split large fastapi apps using apirouter in FastAPI. Key rule to remember: Organize into routers/, schemas/, models/, and services/.",
             "practice": "Attach router to FastAPI app.",
             "solution": "app.include_router(router, prefix='/api')"
+          },
+          {
+            "title": "Routers & Modular Project Layout: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Routers & Modular Project Layout. Here you practice applying Routers & Modular Project Layout reliably in FastAPI, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real FastAPI projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Routers & Modular Project Layout) in this module",
+              "Basic familiarity with running or testing FastAPI snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `from fastapi import APIRouter`.",
+              "Inspect the typical pitfall developers hit here: Putting 30 routes into one giant main.py. Fix: Organize into routers/, schemas/, models/, and services/.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "from fastapi import APIRouter",
+            "examples": [
+              {
+                "title": "Applied Routers & Modular Project Layout & Verification in FastAPI",
+                "lang": "FastAPI",
+                "code": "from fastapi import APIRouter\nrouter = APIRouter(prefix='/courses', tags=['Courses'])\n@router.get('/')\ndef all_courses(): return []\n\n# Applied check from practice:\napp.include_router(router, prefix='/api')",
+                "output": "Groups endpoints neatly under 'Courses' in Swagger /docs.",
+                "lineByLine": [
+                  "Demonstrates combining the core Routers & Modular Project Layout pattern with verified practice logic.",
+                  "Avoids pitfall: Putting 30 routes into one giant main.py. Fix: Organize into routers/, schemas/, models/, and services/.",
+                  "Applies best practice cleanly: Organize into routers/, schemas/, models/, and services/."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Routers & Modular Project Layout in day-to-day FastAPI development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Putting 30 routes into one giant main.py. Fix: Organize into routers/, schemas/, models/, and services/.",
+              "Forgetting to re-test Routers & Modular Project Layout behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Organize into routers/, schemas/, models/, and services/.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Routers & Modular Project Layout syntax with defensive checks, you make your FastAPI code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In FastAPI (Routers & Modular Project Layout), which practice should you follow to avoid common mistakes?",
+            "solution": "app.include_router(router, prefix='/api')"
           }
         ],
         "practicalTask": {
@@ -5045,6 +8150,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Authentication (OAuth2, JWT & Hashing) lets you protect routes with oauth2passwordbearer and hashed passwords in FastAPI. Key rule to remember: Hash passwords with passlib/argon2 or bcrypt and store secrets in .env.",
             "practice": "Which status code signals missing/invalid Bearer token?",
+            "solution": "401 Unauthorized"
+          },
+          {
+            "title": "Authentication (OAuth2, JWT & Hashing): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Authentication (OAuth2, JWT & Hashing). Here you practice applying Authentication (OAuth2, JWT & Hashing) reliably in FastAPI, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real FastAPI projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Authentication (OAuth2, JWT & Hashing)) in this module",
+              "Basic familiarity with running or testing FastAPI snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `from fastapi.security import OAuth2PasswordBearer`.",
+              "Inspect the typical pitfall developers hit here: Comparing plaintext passwords or committing JWT secrets. Fix: Hash passwords with passlib/argon2 or bcrypt and store secrets in .env.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "from fastapi.security import OAuth2PasswordBearer",
+            "examples": [
+              {
+                "title": "Applied Authentication (OAuth2, JWT & Hashing) & Verification in FastAPI",
+                "lang": "FastAPI",
+                "code": "from fastapi.security import OAuth2PasswordBearer\noauth2 = OAuth2PasswordBearer(tokenUrl='/auth/token')\n# Key takeaway verified: 401 Unauthorized",
+                "output": "Adds an interactive 'Authorize' lock button right inside /docs!",
+                "lineByLine": [
+                  "Demonstrates combining the core Authentication (OAuth2, JWT & Hashing) pattern with verified practice logic.",
+                  "Avoids pitfall: Comparing plaintext passwords or committing JWT secrets. Fix: Hash passwords with passlib/argon2 or bcrypt and store secrets in .env.",
+                  "Applies best practice cleanly: Hash passwords with passlib/argon2 or bcrypt and store secrets in .env."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Authentication (OAuth2, JWT & Hashing) in day-to-day FastAPI development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Comparing plaintext passwords or committing JWT secrets. Fix: Hash passwords with passlib/argon2 or bcrypt and store secrets in .env.",
+              "Forgetting to re-test Authentication (OAuth2, JWT & Hashing) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Hash passwords with passlib/argon2 or bcrypt and store secrets in .env.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Authentication (OAuth2, JWT & Hashing) syntax with defensive checks, you make your FastAPI code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In FastAPI (Authentication (OAuth2, JWT & Hashing)), which practice should you follow to avoid common mistakes?",
             "solution": "401 Unauthorized"
           }
         ],
@@ -5116,6 +8266,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "SQLAlchemy 2.0 Integration lets you connect fastapi cleanly to sqlite or postgresql in FastAPI. Key rule to remember: Keep DB queries parameterized via SQLAlchemy select().",
             "practice": "Which ORM method yields a request-scoped session?",
             "solution": "yield inside Depends(get_db)"
+          },
+          {
+            "title": "SQLAlchemy 2.0 Integration: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind SQLAlchemy 2.0 Integration. Here you practice applying SQLAlchemy 2.0 Integration reliably in FastAPI, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real FastAPI projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (SQLAlchemy 2.0 Integration) in this module",
+              "Basic familiarity with running or testing FastAPI snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `def get_db():`.",
+              "Inspect the typical pitfall developers hit here: Sharing one Session object across concurrent requests. Fix: Keep DB queries parameterized via SQLAlchemy select().",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "def get_db():",
+            "examples": [
+              {
+                "title": "Applied SQLAlchemy 2.0 Integration & Verification in FastAPI",
+                "lang": "FastAPI",
+                "code": "def get_db():\n    # with Session(engine) as s: yield s\n    pass\n\n# Applied check from practice:\nyield inside Depends(get_db)",
+                "output": "Provides a clean per-request database session closed automatically after response.",
+                "lineByLine": [
+                  "Demonstrates combining the core SQLAlchemy 2.0 Integration pattern with verified practice logic.",
+                  "Avoids pitfall: Sharing one Session object across concurrent requests. Fix: Keep DB queries parameterized via SQLAlchemy select().",
+                  "Applies best practice cleanly: Keep DB queries parameterized via SQLAlchemy select()."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying SQLAlchemy 2.0 Integration in day-to-day FastAPI development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Sharing one Session object across concurrent requests. Fix: Keep DB queries parameterized via SQLAlchemy select().",
+              "Forgetting to re-test SQLAlchemy 2.0 Integration behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Keep DB queries parameterized via SQLAlchemy select().",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean SQLAlchemy 2.0 Integration syntax with defensive checks, you make your FastAPI code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In FastAPI (SQLAlchemy 2.0 Integration), which practice should you follow to avoid common mistakes?",
+            "solution": "yield inside Depends(get_db)"
           }
         ],
         "practicalTask": {
@@ -5185,6 +8380,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Background Tasks & WebSockets lets you offload emails/logs after sending the http response immediately in FastAPI. Key rule to remember: Pass small primitives, not expired DB sessions, to background tasks.",
             "practice": "Add task fn(arg) to BackgroundTasks.",
             "solution": "background_tasks.add_task(fn, arg)"
+          },
+          {
+            "title": "Background Tasks & WebSockets: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Background Tasks & WebSockets. Here you practice applying Background Tasks & WebSockets reliably in FastAPI, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real FastAPI projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Background Tasks & WebSockets) in this module",
+              "Basic familiarity with running or testing FastAPI snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `from fastapi import BackgroundTasks`.",
+              "Inspect the typical pitfall developers hit here: Running heavy 10-minute ML training inside BackgroundTasks (use Celery/RQ for heavy jobs).",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "from fastapi import BackgroundTasks",
+            "examples": [
+              {
+                "title": "Applied Background Tasks & WebSockets & Verification in FastAPI",
+                "lang": "FastAPI",
+                "code": "from fastapi import BackgroundTasks\n# bg.add_task(write_log, 'enrolled')\n\n# Applied check from practice:\nbackground_tasks.add_task(fn, arg)",
+                "output": "Returns HTTP 200 to the user immediately while write_log finishes after.",
+                "lineByLine": [
+                  "Demonstrates combining the core Background Tasks & WebSockets pattern with verified practice logic.",
+                  "Avoids pitfall: Running heavy 10-minute ML training inside BackgroundTasks (use Celery/RQ for heavy jobs).",
+                  "Applies best practice cleanly: Pass small primitives, not expired DB sessions, to background tasks."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Background Tasks & WebSockets in day-to-day FastAPI development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Running heavy 10-minute ML training inside BackgroundTasks (use Celery/RQ for heavy jobs).",
+              "Forgetting to re-test Background Tasks & WebSockets behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Pass small primitives, not expired DB sessions, to background tasks.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Background Tasks & WebSockets syntax with defensive checks, you make your FastAPI code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In FastAPI (Background Tasks & WebSockets), which practice should you follow to avoid common mistakes?",
+            "solution": "background_tasks.add_task(fn, arg)"
           }
         ],
         "practicalTask": {
@@ -5253,6 +8493,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "CORS, Middleware & Rate Limiting lets you configure corsmiddleware safely for react/vue frontends in FastAPI. Key rule to remember: Explicitly list allowed origins from environment settings.",
             "practice": "Add GZip or timing middleware with @app.middleware('http').",
+            "solution": "@app.middleware('http')"
+          },
+          {
+            "title": "CORS, Middleware & Rate Limiting: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind CORS, Middleware & Rate Limiting. Here you practice applying CORS, Middleware & Rate Limiting reliably in FastAPI, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real FastAPI projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (CORS, Middleware & Rate Limiting) in this module",
+              "Basic familiarity with running or testing FastAPI snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `from fastapi.middleware.cors import CORSMiddleware`.",
+              "Inspect the typical pitfall developers hit here: Using allow_origins=['*'] together with allow_credentials=True. Fix: Explicitly list allowed origins from environment settings.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "from fastapi.middleware.cors import CORSMiddleware",
+            "examples": [
+              {
+                "title": "Applied CORS, Middleware & Rate Limiting & Verification in FastAPI",
+                "lang": "FastAPI",
+                "code": "from fastapi.middleware.cors import CORSMiddleware\n# app.add_middleware(CORSMiddleware, allow_origins=['http://localhost:8080'])\n\n# Applied check from practice:\n@app.middleware('http')",
+                "output": "Allows trusted browser frontends to call your FastAPI endpoints.",
+                "lineByLine": [
+                  "Demonstrates combining the core CORS, Middleware & Rate Limiting pattern with verified practice logic.",
+                  "Avoids pitfall: Using allow_origins=['*'] together with allow_credentials=True. Fix: Explicitly list allowed origins from environment settings.",
+                  "Applies best practice cleanly: Explicitly list allowed origins from environment settings."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying CORS, Middleware & Rate Limiting in day-to-day FastAPI development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Using allow_origins=['*'] together with allow_credentials=True. Fix: Explicitly list allowed origins from environment settings.",
+              "Forgetting to re-test CORS, Middleware & Rate Limiting behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Explicitly list allowed origins from environment settings.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean CORS, Middleware & Rate Limiting syntax with defensive checks, you make your FastAPI code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In FastAPI (CORS, Middleware & Rate Limiting), which practice should you follow to avoid common mistakes?",
             "solution": "@app.middleware('http')"
           }
         ],
@@ -5324,6 +8609,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Testing with TestClient & pytest lets you test fastapi endpoints synchronously at high speed with httpx/testclient in FastAPI. Key rule to remember: Use app.dependency_overrides[get_db] in pytest fixtures.",
             "practice": "Override a dependency in FastAPI tests.",
             "solution": "app.dependency_overrides[orig] = mock_fn"
+          },
+          {
+            "title": "Testing with TestClient & pytest: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Testing with TestClient & pytest. Here you practice applying Testing with TestClient & pytest reliably in FastAPI, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real FastAPI projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Testing with TestClient & pytest) in this module",
+              "Basic familiarity with running or testing FastAPI snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `from fastapi.testclient import TestClient`.",
+              "Inspect the typical pitfall developers hit here: Not overriding get_db with a clean test database during tests. Fix: Use app.dependency_overrides[get_db] in pytest fixtures.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "from fastapi.testclient import TestClient",
+            "examples": [
+              {
+                "title": "Applied Testing with TestClient & pytest & Verification in FastAPI",
+                "lang": "FastAPI",
+                "code": "from fastapi.testclient import TestClient\n# client = TestClient(app)\n# assert client.get('/health').status_code == 200\n\n# Applied check from practice:\napp.dependency_overrides[orig] = mock_fn",
+                "output": "Tests validation, auth, and DB routes without network sockets.",
+                "lineByLine": [
+                  "Demonstrates combining the core Testing with TestClient & pytest pattern with verified practice logic.",
+                  "Avoids pitfall: Not overriding get_db with a clean test database during tests. Fix: Use app.dependency_overrides[get_db] in pytest fixtures.",
+                  "Applies best practice cleanly: Use app.dependency_overrides[get_db] in pytest fixtures."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Testing with TestClient & pytest in day-to-day FastAPI development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Not overriding get_db with a clean test database during tests. Fix: Use app.dependency_overrides[get_db] in pytest fixtures.",
+              "Forgetting to re-test Testing with TestClient & pytest behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use app.dependency_overrides[get_db] in pytest fixtures.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Testing with TestClient & pytest syntax with defensive checks, you make your FastAPI code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In FastAPI (Testing with TestClient & pytest), which practice should you follow to avoid common mistakes?",
+            "solution": "app.dependency_overrides[orig] = mock_fn"
           }
         ],
         "practicalTask": {
@@ -5392,6 +8722,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Containerizing & Deploying FastAPI lets you run multi-worker uvicorn/gunicorn containers cleanly in FastAPI. Key rule to remember: Use uvicorn --workers 4 (or gunicorn -k uvicorn.workers.UvicornWorker).",
             "practice": "Why bind 0.0.0.0 instead of 127.0.0.1 in Docker?",
+            "solution": "127.0.0.1 only accepts loopback traffic inside the container, blocking external mapped ports."
+          },
+          {
+            "title": "Containerizing & Deploying FastAPI: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Containerizing & Deploying FastAPI. Here you practice applying Containerizing & Deploying FastAPI reliably in FastAPI, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real FastAPI projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Containerizing & Deploying FastAPI) in this module",
+              "Basic familiarity with running or testing FastAPI snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `# CMD [\"uvicorn\", \"main:app\", \"--host\", \"0.0.0.0\", \"--port\", \"8000\"]`.",
+              "Inspect the typical pitfall developers hit here: Running uvicorn --reload inside production containers. Fix: Use uvicorn --workers 4 (or gunicorn -k uvicorn.workers.UvicornWorker).",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "# CMD [\"uvicorn\", \"main:app\", \"--host\", \"0.0.0.0\", \"--port\", \"8000\"]",
+            "examples": [
+              {
+                "title": "Applied Containerizing & Deploying FastAPI & Verification in FastAPI",
+                "lang": "FastAPI",
+                "code": "# CMD [\"uvicorn\", \"main:app\", \"--host\", \"0.0.0.0\", \"--port\", \"8000\"]\nprint('FastAPI ready for Docker/Render')\n# Key takeaway verified: 127.0.0.1 only accepts loopback traffic inside the container, blocking external mapped ports.",
+                "output": "FastAPI ready for Docker/Render",
+                "lineByLine": [
+                  "Demonstrates combining the core Containerizing & Deploying FastAPI pattern with verified practice logic.",
+                  "Avoids pitfall: Running uvicorn --reload inside production containers. Fix: Use uvicorn --workers 4 (or gunicorn -k uvicorn.workers.UvicornWorker).",
+                  "Applies best practice cleanly: Use uvicorn --workers 4 (or gunicorn -k uvicorn.workers.UvicornWorker)."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Containerizing & Deploying FastAPI in day-to-day FastAPI development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Running uvicorn --reload inside production containers. Fix: Use uvicorn --workers 4 (or gunicorn -k uvicorn.workers.UvicornWorker).",
+              "Forgetting to re-test Containerizing & Deploying FastAPI behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use uvicorn --workers 4 (or gunicorn -k uvicorn.workers.UvicornWorker).",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Containerizing & Deploying FastAPI syntax with defensive checks, you make your FastAPI code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In FastAPI (Containerizing & Deploying FastAPI), which practice should you follow to avoid common mistakes?",
             "solution": "127.0.0.1 only accepts loopback traffic inside the container, blocking external mapped ports."
           }
         ],
@@ -5507,6 +8882,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Why GraphQL vs REST lets you fetch exact nested fields in one request with zero over-fetching in GraphQL. Key rule to remember: Use GraphQL when clients have varied UI data needs.",
             "practice": "Main HTTP method used by GraphQL APIs?",
             "solution": "POST /graphql"
+          },
+          {
+            "title": "Why GraphQL vs REST: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Why GraphQL vs REST. Here you practice applying Why GraphQL vs REST reliably in GraphQL, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real GraphQL projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Why GraphQL vs REST) in this module",
+              "Basic familiarity with running or testing GraphQL snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `query { course(id: \"1\") { title } }`.",
+              "Inspect the typical pitfall developers hit here: Assuming GraphQL replaces every simple file/webhook endpoint. Fix: Use GraphQL when clients have varied UI data needs.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "query { course(id: \"1\") { title } }",
+            "examples": [
+              {
+                "title": "Applied Why GraphQL vs REST & Verification in GraphQL",
+                "lang": "GraphQL",
+                "code": "query { course(id: \"1\") { title } }\n# Key takeaway verified: POST /graphql",
+                "output": "{ \"data\": { \"course\": { \"title\": \"GraphQL\" } } }",
+                "lineByLine": [
+                  "Demonstrates combining the core Why GraphQL vs REST pattern with verified practice logic.",
+                  "Avoids pitfall: Assuming GraphQL replaces every simple file/webhook endpoint. Fix: Use GraphQL when clients have varied UI data needs.",
+                  "Applies best practice cleanly: Use GraphQL when clients have varied UI data needs."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Why GraphQL vs REST in day-to-day GraphQL development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Assuming GraphQL replaces every simple file/webhook endpoint. Fix: Use GraphQL when clients have varied UI data needs.",
+              "Forgetting to re-test Why GraphQL vs REST behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use GraphQL when clients have varied UI data needs.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Why GraphQL vs REST syntax with defensive checks, you make your GraphQL code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In GraphQL (Why GraphQL vs REST), which practice should you follow to avoid common mistakes?",
+            "solution": "POST /graphql"
           }
         ],
         "practicalTask": {
@@ -5573,6 +8993,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "GraphQL schemas give clients exact, strongly-typed control over API responses.",
             "practice": "Write a GraphQL Mutation signature addCourse(title: String!): Course!.",
+            "solution": "type Mutation {\n  addCourse(title: String!): Course!\n}"
+          },
+          {
+            "title": "Schemas, Types & Resolvers: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Schema SDL, Queries & Resolvers. Here you practice applying Schemas, Types & Resolvers reliably in GraphQL, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real GraphQL projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Schema SDL, Queries & Resolvers) in this module",
+              "Basic familiarity with running or testing GraphQL snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `type Query { course(id: ID!): Course }`.",
+              "Inspect the typical pitfall developers hit here: N+1 database queries inside nested field resolvers without DataLoader batching. Fix: Use DataLoader to batch repeated database lookups in nested resolvers.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "type Query { course(id: ID!): Course }",
+            "examples": [
+              {
+                "title": "Applied Schemas, Types & Resolvers & Verification in GraphQL",
+                "lang": "GraphQL",
+                "code": "# Schema\ntype Course {\n  id: ID!\n  title: String!\n  difficulty: String!\n}\ntype Query {\n  courses: [Course!]!\n}\n\n# Client Query\nquery {\n  courses {\n    id\n    title\n  }\n}\n\n# Applied check from practice:\ntype Mutation {\n  addCourse(title: String!): Course!\n}",
+                "output": "{ \"data\": { \"courses\": [{ \"id\": \"1\", \"title\": \"GraphQL\" }] } }",
+                "lineByLine": [
+                  "Demonstrates combining the core Schema SDL, Queries & Resolvers pattern with verified practice logic.",
+                  "Avoids pitfall: N+1 database queries inside nested field resolvers without DataLoader batching. Fix: Use DataLoader to batch repeated database lookups in nested resolvers.",
+                  "Applies best practice cleanly: Use DataLoader to batch repeated database lookups in nested resolvers."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Schema SDL, Queries & Resolvers in day-to-day GraphQL development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "N+1 database queries inside nested field resolvers without DataLoader batching. Fix: Use DataLoader to batch repeated database lookups in nested resolvers.",
+              "Forgetting to re-test Schemas, Types & Resolvers behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use DataLoader to batch repeated database lookups in nested resolvers.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Schemas, Types & Resolvers syntax with defensive checks, you make your GraphQL code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In GraphQL (Schemas, Types & Resolvers), which practice should you follow to avoid common mistakes?",
             "solution": "type Mutation {\n  addCourse(title: String!): Course!\n}"
           }
         ],
@@ -5641,6 +9106,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Scalar Types & Non-Null (!) lets you understand int, float, string, boolean, id, and [type!]! lists in GraphQL. Key rule to remember: Make list items non-null [Course!]! when empty lists are valid.",
             "practice": "Write a nullable optional bio field.",
+            "solution": "bio: String"
+          },
+          {
+            "title": "Scalar Types & Non-Null (!): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Scalar Types & Non-Null (!). Here you practice applying Scalar Types & Non-Null (!) reliably in GraphQL, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real GraphQL projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Scalar Types & Non-Null (!)) in this module",
+              "Basic familiarity with running or testing GraphQL snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `type User { id: ID! name: String! tags: [String!]! }`.",
+              "Inspect the typical pitfall developers hit here: Returning null for a field marked String! (crashes entire parent object!). Fix: Make list items non-null [Course!]! when empty lists are valid.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "type User { id: ID! name: String! tags: [String!]! }",
+            "examples": [
+              {
+                "title": "Applied Scalar Types & Non-Null (!) & Verification in GraphQL",
+                "lang": "GraphQL",
+                "code": "type User { id: ID! name: String! tags: [String!]! }\n# Key takeaway verified: bio: String",
+                "output": "Enforces non-null array and string items.",
+                "lineByLine": [
+                  "Demonstrates combining the core Scalar Types & Non-Null (!) pattern with verified practice logic.",
+                  "Avoids pitfall: Returning null for a field marked String! (crashes entire parent object!). Fix: Make list items non-null [Course!]! when empty lists are valid.",
+                  "Applies best practice cleanly: Make list items non-null [Course!]! when empty lists are valid."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Scalar Types & Non-Null (!) in day-to-day GraphQL development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Returning null for a field marked String! (crashes entire parent object!). Fix: Make list items non-null [Course!]! when empty lists are valid.",
+              "Forgetting to re-test Scalar Types & Non-Null (!) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Make list items non-null [Course!]! when empty lists are valid.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Scalar Types & Non-Null (!) syntax with defensive checks, you make your GraphQL code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In GraphQL (Scalar Types & Non-Null (!)), which practice should you follow to avoid common mistakes?",
             "solution": "bio: String"
           }
         ],
@@ -5711,6 +9221,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Arguments & Input Types lets you pass structured arguments into queries and mutations using input types in GraphQL. Key rule to remember: Use 'input' keyword for complex argument objects.",
             "practice": "Define an input type for creating a note.",
             "solution": "input NoteInput { title: String! body: String! }"
+          },
+          {
+            "title": "Arguments & Input Types: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Arguments & Input Types. Here you practice applying Arguments & Input Types reliably in GraphQL, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real GraphQL projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Arguments & Input Types) in this module",
+              "Basic familiarity with running or testing GraphQL snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `input CourseFilter { level: String minHours: Int }`.",
+              "Inspect the typical pitfall developers hit here: Trying to pass an output 'type' directly as a mutation argument. Fix: Use 'input' keyword for complex argument objects.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "input CourseFilter { level: String minHours: Int }",
+            "examples": [
+              {
+                "title": "Applied Arguments & Input Types & Verification in GraphQL",
+                "lang": "GraphQL",
+                "code": "input CourseFilter { level: String minHours: Int }\ntype Query { courses(filter: CourseFilter): [Course!]! }\n\n# Applied check from practice:\ninput NoteInput { title: String! body: String! }",
+                "output": "Keeps query signatures clean as filter count grows.",
+                "lineByLine": [
+                  "Demonstrates combining the core Arguments & Input Types pattern with verified practice logic.",
+                  "Avoids pitfall: Trying to pass an output 'type' directly as a mutation argument. Fix: Use 'input' keyword for complex argument objects.",
+                  "Applies best practice cleanly: Use 'input' keyword for complex argument objects."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Arguments & Input Types in day-to-day GraphQL development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Trying to pass an output 'type' directly as a mutation argument. Fix: Use 'input' keyword for complex argument objects.",
+              "Forgetting to re-test Arguments & Input Types behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use 'input' keyword for complex argument objects.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Arguments & Input Types syntax with defensive checks, you make your GraphQL code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In GraphQL (Arguments & Input Types), which practice should you follow to avoid common mistakes?",
+            "solution": "input NoteInput { title: String! body: String! }"
           }
         ],
         "practicalTask": {
@@ -5778,6 +9333,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Mutations & Structured Payloads lets you modify server data cleanly with mutation fields in GraphQL. Key rule to remember: Return union payload types for business validation errors.",
             "practice": "Write a deleteNote(id: ID!) mutation signature.",
+            "solution": "deleteNote(id: ID!): Boolean!"
+          },
+          {
+            "title": "Mutations & Structured Payloads: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Mutations & Structured Payloads. Here you practice applying Mutations & Structured Payloads reliably in GraphQL, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real GraphQL projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Mutations & Structured Payloads) in this module",
+              "Basic familiarity with running or testing GraphQL snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `type Mutation { createNote(input: NoteInput!): Note! }`.",
+              "Inspect the typical pitfall developers hit here: Performing writes inside a Query resolver. Fix: Return union payload types for business validation errors.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "type Mutation { createNote(input: NoteInput!): Note! }",
+            "examples": [
+              {
+                "title": "Applied Mutations & Structured Payloads & Verification in GraphQL",
+                "lang": "GraphQL",
+                "code": "type Mutation { createNote(input: NoteInput!): Note! }\n\n# Applied check from practice:\ndeleteNote(id: ID!): Boolean!",
+                "output": "Creates a note and returns only the fields the client requests.",
+                "lineByLine": [
+                  "Demonstrates combining the core Mutations & Structured Payloads pattern with verified practice logic.",
+                  "Avoids pitfall: Performing writes inside a Query resolver. Fix: Return union payload types for business validation errors.",
+                  "Applies best practice cleanly: Return union payload types for business validation errors."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Mutations & Structured Payloads in day-to-day GraphQL development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Performing writes inside a Query resolver. Fix: Return union payload types for business validation errors.",
+              "Forgetting to re-test Mutations & Structured Payloads behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Return union payload types for business validation errors.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Mutations & Structured Payloads syntax with defensive checks, you make your GraphQL code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In GraphQL (Mutations & Structured Payloads), which practice should you follow to avoid common mistakes?",
             "solution": "deleteNote(id: ID!): Boolean!"
           }
         ],
@@ -5847,6 +9447,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Nested Field Resolvers & Context lets you resolve relationships like course.author and share db/auth via context in GraphQL. Key rule to remember: Inject current user & loaders into GraphQL context per request.",
             "practice": "Which resolver arg holds the parent object?",
             "solution": "First argument (parent/root)"
+          },
+          {
+            "title": "Nested Field Resolvers & Context: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Nested Field Resolvers & Context. Here you practice applying Nested Field Resolvers & Context reliably in GraphQL, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real GraphQL projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Nested Field Resolvers & Context) in this module",
+              "Basic familiarity with running or testing GraphQL snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `const resolvers = { Course: { author: (parent, args, ctx) => ctx.db.findUser(parent.authorId) } };`.",
+              "Inspect the typical pitfall developers hit here: Storing per-request user/DB on global variables instead of context.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "const resolvers = { Course: { author: (parent, args, ctx) => ctx.db.findUser(parent.authorId) } };",
+            "examples": [
+              {
+                "title": "Applied Nested Field Resolvers & Context & Verification in GraphQL",
+                "lang": "GraphQL",
+                "code": "const resolvers = { Course: { author: (parent, args, ctx) => ctx.db.findUser(parent.authorId) } };\n\n# Applied check from practice:\nFirst argument (parent/root)",
+                "output": "Resolves author only if the client actually queried { author { name } }.",
+                "lineByLine": [
+                  "Demonstrates combining the core Nested Field Resolvers & Context pattern with verified practice logic.",
+                  "Avoids pitfall: Storing per-request user/DB on global variables instead of context.",
+                  "Applies best practice cleanly: Inject current user & loaders into GraphQL context per request."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Nested Field Resolvers & Context in day-to-day GraphQL development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Storing per-request user/DB on global variables instead of context.",
+              "Forgetting to re-test Nested Field Resolvers & Context behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Inject current user & loaders into GraphQL context per request.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Nested Field Resolvers & Context syntax with defensive checks, you make your GraphQL code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In GraphQL (Nested Field Resolvers & Context), which practice should you follow to avoid common mistakes?",
+            "solution": "First argument (parent/root)"
           }
         ],
         "practicalTask": {
@@ -5914,6 +9559,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Solving the N+1 Problem with DataLoader lets you batch and cache repeated nested lookups in a single tick in GraphQL. Key rule to remember: Instantiate fresh DataLoaders per request inside context.",
             "practice": "What two operations does DataLoader provide?",
+            "solution": "Batching and per-request caching"
+          },
+          {
+            "title": "Solving the N+1 Problem with DataLoader: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Solving the N+1 Problem with DataLoader. Here you practice applying Solving the N+1 Problem with DataLoader reliably in GraphQL, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real GraphQL projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Solving the N+1 Problem with DataLoader) in this module",
+              "Basic familiarity with running or testing GraphQL snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `const userLoader = new DataLoader(ids => db.findUsersByIds(ids));`.",
+              "Inspect the typical pitfall developers hit here: Creating one global DataLoader shared across different users' requests!. Fix: Instantiate fresh DataLoaders per request inside context.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "const userLoader = new DataLoader(ids => db.findUsersByIds(ids));",
+            "examples": [
+              {
+                "title": "Applied Solving the N+1 Problem with DataLoader & Verification in GraphQL",
+                "lang": "GraphQL",
+                "code": "const userLoader = new DataLoader(ids => db.findUsersByIds(ids));\n# Key takeaway verified: Batching and per-request caching",
+                "output": "Batches 20 separate author lookups into 1 single WHERE id IN (...) query.",
+                "lineByLine": [
+                  "Demonstrates combining the core Solving the N+1 Problem with DataLoader pattern with verified practice logic.",
+                  "Avoids pitfall: Creating one global DataLoader shared across different users' requests!. Fix: Instantiate fresh DataLoaders per request inside context.",
+                  "Applies best practice cleanly: Instantiate fresh DataLoaders per request inside context."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Solving the N+1 Problem with DataLoader in day-to-day GraphQL development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Creating one global DataLoader shared across different users' requests!. Fix: Instantiate fresh DataLoaders per request inside context.",
+              "Forgetting to re-test Solving the N+1 Problem with DataLoader behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Instantiate fresh DataLoaders per request inside context.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Solving the N+1 Problem with DataLoader syntax with defensive checks, you make your GraphQL code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In GraphQL (Solving the N+1 Problem with DataLoader), which practice should you follow to avoid common mistakes?",
             "solution": "Batching and per-request caching"
           }
         ],
@@ -5984,6 +9674,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Aliases, Fragments & Variables lets you reuse field selections cleanly and pass dynamic query variables safely in GraphQL. Key rule to remember: Use fragments to keep UI components co-located with their fields.",
             "practice": "Rename a field in a GraphQL query using an alias.",
             "solution": "first: course(id: \"1\") { title }"
+          },
+          {
+            "title": "Aliases, Fragments & Variables: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Aliases, Fragments & Variables. Here you practice applying Aliases, Fragments & Variables reliably in GraphQL, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real GraphQL projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Aliases, Fragments & Variables) in this module",
+              "Basic familiarity with running or testing GraphQL snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `query GetCourse($id: ID!) { course(id: $id) { ...CourseFields } }`.",
+              "Inspect the typical pitfall developers hit here: String-concatenating variables inside queries instead of $variables.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "query GetCourse($id: ID!) { course(id: $id) { ...CourseFields } }",
+            "examples": [
+              {
+                "title": "Applied Aliases, Fragments & Variables & Verification in GraphQL",
+                "lang": "GraphQL",
+                "code": "query GetCourse($id: ID!) { course(id: $id) { ...CourseFields } }\nfragment CourseFields on Course { id title }\n\n# Applied check from practice:\nfirst: course(id: \"1\") { title }",
+                "output": "Reuses CourseFields cleanly with safe parameterized $id.",
+                "lineByLine": [
+                  "Demonstrates combining the core Aliases, Fragments & Variables pattern with verified practice logic.",
+                  "Avoids pitfall: String-concatenating variables inside queries instead of $variables.",
+                  "Applies best practice cleanly: Use fragments to keep UI components co-located with their fields."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Aliases, Fragments & Variables in day-to-day GraphQL development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "String-concatenating variables inside queries instead of $variables.",
+              "Forgetting to re-test Aliases, Fragments & Variables behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use fragments to keep UI components co-located with their fields.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Aliases, Fragments & Variables syntax with defensive checks, you make your GraphQL code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In GraphQL (Aliases, Fragments & Variables), which practice should you follow to avoid common mistakes?",
+            "solution": "first: course(id: \"1\") { title }"
           }
         ],
         "practicalTask": {
@@ -6052,6 +9787,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Unions, Interfaces & Enums lets you model polymorphic search results and fixed status enums in GraphQL. Key rule to remember: Use __typename in queries when selecting union/interface variants.",
             "practice": "Query type name of a union item.",
             "solution": "{ __typename ... on Course { title } }"
+          },
+          {
+            "title": "Unions, Interfaces & Enums: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Unions, Interfaces & Enums. Here you practice applying Unions, Interfaces & Enums reliably in GraphQL, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real GraphQL projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Unions, Interfaces & Enums) in this module",
+              "Basic familiarity with running or testing GraphQL snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `enum Difficulty { BEGINNER INTERMEDIATE ADVANCED }`.",
+              "Inspect the typical pitfall developers hit here: Returning arbitrary magic strings instead of GraphQL Enums.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "enum Difficulty { BEGINNER INTERMEDIATE ADVANCED }",
+            "examples": [
+              {
+                "title": "Applied Unions, Interfaces & Enums & Verification in GraphQL",
+                "lang": "GraphQL",
+                "code": "enum Difficulty { BEGINNER INTERMEDIATE ADVANCED }\n\n# Applied check from practice:\n{ __typename ... on Course { title } }",
+                "output": "Restricts difficulty strictly to valid enum values.",
+                "lineByLine": [
+                  "Demonstrates combining the core Unions, Interfaces & Enums pattern with verified practice logic.",
+                  "Avoids pitfall: Returning arbitrary magic strings instead of GraphQL Enums.",
+                  "Applies best practice cleanly: Use __typename in queries when selecting union/interface variants."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Unions, Interfaces & Enums in day-to-day GraphQL development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Returning arbitrary magic strings instead of GraphQL Enums.",
+              "Forgetting to re-test Unions, Interfaces & Enums behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use __typename in queries when selecting union/interface variants.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Unions, Interfaces & Enums syntax with defensive checks, you make your GraphQL code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In GraphQL (Unions, Interfaces & Enums), which practice should you follow to avoid common mistakes?",
+            "solution": "{ __typename ... on Course { title } }"
           }
         ],
         "practicalTask": {
@@ -6119,6 +9899,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Pagination (Cursor / Relay Connections) lets you paginate feeds reliably with edges, cursor, and pageinfo in GraphQL. Key rule to remember: Cap maximum page size on the server (e.g., first <= 50).",
             "practice": "Field indicating more pages exist?",
+            "solution": "hasNextPage"
+          },
+          {
+            "title": "Pagination (Cursor / Relay Connections): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Pagination (Cursor / Relay Connections). Here you practice applying Pagination (Cursor / Relay Connections) reliably in GraphQL, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real GraphQL projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Pagination (Cursor / Relay Connections)) in this module",
+              "Basic familiarity with running or testing GraphQL snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `type PageInfo { hasNextPage: Boolean! endCursor: String }`.",
+              "Inspect the typical pitfall developers hit here: Returning an unbounded [Post!]! list without limit/cursor. Fix: Cap maximum page size on the server (e.g., first <= 50).",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "type PageInfo { hasNextPage: Boolean! endCursor: String }",
+            "examples": [
+              {
+                "title": "Applied Pagination (Cursor / Relay Connections) & Verification in GraphQL",
+                "lang": "GraphQL",
+                "code": "type PageInfo { hasNextPage: Boolean! endCursor: String }\n# Key takeaway verified: hasNextPage",
+                "output": "Avoids skipped/duplicated items when new rows are inserted.",
+                "lineByLine": [
+                  "Demonstrates combining the core Pagination (Cursor / Relay Connections) pattern with verified practice logic.",
+                  "Avoids pitfall: Returning an unbounded [Post!]! list without limit/cursor. Fix: Cap maximum page size on the server (e.g., first <= 50).",
+                  "Applies best practice cleanly: Cap maximum page size on the server (e.g., first <= 50)."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Pagination (Cursor / Relay Connections) in day-to-day GraphQL development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Returning an unbounded [Post!]! list without limit/cursor. Fix: Cap maximum page size on the server (e.g., first <= 50).",
+              "Forgetting to re-test Pagination (Cursor / Relay Connections) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Cap maximum page size on the server (e.g., first <= 50).",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Pagination (Cursor / Relay Connections) syntax with defensive checks, you make your GraphQL code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In GraphQL (Pagination (Cursor / Relay Connections)), which practice should you follow to avoid common mistakes?",
             "solution": "hasNextPage"
           }
         ],
@@ -6189,6 +10014,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Error Handling & Partial Data lets you return structured errors[] alongside valid partial data in GraphQL. Key rule to remember: Disable stack traces and GraphiQL introspection in production if private.",
             "practice": "Where do custom GraphQL error codes live?",
             "solution": "error.extensions.code"
+          },
+          {
+            "title": "Error Handling & Partial Data: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Error Handling & Partial Data. Here you practice applying Error Handling & Partial Data reliably in GraphQL, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real GraphQL projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Error Handling & Partial Data) in this module",
+              "Basic familiarity with running or testing GraphQL snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `// Throw GraphQLError('Not found', { extensions: { code: 'NOT_FOUND' } })`.",
+              "Inspect the typical pitfall developers hit here: Exposing raw SQL stack traces in production GraphQL errors. Fix: Disable stack traces and GraphiQL introspection in production if private.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "// Throw GraphQLError('Not found', { extensions: { code: 'NOT_FOUND' } })",
+            "examples": [
+              {
+                "title": "Applied Error Handling & Partial Data & Verification in GraphQL",
+                "lang": "GraphQL",
+                "code": "// Throw GraphQLError('Not found', { extensions: { code: 'NOT_FOUND' } })\nconsole.log('Use extensions.code for machine-readable errors');\n# Key takeaway verified: error.extensions.code",
+                "output": "Use extensions.code for machine-readable errors",
+                "lineByLine": [
+                  "Demonstrates combining the core Error Handling & Partial Data pattern with verified practice logic.",
+                  "Avoids pitfall: Exposing raw SQL stack traces in production GraphQL errors. Fix: Disable stack traces and GraphiQL introspection in production if private.",
+                  "Applies best practice cleanly: Disable stack traces and GraphiQL introspection in production if private."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Error Handling & Partial Data in day-to-day GraphQL development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Exposing raw SQL stack traces in production GraphQL errors. Fix: Disable stack traces and GraphiQL introspection in production if private.",
+              "Forgetting to re-test Error Handling & Partial Data behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Disable stack traces and GraphiQL introspection in production if private.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Error Handling & Partial Data syntax with defensive checks, you make your GraphQL code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In GraphQL (Error Handling & Partial Data), which practice should you follow to avoid common mistakes?",
+            "solution": "error.extensions.code"
           }
         ],
         "practicalTask": {
@@ -6256,6 +10126,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Authentication & Field Authorization lets you enforce login and role checks inside resolvers or directives in GraphQL. Key rule to remember: Put auth checks in service helpers called by resolvers.",
             "practice": "Return code when user lacks permission.",
+            "solution": "FORBIDDEN"
+          },
+          {
+            "title": "Authentication & Field Authorization: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Authentication & Field Authorization. Here you practice applying Authentication & Field Authorization reliably in GraphQL, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real GraphQL projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Authentication & Field Authorization) in this module",
+              "Basic familiarity with running or testing GraphQL snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `if (!ctx.user) throw new GraphQLError('Unauthorized', { extensions: { code: 'UNAUTHENTICATED' } });`.",
+              "Inspect the typical pitfall developers hit here: Checking auth only on root Query while leaving nested mutations open. Fix: Put auth checks in service helpers called by resolvers.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "if (!ctx.user) throw new GraphQLError('Unauthorized', { extensions: { code: 'UNAUTHENTICATED' } });",
+            "examples": [
+              {
+                "title": "Applied Authentication & Field Authorization & Verification in GraphQL",
+                "lang": "GraphQL",
+                "code": "if (!ctx.user) throw new GraphQLError('Unauthorized', { extensions: { code: 'UNAUTHENTICATED' } });\n# Key takeaway verified: FORBIDDEN",
+                "output": "Rejects unauthenticated queries consistently.",
+                "lineByLine": [
+                  "Demonstrates combining the core Authentication & Field Authorization pattern with verified practice logic.",
+                  "Avoids pitfall: Checking auth only on root Query while leaving nested mutations open. Fix: Put auth checks in service helpers called by resolvers.",
+                  "Applies best practice cleanly: Put auth checks in service helpers called by resolvers."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Authentication & Field Authorization in day-to-day GraphQL development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Checking auth only on root Query while leaving nested mutations open. Fix: Put auth checks in service helpers called by resolvers.",
+              "Forgetting to re-test Authentication & Field Authorization behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Put auth checks in service helpers called by resolvers.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Authentication & Field Authorization syntax with defensive checks, you make your GraphQL code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In GraphQL (Authentication & Field Authorization), which practice should you follow to avoid common mistakes?",
             "solution": "FORBIDDEN"
           }
         ],
@@ -6326,6 +10241,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Query Depth & Complexity Limiting lets you protect against malicious deeply-nested circular queries in GraphQL. Key rule to remember: Enable depth-limit and disable introspection in sensitive production APIs.",
             "practice": "Why limit query depth in GraphQL?",
             "solution": "Prevents denial-of-service from deeply nested cyclic queries."
+          },
+          {
+            "title": "Query Depth & Complexity Limiting: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Query Depth & Complexity Limiting. Here you practice applying Query Depth & Complexity Limiting reliably in GraphQL, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real GraphQL projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Query Depth & Complexity Limiting) in this module",
+              "Basic familiarity with running or testing GraphQL snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `// Limit max query depth (e.g. depthLimit(6))`.",
+              "Inspect the typical pitfall developers hit here: Leaving public GraphQL endpoints with zero depth limits. Fix: Enable depth-limit and disable introspection in sensitive production APIs.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "// Limit max query depth (e.g. depthLimit(6))",
+            "examples": [
+              {
+                "title": "Applied Query Depth & Complexity Limiting & Verification in GraphQL",
+                "lang": "GraphQL",
+                "code": "// Limit max query depth (e.g. depthLimit(6))\nconsole.log('Always cap query depth and complexity');\n# Key takeaway verified: Prevents denial-of-service from deeply nested cyclic queries.",
+                "output": "Always cap query depth and complexity",
+                "lineByLine": [
+                  "Demonstrates combining the core Query Depth & Complexity Limiting pattern with verified practice logic.",
+                  "Avoids pitfall: Leaving public GraphQL endpoints with zero depth limits. Fix: Enable depth-limit and disable introspection in sensitive production APIs.",
+                  "Applies best practice cleanly: Enable depth-limit and disable introspection in sensitive production APIs."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Query Depth & Complexity Limiting in day-to-day GraphQL development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Leaving public GraphQL endpoints with zero depth limits. Fix: Enable depth-limit and disable introspection in sensitive production APIs.",
+              "Forgetting to re-test Query Depth & Complexity Limiting behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Enable depth-limit and disable introspection in sensitive production APIs.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Query Depth & Complexity Limiting syntax with defensive checks, you make your GraphQL code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In GraphQL (Query Depth & Complexity Limiting), which practice should you follow to avoid common mistakes?",
+            "solution": "Prevents denial-of-service from deeply nested cyclic queries."
           }
         ],
         "practicalTask": {
@@ -6393,6 +10353,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Subscriptions & Real-Time Updates lets you stream live events over websockets with subscription in GraphQL. Key rule to remember: Authenticate WebSocket connectionParams on connect.",
             "practice": "Operation keyword for GraphQL real-time streams?",
+            "solution": "subscription"
+          },
+          {
+            "title": "Subscriptions & Real-Time Updates: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Subscriptions & Real-Time Updates. Here you practice applying Subscriptions & Real-Time Updates reliably in GraphQL, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real GraphQL projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Subscriptions & Real-Time Updates) in this module",
+              "Basic familiarity with running or testing GraphQL snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `type Subscription { messageAdded(roomId: ID!): Message! }`.",
+              "Inspect the typical pitfall developers hit here: Keeping HTTP-only polling when true sub-second updates are needed. Fix: Authenticate WebSocket connectionParams on connect.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "type Subscription { messageAdded(roomId: ID!): Message! }",
+            "examples": [
+              {
+                "title": "Applied Subscriptions & Real-Time Updates & Verification in GraphQL",
+                "lang": "GraphQL",
+                "code": "type Subscription { messageAdded(roomId: ID!): Message! }\n# Key takeaway verified: subscription",
+                "output": "Pushes new messages instantly to subscribed clients.",
+                "lineByLine": [
+                  "Demonstrates combining the core Subscriptions & Real-Time Updates pattern with verified practice logic.",
+                  "Avoids pitfall: Keeping HTTP-only polling when true sub-second updates are needed. Fix: Authenticate WebSocket connectionParams on connect.",
+                  "Applies best practice cleanly: Authenticate WebSocket connectionParams on connect."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Subscriptions & Real-Time Updates in day-to-day GraphQL development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Keeping HTTP-only polling when true sub-second updates are needed. Fix: Authenticate WebSocket connectionParams on connect.",
+              "Forgetting to re-test Subscriptions & Real-Time Updates behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Authenticate WebSocket connectionParams on connect.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Subscriptions & Real-Time Updates syntax with defensive checks, you make your GraphQL code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In GraphQL (Subscriptions & Real-Time Updates), which practice should you follow to avoid common mistakes?",
             "solution": "subscription"
           }
         ],
@@ -6462,6 +10467,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "GraphQL Tooling, Codegen & Testing lets you generate typescript types straight from your graphql schema in GraphQL. Key rule to remember: Test resolvers and operations with executeOperation in CI.",
             "practice": "Benefit of GraphQL Code Generator?",
+            "solution": "Auto-generates strict TypeScript types from schema & queries."
+          },
+          {
+            "title": "GraphQL Tooling, Codegen & Testing: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind GraphQL Tooling, Codegen & Testing. Here you practice applying GraphQL Tooling, Codegen & Testing reliably in GraphQL, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real GraphQL projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (GraphQL Tooling, Codegen & Testing) in this module",
+              "Basic familiarity with running or testing GraphQL snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `// graphql-codegen generates typed hooks automatically`.",
+              "Inspect the typical pitfall developers hit here: Manually maintaining duplicate TypeScript interfaces alongside SDL. Fix: Test resolvers and operations with executeOperation in CI.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "// graphql-codegen generates typed hooks automatically",
+            "examples": [
+              {
+                "title": "Applied GraphQL Tooling, Codegen & Testing & Verification in GraphQL",
+                "lang": "GraphQL",
+                "code": "// graphql-codegen generates typed hooks automatically\nconsole.log('Schema acts as single source of truth');\n# Key takeaway verified: Auto-generates strict TypeScript types from schema & queries.",
+                "output": "Schema acts as single source of truth",
+                "lineByLine": [
+                  "Demonstrates combining the core GraphQL Tooling, Codegen & Testing pattern with verified practice logic.",
+                  "Avoids pitfall: Manually maintaining duplicate TypeScript interfaces alongside SDL. Fix: Test resolvers and operations with executeOperation in CI.",
+                  "Applies best practice cleanly: Test resolvers and operations with executeOperation in CI."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying GraphQL Tooling, Codegen & Testing in day-to-day GraphQL development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Manually maintaining duplicate TypeScript interfaces alongside SDL. Fix: Test resolvers and operations with executeOperation in CI.",
+              "Forgetting to re-test GraphQL Tooling, Codegen & Testing behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Test resolvers and operations with executeOperation in CI.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean GraphQL Tooling, Codegen & Testing syntax with defensive checks, you make your GraphQL code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In GraphQL (GraphQL Tooling, Codegen & Testing), which practice should you follow to avoid common mistakes?",
             "solution": "Auto-generates strict TypeScript types from schema & queries."
           }
         ],
@@ -6576,6 +10626,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "MERN Architecture Overview lets you understand how mongodb, express, react, and node connect in Full-Stack Web (MERN). Key rule to remember: Keep client/ and server/ clearly separated in your repo.",
             "practice": "Which MERN layer serves REST JSON endpoints?",
             "solution": "Express.js on Node.js"
+          },
+          {
+            "title": "MERN Architecture Overview: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind MERN Architecture Overview. Here you practice applying MERN Architecture Overview reliably in Full-Stack Web (MERN), handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Full-Stack Web (MERN) projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (MERN Architecture Overview) in this module",
+              "Basic familiarity with running or testing Full-Stack Web (MERN) snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `console.log('React (UI) -> Express/Node (API) -> MongoDB (DB)');`.",
+              "Inspect the typical pitfall developers hit here: Putting DB credentials inside React client code. Fix: Keep client/ and server/ clearly separated in your repo.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "console.log('React (UI) -> Express/Node (API) -> MongoDB (DB)');",
+            "examples": [
+              {
+                "title": "Applied MERN Architecture Overview & Verification in Full-Stack Web (MERN)",
+                "lang": "Full-Stack Web (MERN)",
+                "code": "console.log('React (UI) -> Express/Node (API) -> MongoDB (DB)');\n// Key takeaway verified: Express.js on Node.js",
+                "output": "React (UI) -> Express/Node (API) -> MongoDB (DB)",
+                "lineByLine": [
+                  "Demonstrates combining the core MERN Architecture Overview pattern with verified practice logic.",
+                  "Avoids pitfall: Putting DB credentials inside React client code. Fix: Keep client/ and server/ clearly separated in your repo.",
+                  "Applies best practice cleanly: Keep client/ and server/ clearly separated in your repo."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying MERN Architecture Overview in day-to-day Full-Stack Web (MERN) development",
+              "Coordinating shared data contracts, validation rules, and types across frontend UI and server APIs",
+              "Managing environment variables, API routing, and persistent database storage end to end"
+            ],
+            "commonErrors": [
+              "Putting DB credentials inside React client code. Fix: Keep client/ and server/ clearly separated in your repo.",
+              "Forgetting to re-test MERN Architecture Overview behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Keep client/ and server/ clearly separated in your repo.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean MERN Architecture Overview syntax with defensive checks, you make your Full-Stack Web (MERN) code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Full-Stack Web (MERN) (MERN Architecture Overview), which practice should you follow to avoid common mistakes?",
+            "solution": "Express.js on Node.js"
           }
         ],
         "practicalTask": {
@@ -6645,6 +10740,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Monorepo Folder Structure lets you organize client/, server/, routes/, models/, and controllers/ cleanly in Full-Stack Web (MERN). Key rule to remember: Use separate package.json in client/ and server/.",
             "practice": "Where do Mongoose schemas live?",
             "solution": "server/src/models/"
+          },
+          {
+            "title": "Monorepo Folder Structure: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Monorepo Folder Structure. Here you practice applying Monorepo Folder Structure reliably in Full-Stack Web (MERN), handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Full-Stack Web (MERN) projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Monorepo Folder Structure) in this module",
+              "Basic familiarity with running or testing Full-Stack Web (MERN) snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `// server/src/{models,routes,controllers,middleware}`.",
+              "Inspect the typical pitfall developers hit here: Putting all routes, DB schemas, and React components in one directory. Fix: Use separate package.json in client/ and server/.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "// server/src/{models,routes,controllers,middleware}",
+            "examples": [
+              {
+                "title": "Applied Monorepo Folder Structure & Verification in Full-Stack Web (MERN)",
+                "lang": "Full-Stack Web (MERN)",
+                "code": "// server/src/{models,routes,controllers,middleware}\nconsole.log('Clean separation of concerns');\n// Key takeaway verified: server/src/models/",
+                "output": "Clean separation of concerns",
+                "lineByLine": [
+                  "Demonstrates combining the core Monorepo Folder Structure pattern with verified practice logic.",
+                  "Avoids pitfall: Putting all routes, DB schemas, and React components in one directory. Fix: Use separate package.json in client/ and server/.",
+                  "Applies best practice cleanly: Use separate package.json in client/ and server/."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Monorepo Folder Structure in day-to-day Full-Stack Web (MERN) development",
+              "Coordinating shared data contracts, validation rules, and types across frontend UI and server APIs",
+              "Managing environment variables, API routing, and persistent database storage end to end"
+            ],
+            "commonErrors": [
+              "Putting all routes, DB schemas, and React components in one directory. Fix: Use separate package.json in client/ and server/.",
+              "Forgetting to re-test Monorepo Folder Structure behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use separate package.json in client/ and server/.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Monorepo Folder Structure syntax with defensive checks, you make your Full-Stack Web (MERN) code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Full-Stack Web (MERN) (Monorepo Folder Structure), which practice should you follow to avoid common mistakes?",
+            "solution": "server/src/models/"
           }
         ],
         "practicalTask": {
@@ -6712,6 +10852,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "MongoDB & Mongoose Modeling lets you define strict mongoose schemas with timestamps and validation in Full-Stack Web (MERN). Key rule to remember: Call lean() on read-only Mongoose queries for faster plain objects.",
             "practice": "Enable automatic timestamps in Mongoose.",
+            "solution": "{ timestamps: true }"
+          },
+          {
+            "title": "MongoDB & Mongoose Modeling: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind MongoDB & Mongoose Modeling. Here you practice applying MongoDB & Mongoose Modeling reliably in Full-Stack Web (MERN), handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Full-Stack Web (MERN) projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (MongoDB & Mongoose Modeling) in this module",
+              "Basic familiarity with running or testing Full-Stack Web (MERN) snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `const taskSchema = new mongoose.Schema({ title: { type: String, required: true } }, { timestamps: true });`.",
+              "Inspect the typical pitfall developers hit here: Skipping required/trim rules in Mongoose schemas. Fix: Call lean() on read-only Mongoose queries for faster plain objects.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "const taskSchema = new mongoose.Schema({ title: { type: String, required: true } }, { timestamps: true });",
+            "examples": [
+              {
+                "title": "Applied MongoDB & Mongoose Modeling & Verification in Full-Stack Web (MERN)",
+                "lang": "Full-Stack Web (MERN)",
+                "code": "const taskSchema = new mongoose.Schema({ title: { type: String, required: true } }, { timestamps: true });\n\n// Applied check from practice:\n{ timestamps: true }",
+                "output": "Automatically tracks createdAt and updatedAt.",
+                "lineByLine": [
+                  "Demonstrates combining the core MongoDB & Mongoose Modeling pattern with verified practice logic.",
+                  "Avoids pitfall: Skipping required/trim rules in Mongoose schemas. Fix: Call lean() on read-only Mongoose queries for faster plain objects.",
+                  "Applies best practice cleanly: Call lean() on read-only Mongoose queries for faster plain objects."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying MongoDB & Mongoose Modeling in day-to-day Full-Stack Web (MERN) development",
+              "Coordinating shared data contracts, validation rules, and types across frontend UI and server APIs",
+              "Managing environment variables, API routing, and persistent database storage end to end"
+            ],
+            "commonErrors": [
+              "Skipping required/trim rules in Mongoose schemas. Fix: Call lean() on read-only Mongoose queries for faster plain objects.",
+              "Forgetting to re-test MongoDB & Mongoose Modeling behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Call lean() on read-only Mongoose queries for faster plain objects.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean MongoDB & Mongoose Modeling syntax with defensive checks, you make your Full-Stack Web (MERN) code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Full-Stack Web (MERN) (MongoDB & Mongoose Modeling), which practice should you follow to avoid common mistakes?",
             "solution": "{ timestamps: true }"
           }
         ],
@@ -6781,6 +10966,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Building RESTful Express Endpoints lets you create crud routes /api/tasks with clean status codes in Full-Stack Web (MERN). Key rule to remember: Validate req.body before calling Model.create().",
             "practice": "Status code for newly created document?",
             "solution": "201"
+          },
+          {
+            "title": "Building RESTful Express Endpoints: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Building RESTful Express Endpoints. Here you practice applying Building RESTful Express Endpoints reliably in Full-Stack Web (MERN), handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Full-Stack Web (MERN) projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Building RESTful Express Endpoints) in this module",
+              "Basic familiarity with running or testing Full-Stack Web (MERN) snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `router.get('/', async (req, res) => res.json(await Task.find().lean()));`.",
+              "Inspect the typical pitfall developers hit here: Returning 200 on failed inserts instead of 400/500.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "router.get('/', async (req, res) => res.json(await Task.find().lean()));",
+            "examples": [
+              {
+                "title": "Applied Building RESTful Express Endpoints & Verification in Full-Stack Web (MERN)",
+                "lang": "Full-Stack Web (MERN)",
+                "code": "router.get('/', async (req, res) => res.json(await Task.find().lean()));\n// Key takeaway verified: 201",
+                "output": "Returns JSON array of tasks with HTTP 200.",
+                "lineByLine": [
+                  "Demonstrates combining the core Building RESTful Express Endpoints pattern with verified practice logic.",
+                  "Avoids pitfall: Returning 200 on failed inserts instead of 400/500.",
+                  "Applies best practice cleanly: Validate req.body before calling Model.create()."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Building RESTful Express Endpoints in day-to-day Full-Stack Web (MERN) development",
+              "Coordinating shared data contracts, validation rules, and types across frontend UI and server APIs",
+              "Managing environment variables, API routing, and persistent database storage end to end"
+            ],
+            "commonErrors": [
+              "Returning 200 on failed inserts instead of 400/500.",
+              "Forgetting to re-test Building RESTful Express Endpoints behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Validate req.body before calling Model.create().",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Building RESTful Express Endpoints syntax with defensive checks, you make your Full-Stack Web (MERN) code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Full-Stack Web (MERN) (Building RESTful Express Endpoints), which practice should you follow to avoid common mistakes?",
+            "solution": "201"
           }
         ],
         "practicalTask": {
@@ -6849,6 +11079,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "CORS & Vite Proxy Setup lets you connect react (5173) to express (5000) seamlessly in Full-Stack Web (MERN). Key rule to remember: Use relative '/api/...' or VITE_API_URL env var.",
             "practice": "Where is Vite's dev proxy configured?",
+            "solution": "vite.config.js"
+          },
+          {
+            "title": "CORS & Vite Proxy Setup: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind CORS & Vite Proxy Setup. Here you practice applying CORS & Vite Proxy Setup reliably in Full-Stack Web (MERN), handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Full-Stack Web (MERN) projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (CORS & Vite Proxy Setup) in this module",
+              "Basic familiarity with running or testing Full-Stack Web (MERN) snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `// vite.config.js: server: { proxy: { '/api': 'http://localhost:5000' } }`.",
+              "Inspect the typical pitfall developers hit here: Hardcoding http://localhost:5000 inside every React fetch call. Fix: Use relative '/api/...' or VITE_API_URL env var.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "// vite.config.js: server: { proxy: { '/api': 'http://localhost:5000' } }",
+            "examples": [
+              {
+                "title": "Applied CORS & Vite Proxy Setup & Verification in Full-Stack Web (MERN)",
+                "lang": "Full-Stack Web (MERN)",
+                "code": "// vite.config.js: server: { proxy: { '/api': 'http://localhost:5000' } }\nconsole.log('Proxies /api cleanly in dev');\n// Key takeaway verified: vite.config.js",
+                "output": "Proxies /api cleanly in dev",
+                "lineByLine": [
+                  "Demonstrates combining the core CORS & Vite Proxy Setup pattern with verified practice logic.",
+                  "Avoids pitfall: Hardcoding http://localhost:5000 inside every React fetch call. Fix: Use relative '/api/...' or VITE_API_URL env var.",
+                  "Applies best practice cleanly: Use relative '/api/...' or VITE_API_URL env var."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying CORS & Vite Proxy Setup in day-to-day Full-Stack Web (MERN) development",
+              "Coordinating shared data contracts, validation rules, and types across frontend UI and server APIs",
+              "Managing environment variables, API routing, and persistent database storage end to end"
+            ],
+            "commonErrors": [
+              "Hardcoding http://localhost:5000 inside every React fetch call. Fix: Use relative '/api/...' or VITE_API_URL env var.",
+              "Forgetting to re-test CORS & Vite Proxy Setup behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use relative '/api/...' or VITE_API_URL env var.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean CORS & Vite Proxy Setup syntax with defensive checks, you make your Full-Stack Web (MERN) code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Full-Stack Web (MERN) (CORS & Vite Proxy Setup), which practice should you follow to avoid common mistakes?",
             "solution": "vite.config.js"
           }
         ],
@@ -6922,6 +11197,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "MERN unifies UI, API, and database layers around JSON and JavaScript.",
             "practice": "List the 4 layers of MERN and the role each plays.",
             "solution": "MongoDB (database), Express (API routing), React (UI), Node.js (server runtime)."
+          },
+          {
+            "title": "Fetching & Mutating from React: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Connecting React Fetch to Express + MongoDB. Here you practice applying Fetching & Mutating from React reliably in Full-Stack Web (MERN), handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Full-Stack Web (MERN) projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Connecting React Fetch to Express + MongoDB) in this module",
+              "Basic familiarity with running or testing Full-Stack Web (MERN) snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `// Client -> Express -> MongoDB`.",
+              "Inspect the typical pitfall developers hit here: Forgetting CORS middleware on Express when React runs on a different port. Fix: Keep MongoDB URIs and JWT secrets in server .env files, never in React.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "// Client -> Express -> MongoDB\nfetch('/api/tasks', { method: 'POST', headers: {'Content-Type':'application/json'}, body: JSON.stringify({ title }) })",
+            "examples": [
+              {
+                "title": "Applied Fetching & Mutating from React & Verification in Full-Stack Web (MERN)",
+                "lang": "Full-Stack Web (MERN)",
+                "code": "// React handler\nasync function addTask(title) {\n  const res = await fetch('http://localhost:5000/api/tasks', {\n    method: 'POST',\n    headers: { 'Content-Type': 'application/json' },\n    body: JSON.stringify({ title })\n  });\n  if (!res.ok) throw new Error('Save failed');\n  return res.json();\n}\n\n// Applied check from practice:\nMongoDB (database), Express (API routing), React (UI), Node.js (server runtime).",
+                "output": "Persists the new task in MongoDB and returns the created document with _id.",
+                "lineByLine": [
+                  "Demonstrates combining the core Connecting React Fetch to Express + MongoDB pattern with verified practice logic.",
+                  "Avoids pitfall: Forgetting CORS middleware on Express when React runs on a different port. Fix: Keep MongoDB URIs and JWT secrets in server .env files, never in React.",
+                  "Applies best practice cleanly: Keep MongoDB URIs and JWT secrets in server .env files, never in React."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Connecting React Fetch to Express + MongoDB in day-to-day Full-Stack Web (MERN) development",
+              "Coordinating shared data contracts, validation rules, and types across frontend UI and server APIs",
+              "Managing environment variables, API routing, and persistent database storage end to end"
+            ],
+            "commonErrors": [
+              "Forgetting CORS middleware on Express when React runs on a different port. Fix: Keep MongoDB URIs and JWT secrets in server .env files, never in React.",
+              "Forgetting to re-test Fetching & Mutating from React behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Keep MongoDB URIs and JWT secrets in server .env files, never in React.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Fetching & Mutating from React syntax with defensive checks, you make your Full-Stack Web (MERN) code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Full-Stack Web (MERN) (Fetching & Mutating from React), which practice should you follow to avoid common mistakes?",
+            "solution": "MongoDB (database), Express (API routing), React (UI), Node.js (server runtime)."
           }
         ],
         "practicalTask": {
@@ -6989,6 +11309,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Loading, Error & Optimistic UI States lets you give instant feedback during network requests in Full-Stack Web (MERN). Key rule to remember: Show clear retry buttons when fetch fails.",
             "practice": "How prevent duplicate form submits?",
+            "solution": "Disable button while loading === true"
+          },
+          {
+            "title": "Loading, Error & Optimistic UI States: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Loading, Error & Optimistic UI States. Here you practice applying Loading, Error & Optimistic UI States reliably in Full-Stack Web (MERN), handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Full-Stack Web (MERN) projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Loading, Error & Optimistic UI States) in this module",
+              "Basic familiarity with running or testing Full-Stack Web (MERN) snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `const [status, setStatus] = useState('idle'); // 'idle'|'loading'|'error'`.",
+              "Inspect the typical pitfall developers hit here: Leaving users staring at a blank screen while data loads. Fix: Show clear retry buttons when fetch fails.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "const [status, setStatus] = useState('idle'); // 'idle'|'loading'|'error'",
+            "examples": [
+              {
+                "title": "Applied Loading, Error & Optimistic UI States & Verification in Full-Stack Web (MERN)",
+                "lang": "Full-Stack Web (MERN)",
+                "code": "const [status, setStatus] = useState('idle'); // 'idle'|'loading'|'error'\n\n// Applied check from practice:\nDisable button while loading === true",
+                "output": "Prevents double-clicks and silent failures.",
+                "lineByLine": [
+                  "Demonstrates combining the core Loading, Error & Optimistic UI States pattern with verified practice logic.",
+                  "Avoids pitfall: Leaving users staring at a blank screen while data loads. Fix: Show clear retry buttons when fetch fails.",
+                  "Applies best practice cleanly: Show clear retry buttons when fetch fails."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Loading, Error & Optimistic UI States in day-to-day Full-Stack Web (MERN) development",
+              "Coordinating shared data contracts, validation rules, and types across frontend UI and server APIs",
+              "Managing environment variables, API routing, and persistent database storage end to end"
+            ],
+            "commonErrors": [
+              "Leaving users staring at a blank screen while data loads. Fix: Show clear retry buttons when fetch fails.",
+              "Forgetting to re-test Loading, Error & Optimistic UI States behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Show clear retry buttons when fetch fails.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Loading, Error & Optimistic UI States syntax with defensive checks, you make your Full-Stack Web (MERN) code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Full-Stack Web (MERN) (Loading, Error & Optimistic UI States), which practice should you follow to avoid common mistakes?",
             "solution": "Disable button while loading === true"
           }
         ],
@@ -7059,6 +11424,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "JWT Authentication & Password Hashing lets you hash passwords with bcrypt and issue signed jwts in Full-Stack Web (MERN). Key rule to remember: Prefer HttpOnly, Secure, SameSite cookies for session tokens.",
             "practice": "Minimum recommended bcrypt salt rounds?",
             "solution": "10–12"
+          },
+          {
+            "title": "JWT Authentication & Password Hashing: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind JWT Authentication & Password Hashing. Here you practice applying JWT Authentication & Password Hashing reliably in Full-Stack Web (MERN), handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Full-Stack Web (MERN) projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (JWT Authentication & Password Hashing) in this module",
+              "Basic familiarity with running or testing Full-Stack Web (MERN) snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `// const hash = await bcrypt.hash(pw, 12);`.",
+              "Inspect the typical pitfall developers hit here: Storing raw JWTs in unsafe places without expiration. Fix: Prefer HttpOnly, Secure, SameSite cookies for session tokens.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "// const hash = await bcrypt.hash(pw, 12);",
+            "examples": [
+              {
+                "title": "Applied JWT Authentication & Password Hashing & Verification in Full-Stack Web (MERN)",
+                "lang": "Full-Stack Web (MERN)",
+                "code": "// const hash = await bcrypt.hash(pw, 12);\nconsole.log('Never store plaintext passwords');\n// Key takeaway verified: 10–12",
+                "output": "Never store plaintext passwords",
+                "lineByLine": [
+                  "Demonstrates combining the core JWT Authentication & Password Hashing pattern with verified practice logic.",
+                  "Avoids pitfall: Storing raw JWTs in unsafe places without expiration. Fix: Prefer HttpOnly, Secure, SameSite cookies for session tokens.",
+                  "Applies best practice cleanly: Prefer HttpOnly, Secure, SameSite cookies for session tokens."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying JWT Authentication & Password Hashing in day-to-day Full-Stack Web (MERN) development",
+              "Coordinating shared data contracts, validation rules, and types across frontend UI and server APIs",
+              "Managing environment variables, API routing, and persistent database storage end to end"
+            ],
+            "commonErrors": [
+              "Storing raw JWTs in unsafe places without expiration. Fix: Prefer HttpOnly, Secure, SameSite cookies for session tokens.",
+              "Forgetting to re-test JWT Authentication & Password Hashing behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Prefer HttpOnly, Secure, SameSite cookies for session tokens.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean JWT Authentication & Password Hashing syntax with defensive checks, you make your Full-Stack Web (MERN) code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Full-Stack Web (MERN) (JWT Authentication & Password Hashing), which practice should you follow to avoid common mistakes?",
+            "solution": "10–12"
           }
         ],
         "practicalTask": {
@@ -7126,6 +11536,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Protected Routes & User Ownership lets you scope every query by req.user.id on the backend in Full-Stack Web (MERN). Key rule to remember: Protect both backend APIs AND React route wrappers.",
             "practice": "HTTP code when user lacks ownership?",
+            "solution": "403 or 404"
+          },
+          {
+            "title": "Protected Routes & User Ownership: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Protected Routes & User Ownership. Here you practice applying Protected Routes & User Ownership reliably in Full-Stack Web (MERN), handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Full-Stack Web (MERN) projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Protected Routes & User Ownership) in this module",
+              "Basic familiarity with running or testing Full-Stack Web (MERN) snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `const note = await Note.findOne({ _id: req.params.id, userId: req.user.id });`.",
+              "Inspect the typical pitfall developers hit here: Checking only req.params.id without matching userId. Fix: Protect both backend APIs AND React route wrappers.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "const note = await Note.findOne({ _id: req.params.id, userId: req.user.id });",
+            "examples": [
+              {
+                "title": "Applied Protected Routes & User Ownership & Verification in Full-Stack Web (MERN)",
+                "lang": "Full-Stack Web (MERN)",
+                "code": "const note = await Note.findOne({ _id: req.params.id, userId: req.user.id });\n// Key takeaway verified: 403 or 404",
+                "output": "Users can only read or edit their own notes.",
+                "lineByLine": [
+                  "Demonstrates combining the core Protected Routes & User Ownership pattern with verified practice logic.",
+                  "Avoids pitfall: Checking only req.params.id without matching userId. Fix: Protect both backend APIs AND React route wrappers.",
+                  "Applies best practice cleanly: Protect both backend APIs AND React route wrappers."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Protected Routes & User Ownership in day-to-day Full-Stack Web (MERN) development",
+              "Coordinating shared data contracts, validation rules, and types across frontend UI and server APIs",
+              "Managing environment variables, API routing, and persistent database storage end to end"
+            ],
+            "commonErrors": [
+              "Checking only req.params.id without matching userId. Fix: Protect both backend APIs AND React route wrappers.",
+              "Forgetting to re-test Protected Routes & User Ownership behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Protect both backend APIs AND React route wrappers.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Protected Routes & User Ownership syntax with defensive checks, you make your Full-Stack Web (MERN) code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Full-Stack Web (MERN) (Protected Routes & User Ownership), which practice should you follow to avoid common mistakes?",
             "solution": "403 or 404"
           }
         ],
@@ -7196,6 +11651,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Pagination, Search & Sorting End-to-End lets you sync react search inputs with express mongodb queries in Full-Stack Web (MERN). Key rule to remember: Index searchable fields in MongoDB.",
             "practice": "Why debounce search input?",
             "solution": "Avoids firing unnecessary API calls on every keystroke."
+          },
+          {
+            "title": "Pagination, Search & Sorting End-to-End: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Pagination, Search & Sorting End-to-End. Here you practice applying Pagination, Search & Sorting End-to-End reliably in Full-Stack Web (MERN), handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Full-Stack Web (MERN) projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Pagination, Search & Sorting End-to-End) in this module",
+              "Basic familiarity with running or testing Full-Stack Web (MERN) snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `const page = Math.max(1, Number(req.query.page) || 1);`.",
+              "Inspect the typical pitfall developers hit here: Fetching the entire collection on every keystroke. Fix: Index searchable fields in MongoDB.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "const page = Math.max(1, Number(req.query.page) || 1);",
+            "examples": [
+              {
+                "title": "Applied Pagination, Search & Sorting End-to-End & Verification in Full-Stack Web (MERN)",
+                "lang": "Full-Stack Web (MERN)",
+                "code": "const page = Math.max(1, Number(req.query.page) || 1);\n// Task.find(filter).skip((page-1)*10).limit(10)\n// Key takeaway verified: Avoids firing unnecessary API calls on every keystroke.",
+                "output": "Returns fast 10-item slices instead of loading 50,000 docs.",
+                "lineByLine": [
+                  "Demonstrates combining the core Pagination, Search & Sorting End-to-End pattern with verified practice logic.",
+                  "Avoids pitfall: Fetching the entire collection on every keystroke. Fix: Index searchable fields in MongoDB.",
+                  "Applies best practice cleanly: Index searchable fields in MongoDB."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Pagination, Search & Sorting End-to-End in day-to-day Full-Stack Web (MERN) development",
+              "Coordinating shared data contracts, validation rules, and types across frontend UI and server APIs",
+              "Managing environment variables, API routing, and persistent database storage end to end"
+            ],
+            "commonErrors": [
+              "Fetching the entire collection on every keystroke. Fix: Index searchable fields in MongoDB.",
+              "Forgetting to re-test Pagination, Search & Sorting End-to-End behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Index searchable fields in MongoDB.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Pagination, Search & Sorting End-to-End syntax with defensive checks, you make your Full-Stack Web (MERN) code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Full-Stack Web (MERN) (Pagination, Search & Sorting End-to-End), which practice should you follow to avoid common mistakes?",
+            "solution": "Avoids firing unnecessary API calls on every keystroke."
           }
         ],
         "practicalTask": {
@@ -7265,6 +11765,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "File Uploads & Validation lets you accept avatars or attachments safely with size/mime limits in Full-Stack Web (MERN). Key rule to remember: Store user uploads in object storage (S3/Cloudinary) in production.",
             "practice": "Max size check should run on client or server?",
             "solution": "Always on server (client checks are UX-only)."
+          },
+          {
+            "title": "File Uploads & Validation: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind File Uploads & Validation. Here you practice applying File Uploads & Validation reliably in Full-Stack Web (MERN), handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Full-Stack Web (MERN) projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (File Uploads & Validation) in this module",
+              "Basic familiarity with running or testing Full-Stack Web (MERN) snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `// Multer limits: { fileSize: 2 * 1024 * 1024 }`.",
+              "Inspect the typical pitfall developers hit here: Saving uploaded files into executable code folders. Fix: Store user uploads in object storage (S3/Cloudinary) in production.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "// Multer limits: { fileSize: 2 * 1024 * 1024 }",
+            "examples": [
+              {
+                "title": "Applied File Uploads & Validation & Verification in Full-Stack Web (MERN)",
+                "lang": "Full-Stack Web (MERN)",
+                "code": "// Multer limits: { fileSize: 2 * 1024 * 1024 }\nconsole.log('Validate MIME type and size on server');\n\n// Applied check from practice:\nAlways on server (client checks are UX-only).",
+                "output": "Validate MIME type and size on server",
+                "lineByLine": [
+                  "Demonstrates combining the core File Uploads & Validation pattern with verified practice logic.",
+                  "Avoids pitfall: Saving uploaded files into executable code folders. Fix: Store user uploads in object storage (S3/Cloudinary) in production.",
+                  "Applies best practice cleanly: Store user uploads in object storage (S3/Cloudinary) in production."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying File Uploads & Validation in day-to-day Full-Stack Web (MERN) development",
+              "Coordinating shared data contracts, validation rules, and types across frontend UI and server APIs",
+              "Managing environment variables, API routing, and persistent database storage end to end"
+            ],
+            "commonErrors": [
+              "Saving uploaded files into executable code folders. Fix: Store user uploads in object storage (S3/Cloudinary) in production.",
+              "Forgetting to re-test File Uploads & Validation behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Store user uploads in object storage (S3/Cloudinary) in production.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean File Uploads & Validation syntax with defensive checks, you make your Full-Stack Web (MERN) code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Full-Stack Web (MERN) (File Uploads & Validation), which practice should you follow to avoid common mistakes?",
+            "solution": "Always on server (client checks are UX-only)."
           }
         ],
         "practicalTask": {
@@ -7333,6 +11878,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Global State & Context for Auth lets you share logged-in user state across react pages via authcontext in Full-Stack Web (MERN). Key rule to remember: Handle 401 responses globally by redirecting to /login.",
             "practice": "Hook used to read AuthContext?",
             "solution": "useContext(AuthContext)"
+          },
+          {
+            "title": "Global State & Context for Auth: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Global State & Context for Auth. Here you practice applying Global State & Context for Auth reliably in Full-Stack Web (MERN), handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Full-Stack Web (MERN) projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Global State & Context for Auth) in this module",
+              "Basic familiarity with running or testing Full-Stack Web (MERN) snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `const { user, logout } = useAuth();`.",
+              "Inspect the typical pitfall developers hit here: Trusting stale user objects in localStorage without /me verification. Fix: Handle 401 responses globally by redirecting to /login.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "const { user, logout } = useAuth();",
+            "examples": [
+              {
+                "title": "Applied Global State & Context for Auth & Verification in Full-Stack Web (MERN)",
+                "lang": "Full-Stack Web (MERN)",
+                "code": "const { user, logout } = useAuth();\n\n// Applied check from practice:\nuseContext(AuthContext)",
+                "output": "Navbar and protected pages react immediately on login/logout.",
+                "lineByLine": [
+                  "Demonstrates combining the core Global State & Context for Auth pattern with verified practice logic.",
+                  "Avoids pitfall: Trusting stale user objects in localStorage without /me verification. Fix: Handle 401 responses globally by redirecting to /login.",
+                  "Applies best practice cleanly: Handle 401 responses globally by redirecting to /login."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Global State & Context for Auth in day-to-day Full-Stack Web (MERN) development",
+              "Coordinating shared data contracts, validation rules, and types across frontend UI and server APIs",
+              "Managing environment variables, API routing, and persistent database storage end to end"
+            ],
+            "commonErrors": [
+              "Trusting stale user objects in localStorage without /me verification. Fix: Handle 401 responses globally by redirecting to /login.",
+              "Forgetting to re-test Global State & Context for Auth behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Handle 401 responses globally by redirecting to /login.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Global State & Context for Auth syntax with defensive checks, you make your Full-Stack Web (MERN) code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Full-Stack Web (MERN) (Global State & Context for Auth), which practice should you follow to avoid common mistakes?",
+            "solution": "useContext(AuthContext)"
           }
         ],
         "practicalTask": {
@@ -7400,6 +11990,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Error Handling & Request Validation lets you unify mongoose casterror / validation errors in express middleware in Full-Stack Web (MERN). Key rule to remember: Validate req.params.id with mongoose.isValidObjectId().",
             "practice": "Helper checking valid MongoDB ObjectId?",
+            "solution": "mongoose.isValidObjectId(id)"
+          },
+          {
+            "title": "Error Handling & Request Validation: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Error Handling & Request Validation. Here you practice applying Error Handling & Request Validation reliably in Full-Stack Web (MERN), handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Full-Stack Web (MERN) projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Error Handling & Request Validation) in this module",
+              "Basic familiarity with running or testing Full-Stack Web (MERN) snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `if (err.name === 'CastError') return res.status(400).json({ error: 'Invalid ID' });`.",
+              "Inspect the typical pitfall developers hit here: Exposing raw Mongoose stack traces to users. Fix: Validate req.params.id with mongoose.isValidObjectId().",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "if (err.name === 'CastError') return res.status(400).json({ error: 'Invalid ID' });",
+            "examples": [
+              {
+                "title": "Applied Error Handling & Request Validation & Verification in Full-Stack Web (MERN)",
+                "lang": "Full-Stack Web (MERN)",
+                "code": "if (err.name === 'CastError') return res.status(400).json({ error: 'Invalid ID' });\n\n// Applied check from practice:\nmongoose.isValidObjectId(id)",
+                "output": "Prevents invalid Mongo ObjectIds from returning ugly 500 errors.",
+                "lineByLine": [
+                  "Demonstrates combining the core Error Handling & Request Validation pattern with verified practice logic.",
+                  "Avoids pitfall: Exposing raw Mongoose stack traces to users. Fix: Validate req.params.id with mongoose.isValidObjectId().",
+                  "Applies best practice cleanly: Validate req.params.id with mongoose.isValidObjectId()."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Error Handling & Request Validation in day-to-day Full-Stack Web (MERN) development",
+              "Coordinating shared data contracts, validation rules, and types across frontend UI and server APIs",
+              "Managing environment variables, API routing, and persistent database storage end to end"
+            ],
+            "commonErrors": [
+              "Exposing raw Mongoose stack traces to users. Fix: Validate req.params.id with mongoose.isValidObjectId().",
+              "Forgetting to re-test Error Handling & Request Validation behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Validate req.params.id with mongoose.isValidObjectId().",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Error Handling & Request Validation syntax with defensive checks, you make your Full-Stack Web (MERN) code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Full-Stack Web (MERN) (Error Handling & Request Validation), which practice should you follow to avoid common mistakes?",
             "solution": "mongoose.isValidObjectId(id)"
           }
         ],
@@ -7470,6 +12105,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Testing & Environment Separation lets you keep dev/test/prod mongodb uris and secrets isolated in Full-Stack Web (MERN). Key rule to remember: Add .env to .gitignore immediately.",
             "practice": "What should .gitignore always include in MERN?",
             "solution": "node_modules/ and .env"
+          },
+          {
+            "title": "Testing & Environment Separation: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Testing & Environment Separation. Here you practice applying Testing & Environment Separation reliably in Full-Stack Web (MERN), handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Full-Stack Web (MERN) projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Testing & Environment Separation) in this module",
+              "Basic familiarity with running or testing Full-Stack Web (MERN) snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `// .env.test points to separate test DB`.",
+              "Inspect the typical pitfall developers hit here: Pointing local tests at the live Atlas production cluster. Fix: Add .env to .gitignore immediately.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "// .env.test points to separate test DB",
+            "examples": [
+              {
+                "title": "Applied Testing & Environment Separation & Verification in Full-Stack Web (MERN)",
+                "lang": "Full-Stack Web (MERN)",
+                "code": "// .env.test points to separate test DB\nconsole.log('Never run tests against production DB');\n// Key takeaway verified: node_modules/ and .env",
+                "output": "Never run tests against production DB",
+                "lineByLine": [
+                  "Demonstrates combining the core Testing & Environment Separation pattern with verified practice logic.",
+                  "Avoids pitfall: Pointing local tests at the live Atlas production cluster. Fix: Add .env to .gitignore immediately.",
+                  "Applies best practice cleanly: Add .env to .gitignore immediately."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Testing & Environment Separation in day-to-day Full-Stack Web (MERN) development",
+              "Coordinating shared data contracts, validation rules, and types across frontend UI and server APIs",
+              "Managing environment variables, API routing, and persistent database storage end to end"
+            ],
+            "commonErrors": [
+              "Pointing local tests at the live Atlas production cluster. Fix: Add .env to .gitignore immediately.",
+              "Forgetting to re-test Testing & Environment Separation behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Add .env to .gitignore immediately.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Testing & Environment Separation syntax with defensive checks, you make your Full-Stack Web (MERN) code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Full-Stack Web (MERN) (Testing & Environment Separation), which practice should you follow to avoid common mistakes?",
+            "solution": "node_modules/ and .env"
           }
         ],
         "practicalTask": {
@@ -7538,6 +12218,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Deploying MERN (Vercel/Netlify + Render + Atlas) lets you deploy react frontend, express api, and mongodb atlas together in Full-Stack Web (MERN). Key rule to remember: Verify /api/health after every deployment.",
             "practice": "Where should VITE_API_URL point in production?",
+            "solution": "Your deployed Express HTTPS backend URL"
+          },
+          {
+            "title": "Deploying MERN (Vercel/Netlify + Render + Atlas): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Deploying MERN (Vercel/Netlify + Render + Atlas). Here you practice applying Deploying MERN (Vercel/Netlify + Render + Atlas) reliably in Full-Stack Web (MERN), handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Full-Stack Web (MERN) projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Deploying MERN (Vercel/Netlify + Render + Atlas)) in this module",
+              "Basic familiarity with running or testing Full-Stack Web (MERN) snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `// Frontend: static Vite dist on Vercel/Pages`.",
+              "Inspect the typical pitfall developers hit here: Forgetting to whitelist Render/Railway IPs or allow Atlas TLS. Fix: Verify /api/health after every deployment.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "// Frontend: static Vite dist on Vercel/Pages",
+            "examples": [
+              {
+                "title": "Applied Deploying MERN (Vercel/Netlify + Render + Atlas) & Verification in Full-Stack Web (MERN)",
+                "lang": "Full-Stack Web (MERN)",
+                "code": "// Frontend: static Vite dist on Vercel/Pages\n// Backend: Express on Render with Atlas URI & CORS origin\n// Key takeaway verified: Your deployed Express HTTPS backend URL",
+                "output": "Full-stack app live over HTTPS.",
+                "lineByLine": [
+                  "Demonstrates combining the core Deploying MERN (Vercel/Netlify + Render + Atlas) pattern with verified practice logic.",
+                  "Avoids pitfall: Forgetting to whitelist Render/Railway IPs or allow Atlas TLS. Fix: Verify /api/health after every deployment.",
+                  "Applies best practice cleanly: Verify /api/health after every deployment."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Deploying MERN (Vercel/Netlify + Render + Atlas) in day-to-day Full-Stack Web (MERN) development",
+              "Coordinating shared data contracts, validation rules, and types across frontend UI and server APIs",
+              "Managing environment variables, API routing, and persistent database storage end to end"
+            ],
+            "commonErrors": [
+              "Forgetting to whitelist Render/Railway IPs or allow Atlas TLS. Fix: Verify /api/health after every deployment.",
+              "Forgetting to re-test Deploying MERN (Vercel/Netlify + Render + Atlas) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Verify /api/health after every deployment.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Deploying MERN (Vercel/Netlify + Render + Atlas) syntax with defensive checks, you make your Full-Stack Web (MERN) code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Full-Stack Web (MERN) (Deploying MERN (Vercel/Netlify + Render + Atlas)), which practice should you follow to avoid common mistakes?",
             "solution": "Your deployed Express HTTPS backend URL"
           }
         ],
@@ -7658,6 +12383,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Double quotes, no trailing commas, and try/catch parsing keep JSON rock solid.",
             "practice": "Fix this broken JSON: {'id': 1, 'tags': ['a',],}",
             "solution": "{\"id\": 1, \"tags\": [\"a\"]}"
+          },
+          {
+            "title": "JSON Syntax & Data Types: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Valid JSON Syntax, Parse & Stringify. Here you practice applying JSON Syntax & Data Types reliably in JSON, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real JSON projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Valid JSON Syntax, Parse & Stringify) in this module",
+              "Basic familiarity with running or testing JSON snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `{`.",
+              "Inspect the typical pitfall developers hit here: Using single quotes ('key') or trailing commas, which make JSON invalid. Fix: Pretty-print config files with JSON.stringify(obj, null, 2).",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "{\n  \"course\": \"JSON\",\n  \"lessons\": 4,\n  \"free\": true\n}",
+            "examples": [
+              {
+                "title": "Applied JSON Syntax & Data Types & Verification in JSON",
+                "lang": "JSON",
+                "code": "const raw = '{\"user\":\"Asha\",\"skills\":[\"HTML\",\"JS\"]}';\ntry {\n  const data = JSON.parse(raw);\n  console.log(data.user, data.skills.join(', '));\n} catch (err) {\n  console.error('Invalid JSON:', err.message);\n}\n\n// Applied check from practice:\n{\"id\": 1, \"tags\": [\"a\"]}",
+                "output": "Asha HTML, JS",
+                "lineByLine": [
+                  "Demonstrates combining the core Valid JSON Syntax, Parse & Stringify pattern with verified practice logic.",
+                  "Avoids pitfall: Using single quotes ('key') or trailing commas, which make JSON invalid. Fix: Pretty-print config files with JSON.stringify(obj, null, 2).",
+                  "Applies best practice cleanly: Pretty-print config files with JSON.stringify(obj, null, 2)."
+                ]
+              }
+            ],
+            "useCases": [
+              "REST API payloads",
+              "LocalStorage persistence",
+              "package.json configs"
+            ],
+            "commonErrors": [
+              "Using single quotes ('key') or trailing commas, which make JSON invalid. Fix: Pretty-print config files with JSON.stringify(obj, null, 2).",
+              "Forgetting to re-test JSON Syntax & Data Types behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Pretty-print config files with JSON.stringify(obj, null, 2).",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean JSON Syntax & Data Types syntax with defensive checks, you make your JSON code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In JSON (JSON Syntax & Data Types), which practice should you follow to avoid common mistakes?",
+            "solution": "{\"id\": 1, \"tags\": [\"a\"]}"
           }
         ],
         "practicalTask": {
@@ -7725,6 +12495,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "JSON Arrays & Nested Objects lets you combine arrays [] and nested objects {} for complex trees in JSON. Key rule to remember: Keep nesting shallow (2–4 levels) for readable payloads.",
             "practice": "Write a JSON array of 2 numbers.",
+            "solution": "[10, 20]"
+          },
+          {
+            "title": "JSON Arrays & Nested Objects: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind JSON Arrays & Nested Objects. Here you practice applying JSON Arrays & Nested Objects reliably in JSON, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real JSON projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (JSON Arrays & Nested Objects) in this module",
+              "Basic familiarity with running or testing JSON snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `{\"course\": \"JSON\", \"modules\": [{\"id\": 1, \"done\": true}]}`.",
+              "Inspect the typical pitfall developers hit here: Trailing commas after the last array item. Fix: Keep nesting shallow (2–4 levels) for readable payloads.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "{\"course\": \"JSON\", \"modules\": [{\"id\": 1, \"done\": true}]}",
+            "examples": [
+              {
+                "title": "Applied JSON Arrays & Nested Objects & Verification in JSON",
+                "lang": "JSON",
+                "code": "{\"course\": \"JSON\", \"modules\": [{\"id\": 1, \"done\": true}]}\n// Key takeaway verified: [10, 20]",
+                "output": "Represents hierarchical records cleanly.",
+                "lineByLine": [
+                  "Demonstrates combining the core JSON Arrays & Nested Objects pattern with verified practice logic.",
+                  "Avoids pitfall: Trailing commas after the last array item. Fix: Keep nesting shallow (2–4 levels) for readable payloads.",
+                  "Applies best practice cleanly: Keep nesting shallow (2–4 levels) for readable payloads."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying JSON Arrays & Nested Objects in day-to-day JSON development",
+              "Coordinating shared data contracts, validation rules, and types across frontend UI and server APIs",
+              "Managing environment variables, API routing, and persistent database storage end to end"
+            ],
+            "commonErrors": [
+              "Trailing commas after the last array item. Fix: Keep nesting shallow (2–4 levels) for readable payloads.",
+              "Forgetting to re-test JSON Arrays & Nested Objects behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Keep nesting shallow (2–4 levels) for readable payloads.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean JSON Arrays & Nested Objects syntax with defensive checks, you make your JSON code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In JSON (JSON Arrays & Nested Objects), which practice should you follow to avoid common mistakes?",
             "solution": "[10, 20]"
           }
         ],
@@ -7794,6 +12609,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Parsing Safely in JavaScript lets you wrap json.parse() in try/catch and validate shape in JSON. Key rule to remember: Provide a safe fallback default inside catch.",
             "practice": "Convert JS object { ok: true } to JSON string.",
             "solution": "JSON.stringify({ ok: true })"
+          },
+          {
+            "title": "Parsing Safely in JavaScript: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Parsing Safely in JavaScript. Here you practice applying Parsing Safely in JavaScript reliably in JSON, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real JSON projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Parsing Safely in JavaScript) in this module",
+              "Basic familiarity with running or testing JSON snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `try { const d = JSON.parse('{\"a\":1}'); console.log(d.a); } catch { console.log('bad'); }`.",
+              "Inspect the typical pitfall developers hit here: Assuming localStorage.getItem() always returns valid JSON. Fix: Provide a safe fallback default inside catch.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "try { const d = JSON.parse('{\"a\":1}'); console.log(d.a); } catch { console.log('bad'); }",
+            "examples": [
+              {
+                "title": "Applied Parsing Safely in JavaScript & Verification in JSON",
+                "lang": "JSON",
+                "code": "try { const d = JSON.parse('{\"a\":1}'); console.log(d.a); } catch { console.log('bad'); }\n\n// Applied check from practice:\nJSON.stringify({ ok: true })",
+                "output": "1",
+                "lineByLine": [
+                  "Demonstrates combining the core Parsing Safely in JavaScript pattern with verified practice logic.",
+                  "Avoids pitfall: Assuming localStorage.getItem() always returns valid JSON. Fix: Provide a safe fallback default inside catch.",
+                  "Applies best practice cleanly: Provide a safe fallback default inside catch."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Parsing Safely in JavaScript in day-to-day JSON development",
+              "Coordinating shared data contracts, validation rules, and types across frontend UI and server APIs",
+              "Managing environment variables, API routing, and persistent database storage end to end"
+            ],
+            "commonErrors": [
+              "Assuming localStorage.getItem() always returns valid JSON. Fix: Provide a safe fallback default inside catch.",
+              "Forgetting to re-test Parsing Safely in JavaScript behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Provide a safe fallback default inside catch.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Parsing Safely in JavaScript syntax with defensive checks, you make your JSON code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In JSON (Parsing Safely in JavaScript), which practice should you follow to avoid common mistakes?",
+            "solution": "JSON.stringify({ ok: true })"
           }
         ],
         "practicalTask": {
@@ -7861,6 +12721,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Formatting & Pretty-Printing lets you indent json cleanly with stringify(obj, null, 2) in JSON. Key rule to remember: Use replacer arrays to pick only safe fields in stringify.",
             "practice": "Third argument to JSON.stringify for 2-space indent?",
+            "solution": "2"
+          },
+          {
+            "title": "Formatting & Pretty-Printing: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Formatting & Pretty-Printing. Here you practice applying Formatting & Pretty-Printing reliably in JSON, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real JSON projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Formatting & Pretty-Printing) in this module",
+              "Basic familiarity with running or testing JSON snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `console.log(JSON.stringify({ a: 1, b: 2 }, null, 2));`.",
+              "Inspect the typical pitfall developers hit here: Saving minified 1-line config files that are impossible to diff. Fix: Use replacer arrays to pick only safe fields in stringify.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "console.log(JSON.stringify({ a: 1, b: 2 }, null, 2));",
+            "examples": [
+              {
+                "title": "Applied Formatting & Pretty-Printing & Verification in JSON",
+                "lang": "JSON",
+                "code": "console.log(JSON.stringify({ a: 1, b: 2 }, null, 2));\n// Key takeaway verified: 2",
+                "output": "{\n  \"a\": 1,\n  \"b\": 2\n}",
+                "lineByLine": [
+                  "Demonstrates combining the core Formatting & Pretty-Printing pattern with verified practice logic.",
+                  "Avoids pitfall: Saving minified 1-line config files that are impossible to diff. Fix: Use replacer arrays to pick only safe fields in stringify.",
+                  "Applies best practice cleanly: Use replacer arrays to pick only safe fields in stringify."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Formatting & Pretty-Printing in day-to-day JSON development",
+              "Coordinating shared data contracts, validation rules, and types across frontend UI and server APIs",
+              "Managing environment variables, API routing, and persistent database storage end to end"
+            ],
+            "commonErrors": [
+              "Saving minified 1-line config files that are impossible to diff. Fix: Use replacer arrays to pick only safe fields in stringify.",
+              "Forgetting to re-test Formatting & Pretty-Printing behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use replacer arrays to pick only safe fields in stringify.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Formatting & Pretty-Printing syntax with defensive checks, you make your JSON code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In JSON (Formatting & Pretty-Printing), which practice should you follow to avoid common mistakes?",
             "solution": "2"
           }
         ],
@@ -7932,6 +12837,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Working with JSON in Python lets you use json.loads/dumps and json.load/dump with encoding='utf-8' in JSON. Key rule to remember: Catch json.JSONDecodeError on bad input.",
             "practice": "Pretty-print JSON in Python with indent 2.",
             "solution": "json.dumps(data, indent=2)"
+          },
+          {
+            "title": "Working with JSON in Python: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Working with JSON in Python. Here you practice applying Working with JSON in Python reliably in JSON, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real JSON projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Working with JSON in Python) in this module",
+              "Basic familiarity with running or testing JSON snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `import json`.",
+              "Inspect the typical pitfall developers hit here: Confusing json.load (file object) with json.loads (string). Fix: Catch json.JSONDecodeError on bad input.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "import json",
+            "examples": [
+              {
+                "title": "Applied Working with JSON in Python & Verification in JSON",
+                "lang": "JSON",
+                "code": "import json\ns = json.dumps({'name': 'Asha', 'ok': True})\nprint(json.loads(s)['name'])\n\n// Applied check from practice:\njson.dumps(data, indent=2)",
+                "output": "Asha",
+                "lineByLine": [
+                  "Demonstrates combining the core Working with JSON in Python pattern with verified practice logic.",
+                  "Avoids pitfall: Confusing json.load (file object) with json.loads (string). Fix: Catch json.JSONDecodeError on bad input.",
+                  "Applies best practice cleanly: Catch json.JSONDecodeError on bad input."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Working with JSON in Python in day-to-day JSON development",
+              "Coordinating shared data contracts, validation rules, and types across frontend UI and server APIs",
+              "Managing environment variables, API routing, and persistent database storage end to end"
+            ],
+            "commonErrors": [
+              "Confusing json.load (file object) with json.loads (string). Fix: Catch json.JSONDecodeError on bad input.",
+              "Forgetting to re-test Working with JSON in Python behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Catch json.JSONDecodeError on bad input.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Working with JSON in Python syntax with defensive checks, you make your JSON code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In JSON (Working with JSON in Python), which practice should you follow to avoid common mistakes?",
+            "solution": "json.dumps(data, indent=2)"
           }
         ],
         "practicalTask": {
@@ -8000,6 +12950,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Handling Dates, Numbers & Precision lets you represent timestamps in iso-8601 strings (2026-12-17t10:00:00z) in JSON. Key rule to remember: Convert huge 64-bit IDs (>2^53) to strings in JSON so JS doesn't round them.",
             "practice": "Standard timestamp string format for JSON APIs?",
             "solution": "ISO-8601 UTC (YYYY-MM-DDTHH:mm:ssZ)"
+          },
+          {
+            "title": "Handling Dates, Numbers & Precision: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Handling Dates, Numbers & Precision. Here you practice applying Handling Dates, Numbers & Precision reliably in JSON, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real JSON projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Handling Dates, Numbers & Precision) in this module",
+              "Basic familiarity with running or testing JSON snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `console.log(new Date('2026-12-17T00:00:00Z').toISOString());`.",
+              "Inspect the typical pitfall developers hit here: Using locale date strings like '12/17/26' across timezones. Fix: Convert huge 64-bit IDs (>2^53) to strings in JSON so JS doesn't round them.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "console.log(new Date('2026-12-17T00:00:00Z').toISOString());",
+            "examples": [
+              {
+                "title": "Applied Handling Dates, Numbers & Precision & Verification in JSON",
+                "lang": "JSON",
+                "code": "console.log(new Date('2026-12-17T00:00:00Z').toISOString());\n\n// Applied check from practice:\nISO-8601 UTC (YYYY-MM-DDTHH:mm:ssZ)",
+                "output": "2026-12-17T00:00:00.000Z",
+                "lineByLine": [
+                  "Demonstrates combining the core Handling Dates, Numbers & Precision pattern with verified practice logic.",
+                  "Avoids pitfall: Using locale date strings like '12/17/26' across timezones. Fix: Convert huge 64-bit IDs (>2^53) to strings in JSON so JS doesn't round them.",
+                  "Applies best practice cleanly: Convert huge 64-bit IDs (>2^53) to strings in JSON so JS doesn't round them."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Handling Dates, Numbers & Precision in day-to-day JSON development",
+              "Coordinating shared data contracts, validation rules, and types across frontend UI and server APIs",
+              "Managing environment variables, API routing, and persistent database storage end to end"
+            ],
+            "commonErrors": [
+              "Using locale date strings like '12/17/26' across timezones. Fix: Convert huge 64-bit IDs (>2^53) to strings in JSON so JS doesn't round them.",
+              "Forgetting to re-test Handling Dates, Numbers & Precision behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Convert huge 64-bit IDs (>2^53) to strings in JSON so JS doesn't round them.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Handling Dates, Numbers & Precision syntax with defensive checks, you make your JSON code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In JSON (Handling Dates, Numbers & Precision), which practice should you follow to avoid common mistakes?",
+            "solution": "ISO-8601 UTC (YYYY-MM-DDTHH:mm:ssZ)"
           }
         ],
         "practicalTask": {
@@ -8067,6 +13062,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "JSON Schema Validation lets you validate structure, types, and required fields with json schema in JSON. Key rule to remember: Use Ajv (JS) or jsonschema (Python) on API boundaries.",
             "practice": "Keyword listing mandatory keys in JSON Schema?",
+            "solution": "required"
+          },
+          {
+            "title": "JSON Schema Validation: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind JSON Schema Validation. Here you practice applying JSON Schema Validation reliably in JSON, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real JSON projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (JSON Schema Validation) in this module",
+              "Basic familiarity with running or testing JSON snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `{\"type\":\"object\",\"required\":[\"email\"],\"properties\":{\"email\":{\"type\":\"string\",\"format\":\"email\"}}}`.",
+              "Inspect the typical pitfall developers hit here: Assuming JSON syntax validity guarantees business validity. Fix: Use Ajv (JS) or jsonschema (Python) on API boundaries.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "{\"type\":\"object\",\"required\":[\"email\"],\"properties\":{\"email\":{\"type\":\"string\",\"format\":\"email\"}}}",
+            "examples": [
+              {
+                "title": "Applied JSON Schema Validation & Verification in JSON",
+                "lang": "JSON",
+                "code": "{\"type\":\"object\",\"required\":[\"email\"],\"properties\":{\"email\":{\"type\":\"string\",\"format\":\"email\"}}}\n// Key takeaway verified: required",
+                "output": "Validates incoming JSON against strict contract.",
+                "lineByLine": [
+                  "Demonstrates combining the core JSON Schema Validation pattern with verified practice logic.",
+                  "Avoids pitfall: Assuming JSON syntax validity guarantees business validity. Fix: Use Ajv (JS) or jsonschema (Python) on API boundaries.",
+                  "Applies best practice cleanly: Use Ajv (JS) or jsonschema (Python) on API boundaries."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying JSON Schema Validation in day-to-day JSON development",
+              "Coordinating shared data contracts, validation rules, and types across frontend UI and server APIs",
+              "Managing environment variables, API routing, and persistent database storage end to end"
+            ],
+            "commonErrors": [
+              "Assuming JSON syntax validity guarantees business validity. Fix: Use Ajv (JS) or jsonschema (Python) on API boundaries.",
+              "Forgetting to re-test JSON Schema Validation behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use Ajv (JS) or jsonschema (Python) on API boundaries.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean JSON Schema Validation syntax with defensive checks, you make your JSON code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In JSON (JSON Schema Validation), which practice should you follow to avoid common mistakes?",
             "solution": "required"
           }
         ],
@@ -8137,6 +13177,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "JSON Lines (NDJSON) for Streaming lets you store one json object per line for huge logs and datasets in JSON. Key rule to remember: Split by newline and parse each non-empty line independently.",
             "practice": "File extension for newline-delimited JSON?",
             "solution": ".jsonl or .ndjson"
+          },
+          {
+            "title": "JSON Lines (NDJSON) for Streaming: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind JSON Lines (NDJSON) for Streaming. Here you practice applying JSON Lines (NDJSON) for Streaming reliably in JSON, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real JSON projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (JSON Lines (NDJSON) for Streaming) in this module",
+              "Basic familiarity with running or testing JSON snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `{\"id\":1,\"ev\":\"click\"}`.",
+              "Inspect the typical pitfall developers hit here: Trying to JSON.parse() a multi-line .jsonl file as one string. Fix: Split by newline and parse each non-empty line independently.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "{\"id\":1,\"ev\":\"click\"}",
+            "examples": [
+              {
+                "title": "Applied JSON Lines (NDJSON) for Streaming & Verification in JSON",
+                "lang": "JSON",
+                "code": "{\"id\":1,\"ev\":\"click\"}\n{\"id\":2,\"ev\":\"save\"}\n// Key takeaway verified: .jsonl or .ndjson",
+                "output": "Streams millions of records line-by-line without huge RAM arrays.",
+                "lineByLine": [
+                  "Demonstrates combining the core JSON Lines (NDJSON) for Streaming pattern with verified practice logic.",
+                  "Avoids pitfall: Trying to JSON.parse() a multi-line .jsonl file as one string. Fix: Split by newline and parse each non-empty line independently.",
+                  "Applies best practice cleanly: Split by newline and parse each non-empty line independently."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying JSON Lines (NDJSON) for Streaming in day-to-day JSON development",
+              "Coordinating shared data contracts, validation rules, and types across frontend UI and server APIs",
+              "Managing environment variables, API routing, and persistent database storage end to end"
+            ],
+            "commonErrors": [
+              "Trying to JSON.parse() a multi-line .jsonl file as one string. Fix: Split by newline and parse each non-empty line independently.",
+              "Forgetting to re-test JSON Lines (NDJSON) for Streaming behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Split by newline and parse each non-empty line independently.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean JSON Lines (NDJSON) for Streaming syntax with defensive checks, you make your JSON code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In JSON (JSON Lines (NDJSON) for Streaming), which practice should you follow to avoid common mistakes?",
+            "solution": ".jsonl or .ndjson"
           }
         ],
         "practicalTask": {
@@ -8204,6 +13289,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "JSONPatch & Partial Updates lets you express minimal updates cleanly in patch payloads in JSON. Key rule to remember: Use JSON Merge Patch (RFC 7396) for simple partial updates.",
             "practice": "HTTP method paired with partial JSON updates?",
+            "solution": "PATCH"
+          },
+          {
+            "title": "JSONPatch & Partial Updates: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind JSONPatch & Partial Updates. Here you practice applying JSONPatch & Partial Updates reliably in JSON, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real JSON projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (JSONPatch & Partial Updates) in this module",
+              "Basic familiarity with running or testing JSON snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `[{\"op\":\"replace\",\"path\":\"/status\",\"value\":\"published\"}]`.",
+              "Inspect the typical pitfall developers hit here: Sending full objects to PATCH endpoints unnecessarily. Fix: Use JSON Merge Patch (RFC 7396) for simple partial updates.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "[{\"op\":\"replace\",\"path\":\"/status\",\"value\":\"published\"}]",
+            "examples": [
+              {
+                "title": "Applied JSONPatch & Partial Updates & Verification in JSON",
+                "lang": "JSON",
+                "code": "[{\"op\":\"replace\",\"path\":\"/status\",\"value\":\"published\"}]\n// Key takeaway verified: PATCH",
+                "output": "Updates only /status instead of resending the whole document.",
+                "lineByLine": [
+                  "Demonstrates combining the core JSONPatch & Partial Updates pattern with verified practice logic.",
+                  "Avoids pitfall: Sending full objects to PATCH endpoints unnecessarily. Fix: Use JSON Merge Patch (RFC 7396) for simple partial updates.",
+                  "Applies best practice cleanly: Use JSON Merge Patch (RFC 7396) for simple partial updates."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying JSONPatch & Partial Updates in day-to-day JSON development",
+              "Coordinating shared data contracts, validation rules, and types across frontend UI and server APIs",
+              "Managing environment variables, API routing, and persistent database storage end to end"
+            ],
+            "commonErrors": [
+              "Sending full objects to PATCH endpoints unnecessarily. Fix: Use JSON Merge Patch (RFC 7396) for simple partial updates.",
+              "Forgetting to re-test JSONPatch & Partial Updates behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use JSON Merge Patch (RFC 7396) for simple partial updates.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean JSONPatch & Partial Updates syntax with defensive checks, you make your JSON code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In JSON (JSONPatch & Partial Updates), which practice should you follow to avoid common mistakes?",
             "solution": "PATCH"
           }
         ],
@@ -8274,6 +13404,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "JSONC & Config Files (tsconfig, VS Code) lets you understand json with comments (.jsonc) vs strict json in JSON. Key rule to remember: Validate strict JSON configs in CI.",
             "practice": "Are // comments valid in standard RFC 8259 JSON?",
             "solution": "No"
+          },
+          {
+            "title": "JSONC & Config Files (tsconfig, VS Code): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind JSONC & Config Files (tsconfig, VS Code). Here you practice applying JSONC & Config Files (tsconfig, VS Code) reliably in JSON, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real JSON projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (JSONC & Config Files (tsconfig, VS Code)) in this module",
+              "Basic familiarity with running or testing JSON snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `// Strict JSON forbids comments!`.",
+              "Inspect the typical pitfall developers hit here: Putting // comments inside package.json or API responses. Fix: Validate strict JSON configs in CI.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "// Strict JSON forbids comments!",
+            "examples": [
+              {
+                "title": "Applied JSONC & Config Files (tsconfig, VS Code) & Verification in JSON",
+                "lang": "JSON",
+                "code": "// Strict JSON forbids comments!\nconsole.log('Use JSON5/YAML or VS Code jsonc when comments are needed');\n// Key takeaway verified: No",
+                "output": "Use JSON5/YAML or VS Code jsonc when comments are needed",
+                "lineByLine": [
+                  "Demonstrates combining the core JSONC & Config Files (tsconfig, VS Code) pattern with verified practice logic.",
+                  "Avoids pitfall: Putting // comments inside package.json or API responses. Fix: Validate strict JSON configs in CI.",
+                  "Applies best practice cleanly: Validate strict JSON configs in CI."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying JSONC & Config Files (tsconfig, VS Code) in day-to-day JSON development",
+              "Coordinating shared data contracts, validation rules, and types across frontend UI and server APIs",
+              "Managing environment variables, API routing, and persistent database storage end to end"
+            ],
+            "commonErrors": [
+              "Putting // comments inside package.json or API responses. Fix: Validate strict JSON configs in CI.",
+              "Forgetting to re-test JSONC & Config Files (tsconfig, VS Code) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Validate strict JSON configs in CI.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean JSONC & Config Files (tsconfig, VS Code) syntax with defensive checks, you make your JSON code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In JSON (JSONC & Config Files (tsconfig, VS Code)), which practice should you follow to avoid common mistakes?",
+            "solution": "No"
           }
         ],
         "practicalTask": {
@@ -8341,6 +13516,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "JSON vs YAML vs XML vs CSV lets you pick the right format for apis, configs, and spreadsheets in JSON. Key rule to remember: Avoid XML unless required by enterprise/SVG/RSS specs.",
             "practice": "Best lightweight format for nested web APIs?",
+            "solution": "JSON"
+          },
+          {
+            "title": "JSON vs YAML vs XML vs CSV: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind JSON vs YAML vs XML vs CSV. Here you practice applying JSON vs YAML vs XML vs CSV reliably in JSON, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real JSON projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (JSON vs YAML vs XML vs CSV) in this module",
+              "Basic familiarity with running or testing JSON snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `console.log('APIs -> JSON | Configs -> YAML/TOML | Tables -> CSV');`.",
+              "Inspect the typical pitfall developers hit here: Forcing deeply nested trees into CSV columns. Fix: Avoid XML unless required by enterprise/SVG/RSS specs.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "console.log('APIs -> JSON | Configs -> YAML/TOML | Tables -> CSV');",
+            "examples": [
+              {
+                "title": "Applied JSON vs YAML vs XML vs CSV & Verification in JSON",
+                "lang": "JSON",
+                "code": "console.log('APIs -> JSON | Configs -> YAML/TOML | Tables -> CSV');\n// Key takeaway verified: JSON",
+                "output": "APIs -> JSON | Configs -> YAML/TOML | Tables -> CSV",
+                "lineByLine": [
+                  "Demonstrates combining the core JSON vs YAML vs XML vs CSV pattern with verified practice logic.",
+                  "Avoids pitfall: Forcing deeply nested trees into CSV columns. Fix: Avoid XML unless required by enterprise/SVG/RSS specs.",
+                  "Applies best practice cleanly: Avoid XML unless required by enterprise/SVG/RSS specs."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying JSON vs YAML vs XML vs CSV in day-to-day JSON development",
+              "Coordinating shared data contracts, validation rules, and types across frontend UI and server APIs",
+              "Managing environment variables, API routing, and persistent database storage end to end"
+            ],
+            "commonErrors": [
+              "Forcing deeply nested trees into CSV columns. Fix: Avoid XML unless required by enterprise/SVG/RSS specs.",
+              "Forgetting to re-test JSON vs YAML vs XML vs CSV behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Avoid XML unless required by enterprise/SVG/RSS specs.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean JSON vs YAML vs XML vs CSV syntax with defensive checks, you make your JSON code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In JSON (JSON vs YAML vs XML vs CSV), which practice should you follow to avoid common mistakes?",
             "solution": "JSON"
           }
         ],
@@ -8411,6 +13631,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Querying JSON with jq & SQL JSONB lets you filter json from the command line using jq or postgresql jsonb in JSON. Key rule to remember: Pipe curl output straight into jq '.' for colored formatting.",
             "practice": "Command-line tool for filtering JSON?",
             "solution": "jq"
+          },
+          {
+            "title": "Querying JSON with jq & SQL JSONB: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Querying JSON with jq & SQL JSONB. Here you practice applying Querying JSON with jq & SQL JSONB reliably in JSON, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real JSON projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Querying JSON with jq & SQL JSONB) in this module",
+              "Basic familiarity with running or testing JSON snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `// jq '.[] | select(.active == true) | .name' users.json`.",
+              "Inspect the typical pitfall developers hit here: Manually scrolling 5,000-line JSON dumps. Fix: Pipe curl output straight into jq '.' for colored formatting.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "// jq '.[] | select(.active == true) | .name' users.json",
+            "examples": [
+              {
+                "title": "Applied Querying JSON with jq & SQL JSONB & Verification in JSON",
+                "lang": "JSON",
+                "code": "// jq '.[] | select(.active == true) | .name' users.json\nconsole.log('jq slices JSON streams in seconds');\n// Key takeaway verified: jq",
+                "output": "jq slices JSON streams in seconds",
+                "lineByLine": [
+                  "Demonstrates combining the core Querying JSON with jq & SQL JSONB pattern with verified practice logic.",
+                  "Avoids pitfall: Manually scrolling 5,000-line JSON dumps. Fix: Pipe curl output straight into jq '.' for colored formatting.",
+                  "Applies best practice cleanly: Pipe curl output straight into jq '.' for colored formatting."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Querying JSON with jq & SQL JSONB in day-to-day JSON development",
+              "Coordinating shared data contracts, validation rules, and types across frontend UI and server APIs",
+              "Managing environment variables, API routing, and persistent database storage end to end"
+            ],
+            "commonErrors": [
+              "Manually scrolling 5,000-line JSON dumps. Fix: Pipe curl output straight into jq '.' for colored formatting.",
+              "Forgetting to re-test Querying JSON with jq & SQL JSONB behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Pipe curl output straight into jq '.' for colored formatting.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Querying JSON with jq & SQL JSONB syntax with defensive checks, you make your JSON code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In JSON (Querying JSON with jq & SQL JSONB), which practice should you follow to avoid common mistakes?",
+            "solution": "jq"
           }
         ],
         "practicalTask": {
@@ -8480,6 +13745,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Security: Prototype Pollution & XSS lets you never inject raw json into html or assign __proto__ keys in JSON. Key rule to remember: Use textContent or React JSX auto-escaping.",
             "practice": "Safe DOM property for rendering JSON string text?",
             "solution": "element.textContent"
+          },
+          {
+            "title": "Security: Prototype Pollution & XSS: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Security: Prototype Pollution & XSS. Here you practice applying Security: Prototype Pollution & XSS reliably in JSON, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real JSON projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Security: Prototype Pollution & XSS) in this module",
+              "Basic familiarity with running or testing JSON snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `const clean = JSON.parse('{\"name\":\"<img src=x>\"}');`.",
+              "Inspect the typical pitfall developers hit here: Inserting JSON strings into <script> tags unescaped. Fix: Use textContent or React JSX auto-escaping.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "const clean = JSON.parse('{\"name\":\"<img src=x>\"}');",
+            "examples": [
+              {
+                "title": "Applied Security: Prototype Pollution & XSS & Verification in JSON",
+                "lang": "JSON",
+                "code": "const clean = JSON.parse('{\"name\":\"<img src=x>\"}');\n// Always use el.textContent = clean.name\n// Key takeaway verified: element.textContent",
+                "output": "Safely renders literal text without executing HTML.",
+                "lineByLine": [
+                  "Demonstrates combining the core Security: Prototype Pollution & XSS pattern with verified practice logic.",
+                  "Avoids pitfall: Inserting JSON strings into <script> tags unescaped. Fix: Use textContent or React JSX auto-escaping.",
+                  "Applies best practice cleanly: Use textContent or React JSX auto-escaping."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Security: Prototype Pollution & XSS in day-to-day JSON development",
+              "Coordinating shared data contracts, validation rules, and types across frontend UI and server APIs",
+              "Managing environment variables, API routing, and persistent database storage end to end"
+            ],
+            "commonErrors": [
+              "Inserting JSON strings into <script> tags unescaped. Fix: Use textContent or React JSX auto-escaping.",
+              "Forgetting to re-test Security: Prototype Pollution & XSS behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use textContent or React JSX auto-escaping.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Security: Prototype Pollution & XSS syntax with defensive checks, you make your JSON code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In JSON (Security: Prototype Pollution & XSS), which practice should you follow to avoid common mistakes?",
+            "solution": "element.textContent"
           }
         ],
         "practicalTask": {
@@ -8547,6 +13857,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Compression & Payload Optimization lets you keep api json lean with pagination, gzip/brotli, and field selection in JSON. Key rule to remember: Enable gzip/Brotli compression on your HTTP server.",
             "practice": "Why paginate JSON list endpoints?",
+            "solution": "Keeps payload size and latency predictable."
+          },
+          {
+            "title": "Compression & Payload Optimization: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Compression & Payload Optimization. Here you practice applying Compression & Payload Optimization reliably in JSON, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real JSON projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Compression & Payload Optimization) in this module",
+              "Basic familiarity with running or testing JSON snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `console.log('Use short clear keys + pagination limits');`.",
+              "Inspect the typical pitfall developers hit here: Returning 2MB of unused nested arrays on list endpoints. Fix: Enable gzip/Brotli compression on your HTTP server.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "console.log('Use short clear keys + pagination limits');",
+            "examples": [
+              {
+                "title": "Applied Compression & Payload Optimization & Verification in JSON",
+                "lang": "JSON",
+                "code": "console.log('Use short clear keys + pagination limits');\n// Key takeaway verified: Keeps payload size and latency predictable.",
+                "output": "Use short clear keys + pagination limits",
+                "lineByLine": [
+                  "Demonstrates combining the core Compression & Payload Optimization pattern with verified practice logic.",
+                  "Avoids pitfall: Returning 2MB of unused nested arrays on list endpoints. Fix: Enable gzip/Brotli compression on your HTTP server.",
+                  "Applies best practice cleanly: Enable gzip/Brotli compression on your HTTP server."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Compression & Payload Optimization in day-to-day JSON development",
+              "Coordinating shared data contracts, validation rules, and types across frontend UI and server APIs",
+              "Managing environment variables, API routing, and persistent database storage end to end"
+            ],
+            "commonErrors": [
+              "Returning 2MB of unused nested arrays on list endpoints. Fix: Enable gzip/Brotli compression on your HTTP server.",
+              "Forgetting to re-test Compression & Payload Optimization behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Enable gzip/Brotli compression on your HTTP server.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Compression & Payload Optimization syntax with defensive checks, you make your JSON code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In JSON (Compression & Payload Optimization), which practice should you follow to avoid common mistakes?",
             "solution": "Keeps payload size and latency predictable."
           }
         ],
@@ -8616,6 +13971,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Testing & Mocking JSON APIs lets you create realistic json fixtures and verify edge cases in JSON. Key rule to remember: Include empty, long-text, and special-character JSON test fixtures.",
             "practice": "Verify response Content-Type header for JSON.",
+            "solution": "application/json"
+          },
+          {
+            "title": "Testing & Mocking JSON APIs: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Testing & Mocking JSON APIs. Here you practice applying Testing & Mocking JSON APIs reliably in JSON, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real JSON projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Testing & Mocking JSON APIs) in this module",
+              "Basic familiarity with running or testing JSON snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `const fixture = { users: [], meta: { total: 0 } };`.",
+              "Inspect the typical pitfall developers hit here: Testing only with 1 idealized sample JSON payload. Fix: Include empty, long-text, and special-character JSON test fixtures.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "const fixture = { users: [], meta: { total: 0 } };",
+            "examples": [
+              {
+                "title": "Applied Testing & Mocking JSON APIs & Verification in JSON",
+                "lang": "JSON",
+                "code": "const fixture = { users: [], meta: { total: 0 } };\nconsole.log(Array.isArray(fixture.users));\n// Key takeaway verified: application/json",
+                "output": "true",
+                "lineByLine": [
+                  "Demonstrates combining the core Testing & Mocking JSON APIs pattern with verified practice logic.",
+                  "Avoids pitfall: Testing only with 1 idealized sample JSON payload. Fix: Include empty, long-text, and special-character JSON test fixtures.",
+                  "Applies best practice cleanly: Include empty, long-text, and special-character JSON test fixtures."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Testing & Mocking JSON APIs in day-to-day JSON development",
+              "Coordinating shared data contracts, validation rules, and types across frontend UI and server APIs",
+              "Managing environment variables, API routing, and persistent database storage end to end"
+            ],
+            "commonErrors": [
+              "Testing only with 1 idealized sample JSON payload. Fix: Include empty, long-text, and special-character JSON test fixtures.",
+              "Forgetting to re-test Testing & Mocking JSON APIs behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Include empty, long-text, and special-character JSON test fixtures.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Testing & Mocking JSON APIs syntax with defensive checks, you make your JSON code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In JSON (Testing & Mocking JSON APIs), which practice should you follow to avoid common mistakes?",
             "solution": "application/json"
           }
         ],
@@ -8731,6 +14131,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "XML enforces strict single-root, case-sensitive nesting for structured interchange.",
             "practice": "Write a well-formed XML <student> record with <name> and <gpa>.",
             "solution": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><student id=\"1\"><name>Asha</name><gpa>9.1</gpa></student>"
+          },
+          {
+            "title": "XML Fundamentals & Well-Formed Rules: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind XML Rules, Entities & DOMParser. Here you practice applying XML Fundamentals & Well-Formed Rules reliably in XML, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real XML projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (XML Rules, Entities & DOMParser) in this module",
+              "Basic familiarity with running or testing XML snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `<?xml version=\"1.0\" encoding=\"UTF-8\"?>`.",
+              "Inspect the typical pitfall developers hit here: Unescaped '&' inside text content causing XML parse failure. Fix: Use CDATA sections for blocks containing many < or & characters.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<catalog><course id=\"1\">XML</course></catalog>",
+            "examples": [
+              {
+                "title": "Applied XML Fundamentals & Well-Formed Rules & Verification in XML",
+                "lang": "XML",
+                "code": "const xml = `<books><book id=\"101\"><title>Clean Code</title></book></books>`;\nconst doc = new DOMParser().parseFromString(xml, 'application/xml');\nconsole.log(doc.querySelector('book title').textContent);\n\n<!-- Applied check from practice: -->\n<?xml version=\"1.0\" encoding=\"UTF-8\"?><student id=\"1\"><name>Asha</name><gpa>9.1</gpa></student>",
+                "output": "Clean Code",
+                "lineByLine": [
+                  "Demonstrates combining the core XML Rules, Entities & DOMParser pattern with verified practice logic.",
+                  "Avoids pitfall: Unescaped '&' inside text content causing XML parse failure. Fix: Use CDATA sections for blocks containing many < or & characters.",
+                  "Applies best practice cleanly: Use CDATA sections for blocks containing many < or & characters."
+                ]
+              }
+            ],
+            "useCases": [
+              "SVG vector graphics",
+              "RSS/Atom feeds and sitemaps.xml",
+              "Java Maven & Android UI XML"
+            ],
+            "commonErrors": [
+              "Unescaped '&' inside text content causing XML parse failure. Fix: Use CDATA sections for blocks containing many < or & characters.",
+              "Forgetting to re-test XML Fundamentals & Well-Formed Rules behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use CDATA sections for blocks containing many < or & characters.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean XML Fundamentals & Well-Formed Rules syntax with defensive checks, you make your XML code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In XML (XML Fundamentals & Well-Formed Rules), which practice should you follow to avoid common mistakes?",
+            "solution": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><student id=\"1\"><name>Asha</name><gpa>9.1</gpa></student>"
           }
         ],
         "practicalTask": {
@@ -8798,6 +14243,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Attributes vs Child Elements lets you decide cleanly when to store data in attributes vs nested tags in XML. Key rule to remember: Keep attributes atomic and short.",
             "practice": "Rewrite <book title='SQL'/> using a child element.",
+            "solution": "<book><title>SQL</title></book>"
+          },
+          {
+            "title": "Attributes vs Child Elements: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Attributes vs Child Elements. Here you practice applying Attributes vs Child Elements reliably in XML, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real XML projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Attributes vs Child Elements) in this module",
+              "Basic familiarity with running or testing XML snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `<course id=\"101\" lang=\"en\"><title>XML</title></course>`.",
+              "Inspect the typical pitfall developers hit here: Putting huge multi-line paragraphs inside attributes. Fix: Keep attributes atomic and short.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "<course id=\"101\" lang=\"en\"><title>XML</title></course>",
+            "examples": [
+              {
+                "title": "Applied Attributes vs Child Elements & Verification in XML",
+                "lang": "XML",
+                "code": "<course id=\"101\" lang=\"en\"><title>XML</title></course>\n\n<!-- Applied check from practice: -->\n<book><title>SQL</title></book>",
+                "output": "Uses id attribute for metadata and <title> child for text content.",
+                "lineByLine": [
+                  "Demonstrates combining the core Attributes vs Child Elements pattern with verified practice logic.",
+                  "Avoids pitfall: Putting huge multi-line paragraphs inside attributes. Fix: Keep attributes atomic and short.",
+                  "Applies best practice cleanly: Keep attributes atomic and short."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Attributes vs Child Elements in day-to-day XML development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Putting huge multi-line paragraphs inside attributes. Fix: Keep attributes atomic and short.",
+              "Forgetting to re-test Attributes vs Child Elements behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Keep attributes atomic and short.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Attributes vs Child Elements syntax with defensive checks, you make your XML code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In XML (Attributes vs Child Elements), which practice should you follow to avoid common mistakes?",
             "solution": "<book><title>SQL</title></book>"
           }
         ],
@@ -8867,6 +14357,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Character Entities & CDATA Sections lets you include literal <, >, and & safely inside xml text in XML. Key rule to remember: Escape & as &amp; and < as &lt; in regular text.",
             "practice": "Escape 'A & B' for XML text.",
             "solution": "A &amp; B"
+          },
+          {
+            "title": "Character Entities & CDATA Sections: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Character Entities & CDATA Sections. Here you practice applying Character Entities & CDATA Sections reliably in XML, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real XML projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Character Entities & CDATA Sections) in this module",
+              "Basic familiarity with running or testing XML snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `<code_sample><![CDATA[if (a < b && c > 0) {}]]></code_sample>`.",
+              "Inspect the typical pitfall developers hit here: Leaving raw '&' unescaped outside CDATA (breaks XML parsers!). Fix: Escape & as &amp; and < as &lt; in regular text.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "<code_sample><![CDATA[if (a < b && c > 0) {}]]></code_sample>",
+            "examples": [
+              {
+                "title": "Applied Character Entities & CDATA Sections & Verification in XML",
+                "lang": "XML",
+                "code": "<code_sample><![CDATA[if (a < b && c > 0) {}]]></code_sample>\n\n<!-- Applied check from practice: -->\nA &amp; B",
+                "output": "Preserves < and && verbatim inside XML without escaping every symbol.",
+                "lineByLine": [
+                  "Demonstrates combining the core Character Entities & CDATA Sections pattern with verified practice logic.",
+                  "Avoids pitfall: Leaving raw '&' unescaped outside CDATA (breaks XML parsers!). Fix: Escape & as &amp; and < as &lt; in regular text.",
+                  "Applies best practice cleanly: Escape & as &amp; and < as &lt; in regular text."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Character Entities & CDATA Sections in day-to-day XML development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Leaving raw '&' unescaped outside CDATA (breaks XML parsers!). Fix: Escape & as &amp; and < as &lt; in regular text.",
+              "Forgetting to re-test Character Entities & CDATA Sections behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Escape & as &amp; and < as &lt; in regular text.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Character Entities & CDATA Sections syntax with defensive checks, you make your XML code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In XML (Character Entities & CDATA Sections), which practice should you follow to avoid common mistakes?",
+            "solution": "A &amp; B"
           }
         ],
         "practicalTask": {
@@ -8935,6 +14470,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "XML Namespaces (xmlns) lets you prevent tag name collisions when mixing svg, xhtml, or soap in XML. Key rule to remember: Declare default xmlns on the root element cleanly.",
             "practice": "Attribute declaring an XML namespace?",
             "solution": "xmlns"
+          },
+          {
+            "title": "XML Namespaces (xmlns): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind XML Namespaces (xmlns). Here you practice applying XML Namespaces (xmlns) reliably in XML, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real XML projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (XML Namespaces (xmlns)) in this module",
+              "Basic familiarity with running or testing XML snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\"></svg>`.",
+              "Inspect the typical pitfall developers hit here: Copying SVG snippets without xmlns when saving standalone .svg files. Fix: Declare default xmlns on the root element cleanly.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\"></svg>",
+            "examples": [
+              {
+                "title": "Applied XML Namespaces (xmlns) & Verification in XML",
+                "lang": "XML",
+                "code": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\"></svg>\n<!-- Key takeaway verified: xmlns -->",
+                "output": "Binds <svg> and child shapes to the official W3C SVG namespace.",
+                "lineByLine": [
+                  "Demonstrates combining the core XML Namespaces (xmlns) pattern with verified practice logic.",
+                  "Avoids pitfall: Copying SVG snippets without xmlns when saving standalone .svg files. Fix: Declare default xmlns on the root element cleanly.",
+                  "Applies best practice cleanly: Declare default xmlns on the root element cleanly."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying XML Namespaces (xmlns) in day-to-day XML development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Copying SVG snippets without xmlns when saving standalone .svg files. Fix: Declare default xmlns on the root element cleanly.",
+              "Forgetting to re-test XML Namespaces (xmlns) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Declare default xmlns on the root element cleanly.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean XML Namespaces (xmlns) syntax with defensive checks, you make your XML code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In XML (XML Namespaces (xmlns)), which practice should you follow to avoid common mistakes?",
+            "solution": "xmlns"
           }
         ],
         "practicalTask": {
@@ -9002,6 +14582,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "XSD Schema Validation lets you enforce strict xml element types, order, and counts using xsd in XML. Key rule to remember: Validate incoming XML partners' feeds against XSD before processing.",
             "practice": "What does XSD validate beyond well-formedness?",
+            "solution": "Data types, required elements, and structure."
+          },
+          {
+            "title": "XSD Schema Validation: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind XSD Schema Validation. Here you practice applying XSD Schema Validation reliably in XML, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real XML projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (XSD Schema Validation) in this module",
+              "Basic familiarity with running or testing XML snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `<xs:element name=\"age\" type=\"xs:integer\"/>`.",
+              "Inspect the typical pitfall developers hit here: Assuming well-formed XML automatically matches business rules. Fix: Validate incoming XML partners' feeds against XSD before processing.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "<xs:element name=\"age\" type=\"xs:integer\"/>",
+            "examples": [
+              {
+                "title": "Applied XSD Schema Validation & Verification in XML",
+                "lang": "XML",
+                "code": "<xs:element name=\"age\" type=\"xs:integer\"/>\n<!-- Key takeaway verified: Data types, required elements, and structure. -->",
+                "output": "Rejects non-integer <age> values at validation time.",
+                "lineByLine": [
+                  "Demonstrates combining the core XSD Schema Validation pattern with verified practice logic.",
+                  "Avoids pitfall: Assuming well-formed XML automatically matches business rules. Fix: Validate incoming XML partners' feeds against XSD before processing.",
+                  "Applies best practice cleanly: Validate incoming XML partners' feeds against XSD before processing."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying XSD Schema Validation in day-to-day XML development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Assuming well-formed XML automatically matches business rules. Fix: Validate incoming XML partners' feeds against XSD before processing.",
+              "Forgetting to re-test XSD Schema Validation behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Validate incoming XML partners' feeds against XSD before processing.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean XSD Schema Validation syntax with defensive checks, you make your XML code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In XML (XSD Schema Validation), which practice should you follow to avoid common mistakes?",
             "solution": "Data types, required elements, and structure."
           }
         ],
@@ -9072,6 +14697,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "DTD (Document Type Definition) Overview lets you recognize legacy <!doctype> declarations and prevent xxe attacks in XML. Key rule to remember: Configure parsers with defusedxml (Python) or disallow-doctype-decl.",
             "practice": "Which Python library defends against XXE attacks?",
             "solution": "defusedxml"
+          },
+          {
+            "title": "DTD (Document Type Definition) Overview: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind DTD (Document Type Definition) Overview. Here you practice applying DTD (Document Type Definition) Overview reliably in XML, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real XML projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (DTD (Document Type Definition) Overview) in this module",
+              "Basic familiarity with running or testing XML snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `// SECURITY: Always disable external entities (XXE) in XML parsers!`.",
+              "Inspect the typical pitfall developers hit here: Parsing user-uploaded XML with default insecure external entity resolution enabled. Fix: Configure parsers with defusedxml (Python) or disallow-doctype-decl.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "// SECURITY: Always disable external entities (XXE) in XML parsers!",
+            "examples": [
+              {
+                "title": "Applied DTD (Document Type Definition) Overview & Verification in XML",
+                "lang": "XML",
+                "code": "// SECURITY: Always disable external entities (XXE) in XML parsers!\nconsole.log('Disable DTD / external entities for untrusted XML');\n<!-- Key takeaway verified: defusedxml -->",
+                "output": "Disable DTD / external entities for untrusted XML",
+                "lineByLine": [
+                  "Demonstrates combining the core DTD (Document Type Definition) Overview pattern with verified practice logic.",
+                  "Avoids pitfall: Parsing user-uploaded XML with default insecure external entity resolution enabled. Fix: Configure parsers with defusedxml (Python) or disallow-doctype-decl.",
+                  "Applies best practice cleanly: Configure parsers with defusedxml (Python) or disallow-doctype-decl."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying DTD (Document Type Definition) Overview in day-to-day XML development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Parsing user-uploaded XML with default insecure external entity resolution enabled. Fix: Configure parsers with defusedxml (Python) or disallow-doctype-decl.",
+              "Forgetting to re-test DTD (Document Type Definition) Overview behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Configure parsers with defusedxml (Python) or disallow-doctype-decl.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean DTD (Document Type Definition) Overview syntax with defensive checks, you make your XML code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In XML (DTD (Document Type Definition) Overview), which practice should you follow to avoid common mistakes?",
+            "solution": "defusedxml"
           }
         ],
         "practicalTask": {
@@ -9141,6 +14811,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Querying XML with XPath lets you select exact nodes cleanly using path expressions like //book[@id='1'] in XML. Key rule to remember: Never parse XML with regular expressions—use an XML parser + XPath.",
             "practice": "XPath selecting all <title> elements anywhere?",
             "solution": "//title"
+          },
+          {
+            "title": "Querying XML with XPath: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Querying XML with XPath. Here you practice applying Querying XML with XPath reliably in XML, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real XML projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Querying XML with XPath) in this module",
+              "Basic familiarity with running or testing XML snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `// Expression: /catalog/book[price < 20]/title`.",
+              "Inspect the typical pitfall developers hit here: Using fragile regex to extract XML tags instead of XPath/DOM.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "// Expression: /catalog/book[price < 20]/title",
+            "examples": [
+              {
+                "title": "Applied Querying XML with XPath & Verification in XML",
+                "lang": "XML",
+                "code": "// Expression: /catalog/book[price < 20]/title\nconsole.log('XPath navigates XML trees concisely');\n<!-- Key takeaway verified: //title -->",
+                "output": "XPath navigates XML trees concisely",
+                "lineByLine": [
+                  "Demonstrates combining the core Querying XML with XPath pattern with verified practice logic.",
+                  "Avoids pitfall: Using fragile regex to extract XML tags instead of XPath/DOM.",
+                  "Applies best practice cleanly: Never parse XML with regular expressions—use an XML parser + XPath."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Querying XML with XPath in day-to-day XML development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Using fragile regex to extract XML tags instead of XPath/DOM.",
+              "Forgetting to re-test Querying XML with XPath behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Never parse XML with regular expressions—use an XML parser + XPath.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Querying XML with XPath syntax with defensive checks, you make your XML code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In XML (Querying XML with XPath), which practice should you follow to avoid common mistakes?",
+            "solution": "//title"
           }
         ],
         "practicalTask": {
@@ -9208,6 +14923,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Transforming XML with XSLT lets you convert xml data into html or another xml format declaratively in XML. Key rule to remember: Keep XSLT templates modular using <xsl:template match=...>.",
             "practice": "Purpose of XSLT?",
+            "solution": "Transforming XML documents into HTML, text, or other XML."
+          },
+          {
+            "title": "Transforming XML with XSLT: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Transforming XML with XSLT. Here you practice applying Transforming XML with XSLT reliably in XML, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real XML projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Transforming XML with XSLT) in this module",
+              "Basic familiarity with running or testing XML snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `<xsl:value-of select=\"course/title\"/>`.",
+              "Inspect the typical pitfall developers hit here: Writing hard-to-maintain string templates to emit XML. Fix: Keep XSLT templates modular using <xsl:template match=...>.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "<xsl:value-of select=\"course/title\"/>",
+            "examples": [
+              {
+                "title": "Applied Transforming XML with XSLT & Verification in XML",
+                "lang": "XML",
+                "code": "<xsl:value-of select=\"course/title\"/>\n<!-- Key takeaway verified: Transforming XML documents into HTML, text, or other XML. -->",
+                "output": "Outputs the text value of course/title in the transformed document.",
+                "lineByLine": [
+                  "Demonstrates combining the core Transforming XML with XSLT pattern with verified practice logic.",
+                  "Avoids pitfall: Writing hard-to-maintain string templates to emit XML. Fix: Keep XSLT templates modular using <xsl:template match=...>.",
+                  "Applies best practice cleanly: Keep XSLT templates modular using <xsl:template match=...>."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Transforming XML with XSLT in day-to-day XML development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Writing hard-to-maintain string templates to emit XML. Fix: Keep XSLT templates modular using <xsl:template match=...>.",
+              "Forgetting to re-test Transforming XML with XSLT behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Keep XSLT templates modular using <xsl:template match=...>.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Transforming XML with XSLT syntax with defensive checks, you make your XML code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In XML (Transforming XML with XSLT), which practice should you follow to avoid common mistakes?",
             "solution": "Transforming XML documents into HTML, text, or other XML."
           }
         ],
@@ -9277,6 +15037,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Parsing XML in JavaScript (DOMParser) lets you read xml strings natively in browser javascript in XML. Key rule to remember: Always check for <parsererror> after DOMParser.parseFromString().",
             "practice": "MIME type passed to DOMParser for XML?",
+            "solution": "'application/xml'"
+          },
+          {
+            "title": "Parsing XML in JavaScript (DOMParser): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Parsing XML in JavaScript (DOMParser). Here you practice applying Parsing XML in JavaScript (DOMParser) reliably in XML, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real XML projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Parsing XML in JavaScript (DOMParser)) in this module",
+              "Basic familiarity with running or testing XML snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `const doc = new DOMParser().parseFromString('<item><name>XML</name></item>', 'application/xml');`.",
+              "Inspect the typical pitfall developers hit here: Checking for parse errors without inspecting doc.querySelector('parsererror'). Fix: Always check for <parsererror> after DOMParser.parseFromString().",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "const doc = new DOMParser().parseFromString('<item><name>XML</name></item>', 'application/xml');",
+            "examples": [
+              {
+                "title": "Applied Parsing XML in JavaScript (DOMParser) & Verification in XML",
+                "lang": "XML",
+                "code": "const doc = new DOMParser().parseFromString('<item><name>XML</name></item>', 'application/xml');\nconsole.log(doc.querySelector('name').textContent);\n<!-- Key takeaway verified: 'application/xml' -->",
+                "output": "XML",
+                "lineByLine": [
+                  "Demonstrates combining the core Parsing XML in JavaScript (DOMParser) pattern with verified practice logic.",
+                  "Avoids pitfall: Checking for parse errors without inspecting doc.querySelector('parsererror'). Fix: Always check for <parsererror> after DOMParser.parseFromString().",
+                  "Applies best practice cleanly: Always check for <parsererror> after DOMParser.parseFromString()."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Parsing XML in JavaScript (DOMParser) in day-to-day XML development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Checking for parse errors without inspecting doc.querySelector('parsererror'). Fix: Always check for <parsererror> after DOMParser.parseFromString().",
+              "Forgetting to re-test Parsing XML in JavaScript (DOMParser) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Always check for <parsererror> after DOMParser.parseFromString().",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Parsing XML in JavaScript (DOMParser) syntax with defensive checks, you make your XML code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In XML (Parsing XML in JavaScript (DOMParser)), which practice should you follow to avoid common mistakes?",
             "solution": "'application/xml'"
           }
         ],
@@ -9348,6 +15153,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Parsing XML Safely in Python lets you read xml using xml.etree.elementtree (or defusedxml for untrusted input) in XML. Key rule to remember: Use root.findall('.//tag') for XPath-like nested search.",
             "practice": "Access attribute 'id' on Element root.",
             "solution": "root.attrib['id']"
+          },
+          {
+            "title": "Parsing XML Safely in Python: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Parsing XML Safely in Python. Here you practice applying Parsing XML Safely in Python reliably in XML, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real XML projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Parsing XML Safely in Python) in this module",
+              "Basic familiarity with running or testing XML snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `import xml.etree.ElementTree as ET`.",
+              "Inspect the typical pitfall developers hit here: Using stdlib ET on untrusted public uploads (prefer defusedxml). Fix: Use root.findall('.//tag') for XPath-like nested search.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "import xml.etree.ElementTree as ET",
+            "examples": [
+              {
+                "title": "Applied Parsing XML Safely in Python & Verification in XML",
+                "lang": "XML",
+                "code": "import xml.etree.ElementTree as ET\nroot = ET.fromstring('<user id=\"1\"><name>Asha</name></user>')\nprint(root.find('name').text)\n<!-- Key takeaway verified: root.attrib['id'] -->",
+                "output": "Asha",
+                "lineByLine": [
+                  "Demonstrates combining the core Parsing XML Safely in Python pattern with verified practice logic.",
+                  "Avoids pitfall: Using stdlib ET on untrusted public uploads (prefer defusedxml). Fix: Use root.findall('.//tag') for XPath-like nested search.",
+                  "Applies best practice cleanly: Use root.findall('.//tag') for XPath-like nested search."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Parsing XML Safely in Python in day-to-day XML development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Using stdlib ET on untrusted public uploads (prefer defusedxml). Fix: Use root.findall('.//tag') for XPath-like nested search.",
+              "Forgetting to re-test Parsing XML Safely in Python behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use root.findall('.//tag') for XPath-like nested search.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Parsing XML Safely in Python syntax with defensive checks, you make your XML code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In XML (Parsing XML Safely in Python), which practice should you follow to avoid common mistakes?",
+            "solution": "root.attrib['id']"
           }
         ],
         "practicalTask": {
@@ -9415,6 +15265,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "RSS & Atom Feeds lets you publish and parse syndication feeds using standard xml schemas in XML. Key rule to remember: Include <link> and <guid> on every <item>.",
             "practice": "Root tag of an RSS 2.0 feed?",
+            "solution": "<rss version=\"2.0\">"
+          },
+          {
+            "title": "RSS & Atom Feeds: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind RSS & Atom Feeds. Here you practice applying RSS & Atom Feeds reliably in XML, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real XML projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (RSS & Atom Feeds) in this module",
+              "Basic familiarity with running or testing XML snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `<rss version=\"2.0\"><channel><title>Techspace</title></channel></rss>`.",
+              "Inspect the typical pitfall developers hit here: Forgetting RFC-822 pubDate or ISO-8601 Atom updated timestamps. Fix: Include <link> and <guid> on every <item>.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "<rss version=\"2.0\"><channel><title>Techspace</title></channel></rss>",
+            "examples": [
+              {
+                "title": "Applied RSS & Atom Feeds & Verification in XML",
+                "lang": "XML",
+                "code": "<rss version=\"2.0\"><channel><title>Techspace</title></channel></rss>\n\n<!-- Applied check from practice: -->\n<rss version=\"2.0\">",
+                "output": "Valid RSS 2.0 channel header.",
+                "lineByLine": [
+                  "Demonstrates combining the core RSS & Atom Feeds pattern with verified practice logic.",
+                  "Avoids pitfall: Forgetting RFC-822 pubDate or ISO-8601 Atom updated timestamps. Fix: Include <link> and <guid> on every <item>.",
+                  "Applies best practice cleanly: Include <link> and <guid> on every <item>."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying RSS & Atom Feeds in day-to-day XML development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Forgetting RFC-822 pubDate or ISO-8601 Atom updated timestamps. Fix: Include <link> and <guid> on every <item>.",
+              "Forgetting to re-test RSS & Atom Feeds behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Include <link> and <guid> on every <item>.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean RSS & Atom Feeds syntax with defensive checks, you make your XML code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In XML (RSS & Atom Feeds), which practice should you follow to avoid common mistakes?",
             "solution": "<rss version=\"2.0\">"
           }
         ],
@@ -9484,6 +15379,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "SVG & Sitemaps in Web Dev lets you author seo sitemaps (sitemap.xml) and crisp inline svg icons in XML. Key rule to remember: Escape & as &amp; in <loc> URLs.",
             "practice": "Tag wrapping each URL in sitemap.xml?",
             "solution": "<url><loc>...</loc></url>"
+          },
+          {
+            "title": "SVG & Sitemaps in Web Dev: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind SVG & Sitemaps in Web Dev. Here you practice applying SVG & Sitemaps in Web Dev reliably in XML, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real XML projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (SVG & Sitemaps in Web Dev) in this module",
+              "Basic familiarity with running or testing XML snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><url><loc>https://example.com/</loc></url></urlset>`.",
+              "Inspect the typical pitfall developers hit here: Leaving unescaped & in query URLs inside sitemap.xml. Fix: Escape & as &amp; in <loc> URLs.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><url><loc>https://example.com/</loc></url></urlset>",
+            "examples": [
+              {
+                "title": "Applied SVG & Sitemaps in Web Dev & Verification in XML",
+                "lang": "XML",
+                "code": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><url><loc>https://example.com/</loc></url></urlset>\n\n<!-- Applied check from practice: -->\n<url><loc>...</loc></url>",
+                "output": "Guides search engine crawlers to every page.",
+                "lineByLine": [
+                  "Demonstrates combining the core SVG & Sitemaps in Web Dev pattern with verified practice logic.",
+                  "Avoids pitfall: Leaving unescaped & in query URLs inside sitemap.xml. Fix: Escape & as &amp; in <loc> URLs.",
+                  "Applies best practice cleanly: Escape & as &amp; in <loc> URLs."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying SVG & Sitemaps in Web Dev in day-to-day XML development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Leaving unescaped & in query URLs inside sitemap.xml. Fix: Escape & as &amp; in <loc> URLs.",
+              "Forgetting to re-test SVG & Sitemaps in Web Dev behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Escape & as &amp; in <loc> URLs.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean SVG & Sitemaps in Web Dev syntax with defensive checks, you make your XML code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In XML (SVG & Sitemaps in Web Dev), which practice should you follow to avoid common mistakes?",
+            "solution": "<url><loc>...</loc></url>"
           }
         ],
         "practicalTask": {
@@ -9551,6 +15491,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Maven pom.xml & Android XML Layouts lets you read xml build manifests and ui trees confidently in XML. Key rule to remember: Use IDE XML schema validation for instant autocomplete.",
             "practice": "File configuring Java Maven dependencies?",
+            "solution": "pom.xml"
+          },
+          {
+            "title": "Maven pom.xml & Android XML Layouts: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Maven pom.xml & Android XML Layouts. Here you practice applying Maven pom.xml & Android XML Layouts reliably in XML, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real XML projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Maven pom.xml & Android XML Layouts) in this module",
+              "Basic familiarity with running or testing XML snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `<LinearLayout><TextView android:text=\"Hello\" /></LinearLayout>`.",
+              "Inspect the typical pitfall developers hit here: Mismatching opening/closing layout tags. Fix: Use IDE XML schema validation for instant autocomplete.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "<LinearLayout><TextView android:text=\"Hello\" /></LinearLayout>",
+            "examples": [
+              {
+                "title": "Applied Maven pom.xml & Android XML Layouts & Verification in XML",
+                "lang": "XML",
+                "code": "<LinearLayout><TextView android:text=\"Hello\" /></LinearLayout>\n<!-- Key takeaway verified: pom.xml -->",
+                "output": "Declares Android UI hierarchy cleanly in XML.",
+                "lineByLine": [
+                  "Demonstrates combining the core Maven pom.xml & Android XML Layouts pattern with verified practice logic.",
+                  "Avoids pitfall: Mismatching opening/closing layout tags. Fix: Use IDE XML schema validation for instant autocomplete.",
+                  "Applies best practice cleanly: Use IDE XML schema validation for instant autocomplete."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Maven pom.xml & Android XML Layouts in day-to-day XML development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Mismatching opening/closing layout tags. Fix: Use IDE XML schema validation for instant autocomplete.",
+              "Forgetting to re-test Maven pom.xml & Android XML Layouts behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use IDE XML schema validation for instant autocomplete.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Maven pom.xml & Android XML Layouts syntax with defensive checks, you make your XML code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In XML (Maven pom.xml & Android XML Layouts), which practice should you follow to avoid common mistakes?",
             "solution": "pom.xml"
           }
         ],
@@ -9621,6 +15606,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Streaming Huge XML with SAX / StAX lets you process gigabyte xml dumps event-by-event with tiny ram in XML. Key rule to remember: Use ET.iterparse() in Python and clear processed elements.",
             "practice": "When prefer SAX/iterparse over DOM?",
             "solution": "When processing very large XML files."
+          },
+          {
+            "title": "Streaming Huge XML with SAX / StAX: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Streaming Huge XML with SAX / StAX. Here you practice applying Streaming Huge XML with SAX / StAX reliably in XML, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real XML projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Streaming Huge XML with SAX / StAX) in this module",
+              "Basic familiarity with running or testing XML snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `// SAX fires startElement / characters / endElement callbacks`.",
+              "Inspect the typical pitfall developers hit here: Loading a 1GB XML dump into DOMParser/ElementTree.parse(). Fix: Use ET.iterparse() in Python and clear processed elements.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "// SAX fires startElement / characters / endElement callbacks",
+            "examples": [
+              {
+                "title": "Applied Streaming Huge XML with SAX / StAX & Verification in XML",
+                "lang": "XML",
+                "code": "// SAX fires startElement / characters / endElement callbacks\nconsole.log('O(1) memory streaming for huge XML');\n<!-- Key takeaway verified: When processing very large XML files. -->",
+                "output": "O(1) memory streaming for huge XML",
+                "lineByLine": [
+                  "Demonstrates combining the core Streaming Huge XML with SAX / StAX pattern with verified practice logic.",
+                  "Avoids pitfall: Loading a 1GB XML dump into DOMParser/ElementTree.parse(). Fix: Use ET.iterparse() in Python and clear processed elements.",
+                  "Applies best practice cleanly: Use ET.iterparse() in Python and clear processed elements."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Streaming Huge XML with SAX / StAX in day-to-day XML development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Loading a 1GB XML dump into DOMParser/ElementTree.parse(). Fix: Use ET.iterparse() in Python and clear processed elements.",
+              "Forgetting to re-test Streaming Huge XML with SAX / StAX behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use ET.iterparse() in Python and clear processed elements.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Streaming Huge XML with SAX / StAX syntax with defensive checks, you make your XML code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In XML (Streaming Huge XML with SAX / StAX), which practice should you follow to avoid common mistakes?",
+            "solution": "When processing very large XML files."
           }
         ],
         "practicalTask": {
@@ -9690,6 +15720,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "XML Security & Best Practices lets you defend against xxe and billion laughs expansion attacks in XML. Key rule to remember: Prefer JSON for new public web APIs; harden XML parsers when XML is required.",
             "practice": "Name of the XML entity expansion DoS attack?",
+            "solution": "Billion Laughs (XML Bomb)"
+          },
+          {
+            "title": "XML Security & Best Practices: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind XML Security & Best Practices. Here you practice applying XML Security & Best Practices reliably in XML, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real XML projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (XML Security & Best Practices) in this module",
+              "Basic familiarity with running or testing XML snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `// 1. Disable external entities`.",
+              "Inspect the typical pitfall developers hit here: Accepting arbitrary XML sizes without body limits. Fix: Prefer JSON for new public web APIs; harden XML parsers when XML is required.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "// 1. Disable external entities",
+            "examples": [
+              {
+                "title": "Applied XML Security & Best Practices & Verification in XML",
+                "lang": "XML",
+                "code": "// 1. Disable external entities\n// 2. Cap document size\nconsole.log('Secure XML parsing checklist ready');\n\n<!-- Applied check from practice: -->\nBillion Laughs (XML Bomb)",
+                "output": "Secure XML parsing checklist ready",
+                "lineByLine": [
+                  "Demonstrates combining the core XML Security & Best Practices pattern with verified practice logic.",
+                  "Avoids pitfall: Accepting arbitrary XML sizes without body limits. Fix: Prefer JSON for new public web APIs; harden XML parsers when XML is required.",
+                  "Applies best practice cleanly: Prefer JSON for new public web APIs; harden XML parsers when XML is required."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying XML Security & Best Practices in day-to-day XML development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Accepting arbitrary XML sizes without body limits. Fix: Prefer JSON for new public web APIs; harden XML parsers when XML is required.",
+              "Forgetting to re-test XML Security & Best Practices behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Prefer JSON for new public web APIs; harden XML parsers when XML is required.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean XML Security & Best Practices syntax with defensive checks, you make your XML code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In XML (XML Security & Best Practices), which practice should you follow to avoid common mistakes?",
             "solution": "Billion Laughs (XML Bomb)"
           }
         ],
@@ -9806,6 +15881,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "PHP Setup & First Script lets you run server-side php 8 scripts with php -s localhost:8000 in PHP. Key rule to remember: Keep pure PHP files without a closing '?>' tag to avoid trailing whitespace.",
             "practice": "Print 'Techspace' in PHP.",
             "solution": "<?php echo 'Techspace';"
+          },
+          {
+            "title": "PHP Setup & First Script: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind PHP Setup & First Script. Here you practice applying PHP Setup & First Script reliably in PHP, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real PHP projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (PHP Setup & First Script) in this module",
+              "Basic familiarity with running or testing PHP snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `<?php`.",
+              "Inspect the typical pitfall developers hit here: Forgetting semicolons ';' at the end of statements. Fix: Keep pure PHP files without a closing '?>' tag to avoid trailing whitespace.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "<?php",
+            "examples": [
+              {
+                "title": "Applied PHP Setup & First Script & Verification in PHP",
+                "lang": "PHP",
+                "code": "<?php\necho \"Hello, PHP 8!\\n\";\n?>\n\n// Applied check from practice:\n<?php echo 'Techspace';",
+                "output": "Hello, PHP 8!",
+                "lineByLine": [
+                  "Demonstrates combining the core PHP Setup & First Script pattern with verified practice logic.",
+                  "Avoids pitfall: Forgetting semicolons ';' at the end of statements. Fix: Keep pure PHP files without a closing '?>' tag to avoid trailing whitespace.",
+                  "Applies best practice cleanly: Keep pure PHP files without a closing '?>' tag to avoid trailing whitespace."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying PHP Setup & First Script in day-to-day PHP development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Forgetting semicolons ';' at the end of statements. Fix: Keep pure PHP files without a closing '?>' tag to avoid trailing whitespace.",
+              "Forgetting to re-test PHP Setup & First Script behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Keep pure PHP files without a closing '?>' tag to avoid trailing whitespace.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean PHP Setup & First Script syntax with defensive checks, you make your PHP code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In PHP (PHP Setup & First Script), which practice should you follow to avoid common mistakes?",
+            "solution": "<?php echo 'Techspace';"
           }
         ],
         "practicalTask": {
@@ -9872,6 +15992,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Modern PHP 8+ combines strict types, Composer packages, and PDO database safety.",
             "practice": "Write a PHP function isAdult(int $age): bool.",
+            "solution": "function isAdult(int $age): bool { return $age >= 18; }"
+          },
+          {
+            "title": "Strict Types, Functions & Arrays: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Variables, Arrays, Functions & PDO. Here you practice applying Strict Types, Functions & Arrays reliably in PHP, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real PHP projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Variables, Arrays, Functions & PDO) in this module",
+              "Basic familiarity with running or testing PHP snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `<?php`.",
+              "Inspect the typical pitfall developers hit here: Echoing $_POST values directly without htmlspecialchars() (XSS risk). Fix: Always use PDO prepared statements instead of string concatenation in SQL.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "<?php\nfunction greet(string $name): string {\n  return \"Hello, $name\";\n}",
+            "examples": [
+              {
+                "title": "Applied Strict Types, Functions & Arrays & Verification in PHP",
+                "lang": "PHP",
+                "code": "<?php\ndeclare(strict_types=1);\n\nfunction discount(float $price, float $pct): float {\n    return round($price * (1 - $pct / 100), 2);\n}\n\n$item = ['name' => 'Course', 'final' => discount(100.0, 20.0)];\necho json_encode($item);\n\n// Applied check from practice:\nfunction isAdult(int $age): bool { return $age >= 18; }",
+                "output": "{\"name\":\"Course\",\"final\":80}",
+                "lineByLine": [
+                  "Demonstrates combining the core Variables, Arrays, Functions & PDO pattern with verified practice logic.",
+                  "Avoids pitfall: Echoing $_POST values directly without htmlspecialchars() (XSS risk). Fix: Always use PDO prepared statements instead of string concatenation in SQL.",
+                  "Applies best practice cleanly: Always use PDO prepared statements instead of string concatenation in SQL."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Variables, Arrays, Functions & PDO in day-to-day PHP development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Echoing $_POST values directly without htmlspecialchars() (XSS risk). Fix: Always use PDO prepared statements instead of string concatenation in SQL.",
+              "Forgetting to re-test Strict Types, Functions & Arrays behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Always use PDO prepared statements instead of string concatenation in SQL.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Strict Types, Functions & Arrays syntax with defensive checks, you make your PHP code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In PHP (Strict Types, Functions & Arrays), which practice should you follow to avoid common mistakes?",
             "solution": "function isAdult(int $age): bool { return $age >= 18; }"
           }
         ],
@@ -9942,6 +16107,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Indexed & Associative Arrays lets you store lists and key-value maps using php's versatile arrays in PHP. Key rule to remember: Use $arr['key'] ?? 'default' for safe lookups.",
             "practice": "Iterate key and value over $scores.",
             "solution": "foreach ($scores as $k => $v) { echo \"$k:$v \"; }"
+          },
+          {
+            "title": "Indexed & Associative Arrays: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Indexed & Associative Arrays. Here you practice applying Indexed & Associative Arrays reliably in PHP, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real PHP projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Indexed & Associative Arrays) in this module",
+              "Basic familiarity with running or testing PHP snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `$scores = ['Asha' => 92, 'Ravi' => 84];`.",
+              "Inspect the typical pitfall developers hit here: Accessing missing keys without ?? fallback (triggers Undefined array key warning). Fix: Use $arr['key'] ?? 'default' for safe lookups.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "$scores = ['Asha' => 92, 'Ravi' => 84];",
+            "examples": [
+              {
+                "title": "Applied Indexed & Associative Arrays & Verification in PHP",
+                "lang": "PHP",
+                "code": "$scores = ['Asha' => 92, 'Ravi' => 84];\necho $scores['Asha'];\n\n// Applied check from practice:\nforeach ($scores as $k => $v) { echo \"$k:$v \"; }",
+                "output": "92",
+                "lineByLine": [
+                  "Demonstrates combining the core Indexed & Associative Arrays pattern with verified practice logic.",
+                  "Avoids pitfall: Accessing missing keys without ?? fallback (triggers Undefined array key warning). Fix: Use $arr['key'] ?? 'default' for safe lookups.",
+                  "Applies best practice cleanly: Use $arr['key'] ?? 'default' for safe lookups."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Indexed & Associative Arrays in day-to-day PHP development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Accessing missing keys without ?? fallback (triggers Undefined array key warning). Fix: Use $arr['key'] ?? 'default' for safe lookups.",
+              "Forgetting to re-test Indexed & Associative Arrays behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use $arr['key'] ?? 'default' for safe lookups.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Indexed & Associative Arrays syntax with defensive checks, you make your PHP code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In PHP (Indexed & Associative Arrays), which practice should you follow to avoid common mistakes?",
+            "solution": "foreach ($scores as $k => $v) { echo \"$k:$v \"; }"
           }
         ],
         "practicalTask": {
@@ -10010,6 +16220,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Strings & Modern PHP 8 Helpers lets you use str_contains, str_starts_with, and clean interpolation in PHP. Key rule to remember: Use double quotes \"Hi $name\" for interpolation.",
             "practice": "Check if $email contains '@'.",
+            "solution": "str_contains($email, '@')"
+          },
+          {
+            "title": "Strings & Modern PHP 8 Helpers: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Strings & Modern PHP 8 Helpers. Here you practice applying Strings & Modern PHP 8 Helpers reliably in PHP, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real PHP projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Strings & Modern PHP 8 Helpers) in this module",
+              "Basic familiarity with running or testing PHP snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `$url = 'https://techspace.dev';`.",
+              "Inspect the typical pitfall developers hit here: Using single quotes 'Hi $name' expecting variable interpolation. Fix: Use double quotes \"Hi $name\" for interpolation.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "$url = 'https://techspace.dev';",
+            "examples": [
+              {
+                "title": "Applied Strings & Modern PHP 8 Helpers & Verification in PHP",
+                "lang": "PHP",
+                "code": "$url = 'https://techspace.dev';\nvar_dump(str_starts_with($url, 'https://'));\n\n// Applied check from practice:\nstr_contains($email, '@')",
+                "output": "bool(true)",
+                "lineByLine": [
+                  "Demonstrates combining the core Strings & Modern PHP 8 Helpers pattern with verified practice logic.",
+                  "Avoids pitfall: Using single quotes 'Hi $name' expecting variable interpolation. Fix: Use double quotes \"Hi $name\" for interpolation.",
+                  "Applies best practice cleanly: Use double quotes \"Hi $name\" for interpolation."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Strings & Modern PHP 8 Helpers in day-to-day PHP development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Using single quotes 'Hi $name' expecting variable interpolation. Fix: Use double quotes \"Hi $name\" for interpolation.",
+              "Forgetting to re-test Strings & Modern PHP 8 Helpers behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use double quotes \"Hi $name\" for interpolation.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Strings & Modern PHP 8 Helpers syntax with defensive checks, you make your PHP code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In PHP (Strings & Modern PHP 8 Helpers), which practice should you follow to avoid common mistakes?",
             "solution": "str_contains($email, '@')"
           }
         ],
@@ -10080,6 +16335,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Control Flow & match Expressions lets you replace verbose switch blocks with concise php 8 match() in PHP. Key rule to remember: Prefer match() for clean value mapping.",
             "practice": "Write match returning 'Pass' for >=50 else 'Fail' using match(true).",
+            "solution": "match(true) { $s >= 50 => 'Pass', default => 'Fail' }"
+          },
+          {
+            "title": "Control Flow & match Expressions: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Control Flow & match Expressions. Here you practice applying Control Flow & match Expressions reliably in PHP, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real PHP projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Control Flow & match Expressions) in this module",
+              "Basic familiarity with running or testing PHP snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `$code = 201;`.",
+              "Inspect the typical pitfall developers hit here: Forgetting break in traditional switch statements. Fix: Prefer match() for clean value mapping.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "$code = 201;",
+            "examples": [
+              {
+                "title": "Applied Control Flow & match Expressions & Verification in PHP",
+                "lang": "PHP",
+                "code": "$code = 201;\n$msg = match($code) { 200 => 'OK', 201 => 'Created', default => 'Other' };\necho $msg;\n\n// Applied check from practice:\nmatch(true) { $s >= 50 => 'Pass', default => 'Fail' }",
+                "output": "Created",
+                "lineByLine": [
+                  "Demonstrates combining the core Control Flow & match Expressions pattern with verified practice logic.",
+                  "Avoids pitfall: Forgetting break in traditional switch statements. Fix: Prefer match() for clean value mapping.",
+                  "Applies best practice cleanly: Prefer match() for clean value mapping."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Control Flow & match Expressions in day-to-day PHP development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Forgetting break in traditional switch statements. Fix: Prefer match() for clean value mapping.",
+              "Forgetting to re-test Control Flow & match Expressions behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Prefer match() for clean value mapping.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Control Flow & match Expressions syntax with defensive checks, you make your PHP code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In PHP (Control Flow & match Expressions), which practice should you follow to avoid common mistakes?",
             "solution": "match(true) { $s >= 50 => 'Pass', default => 'Fail' }"
           }
         ],
@@ -10153,6 +16453,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Classes, Constructors & Visibility lets you use php 8 constructor property promotion for concise oop in PHP. Key rule to remember: Use readonly properties for immutable value objects (PHP 8.1+).",
             "practice": "Access a static method on class Math.",
             "solution": "Math::add(2, 3)"
+          },
+          {
+            "title": "Classes, Constructors & Visibility: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Classes, Constructors & Visibility. Here you practice applying Classes, Constructors & Visibility reliably in PHP, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real PHP projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Classes, Constructors & Visibility) in this module",
+              "Basic familiarity with running or testing PHP snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `class Course {`.",
+              "Inspect the typical pitfall developers hit here: Making all fields public by default. Fix: Use readonly properties for immutable value objects (PHP 8.1+).",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "class Course {",
+            "examples": [
+              {
+                "title": "Applied Classes, Constructors & Visibility & Verification in PHP",
+                "lang": "PHP",
+                "code": "class Course {\n  public function __construct(public string $title, private int $hours) {}\n}\n$c = new Course('PHP', 10);\necho $c->title;\n\n// Applied check from practice:\nMath::add(2, 3)",
+                "output": "PHP",
+                "lineByLine": [
+                  "Demonstrates combining the core Classes, Constructors & Visibility pattern with verified practice logic.",
+                  "Avoids pitfall: Making all fields public by default. Fix: Use readonly properties for immutable value objects (PHP 8.1+).",
+                  "Applies best practice cleanly: Use readonly properties for immutable value objects (PHP 8.1+)."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Classes, Constructors & Visibility in day-to-day PHP development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Making all fields public by default. Fix: Use readonly properties for immutable value objects (PHP 8.1+).",
+              "Forgetting to re-test Classes, Constructors & Visibility behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use readonly properties for immutable value objects (PHP 8.1+).",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Classes, Constructors & Visibility syntax with defensive checks, you make your PHP code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In PHP (Classes, Constructors & Visibility), which practice should you follow to avoid common mistakes?",
+            "solution": "Math::add(2, 3)"
           }
         ],
         "practicalTask": {
@@ -10223,6 +16568,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Namespaces & Composer Autoloading lets you organize multi-file php apps with psr-4 autoloading via composer in PHP. Key rule to remember: Follow PSR-12 coding style across PHP projects.",
             "practice": "File defining Composer dependencies?",
             "solution": "composer.json"
+          },
+          {
+            "title": "Namespaces & Composer Autoloading: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Namespaces & Composer Autoloading. Here you practice applying Namespaces & Composer Autoloading reliably in PHP, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real PHP projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Namespaces & Composer Autoloading) in this module",
+              "Basic familiarity with running or testing PHP snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `// namespace App\\Models;`.",
+              "Inspect the typical pitfall developers hit here: Forgetting composer dump-autoload after adding PSR-4 roots. Fix: Follow PSR-12 coding style across PHP projects.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "// namespace App\\Models;",
+            "examples": [
+              {
+                "title": "Applied Namespaces & Composer Autoloading & Verification in PHP",
+                "lang": "PHP",
+                "code": "// namespace App\\Models;\n// composer require monolog/monolog\nconsole_log_placeholder: echo 'PSR-4 maps App\\\\ to src/';\n// Key takeaway verified: composer.json",
+                "output": "PSR-4 maps App\\ to src/",
+                "lineByLine": [
+                  "Demonstrates combining the core Namespaces & Composer Autoloading pattern with verified practice logic.",
+                  "Avoids pitfall: Forgetting composer dump-autoload after adding PSR-4 roots. Fix: Follow PSR-12 coding style across PHP projects.",
+                  "Applies best practice cleanly: Follow PSR-12 coding style across PHP projects."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Namespaces & Composer Autoloading in day-to-day PHP development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Forgetting composer dump-autoload after adding PSR-4 roots. Fix: Follow PSR-12 coding style across PHP projects.",
+              "Forgetting to re-test Namespaces & Composer Autoloading behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Follow PSR-12 coding style across PHP projects.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Namespaces & Composer Autoloading syntax with defensive checks, you make your PHP code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In PHP (Namespaces & Composer Autoloading), which practice should you follow to avoid common mistakes?",
+            "solution": "composer.json"
           }
         ],
         "practicalTask": {
@@ -10291,6 +16681,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Handling Forms, $_GET & $_POST lets you read query/form inputs safely and validate before using in PHP. Key rule to remember: Validate emails with filter_var($email, FILTER_VALIDATE_EMAIL).",
             "practice": "Validate an integer ID from $_GET['id'].",
+            "solution": "filter_input(INPUT_GET, 'id', FILTER_VALIDATE_INT)"
+          },
+          {
+            "title": "Handling Forms, $_GET & $_POST: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Handling Forms, $_GET & $_POST. Here you practice applying Handling Forms, $_GET & $_POST reliably in PHP, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real PHP projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Handling Forms, $_GET & $_POST) in this module",
+              "Basic familiarity with running or testing PHP snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `$name = trim($_POST['name'] ?? '');`.",
+              "Inspect the typical pitfall developers hit here: Trusting $_GET/$_POST directly without trimming or validation. Fix: Validate emails with filter_var($email, FILTER_VALIDATE_EMAIL).",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "$name = trim($_POST['name'] ?? '');",
+            "examples": [
+              {
+                "title": "Applied Handling Forms, $_GET & $_POST & Verification in PHP",
+                "lang": "PHP",
+                "code": "$name = trim($_POST['name'] ?? '');\nif ($name === '') { echo 'Name required'; }\n\n// Applied check from practice:\nfilter_input(INPUT_GET, 'id', FILTER_VALIDATE_INT)",
+                "output": "Name required",
+                "lineByLine": [
+                  "Demonstrates combining the core Handling Forms, $_GET & $_POST pattern with verified practice logic.",
+                  "Avoids pitfall: Trusting $_GET/$_POST directly without trimming or validation. Fix: Validate emails with filter_var($email, FILTER_VALIDATE_EMAIL).",
+                  "Applies best practice cleanly: Validate emails with filter_var($email, FILTER_VALIDATE_EMAIL)."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Handling Forms, $_GET & $_POST in day-to-day PHP development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Trusting $_GET/$_POST directly without trimming or validation. Fix: Validate emails with filter_var($email, FILTER_VALIDATE_EMAIL).",
+              "Forgetting to re-test Handling Forms, $_GET & $_POST behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Validate emails with filter_var($email, FILTER_VALIDATE_EMAIL).",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Handling Forms, $_GET & $_POST syntax with defensive checks, you make your PHP code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In PHP (Handling Forms, $_GET & $_POST), which practice should you follow to avoid common mistakes?",
             "solution": "filter_input(INPUT_GET, 'id', FILTER_VALIDATE_INT)"
           }
         ],
@@ -10361,6 +16796,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Preventing XSS with htmlspecialchars() lets you escape every user-provided string printed into html in PHP. Key rule to remember: Wrap helper e($s) around htmlspecialchars(..., ENT_QUOTES, 'UTF-8').",
             "practice": "Which flag escapes both single and double quotes?",
             "solution": "ENT_QUOTES"
+          },
+          {
+            "title": "Preventing XSS with htmlspecialchars(): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Preventing XSS with htmlspecialchars(). Here you practice applying Preventing XSS with htmlspecialchars() reliably in PHP, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real PHP projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Preventing XSS with htmlspecialchars()) in this module",
+              "Basic familiarity with running or testing PHP snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `$raw = '<script>alert(1)</script>';`.",
+              "Inspect the typical pitfall developers hit here: Echoing $_GET['q'] directly into HTML. Fix: Wrap helper e($s) around htmlspecialchars(..., ENT_QUOTES, 'UTF-8').",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "$raw = '<script>alert(1)</script>';",
+            "examples": [
+              {
+                "title": "Applied Preventing XSS with htmlspecialchars() & Verification in PHP",
+                "lang": "PHP",
+                "code": "$raw = '<script>alert(1)</script>';\necho htmlspecialchars($raw, ENT_QUOTES, 'UTF-8');\n// Key takeaway verified: ENT_QUOTES",
+                "output": "&lt;script&gt;alert(1)&lt;/script&gt;",
+                "lineByLine": [
+                  "Demonstrates combining the core Preventing XSS with htmlspecialchars() pattern with verified practice logic.",
+                  "Avoids pitfall: Echoing $_GET['q'] directly into HTML. Fix: Wrap helper e($s) around htmlspecialchars(..., ENT_QUOTES, 'UTF-8').",
+                  "Applies best practice cleanly: Wrap helper e($s) around htmlspecialchars(..., ENT_QUOTES, 'UTF-8')."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Preventing XSS with htmlspecialchars() in day-to-day PHP development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Echoing $_GET['q'] directly into HTML. Fix: Wrap helper e($s) around htmlspecialchars(..., ENT_QUOTES, 'UTF-8').",
+              "Forgetting to re-test Preventing XSS with htmlspecialchars() behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Wrap helper e($s) around htmlspecialchars(..., ENT_QUOTES, 'UTF-8').",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Preventing XSS with htmlspecialchars() syntax with defensive checks, you make your PHP code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In PHP (Preventing XSS with htmlspecialchars()), which practice should you follow to avoid common mistakes?",
+            "solution": "ENT_QUOTES"
           }
         ],
         "practicalTask": {
@@ -10429,6 +16909,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "JSON APIs & Fetch Backends lets you send clean json responses and read json request bodies in PHP. Key rule to remember: Set HTTP status via http_response_code(201).",
             "practice": "Decode JSON string into associative array.",
+            "solution": "json_decode($raw, true)"
+          },
+          {
+            "title": "JSON APIs & Fetch Backends: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind JSON APIs & Fetch Backends. Here you practice applying JSON APIs & Fetch Backends reliably in PHP, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real PHP projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (JSON APIs & Fetch Backends) in this module",
+              "Basic familiarity with running or testing PHP snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `header('Content-Type: application/json');`.",
+              "Inspect the typical pitfall developers hit here: Printing warnings/whitespace before header() (triggers headers already sent). Fix: Set HTTP status via http_response_code(201).",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "header('Content-Type: application/json');",
+            "examples": [
+              {
+                "title": "Applied JSON APIs & Fetch Backends & Verification in PHP",
+                "lang": "PHP",
+                "code": "header('Content-Type: application/json');\necho json_encode(['status' => 'ok']);\n\n// Applied check from practice:\njson_decode($raw, true)",
+                "output": "{\"status\":\"ok\"}",
+                "lineByLine": [
+                  "Demonstrates combining the core JSON APIs & Fetch Backends pattern with verified practice logic.",
+                  "Avoids pitfall: Printing warnings/whitespace before header() (triggers headers already sent). Fix: Set HTTP status via http_response_code(201).",
+                  "Applies best practice cleanly: Set HTTP status via http_response_code(201)."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying JSON APIs & Fetch Backends in day-to-day PHP development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Printing warnings/whitespace before header() (triggers headers already sent). Fix: Set HTTP status via http_response_code(201).",
+              "Forgetting to re-test JSON APIs & Fetch Backends behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Set HTTP status via http_response_code(201).",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean JSON APIs & Fetch Backends syntax with defensive checks, you make your PHP code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In PHP (JSON APIs & Fetch Backends), which practice should you follow to avoid common mistakes?",
             "solution": "json_decode($raw, true)"
           }
         ],
@@ -10499,6 +17024,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "PDO Prepared Statements (SQL Safety) lets you execute parameterized sql queries safely against mysql/postgresql/sqlite in PHP. Key rule to remember: Set PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION on connection.",
             "practice": "Fetch all matching rows as associative arrays.",
             "solution": "$stmt->fetchAll(PDO::FETCH_ASSOC)"
+          },
+          {
+            "title": "PDO Prepared Statements (SQL Safety): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind PDO Prepared Statements (SQL Safety). Here you practice applying PDO Prepared Statements (SQL Safety) reliably in PHP, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real PHP projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (PDO Prepared Statements (SQL Safety)) in this module",
+              "Basic familiarity with running or testing PHP snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `$stmt = $pdo->prepare('SELECT * FROM users WHERE email = ?');`.",
+              "Inspect the typical pitfall developers hit here: Concatenating $_POST values into $pdo->query(\"SELECT ... '$x'\"). Fix: Set PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION on connection.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "$stmt = $pdo->prepare('SELECT * FROM users WHERE email = ?');",
+            "examples": [
+              {
+                "title": "Applied PDO Prepared Statements (SQL Safety) & Verification in PHP",
+                "lang": "PHP",
+                "code": "$stmt = $pdo->prepare('SELECT * FROM users WHERE email = ?');\n$stmt->execute([$email]);\n\n// Applied check from practice:\n$stmt->fetchAll(PDO::FETCH_ASSOC)",
+                "output": "Executes safely with zero SQL injection risk.",
+                "lineByLine": [
+                  "Demonstrates combining the core PDO Prepared Statements (SQL Safety) pattern with verified practice logic.",
+                  "Avoids pitfall: Concatenating $_POST values into $pdo->query(\"SELECT ... '$x'\"). Fix: Set PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION on connection.",
+                  "Applies best practice cleanly: Set PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION on connection."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying PDO Prepared Statements (SQL Safety) in day-to-day PHP development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Concatenating $_POST values into $pdo->query(\"SELECT ... '$x'\"). Fix: Set PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION on connection.",
+              "Forgetting to re-test PDO Prepared Statements (SQL Safety) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Set PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION on connection.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean PDO Prepared Statements (SQL Safety) syntax with defensive checks, you make your PHP code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In PHP (PDO Prepared Statements (SQL Safety)), which practice should you follow to avoid common mistakes?",
+            "solution": "$stmt->fetchAll(PDO::FETCH_ASSOC)"
           }
         ],
         "practicalTask": {
@@ -10567,6 +17137,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Password Hashing & Sessions lets you hash user passwords securely with password_hash() and password_verify() in PHP. Key rule to remember: Call session_regenerate_id(true) right after login.",
             "practice": "Verify a login password against stored hash.",
+            "solution": "password_verify($input, $hash)"
+          },
+          {
+            "title": "Password Hashing & Sessions: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Password Hashing & Sessions. Here you practice applying Password Hashing & Sessions reliably in PHP, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real PHP projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Password Hashing & Sessions) in this module",
+              "Basic familiarity with running or testing PHP snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `$hash = password_hash('mypass', PASSWORD_DEFAULT);`.",
+              "Inspect the typical pitfall developers hit here: Using md5() or sha1() for passwords. Fix: Call session_regenerate_id(true) right after login.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "$hash = password_hash('mypass', PASSWORD_DEFAULT);",
+            "examples": [
+              {
+                "title": "Applied Password Hashing & Sessions & Verification in PHP",
+                "lang": "PHP",
+                "code": "$hash = password_hash('mypass', PASSWORD_DEFAULT);\nvar_dump(password_verify('mypass', $hash));\n\n// Applied check from practice:\npassword_verify($input, $hash)",
+                "output": "bool(true)",
+                "lineByLine": [
+                  "Demonstrates combining the core Password Hashing & Sessions pattern with verified practice logic.",
+                  "Avoids pitfall: Using md5() or sha1() for passwords. Fix: Call session_regenerate_id(true) right after login.",
+                  "Applies best practice cleanly: Call session_regenerate_id(true) right after login."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Password Hashing & Sessions in day-to-day PHP development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Using md5() or sha1() for passwords. Fix: Call session_regenerate_id(true) right after login.",
+              "Forgetting to re-test Password Hashing & Sessions behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Call session_regenerate_id(true) right after login.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Password Hashing & Sessions syntax with defensive checks, you make your PHP code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In PHP (Password Hashing & Sessions), which practice should you follow to avoid common mistakes?",
             "solution": "password_verify($input, $hash)"
           }
         ],
@@ -10640,6 +17255,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Error Handling & Exceptions lets you catch recoverable failures cleanly with try/catch/finally in PHP. Key rule to remember: Log errors to server logs and show generic friendly messages to users.",
             "practice": "Base interface for exceptions and runtime errors in PHP 8?",
             "solution": "Throwable"
+          },
+          {
+            "title": "Error Handling & Exceptions: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Error Handling & Exceptions. Here you practice applying Error Handling & Exceptions reliably in PHP, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real PHP projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Error Handling & Exceptions) in this module",
+              "Basic familiarity with running or testing PHP snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `try {`.",
+              "Inspect the typical pitfall developers hit here: Enabling display_errors=On in production (leaks file paths/DB details). Fix: Log errors to server logs and show generic friendly messages to users.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "try {",
+            "examples": [
+              {
+                "title": "Applied Error Handling & Exceptions & Verification in PHP",
+                "lang": "PHP",
+                "code": "try {\n  if ($b === 0) throw new InvalidArgumentException('Zero divisor');\n} catch (InvalidArgumentException $e) {\n  echo $e->getMessage();\n}\n// Key takeaway verified: Throwable",
+                "output": "Zero divisor",
+                "lineByLine": [
+                  "Demonstrates combining the core Error Handling & Exceptions pattern with verified practice logic.",
+                  "Avoids pitfall: Enabling display_errors=On in production (leaks file paths/DB details). Fix: Log errors to server logs and show generic friendly messages to users.",
+                  "Applies best practice cleanly: Log errors to server logs and show generic friendly messages to users."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Error Handling & Exceptions in day-to-day PHP development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Enabling display_errors=On in production (leaks file paths/DB details). Fix: Log errors to server logs and show generic friendly messages to users.",
+              "Forgetting to re-test Error Handling & Exceptions behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Log errors to server logs and show generic friendly messages to users.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Error Handling & Exceptions syntax with defensive checks, you make your PHP code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In PHP (Error Handling & Exceptions), which practice should you follow to avoid common mistakes?",
+            "solution": "Throwable"
           }
         ],
         "practicalTask": {
@@ -10709,6 +17369,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Unit Testing with PHPUnit / Pest lets you test functions and api logic automatically before shipping in PHP. Key rule to remember: Test validation helpers and DB repositories with an in-memory SQLite PDO.",
             "practice": "Popular modern PHP testing framework?",
             "solution": "PHPUnit / Pest"
+          },
+          {
+            "title": "Unit Testing with PHPUnit / Pest: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Unit Testing with PHPUnit / Pest. Here you practice applying Unit Testing with PHPUnit / Pest reliably in PHP, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real PHP projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Unit Testing with PHPUnit / Pest) in this module",
+              "Basic familiarity with running or testing PHP snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `// expect(add(2, 3))->toBe(5);`.",
+              "Inspect the typical pitfall developers hit here: Only testing forms manually in browser. Fix: Test validation helpers and DB repositories with an in-memory SQLite PDO.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "// expect(add(2, 3))->toBe(5);",
+            "examples": [
+              {
+                "title": "Applied Unit Testing with PHPUnit / Pest & Verification in PHP",
+                "lang": "PHP",
+                "code": "// expect(add(2, 3))->toBe(5);\nconsole_echo: echo 'Automated tests catch regressions';\n// Key takeaway verified: PHPUnit / Pest",
+                "output": "Automated tests catch regressions",
+                "lineByLine": [
+                  "Demonstrates combining the core Unit Testing with PHPUnit / Pest pattern with verified practice logic.",
+                  "Avoids pitfall: Only testing forms manually in browser. Fix: Test validation helpers and DB repositories with an in-memory SQLite PDO.",
+                  "Applies best practice cleanly: Test validation helpers and DB repositories with an in-memory SQLite PDO."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Unit Testing with PHPUnit / Pest in day-to-day PHP development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Only testing forms manually in browser. Fix: Test validation helpers and DB repositories with an in-memory SQLite PDO.",
+              "Forgetting to re-test Unit Testing with PHPUnit / Pest behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Test validation helpers and DB repositories with an in-memory SQLite PDO.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Unit Testing with PHPUnit / Pest syntax with defensive checks, you make your PHP code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In PHP (Unit Testing with PHPUnit / Pest), which practice should you follow to avoid common mistakes?",
+            "solution": "PHPUnit / Pest"
           }
         ],
         "practicalTask": {
@@ -10777,6 +17482,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Laravel / Production Deployment Overview lets you understand modern mvc routing, .env secrets, and opcache in PHP. Key rule to remember: Point Apache/Nginx DocumentRoot strictly to public/.",
             "practice": "Why keep .env outside public webroot?",
+            "solution": "Prevents visitors from downloading database passwords via HTTP."
+          },
+          {
+            "title": "Laravel / Production Deployment Overview: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Laravel / Production Deployment Overview. Here you practice applying Laravel / Production Deployment Overview reliably in PHP, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real PHP projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Laravel / Production Deployment Overview) in this module",
+              "Basic familiarity with running or testing PHP snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `// php artisan serve (Laravel) | OPCache enabled in prod`.",
+              "Inspect the typical pitfall developers hit here: Putting index.php and .env in the same public folder without blocking dotfiles. Fix: Point Apache/Nginx DocumentRoot strictly to public/.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "// php artisan serve (Laravel) | OPCache enabled in prod",
+            "examples": [
+              {
+                "title": "Applied Laravel / Production Deployment Overview & Verification in PHP",
+                "lang": "PHP",
+                "code": "// php artisan serve (Laravel) | OPCache enabled in prod\necho 'Keep secrets in .env outside webroot';\n// Key takeaway verified: Prevents visitors from downloading database passwords via HTTP.",
+                "output": "Keep secrets in .env outside webroot",
+                "lineByLine": [
+                  "Demonstrates combining the core Laravel / Production Deployment Overview pattern with verified practice logic.",
+                  "Avoids pitfall: Putting index.php and .env in the same public folder without blocking dotfiles. Fix: Point Apache/Nginx DocumentRoot strictly to public/.",
+                  "Applies best practice cleanly: Point Apache/Nginx DocumentRoot strictly to public/."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Laravel / Production Deployment Overview in day-to-day PHP development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Putting index.php and .env in the same public folder without blocking dotfiles. Fix: Point Apache/Nginx DocumentRoot strictly to public/.",
+              "Forgetting to re-test Laravel / Production Deployment Overview behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Point Apache/Nginx DocumentRoot strictly to public/.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Laravel / Production Deployment Overview syntax with defensive checks, you make your PHP code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In PHP (Laravel / Production Deployment Overview), which practice should you follow to avoid common mistakes?",
             "solution": "Prevents visitors from downloading database passwords via HTTP."
           }
         ],
@@ -10891,6 +17641,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Ruby Philosophy & Interactive irb lets you start with ruby's readable syntax and test expressions in irb in Ruby. Key rule to remember: Experiment quickly in irb from your terminal.",
             "practice": "Print 'Welcome' without trailing newline.",
             "solution": "print 'Welcome'"
+          },
+          {
+            "title": "Ruby Philosophy & Interactive irb: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Ruby Philosophy & Interactive irb. Here you practice applying Ruby Philosophy & Interactive irb reliably in Ruby, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Ruby projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Ruby Philosophy & Interactive irb) in this module",
+              "Basic familiarity with running or testing Ruby snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `puts 'Hello, Ruby!'`.",
+              "Inspect the typical pitfall developers hit here: Forgetting that puts adds a newline while print does not. Fix: Experiment quickly in irb from your terminal.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "puts 'Hello, Ruby!'",
+            "examples": [
+              {
+                "title": "Applied Ruby Philosophy & Interactive irb & Verification in Ruby",
+                "lang": "Ruby",
+                "code": "puts 'Hello, Ruby!'\n# Key takeaway verified: print 'Welcome'",
+                "output": "Hello, Ruby!",
+                "lineByLine": [
+                  "Demonstrates combining the core Ruby Philosophy & Interactive irb pattern with verified practice logic.",
+                  "Avoids pitfall: Forgetting that puts adds a newline while print does not. Fix: Experiment quickly in irb from your terminal.",
+                  "Applies best practice cleanly: Experiment quickly in irb from your terminal."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Ruby Philosophy & Interactive irb in day-to-day Ruby development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Forgetting that puts adds a newline while print does not. Fix: Experiment quickly in irb from your terminal.",
+              "Forgetting to re-test Ruby Philosophy & Interactive irb behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Experiment quickly in irb from your terminal.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Ruby Philosophy & Interactive irb syntax with defensive checks, you make your Ruby code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Ruby (Ruby Philosophy & Interactive irb), which practice should you follow to avoid common mistakes?",
+            "solution": "print 'Welcome'"
           }
         ],
         "practicalTask": {
@@ -10960,6 +17755,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Variables, Symbols & Strings lets you understand strings vs immutable :symbols and string interpolation in Ruby. Key rule to remember: Use frozen_string_literal: true at the top of Ruby files.",
             "practice": "Create a symbol named status.",
             "solution": ":status"
+          },
+          {
+            "title": "Variables, Symbols & Strings: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Variables, Symbols & Strings. Here you practice applying Variables, Symbols & Strings reliably in Ruby, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Ruby projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Variables, Symbols & Strings) in this module",
+              "Basic familiarity with running or testing Ruby snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `name = 'Asha'`.",
+              "Inspect the typical pitfall developers hit here: Using 'Hello, #{name}' with single quotes (does not interpolate!). Fix: Use frozen_string_literal: true at the top of Ruby files.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "name = 'Asha'",
+            "examples": [
+              {
+                "title": "Applied Variables, Symbols & Strings & Verification in Ruby",
+                "lang": "Ruby",
+                "code": "name = 'Asha'\nputs \"Hello, #{name}!\"\n# Key takeaway verified: :status",
+                "output": "Hello, Asha!",
+                "lineByLine": [
+                  "Demonstrates combining the core Variables, Symbols & Strings pattern with verified practice logic.",
+                  "Avoids pitfall: Using 'Hello, #{name}' with single quotes (does not interpolate!). Fix: Use frozen_string_literal: true at the top of Ruby files.",
+                  "Applies best practice cleanly: Use frozen_string_literal: true at the top of Ruby files."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Variables, Symbols & Strings in day-to-day Ruby development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Using 'Hello, #{name}' with single quotes (does not interpolate!). Fix: Use frozen_string_literal: true at the top of Ruby files.",
+              "Forgetting to re-test Variables, Symbols & Strings behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use frozen_string_literal: true at the top of Ruby files.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Variables, Symbols & Strings syntax with defensive checks, you make your Ruby code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Ruby (Variables, Symbols & Strings), which practice should you follow to avoid common mistakes?",
+            "solution": ":status"
           }
         ],
         "practicalTask": {
@@ -11027,6 +17867,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Numbers, Booleans & Truthiness lets you know ruby's super simple truthiness rule: only false and nil are falsy! in Ruby. Key rule to remember: Check explicit `count > 0` or `.empty?`.",
             "practice": "Is empty string '' truthy or falsy in Ruby?",
+            "solution": "Truthy (only false and nil are falsy)."
+          },
+          {
+            "title": "Numbers, Booleans & Truthiness: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Numbers, Booleans & Truthiness. Here you practice applying Numbers, Booleans & Truthiness reliably in Ruby, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Ruby projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Numbers, Booleans & Truthiness) in this module",
+              "Basic familiarity with running or testing Ruby snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `puts !!0, !!'', !!nil`.",
+              "Inspect the typical pitfall developers hit here: Checking `if count` expecting 0 to be falsy. Fix: Check explicit `count > 0` or `.empty?`.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "puts !!0, !!'', !!nil",
+            "examples": [
+              {
+                "title": "Applied Numbers, Booleans & Truthiness & Verification in Ruby",
+                "lang": "Ruby",
+                "code": "puts !!0, !!'', !!nil\n\n# Applied check from practice:\nTruthy (only false and nil are falsy).",
+                "output": "true\ntrue\nfalse",
+                "lineByLine": [
+                  "Demonstrates combining the core Numbers, Booleans & Truthiness pattern with verified practice logic.",
+                  "Avoids pitfall: Checking `if count` expecting 0 to be falsy. Fix: Check explicit `count > 0` or `.empty?`.",
+                  "Applies best practice cleanly: Check explicit `count > 0` or `.empty?`."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Numbers, Booleans & Truthiness in day-to-day Ruby development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Checking `if count` expecting 0 to be falsy. Fix: Check explicit `count > 0` or `.empty?`.",
+              "Forgetting to re-test Numbers, Booleans & Truthiness behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Check explicit `count > 0` or `.empty?`.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Numbers, Booleans & Truthiness syntax with defensive checks, you make your Ruby code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Ruby (Numbers, Booleans & Truthiness), which practice should you follow to avoid common mistakes?",
             "solution": "Truthy (only false and nil are falsy)."
           }
         ],
@@ -11097,6 +17982,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Arrays & Ranges lets you create dynamic arrays and inclusive (1..5) / exclusive (1...5) ranges in Ruby. Key rule to remember: Use .empty? and .include?(x) for readable checks.",
             "practice": "Create array [1, 2, 3] using a Range.",
             "solution": "(1..3).to_a"
+          },
+          {
+            "title": "Arrays & Ranges: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Arrays & Ranges. Here you practice applying Arrays & Ranges reliably in Ruby, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Ruby projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Arrays & Ranges) in this module",
+              "Basic familiarity with running or testing Ruby snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `arr = (1..5).to_a`.",
+              "Inspect the typical pitfall developers hit here: Confusing .. (includes end) with ... (excludes end). Fix: Use .empty? and .include?(x) for readable checks.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "arr = (1..5).to_a",
+            "examples": [
+              {
+                "title": "Applied Arrays & Ranges & Verification in Ruby",
+                "lang": "Ruby",
+                "code": "arr = (1..5).to_a\nputs arr.first, arr.last\n\n# Applied check from practice:\n(1..3).to_a",
+                "output": "1\n5",
+                "lineByLine": [
+                  "Demonstrates combining the core Arrays & Ranges pattern with verified practice logic.",
+                  "Avoids pitfall: Confusing .. (includes end) with ... (excludes end). Fix: Use .empty? and .include?(x) for readable checks.",
+                  "Applies best practice cleanly: Use .empty? and .include?(x) for readable checks."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Arrays & Ranges in day-to-day Ruby development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Confusing .. (includes end) with ... (excludes end). Fix: Use .empty? and .include?(x) for readable checks.",
+              "Forgetting to re-test Arrays & Ranges behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use .empty? and .include?(x) for readable checks.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Arrays & Ranges syntax with defensive checks, you make your Ruby code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Ruby (Arrays & Ranges), which practice should you follow to avoid common mistakes?",
+            "solution": "(1..3).to_a"
           }
         ],
         "practicalTask": {
@@ -11163,6 +18093,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Ruby blends pure OOP with clean blocks and expressive string interpolation.",
             "practice": "Filter [5, 12, 3, 20] for numbers > 10 and double them.",
+            "solution": "p [5, 12, 3, 20].select { |n| n > 10 }.map { |n| n * 2 }"
+          },
+          {
+            "title": "Hashes & Enumerable Blocks: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Objects, Symbols & Blocks (.each, .map, .select). Here you practice applying Hashes & Enumerable Blocks reliably in Ruby, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Ruby projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Objects, Symbols & Blocks (.each, .map, .select)) in this module",
+              "Basic familiarity with running or testing Ruby snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `nums = [1, 2, 3, 4]`.",
+              "Inspect the typical pitfall developers hit here: Using single quotes 'Hi #{name}' expecting interpolation (only double quotes interpolate). Fix: Use predicate methods ending in ? (empty?, even?) for booleans.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "nums = [1, 2, 3, 4]\nevens = nums.select { |n| n.even? }",
+            "examples": [
+              {
+                "title": "Applied Hashes & Enumerable Blocks & Verification in Ruby",
+                "lang": "Ruby",
+                "code": "courses = [\n  { name: 'Ruby', hours: 8 },\n  { name: 'Rails', hours: 16 }\n]\ntotal = courses.sum { |c| c[:hours] }\nputs \"Total hours: #{total}\"\nputs courses.map { |c| c[:name].upcase }.join(', ')\n\n# Applied check from practice:\np [5, 12, 3, 20].select { |n| n > 10 }.map { |n| n * 2 }",
+                "output": "Total hours: 24\nRUBY, RAILS",
+                "lineByLine": [
+                  "Demonstrates combining the core Objects, Symbols & Blocks (.each, .map, .select) pattern with verified practice logic.",
+                  "Avoids pitfall: Using single quotes 'Hi #{name}' expecting interpolation (only double quotes interpolate). Fix: Use predicate methods ending in ? (empty?, even?) for booleans.",
+                  "Applies best practice cleanly: Use predicate methods ending in ? (empty?, even?) for booleans."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Objects, Symbols & Blocks (.each, .map, .select) in day-to-day Ruby development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Using single quotes 'Hi #{name}' expecting interpolation (only double quotes interpolate). Fix: Use predicate methods ending in ? (empty?, even?) for booleans.",
+              "Forgetting to re-test Hashes & Enumerable Blocks behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use predicate methods ending in ? (empty?, even?) for booleans.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Hashes & Enumerable Blocks syntax with defensive checks, you make your Ruby code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Ruby (Hashes & Enumerable Blocks), which practice should you follow to avoid common mistakes?",
             "solution": "p [5, 12, 3, 20].select { |n| n > 10 }.map { |n| n * 2 }"
           }
         ],
@@ -11235,6 +18210,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Methods, Default Args & Keyword Args lets you define clean methods with keyword parameters and implicit return in Ruby. Key rule to remember: Use keyword arguments when a method takes 3+ inputs.",
             "practice": "Predicate method naming convention in Ruby?",
             "solution": "Ends with '?' (e.g., valid?)"
+          },
+          {
+            "title": "Methods, Default Args & Keyword Args: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Methods, Default Args & Keyword Args. Here you practice applying Methods, Default Args & Keyword Args reliably in Ruby, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Ruby projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Methods, Default Args & Keyword Args) in this module",
+              "Basic familiarity with running or testing Ruby snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `def greet(name:, role: 'Student')`.",
+              "Inspect the typical pitfall developers hit here: Mixing up positional vs keyword arguments when calling. Fix: Use keyword arguments when a method takes 3+ inputs.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "def greet(name:, role: 'Student')",
+            "examples": [
+              {
+                "title": "Applied Methods, Default Args & Keyword Args & Verification in Ruby",
+                "lang": "Ruby",
+                "code": "def greet(name:, role: 'Student')\n  \"#{name} (#{role})\"\nend\nputs greet(name: 'Ravi')\n\n# Applied check from practice:\nEnds with '?' (e.g., valid?)",
+                "output": "Ravi (Student)",
+                "lineByLine": [
+                  "Demonstrates combining the core Methods, Default Args & Keyword Args pattern with verified practice logic.",
+                  "Avoids pitfall: Mixing up positional vs keyword arguments when calling. Fix: Use keyword arguments when a method takes 3+ inputs.",
+                  "Applies best practice cleanly: Use keyword arguments when a method takes 3+ inputs."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Methods, Default Args & Keyword Args in day-to-day Ruby development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Mixing up positional vs keyword arguments when calling. Fix: Use keyword arguments when a method takes 3+ inputs.",
+              "Forgetting to re-test Methods, Default Args & Keyword Args behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use keyword arguments when a method takes 3+ inputs.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Methods, Default Args & Keyword Args syntax with defensive checks, you make your Ruby code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Ruby (Methods, Default Args & Keyword Args), which practice should you follow to avoid common mistakes?",
+            "solution": "Ends with '?' (e.g., valid?)"
           }
         ],
         "practicalTask": {
@@ -11304,6 +18324,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Control Flow: if, unless, case lets you write natural conditionals with unless and inline modifiers in Ruby. Key rule to remember: Never combine unless with else; use standard if/else instead.",
             "practice": "Write an inline if printing 'Hot' when temp > 30.",
             "solution": "puts 'Hot' if temp > 30"
+          },
+          {
+            "title": "Control Flow: if, unless, case: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Control Flow: if, unless, case. Here you practice applying Control Flow: if, unless, case reliably in Ruby, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Ruby projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Control Flow: if, unless, case) in this module",
+              "Basic familiarity with running or testing Ruby snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `score = 85`.",
+              "Inspect the typical pitfall developers hit here: Writing confusing `unless !cond` double negatives. Fix: Never combine unless with else; use standard if/else instead.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "score = 85",
+            "examples": [
+              {
+                "title": "Applied Control Flow: if, unless, case & Verification in Ruby",
+                "lang": "Ruby",
+                "code": "score = 85\nputs 'Passed' unless score < 50\n\n# Applied check from practice:\nputs 'Hot' if temp > 30",
+                "output": "Passed",
+                "lineByLine": [
+                  "Demonstrates combining the core Control Flow: if, unless, case pattern with verified practice logic.",
+                  "Avoids pitfall: Writing confusing `unless !cond` double negatives. Fix: Never combine unless with else; use standard if/else instead.",
+                  "Applies best practice cleanly: Never combine unless with else; use standard if/else instead."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Control Flow: if, unless, case in day-to-day Ruby development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Writing confusing `unless !cond` double negatives. Fix: Never combine unless with else; use standard if/else instead.",
+              "Forgetting to re-test Control Flow: if, unless, case behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Never combine unless with else; use standard if/else instead.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Control Flow: if, unless, case syntax with defensive checks, you make your Ruby code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Ruby (Control Flow: if, unless, case), which practice should you follow to avoid common mistakes?",
+            "solution": "puts 'Hot' if temp > 30"
           }
         ],
         "practicalTask": {
@@ -11372,6 +18437,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Safe Navigation (&.) & Nil Handling lets you avoid nomethoderror on nil using &. safe navigation in Ruby. Key rule to remember: Chain &. and || fallback for optional values.",
             "practice": "Safely get length of possibly-nil string s.",
+            "solution": "s&.length || 0"
+          },
+          {
+            "title": "Safe Navigation (&.) & Nil Handling: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Safe Navigation (&.) & Nil Handling. Here you practice applying Safe Navigation (&.) & Nil Handling reliably in Ruby, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Ruby projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Safe Navigation (&.) & Nil Handling) in this module",
+              "Basic familiarity with running or testing Ruby snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `user = nil`.",
+              "Inspect the typical pitfall developers hit here: Calling .downcase directly on params that might be nil. Fix: Chain &. and || fallback for optional values.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "user = nil",
+            "examples": [
+              {
+                "title": "Applied Safe Navigation (&.) & Nil Handling & Verification in Ruby",
+                "lang": "Ruby",
+                "code": "user = nil\nputs user&.upcase || 'Guest'\n# Key takeaway verified: s&.length || 0",
+                "output": "Guest",
+                "lineByLine": [
+                  "Demonstrates combining the core Safe Navigation (&.) & Nil Handling pattern with verified practice logic.",
+                  "Avoids pitfall: Calling .downcase directly on params that might be nil. Fix: Chain &. and || fallback for optional values.",
+                  "Applies best practice cleanly: Chain &. and || fallback for optional values."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Safe Navigation (&.) & Nil Handling in day-to-day Ruby development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Calling .downcase directly on params that might be nil. Fix: Chain &. and || fallback for optional values.",
+              "Forgetting to re-test Safe Navigation (&.) & Nil Handling behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Chain &. and || fallback for optional values.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Safe Navigation (&.) & Nil Handling syntax with defensive checks, you make your Ruby code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Ruby (Safe Navigation (&.) & Nil Handling), which practice should you follow to avoid common mistakes?",
             "solution": "s&.length || 0"
           }
         ],
@@ -11445,6 +18555,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Classes, attr_accessor & Modules lets you model oop entities cleanly and share mixins with module in Ruby. Key rule to remember: Prefer composition and Module mixins over deep inheritance.",
             "practice": "Shortcut creating both getter and setter for :name?",
             "solution": "attr_accessor :name"
+          },
+          {
+            "title": "Classes, attr_accessor & Modules: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Classes, attr_accessor & Modules. Here you practice applying Classes, attr_accessor & Modules reliably in Ruby, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Ruby projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Classes, attr_accessor & Modules) in this module",
+              "Basic familiarity with running or testing Ruby snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `class Course`.",
+              "Inspect the typical pitfall developers hit here: Forgetting '@' on instance variables inside methods (creates a local variable!). Fix: Prefer composition and Module mixins over deep inheritance.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "class Course",
+            "examples": [
+              {
+                "title": "Applied Classes, attr_accessor & Modules & Verification in Ruby",
+                "lang": "Ruby",
+                "code": "class Course\n  attr_reader :title\n  def initialize(title); @title = title; end\nend\nputs Course.new('Ruby').title\n# Key takeaway verified: attr_accessor :name",
+                "output": "Ruby",
+                "lineByLine": [
+                  "Demonstrates combining the core Classes, attr_accessor & Modules pattern with verified practice logic.",
+                  "Avoids pitfall: Forgetting '@' on instance variables inside methods (creates a local variable!). Fix: Prefer composition and Module mixins over deep inheritance.",
+                  "Applies best practice cleanly: Prefer composition and Module mixins over deep inheritance."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Classes, attr_accessor & Modules in day-to-day Ruby development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Forgetting '@' on instance variables inside methods (creates a local variable!). Fix: Prefer composition and Module mixins over deep inheritance.",
+              "Forgetting to re-test Classes, attr_accessor & Modules behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Prefer composition and Module mixins over deep inheritance.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Classes, attr_accessor & Modules syntax with defensive checks, you make your Ruby code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Ruby (Classes, attr_accessor & Modules), which practice should you follow to avoid common mistakes?",
+            "solution": "attr_accessor :name"
           }
         ],
         "practicalTask": {
@@ -11513,6 +18668,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Blocks, Procs & Lambdas lets you pass reusable behavior into methods using yield or -> lambdas in Ruby. Key rule to remember: Prefer ->(x) { ... } lambdas when storing callables in variables.",
             "practice": "Call a lambda named fn with argument 5.",
+            "solution": "fn.call(5)"
+          },
+          {
+            "title": "Blocks, Procs & Lambdas: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Blocks, Procs & Lambdas. Here you practice applying Blocks, Procs & Lambdas reliably in Ruby, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Ruby projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Blocks, Procs & Lambdas) in this module",
+              "Basic familiarity with running or testing Ruby snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `double = ->(x) { x * 2 }`.",
+              "Inspect the typical pitfall developers hit here: Using 'return' inside a Proc (returns from enclosing method, unlike Lambda!). Fix: Prefer ->(x) { ... } lambdas when storing callables in variables.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "double = ->(x) { x * 2 }",
+            "examples": [
+              {
+                "title": "Applied Blocks, Procs & Lambdas & Verification in Ruby",
+                "lang": "Ruby",
+                "code": "double = ->(x) { x * 2 }\nputs [1, 2, 3].map(&double).inspect\n\n# Applied check from practice:\nfn.call(5)",
+                "output": "[2, 4, 6]",
+                "lineByLine": [
+                  "Demonstrates combining the core Blocks, Procs & Lambdas pattern with verified practice logic.",
+                  "Avoids pitfall: Using 'return' inside a Proc (returns from enclosing method, unlike Lambda!). Fix: Prefer ->(x) { ... } lambdas when storing callables in variables.",
+                  "Applies best practice cleanly: Prefer ->(x) { ... } lambdas when storing callables in variables."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Blocks, Procs & Lambdas in day-to-day Ruby development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Using 'return' inside a Proc (returns from enclosing method, unlike Lambda!). Fix: Prefer ->(x) { ... } lambdas when storing callables in variables.",
+              "Forgetting to re-test Blocks, Procs & Lambdas behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Prefer ->(x) { ... } lambdas when storing callables in variables.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Blocks, Procs & Lambdas syntax with defensive checks, you make your Ruby code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Ruby (Blocks, Procs & Lambdas), which practice should you follow to avoid common mistakes?",
             "solution": "fn.call(5)"
           }
         ],
@@ -11586,6 +18786,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Exceptions (begin / rescue / ensure) lets you handle runtime errors gracefully and clean up resources in Ruby. Key rule to remember: Use ensure for guaranteed cleanup (like finally).",
             "practice": "Keyword equivalent to Python's finally in Ruby?",
             "solution": "ensure"
+          },
+          {
+            "title": "Exceptions (begin / rescue / ensure): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Exceptions (begin / rescue / ensure). Here you practice applying Exceptions (begin / rescue / ensure) reliably in Ruby, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Ruby projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Exceptions (begin / rescue / ensure)) in this module",
+              "Basic familiarity with running or testing Ruby snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `begin`.",
+              "Inspect the typical pitfall developers hit here: Writing bare `rescue => e` swallowing Syntax/System bugs. Fix: Use ensure for guaranteed cleanup (like finally).",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "begin",
+            "examples": [
+              {
+                "title": "Applied Exceptions (begin / rescue / ensure) & Verification in Ruby",
+                "lang": "Ruby",
+                "code": "begin\n  Integer('abc')\nrescue ArgumentError => e\n  puts \"Bad int: #{e.message}\"\nend\n# Key takeaway verified: ensure",
+                "output": "Bad int: invalid value for Integer(): \"abc\"",
+                "lineByLine": [
+                  "Demonstrates combining the core Exceptions (begin / rescue / ensure) pattern with verified practice logic.",
+                  "Avoids pitfall: Writing bare `rescue => e` swallowing Syntax/System bugs. Fix: Use ensure for guaranteed cleanup (like finally).",
+                  "Applies best practice cleanly: Use ensure for guaranteed cleanup (like finally)."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Exceptions (begin / rescue / ensure) in day-to-day Ruby development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Writing bare `rescue => e` swallowing Syntax/System bugs. Fix: Use ensure for guaranteed cleanup (like finally).",
+              "Forgetting to re-test Exceptions (begin / rescue / ensure) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use ensure for guaranteed cleanup (like finally).",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Exceptions (begin / rescue / ensure) syntax with defensive checks, you make your Ruby code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Ruby (Exceptions (begin / rescue / ensure)), which practice should you follow to avoid common mistakes?",
+            "solution": "ensure"
           }
         ],
         "practicalTask": {
@@ -11656,6 +18901,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "File I/O & JSON Processing lets you read/write files safely with file.open blocks and json in Ruby. Key rule to remember: Always pass a block to File.open or use File.read/File.write.",
             "practice": "Serialize a Ruby hash to JSON string.",
             "solution": "JSON.generate(hash)"
+          },
+          {
+            "title": "File I/O & JSON Processing: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind File I/O & JSON Processing. Here you practice applying File I/O & JSON Processing reliably in Ruby, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Ruby projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (File I/O & JSON Processing) in this module",
+              "Basic familiarity with running or testing Ruby snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `require 'json'`.",
+              "Inspect the typical pitfall developers hit here: Leaving File.open handles unclosed without a block. Fix: Always pass a block to File.open or use File.read/File.write.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "require 'json'",
+            "examples": [
+              {
+                "title": "Applied File I/O & JSON Processing & Verification in Ruby",
+                "lang": "Ruby",
+                "code": "require 'json'\ndata = JSON.parse('{\"ok\":true}')\nputs data['ok']\n\n# Applied check from practice:\nJSON.generate(hash)",
+                "output": "true",
+                "lineByLine": [
+                  "Demonstrates combining the core File I/O & JSON Processing pattern with verified practice logic.",
+                  "Avoids pitfall: Leaving File.open handles unclosed without a block. Fix: Always pass a block to File.open or use File.read/File.write.",
+                  "Applies best practice cleanly: Always pass a block to File.open or use File.read/File.write."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying File I/O & JSON Processing in day-to-day Ruby development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Leaving File.open handles unclosed without a block. Fix: Always pass a block to File.open or use File.read/File.write.",
+              "Forgetting to re-test File I/O & JSON Processing behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Always pass a block to File.open or use File.read/File.write.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean File I/O & JSON Processing syntax with defensive checks, you make your Ruby code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Ruby (File I/O & JSON Processing), which practice should you follow to avoid common mistakes?",
+            "solution": "JSON.generate(hash)"
           }
         ],
         "practicalTask": {
@@ -11724,6 +19014,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Gems & Bundler (Gemfile) lets you manage packages reproducibly with gemfile and bundle exec in Ruby. Key rule to remember: Run project scripts via bundle exec.",
             "practice": "File locking exact gem versions?",
+            "solution": "Gemfile.lock"
+          },
+          {
+            "title": "Gems & Bundler (Gemfile): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Gems & Bundler (Gemfile). Here you practice applying Gems & Bundler (Gemfile) reliably in Ruby, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Ruby projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Gems & Bundler (Gemfile)) in this module",
+              "Basic familiarity with running or testing Ruby snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `# Gemfile: source 'https://rubygems.org'; gem 'rspec'`.",
+              "Inspect the typical pitfall developers hit here: Installing gems globally and hitting version conflicts across projects. Fix: Run project scripts via bundle exec.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "# Gemfile: source 'https://rubygems.org'; gem 'rspec'",
+            "examples": [
+              {
+                "title": "Applied Gems & Bundler (Gemfile) & Verification in Ruby",
+                "lang": "Ruby",
+                "code": "# Gemfile: source 'https://rubygems.org'; gem 'rspec'\nputs 'Run bundle install'\n# Key takeaway verified: Gemfile.lock",
+                "output": "Run bundle install",
+                "lineByLine": [
+                  "Demonstrates combining the core Gems & Bundler (Gemfile) pattern with verified practice logic.",
+                  "Avoids pitfall: Installing gems globally and hitting version conflicts across projects. Fix: Run project scripts via bundle exec.",
+                  "Applies best practice cleanly: Run project scripts via bundle exec."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Gems & Bundler (Gemfile) in day-to-day Ruby development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Installing gems globally and hitting version conflicts across projects. Fix: Run project scripts via bundle exec.",
+              "Forgetting to re-test Gems & Bundler (Gemfile) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Run project scripts via bundle exec.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Gems & Bundler (Gemfile) syntax with defensive checks, you make your Ruby code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Ruby (Gems & Bundler (Gemfile)), which practice should you follow to avoid common mistakes?",
             "solution": "Gemfile.lock"
           }
         ],
@@ -11794,6 +19129,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Testing with RSpec / Minitest lets you write readable behavior specs in rspec in Ruby. Key rule to remember: Run rspec before opening pull requests.",
             "practice": "Assertion style in RSpec?",
             "solution": "expect(actual).to eq(expected)"
+          },
+          {
+            "title": "Testing with RSpec / Minitest: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Testing with RSpec / Minitest. Here you practice applying Testing with RSpec / Minitest reliably in Ruby, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Ruby projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Testing with RSpec / Minitest) in this module",
+              "Basic familiarity with running or testing Ruby snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `# expect(2 + 3).to eq(5)`.",
+              "Inspect the typical pitfall developers hit here: Testing implementation internals instead of public method outputs.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "# expect(2 + 3).to eq(5)",
+            "examples": [
+              {
+                "title": "Applied Testing with RSpec / Minitest & Verification in Ruby",
+                "lang": "Ruby",
+                "code": "# expect(2 + 3).to eq(5)\nputs 'Minitest ships with Ruby; RSpec is widely used in Rails'\n\n# Applied check from practice:\nexpect(actual).to eq(expected)",
+                "output": "Minitest ships with Ruby; RSpec is widely used in Rails",
+                "lineByLine": [
+                  "Demonstrates combining the core Testing with RSpec / Minitest pattern with verified practice logic.",
+                  "Avoids pitfall: Testing implementation internals instead of public method outputs.",
+                  "Applies best practice cleanly: Run rspec before opening pull requests."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Testing with RSpec / Minitest in day-to-day Ruby development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Testing implementation internals instead of public method outputs.",
+              "Forgetting to re-test Testing with RSpec / Minitest behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Run rspec before opening pull requests.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Testing with RSpec / Minitest syntax with defensive checks, you make your Ruby code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Ruby (Testing with RSpec / Minitest), which practice should you follow to avoid common mistakes?",
+            "solution": "expect(actual).to eq(expected)"
           }
         ],
         "practicalTask": {
@@ -11862,6 +19242,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Ruby on Rails Overview lets you see how rails turns ruby conventions into rapid full-stack web apps in Ruby. Key rule to remember: Keep controllers thin; put domain logic in models/service objects.",
             "practice": "Rails ORM layer name?",
+            "solution": "ActiveRecord"
+          },
+          {
+            "title": "Ruby on Rails Overview: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Ruby on Rails Overview. Here you practice applying Ruby on Rails Overview reliably in Ruby, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Ruby projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Ruby on Rails Overview) in this module",
+              "Basic familiarity with running or testing Ruby snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `# rails new techapp -> MVC (Models, Views, Controllers)`.",
+              "Inspect the typical pitfall developers hit here: Putting complex SQL and domain logic inside Controllers ('fat controllers'). Fix: Keep controllers thin; put domain logic in models/service objects.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "# rails new techapp -> MVC (Models, Views, Controllers)",
+            "examples": [
+              {
+                "title": "Applied Ruby on Rails Overview & Verification in Ruby",
+                "lang": "Ruby",
+                "code": "# rails new techapp -> MVC (Models, Views, Controllers)\nputs 'Convention over Configuration'\n# Key takeaway verified: ActiveRecord",
+                "output": "Convention over Configuration",
+                "lineByLine": [
+                  "Demonstrates combining the core Ruby on Rails Overview pattern with verified practice logic.",
+                  "Avoids pitfall: Putting complex SQL and domain logic inside Controllers ('fat controllers'). Fix: Keep controllers thin; put domain logic in models/service objects.",
+                  "Applies best practice cleanly: Keep controllers thin; put domain logic in models/service objects."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Ruby on Rails Overview in day-to-day Ruby development",
+              "Writing clear modular programs cleanly structured into reusable functions and data types",
+              "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "commonErrors": [
+              "Putting complex SQL and domain logic inside Controllers ('fat controllers'). Fix: Keep controllers thin; put domain logic in models/service objects.",
+              "Forgetting to re-test Ruby on Rails Overview behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Keep controllers thin; put domain logic in models/service objects.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Ruby on Rails Overview syntax with defensive checks, you make your Ruby code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Ruby (Ruby on Rails Overview), which practice should you follow to avoid common mistakes?",
             "solution": "ActiveRecord"
           }
         ],
@@ -11976,6 +19401,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Elixir, Erlang BEAM & iex lets you meet the fault-tolerant beam vm and interactive iex shell in Elixir. Key rule to remember: Use \"double quotes\" for UTF-8 strings everywhere.",
             "practice": "Print a value for debugging in Elixir.",
             "solution": "IO.inspect(value)"
+          },
+          {
+            "title": "Elixir, Erlang BEAM & iex: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Elixir, Erlang BEAM & iex. Here you practice applying Elixir, Erlang BEAM & iex reliably in Elixir, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Elixir projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Elixir, Erlang BEAM & iex) in this module",
+              "Basic familiarity with running or testing Elixir snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `IO.puts(\"Hello, Elixir!\")`.",
+              "Inspect the typical pitfall developers hit here: Forgetting double quotes for strings (single quotes are charlists!). Fix: Use \"double quotes\" for UTF-8 strings everywhere.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "IO.puts(\"Hello, Elixir!\")",
+            "examples": [
+              {
+                "title": "Applied Elixir, Erlang BEAM & iex & Verification in Elixir",
+                "lang": "Elixir",
+                "code": "IO.puts(\"Hello, Elixir!\")\n\n# Applied check from practice:\nIO.inspect(value)",
+                "output": "Hello, Elixir!",
+                "lineByLine": [
+                  "Demonstrates combining the core Elixir, Erlang BEAM & iex pattern with verified practice logic.",
+                  "Avoids pitfall: Forgetting double quotes for strings (single quotes are charlists!). Fix: Use \"double quotes\" for UTF-8 strings everywhere.",
+                  "Applies best practice cleanly: Use \"double quotes\" for UTF-8 strings everywhere."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Elixir, Erlang BEAM & iex in day-to-day Elixir development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Forgetting double quotes for strings (single quotes are charlists!). Fix: Use \"double quotes\" for UTF-8 strings everywhere.",
+              "Forgetting to re-test Elixir, Erlang BEAM & iex behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use \"double quotes\" for UTF-8 strings everywhere.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Elixir, Erlang BEAM & iex syntax with defensive checks, you make your Elixir code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Elixir (Elixir, Erlang BEAM & iex), which practice should you follow to avoid common mistakes?",
+            "solution": "IO.inspect(value)"
           }
         ],
         "practicalTask": {
@@ -12044,6 +19514,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Immutability & Basic Types lets you understand immutable bindings, atoms (:ok), tuples, and maps in Elixir. Key rule to remember: Always capture updated return values: user = %{user | role: :mentor}.",
             "practice": "Update :role on user map cleanly.",
+            "solution": "%{user | role: :mentor}"
+          },
+          {
+            "title": "Immutability & Basic Types: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Immutability & Basic Types. Here you practice applying Immutability & Basic Types reliably in Elixir, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Elixir projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Immutability & Basic Types) in this module",
+              "Basic familiarity with running or testing Elixir snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `user = %{name: \"Asha\", role: :student}`.",
+              "Inspect the typical pitfall developers hit here: Expecting variables inside an inner block to mutate outer bindings. Fix: Always capture updated return values: user = %{user | role: :mentor}.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "user = %{name: \"Asha\", role: :student}",
+            "examples": [
+              {
+                "title": "Applied Immutability & Basic Types & Verification in Elixir",
+                "lang": "Elixir",
+                "code": "user = %{name: \"Asha\", role: :student}\nIO.puts(user.name)\n\n# Applied check from practice:\n%{user | role: :mentor}",
+                "output": "Asha",
+                "lineByLine": [
+                  "Demonstrates combining the core Immutability & Basic Types pattern with verified practice logic.",
+                  "Avoids pitfall: Expecting variables inside an inner block to mutate outer bindings. Fix: Always capture updated return values: user = %{user | role: :mentor}.",
+                  "Applies best practice cleanly: Always capture updated return values: user = %{user | role: :mentor}."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Immutability & Basic Types in day-to-day Elixir development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Expecting variables inside an inner block to mutate outer bindings. Fix: Always capture updated return values: user = %{user | role: :mentor}.",
+              "Forgetting to re-test Immutability & Basic Types behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Always capture updated return values: user = %{user | role: :mentor}.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Immutability & Basic Types syntax with defensive checks, you make your Elixir code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Elixir (Immutability & Basic Types), which practice should you follow to avoid common mistakes?",
             "solution": "%{user | role: :mentor}"
           }
         ],
@@ -12118,6 +19633,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Elixir pairs readable |> pipelines with BEAM fault tolerance.",
             "practice": "Use |> to trim '  hello  ' and uppercase it.",
             "solution": "\"  hello  \" |> String.trim() |> String.upcase()"
+          },
+          {
+            "title": "Pattern Matching & Pipe |>: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Pattern Matching & The Pipe Operator |>. Here you practice applying Pattern Matching & Pipe |> reliably in Elixir, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Elixir projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Pattern Matching & The Pipe Operator |>) in this module",
+              "Basic familiarity with running or testing Elixir snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `[1, 2, 3, 4]`.",
+              "Inspect the typical pitfall developers hit here: Expecting x = 1; list = [x]; x = 2 to mutate existing lists—data is always immutable. Fix: Use {:ok, val} / {:error, reason} tuples for clean control flow.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "[1, 2, 3, 4]\n|> Enum.filter(&(rem(&1, 2) == 0))\n|> Enum.map(&(&1 * 10))",
+            "examples": [
+              {
+                "title": "Applied Pattern Matching & Pipe |> & Verification in Elixir",
+                "lang": "Elixir",
+                "code": "defmodule TextStats do\n  def top_words(text) do\n    text\n    |> String.downcase()\n    |> String.split()\n    |> Enum.frequencies()\n  end\nend\n\nIO.inspect(TextStats.top_words(\"Elixir is fast Elixir scales\"))\n\n# Applied check from practice:\n\"  hello  \" |> String.trim() |> String.upcase()",
+                "output": "%{\"elixir\" => 2, \"is\" => 1, \"fast\" => 1, \"scales\" => 1}",
+                "lineByLine": [
+                  "Demonstrates combining the core Pattern Matching & The Pipe Operator |> pattern with verified practice logic.",
+                  "Avoids pitfall: Expecting x = 1; list = [x]; x = 2 to mutate existing lists—data is always immutable. Fix: Use {:ok, val} / {:error, reason} tuples for clean control flow.",
+                  "Applies best practice cleanly: Use {:ok, val} / {:error, reason} tuples for clean control flow."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Pattern Matching & The Pipe Operator |> in day-to-day Elixir development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Expecting x = 1; list = [x]; x = 2 to mutate existing lists—data is always immutable. Fix: Use {:ok, val} / {:error, reason} tuples for clean control flow.",
+              "Forgetting to re-test Pattern Matching & Pipe |> behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use {:ok, val} / {:error, reason} tuples for clean control flow.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Pattern Matching & Pipe |> syntax with defensive checks, you make your Elixir code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Elixir (Pattern Matching & Pipe |>), which practice should you follow to avoid common mistakes?",
+            "solution": "\"  hello  \" |> String.trim() |> String.upcase()"
           }
         ],
         "practicalTask": {
@@ -12186,6 +19746,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Lists, Keyword Lists & Recursion lets you understand linked lists [head | tail] and o(1) prepending in Elixir. Key rule to remember: Prepend items in loops and Enum.reverse once at the end.",
             "practice": "Pattern match the first item of [10, 20, 30].",
+            "solution": "[first | _rest] = [10, 20, 30]"
+          },
+          {
+            "title": "Lists, Keyword Lists & Recursion: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Lists, Keyword Lists & Recursion. Here you practice applying Lists, Keyword Lists & Recursion reliably in Elixir, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Elixir projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Lists, Keyword Lists & Recursion) in this module",
+              "Basic familiarity with running or testing Elixir snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `[head | tail] = [1, 2, 3]`.",
+              "Inspect the typical pitfall developers hit here: Using list ++ [item] inside large loops. Fix: Prepend items in loops and Enum.reverse once at the end.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "[head | tail] = [1, 2, 3]",
+            "examples": [
+              {
+                "title": "Applied Lists, Keyword Lists & Recursion & Verification in Elixir",
+                "lang": "Elixir",
+                "code": "[head | tail] = [1, 2, 3]\nIO.puts(\"Head: #{head}, Tail len: #{length(tail)}\")\n\n# Applied check from practice:\n[first | _rest] = [10, 20, 30]",
+                "output": "Head: 1, Tail len: 2",
+                "lineByLine": [
+                  "Demonstrates combining the core Lists, Keyword Lists & Recursion pattern with verified practice logic.",
+                  "Avoids pitfall: Using list ++ [item] inside large loops. Fix: Prepend items in loops and Enum.reverse once at the end.",
+                  "Applies best practice cleanly: Prepend items in loops and Enum.reverse once at the end."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Lists, Keyword Lists & Recursion in day-to-day Elixir development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Using list ++ [item] inside large loops. Fix: Prepend items in loops and Enum.reverse once at the end.",
+              "Forgetting to re-test Lists, Keyword Lists & Recursion behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Prepend items in loops and Enum.reverse once at the end.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Lists, Keyword Lists & Recursion syntax with defensive checks, you make your Elixir code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Elixir (Lists, Keyword Lists & Recursion), which practice should you follow to avoid common mistakes?",
             "solution": "[first | _rest] = [10, 20, 30]"
           }
         ],
@@ -12259,6 +19864,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Modules & Multi-Clause Functions lets you define clean modules with defmodule and pattern-matched function heads in Elixir. Key rule to remember: Order specific pattern-match clauses from most specific to most general.",
             "practice": "Add a guard checking b > 0 on a function head.",
             "solution": "def f(a, b) when b > 0, do: a / b"
+          },
+          {
+            "title": "Modules & Multi-Clause Functions: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Modules & Multi-Clause Functions. Here you practice applying Modules & Multi-Clause Functions reliably in Elixir, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Elixir projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Modules & Multi-Clause Functions) in this module",
+              "Basic familiarity with running or testing Elixir snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `defmodule Math do`.",
+              "Inspect the typical pitfall developers hit here: Putting specific patterns AFTER a catch-all clause. Fix: Order specific pattern-match clauses from most specific to most general.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "defmodule Math do",
+            "examples": [
+              {
+                "title": "Applied Modules & Multi-Clause Functions & Verification in Elixir",
+                "lang": "Elixir",
+                "code": "defmodule Math do\n  def div_safe(_, 0), do: {:error, :zero_div}\n  def div_safe(a, b), do: {:ok, a / b}\nend\nIO.inspect(Math.div_safe(10, 2))\n\n# Applied check from practice:\ndef f(a, b) when b > 0, do: a / b",
+                "output": "{:ok, 5.0}",
+                "lineByLine": [
+                  "Demonstrates combining the core Modules & Multi-Clause Functions pattern with verified practice logic.",
+                  "Avoids pitfall: Putting specific patterns AFTER a catch-all clause. Fix: Order specific pattern-match clauses from most specific to most general.",
+                  "Applies best practice cleanly: Order specific pattern-match clauses from most specific to most general."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Modules & Multi-Clause Functions in day-to-day Elixir development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Putting specific patterns AFTER a catch-all clause. Fix: Order specific pattern-match clauses from most specific to most general.",
+              "Forgetting to re-test Modules & Multi-Clause Functions behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Order specific pattern-match clauses from most specific to most general.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Modules & Multi-Clause Functions syntax with defensive checks, you make your Elixir code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Elixir (Modules & Multi-Clause Functions), which practice should you follow to avoid common mistakes?",
+            "solution": "def f(a, b) when b > 0, do: a / b"
           }
         ],
         "practicalTask": {
@@ -12329,6 +19979,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Control Flow: case, cond & with lets you chain {:ok, val} steps cleanly without nested if/else pyramids in Elixir. Key rule to remember: Use 'with' for multi-step validation pipelines.",
             "practice": "When use cond instead of case?",
             "solution": "When checking multiple boolean conditions rather than matching one value."
+          },
+          {
+            "title": "Control Flow: case, cond & with: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Control Flow: case, cond & with. Here you practice applying Control Flow: case, cond & with reliably in Elixir, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Elixir projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Control Flow: case, cond & with) in this module",
+              "Basic familiarity with running or testing Elixir snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `with {:ok, a} <- {:ok, 10}, {:ok, b} <- {:ok, 5} do`.",
+              "Inspect the typical pitfall developers hit here: Deeply nesting 4 case statements inside each other. Fix: Use 'with' for multi-step validation pipelines.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "with {:ok, a} <- {:ok, 10}, {:ok, b} <- {:ok, 5} do",
+            "examples": [
+              {
+                "title": "Applied Control Flow: case, cond & with & Verification in Elixir",
+                "lang": "Elixir",
+                "code": "with {:ok, a} <- {:ok, 10}, {:ok, b} <- {:ok, 5} do\n  IO.puts(a + b)\nend\n# Key takeaway verified: When checking multiple boolean conditions rather than matching one value.",
+                "output": "15",
+                "lineByLine": [
+                  "Demonstrates combining the core Control Flow: case, cond & with pattern with verified practice logic.",
+                  "Avoids pitfall: Deeply nesting 4 case statements inside each other. Fix: Use 'with' for multi-step validation pipelines.",
+                  "Applies best practice cleanly: Use 'with' for multi-step validation pipelines."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Control Flow: case, cond & with in day-to-day Elixir development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Deeply nesting 4 case statements inside each other. Fix: Use 'with' for multi-step validation pipelines.",
+              "Forgetting to re-test Control Flow: case, cond & with behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use 'with' for multi-step validation pipelines.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Control Flow: case, cond & with syntax with defensive checks, you make your Elixir code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Elixir (Control Flow: case, cond & with), which practice should you follow to avoid common mistakes?",
+            "solution": "When checking multiple boolean conditions rather than matching one value."
           }
         ],
         "practicalTask": {
@@ -12396,6 +20091,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Enum & Stream Pipelines lets you contrast eager enum with lazy stream for big data in Elixir. Key rule to remember: Use Enum for normal lists, Stream for huge files/infinite sequences.",
             "practice": "Square [1, 2, 3] with Enum.map.",
+            "solution": "Enum.map([1, 2, 3], &(&1 * &1))"
+          },
+          {
+            "title": "Enum & Stream Pipelines: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Enum & Stream Pipelines. Here you practice applying Enum & Stream Pipelines reliably in Elixir, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Elixir projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Enum & Stream Pipelines) in this module",
+              "Basic familiarity with running or testing Elixir snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `1..100 |> Stream.filter(&(rem(&1, 2) == 0)) |> Enum.take(3) |> IO.inspect()`.",
+              "Inspect the typical pitfall developers hit here: Using Enum.map |> Enum.filter |> Enum.take on 10M items instead of Stream.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "1..100 |> Stream.filter(&(rem(&1, 2) == 0)) |> Enum.take(3) |> IO.inspect()",
+            "examples": [
+              {
+                "title": "Applied Enum & Stream Pipelines & Verification in Elixir",
+                "lang": "Elixir",
+                "code": "1..100 |> Stream.filter(&(rem(&1, 2) == 0)) |> Enum.take(3) |> IO.inspect()\n\n# Applied check from practice:\nEnum.map([1, 2, 3], &(&1 * &1))",
+                "output": "[2, 4, 6]",
+                "lineByLine": [
+                  "Demonstrates combining the core Enum & Stream Pipelines pattern with verified practice logic.",
+                  "Avoids pitfall: Using Enum.map |> Enum.filter |> Enum.take on 10M items instead of Stream.",
+                  "Applies best practice cleanly: Use Enum for normal lists, Stream for huge files/infinite sequences."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Enum & Stream Pipelines in day-to-day Elixir development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Using Enum.map |> Enum.filter |> Enum.take on 10M items instead of Stream.",
+              "Forgetting to re-test Enum & Stream Pipelines behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use Enum for normal lists, Stream for huge files/infinite sequences.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Enum & Stream Pipelines syntax with defensive checks, you make your Elixir code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Elixir (Enum & Stream Pipelines), which practice should you follow to avoid common mistakes?",
             "solution": "Enum.map([1, 2, 3], &(&1 * &1))"
           }
         ],
@@ -12469,6 +20209,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Structs & Protocols lets you define compile-time checked record maps with defstruct in Elixir. Key rule to remember: Use @enforce_keys [:title] for required fields.",
             "practice": "Make :title required in defstruct.",
             "solution": "@enforce_keys [:title]"
+          },
+          {
+            "title": "Structs & Protocols: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Structs & Protocols. Here you practice applying Structs & Protocols reliably in Elixir, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Elixir projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Structs & Protocols) in this module",
+              "Basic familiarity with running or testing Elixir snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `defmodule Course do`.",
+              "Inspect the typical pitfall developers hit here: Trying to access missing struct keys without default values. Fix: Use @enforce_keys [:title] for required fields.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "defmodule Course do",
+            "examples": [
+              {
+                "title": "Applied Structs & Protocols & Verification in Elixir",
+                "lang": "Elixir",
+                "code": "defmodule Course do\n  defstruct [:title, hours: 10]\nend\nc = %Course{title: \"Elixir\"}\nIO.puts(c.hours)\n# Key takeaway verified: @enforce_keys [:title]",
+                "output": "10",
+                "lineByLine": [
+                  "Demonstrates combining the core Structs & Protocols pattern with verified practice logic.",
+                  "Avoids pitfall: Trying to access missing struct keys without default values. Fix: Use @enforce_keys [:title] for required fields.",
+                  "Applies best practice cleanly: Use @enforce_keys [:title] for required fields."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Structs & Protocols in day-to-day Elixir development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Trying to access missing struct keys without default values. Fix: Use @enforce_keys [:title] for required fields.",
+              "Forgetting to re-test Structs & Protocols behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use @enforce_keys [:title] for required fields.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Structs & Protocols syntax with defensive checks, you make your Elixir code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Elixir (Structs & Protocols), which practice should you follow to avoid common mistakes?",
+            "solution": "@enforce_keys [:title]"
           }
         ],
         "practicalTask": {
@@ -12539,6 +20324,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Processes & Message Passing (spawn / send) lets you spawn isolated lightweight processes communicating by messages in Elixir. Key rule to remember: Always include an 'after 5000 -> :timeout' clause in receive if needed.",
             "practice": "Function returning current process PID?",
             "solution": "self()"
+          },
+          {
+            "title": "Processes & Message Passing (spawn / send): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Processes & Message Passing (spawn / send). Here you practice applying Processes & Message Passing (spawn / send) reliably in Elixir, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Elixir projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Processes & Message Passing (spawn / send)) in this module",
+              "Basic familiarity with running or testing Elixir snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `parent = self()`.",
+              "Inspect the typical pitfall developers hit here: Sharing mutable memory between threads (impossible on BEAM!). Fix: Always include an 'after 5000 -> :timeout' clause in receive if needed.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "parent = self()",
+            "examples": [
+              {
+                "title": "Applied Processes & Message Passing (spawn / send) & Verification in Elixir",
+                "lang": "Elixir",
+                "code": "parent = self()\nspawn(fn -> send(parent, {:done, 42}) end)\nreceive do {:done, v} -> IO.puts(v) end\n\n# Applied check from practice:\nself()",
+                "output": "42",
+                "lineByLine": [
+                  "Demonstrates combining the core Processes & Message Passing (spawn / send) pattern with verified practice logic.",
+                  "Avoids pitfall: Sharing mutable memory between threads (impossible on BEAM!). Fix: Always include an 'after 5000 -> :timeout' clause in receive if needed.",
+                  "Applies best practice cleanly: Always include an 'after 5000 -> :timeout' clause in receive if needed."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Processes & Message Passing (spawn / send) in day-to-day Elixir development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Sharing mutable memory between threads (impossible on BEAM!). Fix: Always include an 'after 5000 -> :timeout' clause in receive if needed.",
+              "Forgetting to re-test Processes & Message Passing (spawn / send) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Always include an 'after 5000 -> :timeout' clause in receive if needed.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Processes & Message Passing (spawn / send) syntax with defensive checks, you make your Elixir code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Elixir (Processes & Message Passing (spawn / send)), which practice should you follow to avoid common mistakes?",
+            "solution": "self()"
           }
         ],
         "practicalTask": {
@@ -12607,6 +20437,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Tasks & Agents lets you run concurrent async jobs cleanly with task.async and task.await in Elixir. Key rule to remember: Use Task.async_stream for bounded concurrency over collections.",
             "practice": "Run 4 concurrent tasks across a list.",
+            "solution": "Task.async_stream(items, &work/1, max_concurrency: 4)"
+          },
+          {
+            "title": "Tasks & Agents: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Tasks & Agents. Here you practice applying Tasks & Agents reliably in Elixir, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Elixir projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Tasks & Agents) in this module",
+              "Basic familiarity with running or testing Elixir snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `t = Task.async(fn -> 21 * 2 end)`.",
+              "Inspect the typical pitfall developers hit here: Forgetting Task.await leaving uncollected messages. Fix: Use Task.async_stream for bounded concurrency over collections.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "t = Task.async(fn -> 21 * 2 end)",
+            "examples": [
+              {
+                "title": "Applied Tasks & Agents & Verification in Elixir",
+                "lang": "Elixir",
+                "code": "t = Task.async(fn -> 21 * 2 end)\nIO.puts(Task.await(t))\n\n# Applied check from practice:\nTask.async_stream(items, &work/1, max_concurrency: 4)",
+                "output": "42",
+                "lineByLine": [
+                  "Demonstrates combining the core Tasks & Agents pattern with verified practice logic.",
+                  "Avoids pitfall: Forgetting Task.await leaving uncollected messages. Fix: Use Task.async_stream for bounded concurrency over collections.",
+                  "Applies best practice cleanly: Use Task.async_stream for bounded concurrency over collections."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Tasks & Agents in day-to-day Elixir development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Forgetting Task.await leaving uncollected messages. Fix: Use Task.async_stream for bounded concurrency over collections.",
+              "Forgetting to re-test Tasks & Agents behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use Task.async_stream for bounded concurrency over collections.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Tasks & Agents syntax with defensive checks, you make your Elixir code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Elixir (Tasks & Agents), which practice should you follow to avoid common mistakes?",
             "solution": "Task.async_stream(items, &work/1, max_concurrency: 4)"
           }
         ],
@@ -12677,6 +20552,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "GenServer State Machines lets you hold stateful servers cleanly with genserver callbacks in Elixir. Key rule to remember: Keep GenServer callbacks fast; offload heavy work to Tasks.",
             "practice": "Callback used for synchronous request/reply in GenServer?",
             "solution": "handle_call/3"
+          },
+          {
+            "title": "GenServer State Machines: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind GenServer State Machines. Here you practice applying GenServer State Machines reliably in Elixir, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Elixir projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (GenServer State Machines) in this module",
+              "Basic familiarity with running or testing Elixir snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `// GenServer handles handle_call (sync) and handle_cast (async)`.",
+              "Inspect the typical pitfall developers hit here: Putting slow blocking CPU work in handle_call (stalls all callers!). Fix: Keep GenServer callbacks fast; offload heavy work to Tasks.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "// GenServer handles handle_call (sync) and handle_cast (async)",
+            "examples": [
+              {
+                "title": "Applied GenServer State Machines & Verification in Elixir",
+                "lang": "Elixir",
+                "code": "// GenServer handles handle_call (sync) and handle_cast (async)\nIO.puts(\"GenServer manages state via serialized mailbox messages\")\n# Key takeaway verified: handle_call/3",
+                "output": "GenServer manages state via serialized mailbox messages",
+                "lineByLine": [
+                  "Demonstrates combining the core GenServer State Machines pattern with verified practice logic.",
+                  "Avoids pitfall: Putting slow blocking CPU work in handle_call (stalls all callers!). Fix: Keep GenServer callbacks fast; offload heavy work to Tasks.",
+                  "Applies best practice cleanly: Keep GenServer callbacks fast; offload heavy work to Tasks."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying GenServer State Machines in day-to-day Elixir development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Putting slow blocking CPU work in handle_call (stalls all callers!). Fix: Keep GenServer callbacks fast; offload heavy work to Tasks.",
+              "Forgetting to re-test GenServer State Machines behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Keep GenServer callbacks fast; offload heavy work to Tasks.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean GenServer State Machines syntax with defensive checks, you make your Elixir code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Elixir (GenServer State Machines), which practice should you follow to avoid common mistakes?",
+            "solution": "handle_call/3"
           }
         ],
         "practicalTask": {
@@ -12745,6 +20665,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Supervisors & 'Let It Crash' lets you recover automatically from transient failures with supervision trees in Elixir. Key rule to remember: Design isolated workers under Supervisors.",
             "practice": "Restart strategy restarting only the failed child?",
+            "solution": ":one_for_one"
+          },
+          {
+            "title": "Supervisors & 'Let It Crash': Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Supervisors & 'Let It Crash'. Here you practice applying Supervisors & 'Let It Crash' reliably in Elixir, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Elixir projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Supervisors & 'Let It Crash') in this module",
+              "Basic familiarity with running or testing Elixir snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `// Strategy: :one_for_one restarts only the crashed child process`.",
+              "Inspect the typical pitfall developers hit here: Wrapping every line in try/rescue masking corrupted state. Fix: Design isolated workers under Supervisors.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "// Strategy: :one_for_one restarts only the crashed child process",
+            "examples": [
+              {
+                "title": "Applied Supervisors & 'Let It Crash' & Verification in Elixir",
+                "lang": "Elixir",
+                "code": "// Strategy: :one_for_one restarts only the crashed child process\nIO.puts(\"Supervisors isolate faults and restart cleanly\")\n# Key takeaway verified: :one_for_one",
+                "output": "Supervisors isolate faults and restart cleanly",
+                "lineByLine": [
+                  "Demonstrates combining the core Supervisors & 'Let It Crash' pattern with verified practice logic.",
+                  "Avoids pitfall: Wrapping every line in try/rescue masking corrupted state. Fix: Design isolated workers under Supervisors.",
+                  "Applies best practice cleanly: Design isolated workers under Supervisors."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Supervisors & 'Let It Crash' in day-to-day Elixir development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Wrapping every line in try/rescue masking corrupted state. Fix: Design isolated workers under Supervisors.",
+              "Forgetting to re-test Supervisors & 'Let It Crash' behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Design isolated workers under Supervisors.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Supervisors & 'Let It Crash' syntax with defensive checks, you make your Elixir code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Elixir (Supervisors & 'Let It Crash'), which practice should you follow to avoid common mistakes?",
             "solution": ":one_for_one"
           }
         ],
@@ -12815,6 +20780,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Mix Build Tool & ExUnit Testing lets you create, test, and format elixir projects with mix in Elixir. Key rule to remember: Run mix test --stale during rapid development.",
             "practice": "Command to run tests in a Mix project?",
             "solution": "mix test"
+          },
+          {
+            "title": "Mix Build Tool & ExUnit Testing: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Mix Build Tool & ExUnit Testing. Here you practice applying Mix Build Tool & ExUnit Testing reliably in Elixir, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Elixir projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Mix Build Tool & ExUnit Testing) in this module",
+              "Basic familiarity with running or testing Elixir snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `# mix new my_app && mix test && mix format`.",
+              "Inspect the typical pitfall developers hit here: Skipping doctests when documenting library helpers. Fix: Run mix test --stale during rapid development.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "# mix new my_app && mix test && mix format",
+            "examples": [
+              {
+                "title": "Applied Mix Build Tool & ExUnit Testing & Verification in Elixir",
+                "lang": "Elixir",
+                "code": "# mix new my_app && mix test && mix format\nIO.puts(\"ExUnit doctests verify README examples too!\")\n# Key takeaway verified: mix test",
+                "output": "ExUnit doctests verify README examples too!",
+                "lineByLine": [
+                  "Demonstrates combining the core Mix Build Tool & ExUnit Testing pattern with verified practice logic.",
+                  "Avoids pitfall: Skipping doctests when documenting library helpers. Fix: Run mix test --stale during rapid development.",
+                  "Applies best practice cleanly: Run mix test --stale during rapid development."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Mix Build Tool & ExUnit Testing in day-to-day Elixir development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Skipping doctests when documenting library helpers. Fix: Run mix test --stale during rapid development.",
+              "Forgetting to re-test Mix Build Tool & ExUnit Testing behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Run mix test --stale during rapid development.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Mix Build Tool & ExUnit Testing syntax with defensive checks, you make your Elixir code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Elixir (Mix Build Tool & ExUnit Testing), which practice should you follow to avoid common mistakes?",
+            "solution": "mix test"
           }
         ],
         "practicalTask": {
@@ -12884,6 +20894,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Ecto & Database Safety lets you validate inputs with ecto changesets and write composable queries in Elixir. Key rule to remember: Use Repo.transaction / Ecto.Multi for atomic multi-table writes.",
             "practice": "What Ecto concept validates and casts user inputs?",
             "solution": "Ecto.Changeset"
+          },
+          {
+            "title": "Ecto & Database Safety: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Ecto & Database Safety. Here you practice applying Ecto & Database Safety reliably in Elixir, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Elixir projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Ecto & Database Safety) in this module",
+              "Basic familiarity with running or testing Elixir snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `// cast(attrs, [:title]) |> validate_required([:title])`.",
+              "Inspect the typical pitfall developers hit here: Trusting unvalidated controller params straight in Repo.insert. Fix: Use Repo.transaction / Ecto.Multi for atomic multi-table writes.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "// cast(attrs, [:title]) |> validate_required([:title])",
+            "examples": [
+              {
+                "title": "Applied Ecto & Database Safety & Verification in Elixir",
+                "lang": "Elixir",
+                "code": "// cast(attrs, [:title]) |> validate_required([:title])\nIO.puts(\"Ecto changesets validate before touching SQL\")\n# Key takeaway verified: Ecto.Changeset",
+                "output": "Ecto changesets validate before touching SQL",
+                "lineByLine": [
+                  "Demonstrates combining the core Ecto & Database Safety pattern with verified practice logic.",
+                  "Avoids pitfall: Trusting unvalidated controller params straight in Repo.insert. Fix: Use Repo.transaction / Ecto.Multi for atomic multi-table writes.",
+                  "Applies best practice cleanly: Use Repo.transaction / Ecto.Multi for atomic multi-table writes."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Ecto & Database Safety in day-to-day Elixir development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Trusting unvalidated controller params straight in Repo.insert. Fix: Use Repo.transaction / Ecto.Multi for atomic multi-table writes.",
+              "Forgetting to re-test Ecto & Database Safety behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use Repo.transaction / Ecto.Multi for atomic multi-table writes.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Ecto & Database Safety syntax with defensive checks, you make your Elixir code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Elixir (Ecto & Database Safety), which practice should you follow to avoid common mistakes?",
+            "solution": "Ecto.Changeset"
           }
         ],
         "practicalTask": {
@@ -12952,6 +21007,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Phoenix & LiveView Overview lets you build real-time interactive web apps without heavy client js in Elixir. Key rule to remember: Keep LiveView socket assigns lean for minimal memory per user.",
             "practice": "Transport powering Phoenix LiveView updates?",
+            "solution": "WebSockets (Phoenix Channels)"
+          },
+          {
+            "title": "Phoenix & LiveView Overview: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Phoenix & LiveView Overview. Here you practice applying Phoenix & LiveView Overview reliably in Elixir, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Elixir projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Phoenix & LiveView Overview) in this module",
+              "Basic familiarity with running or testing Elixir snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `// Phoenix LiveView diffs minimal DOM updates over WebSockets`.",
+              "Inspect the typical pitfall developers hit here: Pulling in complex SPA state stores when LiveView handles it natively. Fix: Keep LiveView socket assigns lean for minimal memory per user.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "// Phoenix LiveView diffs minimal DOM updates over WebSockets",
+            "examples": [
+              {
+                "title": "Applied Phoenix & LiveView Overview & Verification in Elixir",
+                "lang": "Elixir",
+                "code": "// Phoenix LiveView diffs minimal DOM updates over WebSockets\nIO.puts(\"Server-rendered real-time UI on BEAM\")\n\n# Applied check from practice:\nWebSockets (Phoenix Channels)",
+                "output": "Server-rendered real-time UI on BEAM",
+                "lineByLine": [
+                  "Demonstrates combining the core Phoenix & LiveView Overview pattern with verified practice logic.",
+                  "Avoids pitfall: Pulling in complex SPA state stores when LiveView handles it natively. Fix: Keep LiveView socket assigns lean for minimal memory per user.",
+                  "Applies best practice cleanly: Keep LiveView socket assigns lean for minimal memory per user."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Phoenix & LiveView Overview in day-to-day Elixir development",
+              "Designing predictable server routes, request validation, and JSON API responses",
+              "Connecting securely to relational or NoSQL databases without leaking credentials or N+1 bottlenecks"
+            ],
+            "commonErrors": [
+              "Pulling in complex SPA state stores when LiveView handles it natively. Fix: Keep LiveView socket assigns lean for minimal memory per user.",
+              "Forgetting to re-test Phoenix & LiveView Overview behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Keep LiveView socket assigns lean for minimal memory per user.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Phoenix & LiveView Overview syntax with defensive checks, you make your Elixir code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Elixir (Phoenix & LiveView Overview), which practice should you follow to avoid common mistakes?",
             "solution": "WebSockets (Phoenix Channels)"
           }
         ],

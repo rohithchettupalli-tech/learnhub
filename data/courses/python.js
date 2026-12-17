@@ -42,7 +42,7 @@ window.TECHSPACE_COURSES.python = {
         },
         {
           "title": "Your first program",
-          "html": "<pre>print(\"Hello, World!\")</pre><p><code>print()</code> shows text on screen. Text goes inside quotes.</p><pre>name = input(\"Your name: \")\nprint(\"Hello,\", name)\nprint(\"Hello, \" + name + \"!\")\nprint(f\"Hello, {name}!\")</pre><pre>print(\"a\", \"b\", sep=\"-\", end=\"!\n\")   # a-b!\nimport sys\nprint(\"error\", file=sys.stderr)</pre>"
+          "html": "<p>Every Python journey starts cleanly by displaying output with <code>print()</code> and reading keyboard input with <code>input()</code>. Strings must always be wrapped inside single (<code>'...'</code>) or double (<code>\"...\"</code>) quotes.</p><pre>print(\"Hello, World!\")\n\nname = input(\"Your name: \")\nprint(\"Hello,\", name)         # adds a space automatically\nprint(\"Hello, \" + name + \"!\") # string concatenation\nprint(f\"Hello, {name}!\")      # recommended f-string formatting</pre><p>Notice how <strong>f-strings</strong> (<code>f\"...{variable}...\"</code>) let you embed variables and expressions directly without manual <code>+</code> joining or <code>str()</code> conversions.</p><pre>print(\"a\", \"b\", \"c\", sep=\"-\", end=\"!\\n\")  # Output: a-b-c!\n\n# Common Beginner Mistake:\n# print(\"Score: \" + 95)   -> TypeError! Must wrap str(95) OR use f\"Score: {95}\"</pre><p><strong>Recap:</strong> Use <code>print()</code> with <code>f\"...\"</code> strings for readable output and <code>input()</code> (remembering it always returns a <code>str</code>) when reading text from users.</p>"
         },
         {
           "title": "Comments, indentation, PEP 8",

@@ -806,6 +806,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "One-to-Many & Many-to-Many Design helps you structure and query SQL data accurately.",
             "practice": "Link a comments table to posts(id).",
             "solution": "CREATE TABLE comments (id INT PRIMARY KEY, post_id INT REFERENCES posts(id), body TEXT);"
+          },
+          {
+            "title": "Relationships & Foreign Keys: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind One-to-Many & Many-to-Many Design. Here you practice applying Relationships & Foreign Keys reliably in SQL, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real SQL projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (One-to-Many & Many-to-Many Design) in this module",
+              "Basic familiarity with running or testing SQL snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `CREATE TABLE orders (id INT PRIMARY KEY, user_id INT REFERENCES users(id));`.",
+              "Inspect the typical pitfall developers hit here: Duplicating user names and emails inside every order row. Fix: Normalize repeated entity details into referenced tables.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "CREATE TABLE orders (id INT PRIMARY KEY, user_id INT REFERENCES users(id));",
+            "examples": [
+              {
+                "title": "Applied Relationships & Foreign Keys & Verification in SQL",
+                "lang": "SQL",
+                "code": "CREATE TABLE enrollments (\n  student_id INT REFERENCES students(id),\n  course_id INT REFERENCES courses(id),\n  PRIMARY KEY (student_id, course_id)\n);\n\n-- Applied check from practice:\nCREATE TABLE comments (id INT PRIMARY KEY, post_id INT REFERENCES posts(id), body TEXT);",
+                "output": "Composite primary key blocks duplicate enrollments.",
+                "lineByLine": [
+                  "Demonstrates combining the core One-to-Many & Many-to-Many Design pattern with verified practice logic.",
+                  "Avoids pitfall: Duplicating user names and emails inside every order row. Fix: Normalize repeated entity details into referenced tables.",
+                  "Applies best practice cleanly: Normalize repeated entity details into referenced tables."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying One-to-Many & Many-to-Many Design in day-to-day SQL development",
+              "Structuring clean tables/collections, keys, and indexes for fast low-latency queries",
+              "Writing safe parameterized reads, joins/aggregations, and ACID-safe multi-step updates"
+            ],
+            "commonErrors": [
+              "Duplicating user names and emails inside every order row. Fix: Normalize repeated entity details into referenced tables.",
+              "Forgetting to re-test Relationships & Foreign Keys behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Normalize repeated entity details into referenced tables.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Relationships & Foreign Keys syntax with defensive checks, you make your SQL code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In SQL (Relationships & Foreign Keys), which practice should you follow to avoid common mistakes?",
+            "solution": "CREATE TABLE comments (id INT PRIMARY KEY, post_id INT REFERENCES posts(id), body TEXT);"
           }
         ],
         "practicalTask": {
@@ -875,6 +920,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "JOINs recombine normalized tables accurately using primary/foreign keys.",
             "practice": "How does INNER JOIN differ from LEFT JOIN?",
+            "solution": "INNER JOIN drops unmatched rows; LEFT JOIN keeps all rows from the left table with NULLs on missing right matches."
+          },
+          {
+            "title": "Table Joins (INNER, LEFT, RIGHT, SELF): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind INNER JOIN, LEFT JOIN & Foreign Keys. Here you practice applying Table Joins (INNER, LEFT, RIGHT, SELF) reliably in SQL, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real SQL projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (INNER JOIN, LEFT JOIN & Foreign Keys) in this module",
+              "Basic familiarity with running or testing SQL snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `SELECT s.name, c.title FROM students s LEFT JOIN enrollments e ON e.student_id = s.id LEFT JOIN courses c ON c.id = e.course_id;`.",
+              "Inspect the typical pitfall developers hit here: Omitting the ON clause, accidentally creating a huge Cartesian CROSS JOIN. Fix: Index foreign key columns for fast join lookups.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "SELECT s.name, c.title FROM students s LEFT JOIN enrollments e ON e.student_id = s.id LEFT JOIN courses c ON c.id = e.course_id;",
+            "examples": [
+              {
+                "title": "Applied Table Joins (INNER, LEFT, RIGHT, SELF) & Verification in SQL",
+                "lang": "SQL",
+                "code": "SELECT s.name\nFROM students s\nLEFT JOIN enrollments e ON e.student_id = s.id\nWHERE e.id IS NULL;\n\n-- Applied check from practice:\nINNER JOIN drops unmatched rows; LEFT JOIN keeps all rows from the left table with NULLs on missing right matches.",
+                "output": "Returns every student who has not enrolled in any course yet.",
+                "lineByLine": [
+                  "Demonstrates combining the core INNER JOIN, LEFT JOIN & Foreign Keys pattern with verified practice logic.",
+                  "Avoids pitfall: Omitting the ON clause, accidentally creating a huge Cartesian CROSS JOIN. Fix: Index foreign key columns for fast join lookups.",
+                  "Applies best practice cleanly: Index foreign key columns for fast join lookups."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying INNER JOIN, LEFT JOIN & Foreign Keys in day-to-day SQL development",
+              "Structuring clean tables/collections, keys, and indexes for fast low-latency queries",
+              "Writing safe parameterized reads, joins/aggregations, and ACID-safe multi-step updates"
+            ],
+            "commonErrors": [
+              "Omitting the ON clause, accidentally creating a huge Cartesian CROSS JOIN. Fix: Index foreign key columns for fast join lookups.",
+              "Forgetting to re-test Table Joins (INNER, LEFT, RIGHT, SELF) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Index foreign key columns for fast join lookups.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Table Joins (INNER, LEFT, RIGHT, SELF) syntax with defensive checks, you make your SQL code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In SQL (Table Joins (INNER, LEFT, RIGHT, SELF)), which practice should you follow to avoid common mistakes?",
             "solution": "INNER JOIN drops unmatched rows; LEFT JOIN keeps all rows from the left table with NULLs on missing right matches."
           }
         ],
@@ -1055,6 +1145,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "OVER (PARTITION BY ... ORDER BY ...) helps you structure and query SQL data accurately.",
             "practice": "Compute running total of scores ordered by id.",
             "solution": "SELECT id, score, SUM(score) OVER (ORDER BY id) AS running_sum FROM students;"
+          },
+          {
+            "title": "Window Functions (RANK, ROW_NUMBER, Running Totals): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind OVER (PARTITION BY ... ORDER BY ...). Here you practice applying Window Functions (RANK, ROW_NUMBER, Running Totals) reliably in SQL, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real SQL projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (OVER (PARTITION BY ... ORDER BY ...)) in this module",
+              "Basic familiarity with running or testing SQL snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `SELECT name, score, RANK() OVER (ORDER BY score DESC) AS rnk FROM students;`.",
+              "Inspect the typical pitfall developers hit here: Trying to filter a window function directly in WHERE (wrap in a CTE first!). Fix: Use DENSE_RANK() when ties should not skip numbers.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "SELECT name, score, RANK() OVER (ORDER BY score DESC) AS rnk FROM students;",
+            "examples": [
+              {
+                "title": "Applied Window Functions (RANK, ROW_NUMBER, Running Totals) & Verification in SQL",
+                "lang": "SQL",
+                "code": "SELECT name, track, score,\n       ROW_NUMBER() OVER (PARTITION BY track ORDER BY score DESC) AS pos\nFROM students;\n\n-- Applied check from practice:\nSELECT id, score, SUM(score) OVER (ORDER BY id) AS running_sum FROM students;",
+                "output": "Asha | AI | 92 | 1\nMeera | AI | 88 | 2",
+                "lineByLine": [
+                  "Demonstrates combining the core OVER (PARTITION BY ... ORDER BY ...) pattern with verified practice logic.",
+                  "Avoids pitfall: Trying to filter a window function directly in WHERE (wrap in a CTE first!). Fix: Use DENSE_RANK() when ties should not skip numbers.",
+                  "Applies best practice cleanly: Use DENSE_RANK() when ties should not skip numbers."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying OVER (PARTITION BY ... ORDER BY ...) in day-to-day SQL development",
+              "Structuring clean tables/collections, keys, and indexes for fast low-latency queries",
+              "Writing safe parameterized reads, joins/aggregations, and ACID-safe multi-step updates"
+            ],
+            "commonErrors": [
+              "Trying to filter a window function directly in WHERE (wrap in a CTE first!). Fix: Use DENSE_RANK() when ties should not skip numbers.",
+              "Forgetting to re-test Window Functions (RANK, ROW_NUMBER, Running Totals) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use DENSE_RANK() when ties should not skip numbers.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Window Functions (RANK, ROW_NUMBER, Running Totals) syntax with defensive checks, you make your SQL code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In SQL (Window Functions (RANK, ROW_NUMBER, Running Totals)), which practice should you follow to avoid common mistakes?",
+            "solution": "SELECT id, score, SUM(score) OVER (ORDER BY id) AS running_sum FROM students;"
           }
         ],
         "practicalTask": {
@@ -1124,6 +1259,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "CREATE VIEW & UNION ALL helps you structure and query SQL data accurately.",
             "practice": "Create a view active_courses.",
+            "solution": "CREATE VIEW active_courses AS SELECT id, title FROM courses WHERE active = 1;"
+          },
+          {
+            "title": "Views & Set Operations (UNION, INTERSECT): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind CREATE VIEW & UNION ALL. Here you practice applying Views & Set Operations (UNION, INTERSECT) reliably in SQL, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real SQL projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (CREATE VIEW & UNION ALL) in this module",
+              "Basic familiarity with running or testing SQL snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `CREATE VIEW honor_students AS SELECT name, score FROM students WHERE score >= 85;`.",
+              "Inspect the typical pitfall developers hit here: Using different column counts in the two SELECT statements. Fix: Use Views to expose clean read-only summaries.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "CREATE VIEW honor_students AS SELECT name, score FROM students WHERE score >= 85;",
+            "examples": [
+              {
+                "title": "Applied Views & Set Operations (UNION, INTERSECT) & Verification in SQL",
+                "lang": "SQL",
+                "code": "SELECT name, 'Student' AS role FROM students\nUNION ALL\nSELECT name, 'Mentor' AS role FROM mentors;\n\n-- Applied check from practice:\nCREATE VIEW active_courses AS SELECT id, title FROM courses WHERE active = 1;",
+                "output": "Combined vertical list of students and mentors.",
+                "lineByLine": [
+                  "Demonstrates combining the core CREATE VIEW & UNION ALL pattern with verified practice logic.",
+                  "Avoids pitfall: Using different column counts in the two SELECT statements. Fix: Use Views to expose clean read-only summaries.",
+                  "Applies best practice cleanly: Use Views to expose clean read-only summaries."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying CREATE VIEW & UNION ALL in day-to-day SQL development",
+              "Structuring clean tables/collections, keys, and indexes for fast low-latency queries",
+              "Writing safe parameterized reads, joins/aggregations, and ACID-safe multi-step updates"
+            ],
+            "commonErrors": [
+              "Using different column counts in the two SELECT statements. Fix: Use Views to expose clean read-only summaries.",
+              "Forgetting to re-test Views & Set Operations (UNION, INTERSECT) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use Views to expose clean read-only summaries.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Views & Set Operations (UNION, INTERSECT) syntax with defensive checks, you make your SQL code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In SQL (Views & Set Operations (UNION, INTERSECT)), which practice should you follow to avoid common mistakes?",
             "solution": "CREATE VIEW active_courses AS SELECT id, title FROM courses WHERE active = 1;"
           }
         ],
@@ -1195,6 +1375,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "BEGIN, COMMIT and ROLLBACK helps you structure and query SQL data accurately.",
             "practice": "Undo an accidental update using ROLLBACK.",
             "solution": "BEGIN; DELETE FROM tasks; ROLLBACK;"
+          },
+          {
+            "title": "Transactions & ACID Guarantees: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind BEGIN, COMMIT and ROLLBACK. Here you practice applying Transactions & ACID Guarantees reliably in SQL, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real SQL projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (BEGIN, COMMIT and ROLLBACK) in this module",
+              "Basic familiarity with running or testing SQL snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `BEGIN;`.",
+              "Inspect the typical pitfall developers hit here: Forgetting COMMIT and leaving locks open. Fix: Keep transactions as short as possible.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "BEGIN;\nUPDATE accounts SET bal = bal - 100 WHERE id = 1;\nUPDATE accounts SET bal = bal + 100 WHERE id = 2;\nCOMMIT;",
+            "examples": [
+              {
+                "title": "Applied Transactions & ACID Guarantees & Verification in SQL",
+                "lang": "SQL",
+                "code": "BEGIN;\nUPDATE accounts SET bal = bal - 50 WHERE id = 1;\nUPDATE accounts SET bal = bal + 50 WHERE id = 2;\nCOMMIT;\n\n-- Applied check from practice:\nBEGIN; DELETE FROM tasks; ROLLBACK;",
+                "output": "Both balances update atomically together.",
+                "lineByLine": [
+                  "Demonstrates combining the core BEGIN, COMMIT and ROLLBACK pattern with verified practice logic.",
+                  "Avoids pitfall: Forgetting COMMIT and leaving locks open. Fix: Keep transactions as short as possible.",
+                  "Applies best practice cleanly: Keep transactions as short as possible."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying BEGIN, COMMIT and ROLLBACK in day-to-day SQL development",
+              "Structuring clean tables/collections, keys, and indexes for fast low-latency queries",
+              "Writing safe parameterized reads, joins/aggregations, and ACID-safe multi-step updates"
+            ],
+            "commonErrors": [
+              "Forgetting COMMIT and leaving locks open. Fix: Keep transactions as short as possible.",
+              "Forgetting to re-test Transactions & ACID Guarantees behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Keep transactions as short as possible.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Transactions & ACID Guarantees syntax with defensive checks, you make your SQL code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In SQL (Transactions & ACID Guarantees), which practice should you follow to avoid common mistakes?",
+            "solution": "BEGIN; DELETE FROM tasks; ROLLBACK;"
           }
         ],
         "practicalTask": {
@@ -1263,6 +1488,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "CREATE INDEX and EXPLAIN helps you structure and query SQL data accurately.",
             "practice": "Create an index on users(email).",
+            "solution": "CREATE UNIQUE INDEX idx_users_email ON users(email);"
+          },
+          {
+            "title": "Indexes & Query Performance: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind CREATE INDEX and EXPLAIN. Here you practice applying Indexes & Query Performance reliably in SQL, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real SQL projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (CREATE INDEX and EXPLAIN) in this module",
+              "Basic familiarity with running or testing SQL snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `CREATE INDEX idx_students_track ON students(track);`.",
+              "Inspect the typical pitfall developers hit here: Indexing every single column blindly (slows down INSERT/UPDATE). Fix: Index foreign keys and high-selectivity search columns.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "CREATE INDEX idx_students_track ON students(track);",
+            "examples": [
+              {
+                "title": "Applied Indexes & Query Performance & Verification in SQL",
+                "lang": "SQL",
+                "code": "CREATE INDEX idx_enroll_student ON enrollments(student_id);\nEXPLAIN SELECT * FROM enrollments WHERE student_id = 5;\n\n-- Applied check from practice:\nCREATE UNIQUE INDEX idx_users_email ON users(email);",
+                "output": "Plan shows Index Scan / SEARCH USING INDEX.",
+                "lineByLine": [
+                  "Demonstrates combining the core CREATE INDEX and EXPLAIN pattern with verified practice logic.",
+                  "Avoids pitfall: Indexing every single column blindly (slows down INSERT/UPDATE). Fix: Index foreign keys and high-selectivity search columns.",
+                  "Applies best practice cleanly: Index foreign keys and high-selectivity search columns."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying CREATE INDEX and EXPLAIN in day-to-day SQL development",
+              "Structuring clean tables/collections, keys, and indexes for fast low-latency queries",
+              "Writing safe parameterized reads, joins/aggregations, and ACID-safe multi-step updates"
+            ],
+            "commonErrors": [
+              "Indexing every single column blindly (slows down INSERT/UPDATE). Fix: Index foreign keys and high-selectivity search columns.",
+              "Forgetting to re-test Indexes & Query Performance behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Index foreign keys and high-selectivity search columns.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Indexes & Query Performance syntax with defensive checks, you make your SQL code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In SQL (Indexes & Query Performance), which practice should you follow to avoid common mistakes?",
             "solution": "CREATE UNIQUE INDEX idx_users_email ON users(email);"
           }
         ],
@@ -1333,6 +1603,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Parameterized Queries vs SQL Injection helps you structure and query SQL data accurately.",
             "practice": "Fix: `f\"SELECT * FROM items WHERE id = {uid}\"`",
+            "solution": "cur.execute(\"SELECT * FROM items WHERE id = ?\", (uid,))"
+          },
+          {
+            "title": "SQL Security & Application Integration: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Parameterized Queries vs SQL Injection. Here you practice applying SQL Security & Application Integration reliably in SQL, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real SQL projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Parameterized Queries vs SQL Injection) in this module",
+              "Basic familiarity with running or testing SQL snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `cur.execute('SELECT * FROM users WHERE email = ?', (user_email,))`.",
+              "Inspect the typical pitfall developers hit here: Thinking basic input stripping replaces parameterized queries. Fix: Use parameterized queries 100% of the time in every language.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "cur.execute('SELECT * FROM users WHERE email = ?', (user_email,))",
+            "examples": [
+              {
+                "title": "Applied SQL Security & Application Integration & Verification in SQL",
+                "lang": "SQL",
+                "code": "# Safe Python sqlite3 example\nemail = \"asha@example.com\"\n# cur.execute(\"SELECT id, name FROM users WHERE email = ?\", (email,))\n\n-- Applied check from practice:\ncur.execute(\"SELECT * FROM items WHERE id = ?\", (uid,))",
+                "output": "Driver binds email strictly as data, never executable SQL.",
+                "lineByLine": [
+                  "Demonstrates combining the core Parameterized Queries vs SQL Injection pattern with verified practice logic.",
+                  "Avoids pitfall: Thinking basic input stripping replaces parameterized queries. Fix: Use parameterized queries 100% of the time in every language.",
+                  "Applies best practice cleanly: Use parameterized queries 100% of the time in every language."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Parameterized Queries vs SQL Injection in day-to-day SQL development",
+              "Structuring clean tables/collections, keys, and indexes for fast low-latency queries",
+              "Writing safe parameterized reads, joins/aggregations, and ACID-safe multi-step updates"
+            ],
+            "commonErrors": [
+              "Thinking basic input stripping replaces parameterized queries. Fix: Use parameterized queries 100% of the time in every language.",
+              "Forgetting to re-test SQL Security & Application Integration behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use parameterized queries 100% of the time in every language.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean SQL Security & Application Integration syntax with defensive checks, you make your SQL code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In SQL (SQL Security & Application Integration), which practice should you follow to avoid common mistakes?",
             "solution": "cur.execute(\"SELECT * FROM items WHERE id = ?\", (uid,))"
           }
         ],
@@ -1448,6 +1763,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Documents, Collections & Databases helps you structure and query MongoDB data accurately.",
             "practice": "Insert a course document with title and hours.",
             "solution": "db.courses.insertOne({ title: 'MongoDB', hours: 8 });"
+          },
+          {
+            "title": "Introduction to NoSQL & MongoDB: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Documents, Collections & Databases. Here you practice applying Introduction to NoSQL & MongoDB reliably in MongoDB, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real MongoDB projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Documents, Collections & Databases) in this module",
+              "Basic familiarity with running or testing MongoDB snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `db.students.insertOne({ name: 'Asha', skills: ['Python', 'SQL'] })`.",
+              "Inspect the typical pitfall developers hit here: Storing unbounded growing arrays (like 1M logs) inside one 16MB document. Fix: Keep documents well below 16MB; reference huge child sets.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "db.students.insertOne({ name: 'Asha', skills: ['Python', 'SQL'] })",
+            "examples": [
+              {
+                "title": "Applied Introduction to NoSQL & MongoDB & Verification in MongoDB",
+                "lang": "MongoDB",
+                "code": "db.students.insertOne({ name: 'Asha', track: 'AI', score: 92 });\n\n// Applied check from practice:\ndb.courses.insertOne({ title: 'MongoDB', hours: 8 });",
+                "output": "{ acknowledged: true, insertedId: ObjectId('...') }",
+                "lineByLine": [
+                  "Demonstrates combining the core Documents, Collections & Databases pattern with verified practice logic.",
+                  "Avoids pitfall: Storing unbounded growing arrays (like 1M logs) inside one 16MB document. Fix: Keep documents well below 16MB; reference huge child sets.",
+                  "Applies best practice cleanly: Keep documents well below 16MB; reference huge child sets."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Documents, Collections & Databases in day-to-day MongoDB development",
+              "Structuring clean tables/collections, keys, and indexes for fast low-latency queries",
+              "Writing safe parameterized reads, joins/aggregations, and ACID-safe multi-step updates"
+            ],
+            "commonErrors": [
+              "Storing unbounded growing arrays (like 1M logs) inside one 16MB document. Fix: Keep documents well below 16MB; reference huge child sets.",
+              "Forgetting to re-test Introduction to NoSQL & MongoDB behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Keep documents well below 16MB; reference huge child sets.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Introduction to NoSQL & MongoDB syntax with defensive checks, you make your MongoDB code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In MongoDB (Introduction to NoSQL & MongoDB), which practice should you follow to avoid common mistakes?",
+            "solution": "db.courses.insertOne({ title: 'MongoDB', hours: 8 });"
           }
         ],
         "practicalTask": {
@@ -1516,6 +1876,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "mongosh Navigation Commands helps you structure and query MongoDB data accurately.",
             "practice": "Switch to a database named learning.",
+            "solution": "use learning"
+          },
+          {
+            "title": "Installing MongoDB & Using mongosh: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind mongosh Navigation Commands. Here you practice applying Installing MongoDB & Using mongosh reliably in MongoDB, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real MongoDB projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (mongosh Navigation Commands) in this module",
+              "Basic familiarity with running or testing MongoDB snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `use techspace`.",
+              "Inspect the typical pitfall developers hit here: Forgetting that a new database appears in show dbs only after inserting 1 document. Fix: Use MongoDB Atlas free cluster or local Docker container.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "use techspace\nshow collections",
+            "examples": [
+              {
+                "title": "Applied Installing MongoDB & Using mongosh & Verification in MongoDB",
+                "lang": "MongoDB",
+                "code": "use techspace\ndb.getCollectionNames()\n// Key takeaway verified: use learning",
+                "output": "['courses', 'students']",
+                "lineByLine": [
+                  "Demonstrates combining the core mongosh Navigation Commands pattern with verified practice logic.",
+                  "Avoids pitfall: Forgetting that a new database appears in show dbs only after inserting 1 document. Fix: Use MongoDB Atlas free cluster or local Docker container.",
+                  "Applies best practice cleanly: Use MongoDB Atlas free cluster or local Docker container."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying mongosh Navigation Commands in day-to-day MongoDB development",
+              "Structuring clean tables/collections, keys, and indexes for fast low-latency queries",
+              "Writing safe parameterized reads, joins/aggregations, and ACID-safe multi-step updates"
+            ],
+            "commonErrors": [
+              "Forgetting that a new database appears in show dbs only after inserting 1 document. Fix: Use MongoDB Atlas free cluster or local Docker container.",
+              "Forgetting to re-test Installing MongoDB & Using mongosh behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use MongoDB Atlas free cluster or local Docker container.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Installing MongoDB & Using mongosh syntax with defensive checks, you make your MongoDB code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In MongoDB (Installing MongoDB & Using mongosh), which practice should you follow to avoid common mistakes?",
             "solution": "use learning"
           }
         ],
@@ -1588,6 +1993,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "insertOne vs insertMany helps you structure and query MongoDB data accurately.",
             "practice": "Insert 2 student documents with insertMany.",
             "solution": "db.students.insertMany([{ name: 'Ravi' }, { name: 'Meera' }]);"
+          },
+          {
+            "title": "Inserting Documents (insertOne & insertMany): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind insertOne vs insertMany. Here you practice applying Inserting Documents (insertOne & insertMany) reliably in MongoDB, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real MongoDB projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (insertOne vs insertMany) in this module",
+              "Basic familiarity with running or testing MongoDB snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `db.items.insertMany([{ name: 'Pen' }, { name: 'Book' }])`.",
+              "Inspect the typical pitfall developers hit here: Passing a plain object instead of an array to insertMany.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "db.items.insertMany([{ name: 'Pen' }, { name: 'Book' }])",
+            "examples": [
+              {
+                "title": "Applied Inserting Documents (insertOne & insertMany) & Verification in MongoDB",
+                "lang": "MongoDB",
+                "code": "db.courses.insertMany([\n  { title: 'SQL', level: 'Beginner' },\n  { title: 'MongoDB', level: 'Beginner' }\n]);\n\n// Applied check from practice:\ndb.students.insertMany([{ name: 'Ravi' }, { name: 'Meera' }]);",
+                "output": "{ acknowledged: true, insertedIds: { '0': ..., '1': ... } }",
+                "lineByLine": [
+                  "Demonstrates combining the core insertOne vs insertMany pattern with verified practice logic.",
+                  "Avoids pitfall: Passing a plain object instead of an array to insertMany.",
+                  "Applies best practice cleanly: Set ordered: false in insertMany to continue on duplicate-key skips."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying insertOne vs insertMany in day-to-day MongoDB development",
+              "Structuring clean tables/collections, keys, and indexes for fast low-latency queries",
+              "Writing safe parameterized reads, joins/aggregations, and ACID-safe multi-step updates"
+            ],
+            "commonErrors": [
+              "Passing a plain object instead of an array to insertMany.",
+              "Forgetting to re-test Inserting Documents (insertOne & insertMany) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Set ordered: false in insertMany to continue on duplicate-key skips.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Inserting Documents (insertOne & insertMany) syntax with defensive checks, you make your MongoDB code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In MongoDB (Inserting Documents (insertOne & insertMany)), which practice should you follow to avoid common mistakes?",
+            "solution": "db.students.insertMany([{ name: 'Ravi' }, { name: 'Meera' }]);"
           }
         ],
         "practicalTask": {
@@ -1655,6 +2105,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "find(), findOne() & Projections helps you structure and query MongoDB data accurately.",
             "practice": "Find one course titled 'SQL'.",
+            "solution": "db.courses.findOne({ title: 'SQL' });"
+          },
+          {
+            "title": "Querying Documents (find & findOne): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind find(), findOne() & Projections. Here you practice applying Querying Documents (find & findOne) reliably in MongoDB, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real MongoDB projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (find(), findOne() & Projections) in this module",
+              "Basic familiarity with running or testing MongoDB snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `db.courses.find({ level: 'Beginner' }, { title: 1, _id: 0 })`.",
+              "Inspect the typical pitfall developers hit here: Mixing 1 and 0 in the same projection (except _id: 0). Fix: Use .limit(20) on user-facing queries.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "db.courses.find({ level: 'Beginner' }, { title: 1, _id: 0 })",
+            "examples": [
+              {
+                "title": "Applied Querying Documents (find & findOne) & Verification in MongoDB",
+                "lang": "MongoDB",
+                "code": "db.students.find({ track: 'AI' }, { name: 1, score: 1, _id: 0 });\n\n// Applied check from practice:\ndb.courses.findOne({ title: 'SQL' });",
+                "output": "[ { name: 'Asha', score: 92 } ]",
+                "lineByLine": [
+                  "Demonstrates combining the core find(), findOne() & Projections pattern with verified practice logic.",
+                  "Avoids pitfall: Mixing 1 and 0 in the same projection (except _id: 0). Fix: Use .limit(20) on user-facing queries.",
+                  "Applies best practice cleanly: Use .limit(20) on user-facing queries."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying find(), findOne() & Projections in day-to-day MongoDB development",
+              "Structuring clean tables/collections, keys, and indexes for fast low-latency queries",
+              "Writing safe parameterized reads, joins/aggregations, and ACID-safe multi-step updates"
+            ],
+            "commonErrors": [
+              "Mixing 1 and 0 in the same projection (except _id: 0). Fix: Use .limit(20) on user-facing queries.",
+              "Forgetting to re-test Querying Documents (find & findOne) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use .limit(20) on user-facing queries.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Querying Documents (find & findOne) syntax with defensive checks, you make your MongoDB code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In MongoDB (Querying Documents (find & findOne)), which practice should you follow to avoid common mistakes?",
             "solution": "db.courses.findOne({ title: 'SQL' });"
           }
         ],
@@ -1724,6 +2219,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "$gt, $gte, $lt, $in & $or helps you structure and query MongoDB data accurately.",
             "practice": "Find courses with hours < 10.",
             "solution": "db.courses.find({ hours: { $lt: 10 } });"
+          },
+          {
+            "title": "Comparison & Logical Query Operators: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind $gt, $gte, $lt, $in & $or. Here you practice applying Comparison & Logical Query Operators reliably in MongoDB, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real MongoDB projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 ($gt, $gte, $lt, $in & $or) in this module",
+              "Basic familiarity with running or testing MongoDB snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `db.students.find({ score: { $gte: 80, $lte: 95 } })`.",
+              "Inspect the typical pitfall developers hit here: Writing { score: >= 80 } instead of { score: { $gte: 80 } }.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "db.students.find({ score: { $gte: 80, $lte: 95 } })",
+            "examples": [
+              {
+                "title": "Applied Comparison & Logical Query Operators & Verification in MongoDB",
+                "lang": "MongoDB",
+                "code": "db.students.find({ $or: [{ track: 'AI' }, { score: { $gt: 90 } }] });\n\n// Applied check from practice:\ndb.courses.find({ hours: { $lt: 10 } });",
+                "output": "Returns AI students or anyone scoring above 90.",
+                "lineByLine": [
+                  "Demonstrates combining the core $gt, $gte, $lt, $in & $or pattern with verified practice logic.",
+                  "Avoids pitfall: Writing { score: >= 80 } instead of { score: { $gte: 80 } }.",
+                  "Applies best practice cleanly: Use $in instead of verbose $or on the same field."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying $gt, $gte, $lt, $in & $or in day-to-day MongoDB development",
+              "Structuring clean tables/collections, keys, and indexes for fast low-latency queries",
+              "Writing safe parameterized reads, joins/aggregations, and ACID-safe multi-step updates"
+            ],
+            "commonErrors": [
+              "Writing { score: >= 80 } instead of { score: { $gte: 80 } }.",
+              "Forgetting to re-test Comparison & Logical Query Operators behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use $in instead of verbose $or on the same field.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Comparison & Logical Query Operators syntax with defensive checks, you make your MongoDB code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In MongoDB (Comparison & Logical Query Operators), which practice should you follow to avoid common mistakes?",
+            "solution": "db.courses.find({ hours: { $lt: 10 } });"
           }
         ],
         "practicalTask": {
@@ -1791,6 +2331,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "sort(), limit() & skip() helps you structure and query MongoDB data accurately.",
             "practice": "Return the 5 newest courses by _id descending.",
+            "solution": "db.courses.find().sort({ _id: -1 }).limit(5);"
+          },
+          {
+            "title": "Sorting, Skipping & Limiting Results: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind sort(), limit() & skip(). Here you practice applying Sorting, Skipping & Limiting Results reliably in MongoDB, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real MongoDB projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (sort(), limit() & skip()) in this module",
+              "Basic familiarity with running or testing MongoDB snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `db.students.find().sort({ score: -1 }).limit(3)`.",
+              "Inspect the typical pitfall developers hit here: Using large .skip(100000) for deep pagination (prefer range cursors _id > lastId). Fix: Create indexes matching your sort order.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "db.students.find().sort({ score: -1 }).limit(3)",
+            "examples": [
+              {
+                "title": "Applied Sorting, Skipping & Limiting Results & Verification in MongoDB",
+                "lang": "MongoDB",
+                "code": "db.students.find().sort({ score: -1 }).limit(2);\n\n// Applied check from practice:\ndb.courses.find().sort({ _id: -1 }).limit(5);",
+                "output": "Top 2 students by score.",
+                "lineByLine": [
+                  "Demonstrates combining the core sort(), limit() & skip() pattern with verified practice logic.",
+                  "Avoids pitfall: Using large .skip(100000) for deep pagination (prefer range cursors _id > lastId). Fix: Create indexes matching your sort order.",
+                  "Applies best practice cleanly: Create indexes matching your sort order."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying sort(), limit() & skip() in day-to-day MongoDB development",
+              "Structuring clean tables/collections, keys, and indexes for fast low-latency queries",
+              "Writing safe parameterized reads, joins/aggregations, and ACID-safe multi-step updates"
+            ],
+            "commonErrors": [
+              "Using large .skip(100000) for deep pagination (prefer range cursors _id > lastId). Fix: Create indexes matching your sort order.",
+              "Forgetting to re-test Sorting, Skipping & Limiting Results behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Create indexes matching your sort order.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Sorting, Skipping & Limiting Results syntax with defensive checks, you make your MongoDB code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In MongoDB (Sorting, Skipping & Limiting Results), which practice should you follow to avoid common mistakes?",
             "solution": "db.courses.find().sort({ _id: -1 }).limit(5);"
           }
         ],
@@ -1860,6 +2445,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "updateOne, updateMany & $set helps you structure and query MongoDB data accurately.",
             "practice": "Update Ravi's track to 'Full-Stack'.",
             "solution": "db.students.updateOne({ name: 'Ravi' }, { $set: { track: 'Full-Stack' } });"
+          },
+          {
+            "title": "Updating Documents ($set, $inc, $unset): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind updateOne, updateMany & $set. Here you practice applying Updating Documents ($set, $inc, $unset) reliably in MongoDB, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real MongoDB projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (updateOne, updateMany & $set) in this module",
+              "Basic familiarity with running or testing MongoDB snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `db.students.updateOne({ name: 'Asha' }, { $set: { score: 96 } })`.",
+              "Inspect the typical pitfall developers hit here: Forgetting $set in updateOne, which causes an invalid atomic operator error. Fix: Use upsert: true only when insert-if-missing is truly desired.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "db.students.updateOne({ name: 'Asha' }, { $set: { score: 96 } })",
+            "examples": [
+              {
+                "title": "Applied Updating Documents ($set, $inc, $unset) & Verification in MongoDB",
+                "lang": "MongoDB",
+                "code": "db.courses.updateOne({ title: 'MongoDB' }, { $inc: { enrolled: 1 } });\n\n// Applied check from practice:\ndb.students.updateOne({ name: 'Ravi' }, { $set: { track: 'Full-Stack' } });",
+                "output": "{ matchedCount: 1, modifiedCount: 1 }",
+                "lineByLine": [
+                  "Demonstrates combining the core updateOne, updateMany & $set pattern with verified practice logic.",
+                  "Avoids pitfall: Forgetting $set in updateOne, which causes an invalid atomic operator error. Fix: Use upsert: true only when insert-if-missing is truly desired.",
+                  "Applies best practice cleanly: Use upsert: true only when insert-if-missing is truly desired."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying updateOne, updateMany & $set in day-to-day MongoDB development",
+              "Structuring clean tables/collections, keys, and indexes for fast low-latency queries",
+              "Writing safe parameterized reads, joins/aggregations, and ACID-safe multi-step updates"
+            ],
+            "commonErrors": [
+              "Forgetting $set in updateOne, which causes an invalid atomic operator error. Fix: Use upsert: true only when insert-if-missing is truly desired.",
+              "Forgetting to re-test Updating Documents ($set, $inc, $unset) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use upsert: true only when insert-if-missing is truly desired.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Updating Documents ($set, $inc, $unset) syntax with defensive checks, you make your MongoDB code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In MongoDB (Updating Documents ($set, $inc, $unset)), which practice should you follow to avoid common mistakes?",
+            "solution": "db.students.updateOne({ name: 'Ravi' }, { $set: { track: 'Full-Stack' } });"
           }
         ],
         "practicalTask": {
@@ -1928,6 +2558,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Dot Notation, $push & $pull helps you structure and query MongoDB data accurately.",
             "practice": "Remove 'draft' from a tags array.",
             "solution": "db.posts.updateOne({ _id: 1 }, { $pull: { tags: 'draft' } });"
+          },
+          {
+            "title": "Working with Nested Objects & Arrays: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Dot Notation, $push & $pull. Here you practice applying Working with Nested Objects & Arrays reliably in MongoDB, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real MongoDB projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Dot Notation, $push & $pull) in this module",
+              "Basic familiarity with running or testing MongoDB snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `db.students.updateOne({ name: 'Asha' }, { $addToSet: { skills: 'Docker' } })`.",
+              "Inspect the typical pitfall developers hit here: Using $push when you meant $addToSet, creating duplicate tags. Fix: Prefer $addToSet for unique tag lists.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "db.students.updateOne({ name: 'Asha' }, { $addToSet: { skills: 'Docker' } })",
+            "examples": [
+              {
+                "title": "Applied Working with Nested Objects & Arrays & Verification in MongoDB",
+                "lang": "MongoDB",
+                "code": "db.students.updateOne({ name: 'Asha' }, { $addToSet: { tags: 'python' } });\n\n// Applied check from practice:\ndb.posts.updateOne({ _id: 1 }, { $pull: { tags: 'draft' } });",
+                "output": "Adds 'python' only once even if called twice.",
+                "lineByLine": [
+                  "Demonstrates combining the core Dot Notation, $push & $pull pattern with verified practice logic.",
+                  "Avoids pitfall: Using $push when you meant $addToSet, creating duplicate tags. Fix: Prefer $addToSet for unique tag lists.",
+                  "Applies best practice cleanly: Prefer $addToSet for unique tag lists."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Dot Notation, $push & $pull in day-to-day MongoDB development",
+              "Structuring clean tables/collections, keys, and indexes for fast low-latency queries",
+              "Writing safe parameterized reads, joins/aggregations, and ACID-safe multi-step updates"
+            ],
+            "commonErrors": [
+              "Using $push when you meant $addToSet, creating duplicate tags. Fix: Prefer $addToSet for unique tag lists.",
+              "Forgetting to re-test Working with Nested Objects & Arrays behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Prefer $addToSet for unique tag lists.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Working with Nested Objects & Arrays syntax with defensive checks, you make your MongoDB code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In MongoDB (Working with Nested Objects & Arrays), which practice should you follow to avoid common mistakes?",
+            "solution": "db.posts.updateOne({ _id: 1 }, { $pull: { tags: 'draft' } });"
           }
         ],
         "practicalTask": {
@@ -1995,6 +2670,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "deleteOne and deleteMany helps you structure and query MongoDB data accurately.",
             "practice": "Delete all logs older than flag archived=true.",
+            "solution": "db.logs.deleteMany({ archived: true });"
+          },
+          {
+            "title": "Deleting Documents Safely: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind deleteOne and deleteMany. Here you practice applying Deleting Documents Safely reliably in MongoDB, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real MongoDB projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (deleteOne and deleteMany) in this module",
+              "Basic familiarity with running or testing MongoDB snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `db.sessions.deleteMany({ expired: true })`.",
+              "Inspect the typical pitfall developers hit here: Passing an empty {} filter accidentally to deleteMany. Fix: Consider a soft-delete flag { archived: true } for important user records.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "db.sessions.deleteMany({ expired: true })",
+            "examples": [
+              {
+                "title": "Applied Deleting Documents Safely & Verification in MongoDB",
+                "lang": "MongoDB",
+                "code": "db.students.deleteOne({ name: 'TempUser' });\n\n// Applied check from practice:\ndb.logs.deleteMany({ archived: true });",
+                "output": "{ deletedCount: 1 }",
+                "lineByLine": [
+                  "Demonstrates combining the core deleteOne and deleteMany pattern with verified practice logic.",
+                  "Avoids pitfall: Passing an empty {} filter accidentally to deleteMany. Fix: Consider a soft-delete flag { archived: true } for important user records.",
+                  "Applies best practice cleanly: Consider a soft-delete flag { archived: true } for important user records."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying deleteOne and deleteMany in day-to-day MongoDB development",
+              "Structuring clean tables/collections, keys, and indexes for fast low-latency queries",
+              "Writing safe parameterized reads, joins/aggregations, and ACID-safe multi-step updates"
+            ],
+            "commonErrors": [
+              "Passing an empty {} filter accidentally to deleteMany. Fix: Consider a soft-delete flag { archived: true } for important user records.",
+              "Forgetting to re-test Deleting Documents Safely behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Consider a soft-delete flag { archived: true } for important user records.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Deleting Documents Safely syntax with defensive checks, you make your MongoDB code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In MongoDB (Deleting Documents Safely), which practice should you follow to avoid common mistakes?",
             "solution": "db.logs.deleteMany({ archived: true });"
           }
         ],
@@ -2065,6 +2785,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "When to Embed vs Reference helps you structure and query MongoDB data accurately.",
             "practice": "Would you embed or reference 100,000 sensor readings?",
             "solution": "Reference them in a separate readings collection with deviceId + timestamp."
+          },
+          {
+            "title": "Data Modeling: Embedding vs Referencing: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind When to Embed vs Reference. Here you practice applying Data Modeling: Embedding vs Referencing reliably in MongoDB, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real MongoDB projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (When to Embed vs Reference) in this module",
+              "Basic familiarity with running or testing MongoDB snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `{ orderId: 1, items: [{ sku: 'A1', qty: 2 }] }`.",
+              "Inspect the typical pitfall developers hit here: Embedding 50,000 comments inside a blog post document. Fix: Design your schema around your app's most frequent read queries.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "{ orderId: 1, items: [{ sku: 'A1', qty: 2 }] }",
+            "examples": [
+              {
+                "title": "Applied Data Modeling: Embedding vs Referencing & Verification in MongoDB",
+                "lang": "MongoDB",
+                "code": "// Embedded address\n{ name: 'Asha', address: { city: 'Guntur', country: 'IN' } }\n// Key takeaway verified: Reference them in a separate readings collection with deviceId + timestamp.",
+                "output": "Fetched in a single disk read without joins.",
+                "lineByLine": [
+                  "Demonstrates combining the core When to Embed vs Reference pattern with verified practice logic.",
+                  "Avoids pitfall: Embedding 50,000 comments inside a blog post document. Fix: Design your schema around your app's most frequent read queries.",
+                  "Applies best practice cleanly: Design your schema around your app's most frequent read queries."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying When to Embed vs Reference in day-to-day MongoDB development",
+              "Structuring clean tables/collections, keys, and indexes for fast low-latency queries",
+              "Writing safe parameterized reads, joins/aggregations, and ACID-safe multi-step updates"
+            ],
+            "commonErrors": [
+              "Embedding 50,000 comments inside a blog post document. Fix: Design your schema around your app's most frequent read queries.",
+              "Forgetting to re-test Data Modeling: Embedding vs Referencing behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Design your schema around your app's most frequent read queries.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Data Modeling: Embedding vs Referencing syntax with defensive checks, you make your MongoDB code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In MongoDB (Data Modeling: Embedding vs Referencing), which practice should you follow to avoid common mistakes?",
+            "solution": "Reference them in a separate readings collection with deviceId + timestamp."
           }
         ],
         "practicalTask": {
@@ -2133,6 +2898,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "createIndex & explain('executionStats') helps you structure and query MongoDB data accurately.",
             "practice": "Create a unique index on username.",
             "solution": "db.users.createIndex({ username: 1 }, { unique: true });"
+          },
+          {
+            "title": "Indexing for Fast Queries: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind createIndex & explain('executionStats'). Here you practice applying Indexing for Fast Queries reliably in MongoDB, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real MongoDB projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (createIndex & explain('executionStats')) in this module",
+              "Basic familiarity with running or testing MongoDB snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `db.users.createIndex({ email: 1 }, { unique: true })`.",
+              "Inspect the typical pitfall developers hit here: Creating redundant indexes on every field (slows writes and eats RAM). Fix: Check .explain('executionStats') to confirm IXSCAN.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "db.users.createIndex({ email: 1 }, { unique: true })",
+            "examples": [
+              {
+                "title": "Applied Indexing for Fast Queries & Verification in MongoDB",
+                "lang": "MongoDB",
+                "code": "db.courses.createIndex({ category: 1, hours: -1 });\n\n// Applied check from practice:\ndb.users.createIndex({ username: 1 }, { unique: true });",
+                "output": "'category_1_hours_-1'",
+                "lineByLine": [
+                  "Demonstrates combining the core createIndex & explain('executionStats') pattern with verified practice logic.",
+                  "Avoids pitfall: Creating redundant indexes on every field (slows writes and eats RAM). Fix: Check .explain('executionStats') to confirm IXSCAN.",
+                  "Applies best practice cleanly: Check .explain('executionStats') to confirm IXSCAN."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying createIndex & explain('executionStats') in day-to-day MongoDB development",
+              "Structuring clean tables/collections, keys, and indexes for fast low-latency queries",
+              "Writing safe parameterized reads, joins/aggregations, and ACID-safe multi-step updates"
+            ],
+            "commonErrors": [
+              "Creating redundant indexes on every field (slows writes and eats RAM). Fix: Check .explain('executionStats') to confirm IXSCAN.",
+              "Forgetting to re-test Indexing for Fast Queries behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Check .explain('executionStats') to confirm IXSCAN.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Indexing for Fast Queries syntax with defensive checks, you make your MongoDB code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In MongoDB (Indexing for Fast Queries), which practice should you follow to avoid common mistakes?",
+            "solution": "db.users.createIndex({ username: 1 }, { unique: true });"
           }
         ],
         "practicalTask": {
@@ -2199,6 +3009,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "MongoDB pairs flexible BSON documents with $set updates and staged aggregation pipelines.",
             "practice": "Write a MongoDB find() query matching courses with hours > 5, returning only title.",
+            "solution": "db.courses.find({ hours: { $gt: 5 } }, { title: 1, _id: 0 })"
+          },
+          {
+            "title": "Aggregation Pipeline Fundamentals: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind CRUD Queries & Aggregation Pipeline. Here you practice applying Aggregation Pipeline Fundamentals reliably in MongoDB, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real MongoDB projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (CRUD Queries & Aggregation Pipeline) in this module",
+              "Basic familiarity with running or testing MongoDB snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `db.courses.updateOne({ _id: 1 }, { $set: { active: true } })`.",
+              "Inspect the typical pitfall developers hit here: Calling updateOne(filter, { name: 'New' }) without $set, which fails or replaces the entire document. Fix: Embed bounded sub-data (like 3 tags), reference unbounded collections (like 100k comments).",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "db.courses.updateOne({ _id: 1 }, { $set: { active: true } })",
+            "examples": [
+              {
+                "title": "Applied Aggregation Pipeline Fundamentals & Verification in MongoDB",
+                "lang": "MongoDB",
+                "code": "db.courses.insertMany([\n  { title: 'MongoDB', category: 'Databases', hours: 6 },\n  { title: 'SQL', category: 'Databases', hours: 10 },\n  { title: 'Docker', category: 'DevOps', hours: 8 }\n]);\n\ndb.courses.aggregate([\n  { $match: { hours: { $gte: 6 } } },\n  { $group: { _id: '$category', totalHours: { $sum: '$hours' }, count: { $sum: 1 } } },\n  { $sort: { totalHours: -1 } }\n]);\n\n// Applied check from practice:\ndb.courses.find({ hours: { $gt: 5 } }, { title: 1, _id: 0 })",
+                "output": "[ { _id: 'Databases', totalHours: 16, count: 2 }, { _id: 'DevOps', totalHours: 8, count: 1 } ]",
+                "lineByLine": [
+                  "Demonstrates combining the core CRUD Queries & Aggregation Pipeline pattern with verified practice logic.",
+                  "Avoids pitfall: Calling updateOne(filter, { name: 'New' }) without $set, which fails or replaces the entire document. Fix: Embed bounded sub-data (like 3 tags), reference unbounded collections (like 100k comments).",
+                  "Applies best practice cleanly: Embed bounded sub-data (like 3 tags), reference unbounded collections (like 100k comments)."
+                ]
+              }
+            ],
+            "useCases": [
+              "Content management & catalogs",
+              "IoT event streams",
+              "MERN stack apps"
+            ],
+            "commonErrors": [
+              "Calling updateOne(filter, { name: 'New' }) without $set, which fails or replaces the entire document. Fix: Embed bounded sub-data (like 3 tags), reference unbounded collections (like 100k comments).",
+              "Forgetting to re-test Aggregation Pipeline Fundamentals behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Embed bounded sub-data (like 3 tags), reference unbounded collections (like 100k comments).",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Aggregation Pipeline Fundamentals syntax with defensive checks, you make your MongoDB code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In MongoDB (Aggregation Pipeline Fundamentals), which practice should you follow to avoid common mistakes?",
             "solution": "db.courses.find({ hours: { $gt: 5 } }, { title: 1, _id: 0 })"
           }
         ],
@@ -2270,6 +3125,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "$unwind and $lookup helps you structure and query MongoDB data accurately.",
             "practice": "Count occurrences of each skill in students.skills.",
             "solution": "db.students.aggregate([{ $unwind: '$skills' }, { $group: { _id: '$skills', c: { $sum: 1 } } }]);"
+          },
+          {
+            "title": "Advanced Aggregation ($unwind & $lookup): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind $unwind and $lookup. Here you practice applying Advanced Aggregation ($unwind & $lookup) reliably in MongoDB, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real MongoDB projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 ($unwind and $lookup) in this module",
+              "Basic familiarity with running or testing MongoDB snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `db.courses.aggregate([{ $unwind: '$tags' }, { $group: { _id: '$tags', n: { $sum: 1 } } }])`.",
+              "Inspect the typical pitfall developers hit here: Using $lookup constantly like SQL (re-evaluate embedding if joining on every read). Fix: Keep foreign keys indexed.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "db.courses.aggregate([{ $unwind: '$tags' }, { $group: { _id: '$tags', n: { $sum: 1 } } }])",
+            "examples": [
+              {
+                "title": "Applied Advanced Aggregation ($unwind & $lookup) & Verification in MongoDB",
+                "lang": "MongoDB",
+                "code": "db.posts.aggregate([\n  { $lookup: { from: 'users', localField: 'authorId', foreignField: '_id', as: 'author' } }\n]);\n\n// Applied check from practice:\ndb.students.aggregate([{ $unwind: '$skills' }, { $group: { _id: '$skills', c: { $sum: 1 } } }]);",
+                "output": "Attaches matching user document array as 'author'.",
+                "lineByLine": [
+                  "Demonstrates combining the core $unwind and $lookup pattern with verified practice logic.",
+                  "Avoids pitfall: Using $lookup constantly like SQL (re-evaluate embedding if joining on every read). Fix: Keep foreign keys indexed.",
+                  "Applies best practice cleanly: Keep foreign keys indexed."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying $unwind and $lookup in day-to-day MongoDB development",
+              "Structuring clean tables/collections, keys, and indexes for fast low-latency queries",
+              "Writing safe parameterized reads, joins/aggregations, and ACID-safe multi-step updates"
+            ],
+            "commonErrors": [
+              "Using $lookup constantly like SQL (re-evaluate embedding if joining on every read). Fix: Keep foreign keys indexed.",
+              "Forgetting to re-test Advanced Aggregation ($unwind & $lookup) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Keep foreign keys indexed.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Advanced Aggregation ($unwind & $lookup) syntax with defensive checks, you make your MongoDB code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In MongoDB (Advanced Aggregation ($unwind & $lookup)), which practice should you follow to avoid common mistakes?",
+            "solution": "db.students.aggregate([{ $unwind: '$skills' }, { $group: { _id: '$skills', c: { $sum: 1 } } }]);"
           }
         ],
         "practicalTask": {
@@ -2337,6 +3237,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "JSON Schema Validation helps you structure and query MongoDB data accurately.",
             "practice": "Require 'title' string on courses.",
+            "solution": "required: ['title'], properties: { title: { bsonType: 'string' } }"
+          },
+          {
+            "title": "Schema Validation & Transactions: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind JSON Schema Validation. Here you practice applying Schema Validation & Transactions reliably in MongoDB, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real MongoDB projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (JSON Schema Validation) in this module",
+              "Basic familiarity with running or testing MongoDB snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `db.createCollection('users', { validator: { $jsonSchema: { required: ['email'] } } })`.",
+              "Inspect the typical pitfall developers hit here: Assuming NoSQL means zero validation. Fix: Combine backend validation (Zod/Pydantic) with DB schema rules.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "db.createCollection('users', { validator: { $jsonSchema: { required: ['email'] } } })",
+            "examples": [
+              {
+                "title": "Applied Schema Validation & Transactions & Verification in MongoDB",
+                "lang": "MongoDB",
+                "code": "db.runCommand({ collMod: 'students', validator: { $jsonSchema: { bsonType: 'object', required: ['name'], properties: { name: { bsonType: 'string' } } } } });\n\n// Applied check from practice:\nrequired: ['title'], properties: { title: { bsonType: 'string' } }",
+                "output": "{ ok: 1 }",
+                "lineByLine": [
+                  "Demonstrates combining the core JSON Schema Validation pattern with verified practice logic.",
+                  "Avoids pitfall: Assuming NoSQL means zero validation. Fix: Combine backend validation (Zod/Pydantic) with DB schema rules.",
+                  "Applies best practice cleanly: Combine backend validation (Zod/Pydantic) with DB schema rules."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying JSON Schema Validation in day-to-day MongoDB development",
+              "Structuring clean tables/collections, keys, and indexes for fast low-latency queries",
+              "Writing safe parameterized reads, joins/aggregations, and ACID-safe multi-step updates"
+            ],
+            "commonErrors": [
+              "Assuming NoSQL means zero validation. Fix: Combine backend validation (Zod/Pydantic) with DB schema rules.",
+              "Forgetting to re-test Schema Validation & Transactions behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Combine backend validation (Zod/Pydantic) with DB schema rules.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Schema Validation & Transactions syntax with defensive checks, you make your MongoDB code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In MongoDB (Schema Validation & Transactions), which practice should you follow to avoid common mistakes?",
             "solution": "required: ['title'], properties: { title: { bsonType: 'string' } }"
           }
         ],
@@ -2408,6 +3353,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Safe Driver Connections & Env URIs helps you structure and query MongoDB data accurately.",
             "practice": "Where should your MongoDB password live?",
+            "solution": "In server-side environment variables (.env excluded from Git)."
+          },
+          {
+            "title": "Connecting MongoDB with Node.js & Python: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Safe Driver Connections & Env URIs. Here you practice applying Connecting MongoDB with Node.js & Python reliably in MongoDB, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real MongoDB projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Safe Driver Connections & Env URIs) in this module",
+              "Basic familiarity with running or testing MongoDB snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `const client = new MongoClient(process.env.MONGO_URI);`.",
+              "Inspect the typical pitfall developers hit here: Hardcoding Atlas username/password strings in repo code. Fix: Enable IP allowlists + TLS + least-privilege DB users.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "const client = new MongoClient(process.env.MONGO_URI);",
+            "examples": [
+              {
+                "title": "Applied Connecting MongoDB with Node.js & Python & Verification in MongoDB",
+                "lang": "MongoDB",
+                "code": "import os\n# from pymongo import MongoClient\nuri = os.getenv('MONGO_URI', 'mongodb://localhost:27017')\nprint('Connecting safely via env URI')\n\n// Applied check from practice:\nIn server-side environment variables (.env excluded from Git).",
+                "output": "Connecting safely via env URI",
+                "lineByLine": [
+                  "Demonstrates combining the core Safe Driver Connections & Env URIs pattern with verified practice logic.",
+                  "Avoids pitfall: Hardcoding Atlas username/password strings in repo code. Fix: Enable IP allowlists + TLS + least-privilege DB users.",
+                  "Applies best practice cleanly: Enable IP allowlists + TLS + least-privilege DB users."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Safe Driver Connections & Env URIs in day-to-day MongoDB development",
+              "Structuring clean tables/collections, keys, and indexes for fast low-latency queries",
+              "Writing safe parameterized reads, joins/aggregations, and ACID-safe multi-step updates"
+            ],
+            "commonErrors": [
+              "Hardcoding Atlas username/password strings in repo code. Fix: Enable IP allowlists + TLS + least-privilege DB users.",
+              "Forgetting to re-test Connecting MongoDB with Node.js & Python behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Enable IP allowlists + TLS + least-privilege DB users.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Connecting MongoDB with Node.js & Python syntax with defensive checks, you make your MongoDB code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In MongoDB (Connecting MongoDB with Node.js & Python), which practice should you follow to avoid common mistakes?",
             "solution": "In server-side environment variables (.env excluded from Git)."
           }
         ],
@@ -2522,6 +3512,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Why PostgreSQL & psql Essentials helps you structure and query PostgreSQL data accurately.",
             "practice": "Which psql command lists all tables?",
             "solution": "\\dt"
+          },
+          {
+            "title": "PostgreSQL Architecture & psql Basics: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Why PostgreSQL & psql Essentials. Here you practice applying PostgreSQL Architecture & psql Basics reliably in PostgreSQL, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real PostgreSQL projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Why PostgreSQL & psql Essentials) in this module",
+              "Basic familiarity with running or testing PostgreSQL snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `\\dt`.",
+              "Inspect the typical pitfall developers hit here: Forgetting semicolons on multi-line SQL statements in psql. Fix: Use separate schemas or databases per project.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "\\dt\nSELECT version();",
+            "examples": [
+              {
+                "title": "Applied PostgreSQL Architecture & psql Basics & Verification in PostgreSQL",
+                "lang": "PostgreSQL",
+                "code": "SELECT current_database(), current_user;\n-- Key takeaway verified: \\dt",
+                "output": "techspace | postgres",
+                "lineByLine": [
+                  "Demonstrates combining the core Why PostgreSQL & psql Essentials pattern with verified practice logic.",
+                  "Avoids pitfall: Forgetting semicolons on multi-line SQL statements in psql. Fix: Use separate schemas or databases per project.",
+                  "Applies best practice cleanly: Use separate schemas or databases per project."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Why PostgreSQL & psql Essentials in day-to-day PostgreSQL development",
+              "Structuring clean tables/collections, keys, and indexes for fast low-latency queries",
+              "Writing safe parameterized reads, joins/aggregations, and ACID-safe multi-step updates"
+            ],
+            "commonErrors": [
+              "Forgetting semicolons on multi-line SQL statements in psql. Fix: Use separate schemas or databases per project.",
+              "Forgetting to re-test PostgreSQL Architecture & psql Basics behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use separate schemas or databases per project.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean PostgreSQL Architecture & psql Basics syntax with defensive checks, you make your PostgreSQL code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In PostgreSQL (PostgreSQL Architecture & psql Basics), which practice should you follow to avoid common mistakes?",
+            "solution": "\\dt"
           }
         ],
         "practicalTask": {
@@ -2592,6 +3627,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "GENERATED ALWAYS AS IDENTITY & TIMESTAMPTZ helps you structure and query PostgreSQL data accurately.",
             "practice": "Create a table with UUID primary key.",
+            "solution": "CREATE TABLE tokens (id UUID PRIMARY KEY DEFAULT gen_random_uuid());"
+          },
+          {
+            "title": "Rich Data Types (SERIAL, UUID, TIMESTAMPTZ): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind GENERATED ALWAYS AS IDENTITY & TIMESTAMPTZ. Here you practice applying Rich Data Types (SERIAL, UUID, TIMESTAMPTZ) reliably in PostgreSQL, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real PostgreSQL projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (GENERATED ALWAYS AS IDENTITY & TIMESTAMPTZ) in this module",
+              "Basic familiarity with running or testing PostgreSQL snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `CREATE TABLE orders (id INT GENERATED ALWAYS AS IDENTITY PRIMARY KEY, total NUMERIC(10,2));`.",
+              "Inspect the typical pitfall developers hit here: Using FLOAT/DOUBLE PRECISION for financial prices. Fix: Prefer TEXT over arbitrary VARCHAR(255) in Postgres (same internal speed!).",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "CREATE TABLE orders (id INT GENERATED ALWAYS AS IDENTITY PRIMARY KEY, total NUMERIC(10,2));",
+            "examples": [
+              {
+                "title": "Applied Rich Data Types (SERIAL, UUID, TIMESTAMPTZ) & Verification in PostgreSQL",
+                "lang": "PostgreSQL",
+                "code": "CREATE TABLE events (\n  id BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,\n  created_at TIMESTAMPTZ DEFAULT NOW()\n);\n\n-- Applied check from practice:\nCREATE TABLE tokens (id UUID PRIMARY KEY DEFAULT gen_random_uuid());",
+                "output": "Table 'events' created with UTC-aware timestamp.",
+                "lineByLine": [
+                  "Demonstrates combining the core GENERATED ALWAYS AS IDENTITY & TIMESTAMPTZ pattern with verified practice logic.",
+                  "Avoids pitfall: Using FLOAT/DOUBLE PRECISION for financial prices. Fix: Prefer TEXT over arbitrary VARCHAR(255) in Postgres (same internal speed!).",
+                  "Applies best practice cleanly: Prefer TEXT over arbitrary VARCHAR(255) in Postgres (same internal speed!)."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying GENERATED ALWAYS AS IDENTITY & TIMESTAMPTZ in day-to-day PostgreSQL development",
+              "Structuring clean tables/collections, keys, and indexes for fast low-latency queries",
+              "Writing safe parameterized reads, joins/aggregations, and ACID-safe multi-step updates"
+            ],
+            "commonErrors": [
+              "Using FLOAT/DOUBLE PRECISION for financial prices. Fix: Prefer TEXT over arbitrary VARCHAR(255) in Postgres (same internal speed!).",
+              "Forgetting to re-test Rich Data Types (SERIAL, UUID, TIMESTAMPTZ) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Prefer TEXT over arbitrary VARCHAR(255) in Postgres (same internal speed!).",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Rich Data Types (SERIAL, UUID, TIMESTAMPTZ) syntax with defensive checks, you make your PostgreSQL code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In PostgreSQL (Rich Data Types (SERIAL, UUID, TIMESTAMPTZ)), which practice should you follow to avoid common mistakes?",
             "solution": "CREATE TABLE tokens (id UUID PRIMARY KEY DEFAULT gen_random_uuid());"
           }
         ],
@@ -2664,6 +3744,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "CHECK, UNIQUE & ON DELETE CASCADE helps you structure and query PostgreSQL data accurately.",
             "practice": "Ensure discount_pct stays between 0 and 90.",
             "solution": "CHECK (discount_pct >= 0 AND discount_pct <= 90)"
+          },
+          {
+            "title": "Constraints & Domain Integrity: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind CHECK, UNIQUE & ON DELETE CASCADE. Here you practice applying Constraints & Domain Integrity reliably in PostgreSQL, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real PostgreSQL projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (CHECK, UNIQUE & ON DELETE CASCADE) in this module",
+              "Basic familiarity with running or testing PostgreSQL snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `CREATE TABLE scores (id INT PRIMARY KEY, marks INT CHECK (marks BETWEEN 0 AND 100));`.",
+              "Inspect the typical pitfall developers hit here: Putting ON DELETE CASCADE blindly on audit logs or invoices. Fix: Name constraints explicitly for readable error messages.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "CREATE TABLE scores (id INT PRIMARY KEY, marks INT CHECK (marks BETWEEN 0 AND 100));",
+            "examples": [
+              {
+                "title": "Applied Constraints & Domain Integrity & Verification in PostgreSQL",
+                "lang": "PostgreSQL",
+                "code": "CREATE TABLE enrollments (\n  user_id INT REFERENCES users(id) ON DELETE CASCADE,\n  course_id INT REFERENCES courses(id) ON DELETE RESTRICT\n);\n\n-- Applied check from practice:\nCHECK (discount_pct >= 0 AND discount_pct <= 90)",
+                "output": "Deleting a user removes enrollments; deleting an enrolled course is blocked.",
+                "lineByLine": [
+                  "Demonstrates combining the core CHECK, UNIQUE & ON DELETE CASCADE pattern with verified practice logic.",
+                  "Avoids pitfall: Putting ON DELETE CASCADE blindly on audit logs or invoices. Fix: Name constraints explicitly for readable error messages.",
+                  "Applies best practice cleanly: Name constraints explicitly for readable error messages."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying CHECK, UNIQUE & ON DELETE CASCADE in day-to-day PostgreSQL development",
+              "Structuring clean tables/collections, keys, and indexes for fast low-latency queries",
+              "Writing safe parameterized reads, joins/aggregations, and ACID-safe multi-step updates"
+            ],
+            "commonErrors": [
+              "Putting ON DELETE CASCADE blindly on audit logs or invoices. Fix: Name constraints explicitly for readable error messages.",
+              "Forgetting to re-test Constraints & Domain Integrity behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Name constraints explicitly for readable error messages.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Constraints & Domain Integrity syntax with defensive checks, you make your PostgreSQL code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In PostgreSQL (Constraints & Domain Integrity), which practice should you follow to avoid common mistakes?",
+            "solution": "CHECK (discount_pct >= 0 AND discount_pct <= 90)"
           }
         ],
         "practicalTask": {
@@ -2735,6 +3860,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "INSERT ... ON CONFLICT DO UPDATE helps you structure and query PostgreSQL data accurately.",
             "practice": "Write an idempotent insert ignoring duplicate emails.",
             "solution": "INSERT INTO subscribers(email) VALUES ('a@b.com') ON CONFLICT (email) DO NOTHING;"
+          },
+          {
+            "title": "UPSERT with ON CONFLICT: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind INSERT ... ON CONFLICT DO UPDATE. Here you practice applying UPSERT with ON CONFLICT reliably in PostgreSQL, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real PostgreSQL projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (INSERT ... ON CONFLICT DO UPDATE) in this module",
+              "Basic familiarity with running or testing PostgreSQL snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `INSERT INTO stats (day, hits) VALUES ('2026-12-17', 1) ON CONFLICT (day) DO UPDATE SET hits = stats.hits + 1;`.",
+              "Inspect the typical pitfall developers hit here: Using ON CONFLICT on a column without a UNIQUE index. Fix: Use DO NOTHING when you simply want idempotent inserts.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "INSERT INTO stats (day, hits) VALUES ('2026-12-17', 1) ON CONFLICT (day) DO UPDATE SET hits = stats.hits + 1;",
+            "examples": [
+              {
+                "title": "Applied UPSERT with ON CONFLICT & Verification in PostgreSQL",
+                "lang": "PostgreSQL",
+                "code": "INSERT INTO progress (user_id, lesson, done)\nVALUES (1, 'intro', true)\nON CONFLICT (user_id, lesson)\nDO UPDATE SET done = EXCLUDED.done;\n\n-- Applied check from practice:\nINSERT INTO subscribers(email) VALUES ('a@b.com') ON CONFLICT (email) DO NOTHING;",
+                "output": "Upserted row cleanly with zero duplicate-key errors.",
+                "lineByLine": [
+                  "Demonstrates combining the core INSERT ... ON CONFLICT DO UPDATE pattern with verified practice logic.",
+                  "Avoids pitfall: Using ON CONFLICT on a column without a UNIQUE index. Fix: Use DO NOTHING when you simply want idempotent inserts.",
+                  "Applies best practice cleanly: Use DO NOTHING when you simply want idempotent inserts."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying INSERT ... ON CONFLICT DO UPDATE in day-to-day PostgreSQL development",
+              "Structuring clean tables/collections, keys, and indexes for fast low-latency queries",
+              "Writing safe parameterized reads, joins/aggregations, and ACID-safe multi-step updates"
+            ],
+            "commonErrors": [
+              "Using ON CONFLICT on a column without a UNIQUE index. Fix: Use DO NOTHING when you simply want idempotent inserts.",
+              "Forgetting to re-test UPSERT with ON CONFLICT behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use DO NOTHING when you simply want idempotent inserts.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean UPSERT with ON CONFLICT syntax with defensive checks, you make your PostgreSQL code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In PostgreSQL (UPSERT with ON CONFLICT), which practice should you follow to avoid common mistakes?",
+            "solution": "INSERT INTO subscribers(email) VALUES ('a@b.com') ON CONFLICT (email) DO NOTHING;"
           }
         ],
         "practicalTask": {
@@ -2802,6 +3972,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "INSERT/UPDATE ... RETURNING helps you structure and query PostgreSQL data accurately.",
             "practice": "Update score and return the new score.",
+            "solution": "UPDATE students SET score = score + 5 WHERE id = 1 RETURNING score;"
+          },
+          {
+            "title": "RETURNING Clauses & Safe Mutations: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind INSERT/UPDATE ... RETURNING. Here you practice applying RETURNING Clauses & Safe Mutations reliably in PostgreSQL, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real PostgreSQL projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (INSERT/UPDATE ... RETURNING) in this module",
+              "Basic familiarity with running or testing PostgreSQL snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `INSERT INTO users (name) VALUES ('Asha') RETURNING id;`.",
+              "Inspect the typical pitfall developers hit here: Running a separate SELECT MAX(id) after INSERT (unsafe under concurrency!). Fix: Always use RETURNING id in backend code.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "INSERT INTO users (name) VALUES ('Asha') RETURNING id;",
+            "examples": [
+              {
+                "title": "Applied RETURNING Clauses & Safe Mutations & Verification in PostgreSQL",
+                "lang": "PostgreSQL",
+                "code": "INSERT INTO courses (title) VALUES ('PostgreSQL') RETURNING id, title;\n\n-- Applied check from practice:\nUPDATE students SET score = score + 5 WHERE id = 1 RETURNING score;",
+                "output": "id=1 | title='PostgreSQL'",
+                "lineByLine": [
+                  "Demonstrates combining the core INSERT/UPDATE ... RETURNING pattern with verified practice logic.",
+                  "Avoids pitfall: Running a separate SELECT MAX(id) after INSERT (unsafe under concurrency!). Fix: Always use RETURNING id in backend code.",
+                  "Applies best practice cleanly: Always use RETURNING id in backend code."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying INSERT/UPDATE ... RETURNING in day-to-day PostgreSQL development",
+              "Structuring clean tables/collections, keys, and indexes for fast low-latency queries",
+              "Writing safe parameterized reads, joins/aggregations, and ACID-safe multi-step updates"
+            ],
+            "commonErrors": [
+              "Running a separate SELECT MAX(id) after INSERT (unsafe under concurrency!). Fix: Always use RETURNING id in backend code.",
+              "Forgetting to re-test RETURNING Clauses & Safe Mutations behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Always use RETURNING id in backend code.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean RETURNING Clauses & Safe Mutations syntax with defensive checks, you make your PostgreSQL code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In PostgreSQL (RETURNING Clauses & Safe Mutations), which practice should you follow to avoid common mistakes?",
             "solution": "UPDATE students SET score = score + 5 WHERE id = 1 RETURNING score;"
           }
         ],
@@ -2871,6 +4086,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "ILIKE, SIMILAR TO & Regex (~) helps you structure and query PostgreSQL data accurately.",
             "practice": "Search courses containing 'sql' in any case.",
             "solution": "SELECT title FROM courses WHERE title ILIKE '%sql%';"
+          },
+          {
+            "title": "Advanced Filtering & Pattern Matching: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind ILIKE, SIMILAR TO & Regex (~). Here you practice applying Advanced Filtering & Pattern Matching reliably in PostgreSQL, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real PostgreSQL projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (ILIKE, SIMILAR TO & Regex (~)) in this module",
+              "Basic familiarity with running or testing PostgreSQL snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `SELECT title FROM courses WHERE title ILIKE '%post%';`.",
+              "Inspect the typical pitfall developers hit here: Using standard LIKE expecting case-insensitivity (Postgres LIKE is case-sensitive!). Fix: Add pg_trgm GIN index for fast %substring% ILIKE queries.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "SELECT title FROM courses WHERE title ILIKE '%post%';",
+            "examples": [
+              {
+                "title": "Applied Advanced Filtering & Pattern Matching & Verification in PostgreSQL",
+                "lang": "PostgreSQL",
+                "code": "SELECT name FROM users WHERE email ~* '^[a-z0-9._%+-]+@gmail\\.com$';\n\n-- Applied check from practice:\nSELECT title FROM courses WHERE title ILIKE '%sql%';",
+                "output": "Matches Gmail addresses case-insensitively.",
+                "lineByLine": [
+                  "Demonstrates combining the core ILIKE, SIMILAR TO & Regex (~) pattern with verified practice logic.",
+                  "Avoids pitfall: Using standard LIKE expecting case-insensitivity (Postgres LIKE is case-sensitive!). Fix: Add pg_trgm GIN index for fast %substring% ILIKE queries.",
+                  "Applies best practice cleanly: Add pg_trgm GIN index for fast %substring% ILIKE queries."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying ILIKE, SIMILAR TO & Regex (~) in day-to-day PostgreSQL development",
+              "Structuring clean tables/collections, keys, and indexes for fast low-latency queries",
+              "Writing safe parameterized reads, joins/aggregations, and ACID-safe multi-step updates"
+            ],
+            "commonErrors": [
+              "Using standard LIKE expecting case-insensitivity (Postgres LIKE is case-sensitive!). Fix: Add pg_trgm GIN index for fast %substring% ILIKE queries.",
+              "Forgetting to re-test Advanced Filtering & Pattern Matching behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Add pg_trgm GIN index for fast %substring% ILIKE queries.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Advanced Filtering & Pattern Matching syntax with defensive checks, you make your PostgreSQL code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In PostgreSQL (Advanced Filtering & Pattern Matching), which practice should you follow to avoid common mistakes?",
+            "solution": "SELECT title FROM courses WHERE title ILIKE '%sql%';"
           }
         ],
         "practicalTask": {
@@ -2938,6 +4198,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "JOINs and LATERAL Subqueries helps you structure and query PostgreSQL data accurately.",
             "practice": "Write a LEFT JOIN returning all users and any orders.",
+            "solution": "SELECT u.name, o.id FROM users u LEFT JOIN orders o ON o.user_id = u.id;"
+          },
+          {
+            "title": "Joins & Lateral Queries: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind JOINs and LATERAL Subqueries. Here you practice applying Joins & Lateral Queries reliably in PostgreSQL, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real PostgreSQL projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (JOINs and LATERAL Subqueries) in this module",
+              "Basic familiarity with running or testing PostgreSQL snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `SELECT u.name, o.id FROM users u LEFT JOIN LATERAL (SELECT id FROM orders WHERE user_id = u.id ORDER BY created_at DESC LIMIT 2) o ON true;`.",
+              "Inspect the typical pitfall developers hit here: Forgetting ON true with LEFT JOIN LATERAL. Fix: Keep inner LATERAL ORDER BY indexed.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "SELECT u.name, o.id FROM users u LEFT JOIN LATERAL (SELECT id FROM orders WHERE user_id = u.id ORDER BY created_at DESC LIMIT 2) o ON true;",
+            "examples": [
+              {
+                "title": "Applied Joins & Lateral Queries & Verification in PostgreSQL",
+                "lang": "PostgreSQL",
+                "code": "SELECT s.name, c.title FROM students s JOIN enrollments e ON e.student_id = s.id JOIN courses c ON c.id = e.course_id;\n\n-- Applied check from practice:\nSELECT u.name, o.id FROM users u LEFT JOIN orders o ON o.user_id = u.id;",
+                "output": "Returns enrolled student-course pairs.",
+                "lineByLine": [
+                  "Demonstrates combining the core JOINs and LATERAL Subqueries pattern with verified practice logic.",
+                  "Avoids pitfall: Forgetting ON true with LEFT JOIN LATERAL. Fix: Keep inner LATERAL ORDER BY indexed.",
+                  "Applies best practice cleanly: Keep inner LATERAL ORDER BY indexed."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying JOINs and LATERAL Subqueries in day-to-day PostgreSQL development",
+              "Structuring clean tables/collections, keys, and indexes for fast low-latency queries",
+              "Writing safe parameterized reads, joins/aggregations, and ACID-safe multi-step updates"
+            ],
+            "commonErrors": [
+              "Forgetting ON true with LEFT JOIN LATERAL. Fix: Keep inner LATERAL ORDER BY indexed.",
+              "Forgetting to re-test Joins & Lateral Queries behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Keep inner LATERAL ORDER BY indexed.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Joins & Lateral Queries syntax with defensive checks, you make your PostgreSQL code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In PostgreSQL (Joins & Lateral Queries), which practice should you follow to avoid common mistakes?",
             "solution": "SELECT u.name, o.id FROM users u LEFT JOIN orders o ON o.user_id = u.id;"
           }
         ],
@@ -3012,6 +4317,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "WITH CTEs & WITH RECURSIVE helps you structure and query PostgreSQL data accurately.",
             "practice": "Generate numbers 1 to 3 with WITH RECURSIVE.",
             "solution": "WITH RECURSIVE t AS (SELECT 1 n UNION ALL SELECT n+1 FROM t WHERE n<3) SELECT * FROM t;"
+          },
+          {
+            "title": "CTEs & Recursive Queries: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind WITH CTEs & WITH RECURSIVE. Here you practice applying CTEs & Recursive Queries reliably in PostgreSQL, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real PostgreSQL projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (WITH CTEs & WITH RECURSIVE) in this module",
+              "Basic familiarity with running or testing PostgreSQL snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `WITH RECURSIVE nums AS (SELECT 1 AS n UNION ALL SELECT n+1 FROM nums WHERE n < 5) SELECT * FROM nums;`.",
+              "Inspect the typical pitfall developers hit here: Omitting WHERE depth limit in recursive CTE, causing infinite recursion. Fix: Always add a depth counter or cycle check.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "WITH RECURSIVE nums AS (SELECT 1 AS n UNION ALL SELECT n+1 FROM nums WHERE n < 5) SELECT * FROM nums;",
+            "examples": [
+              {
+                "title": "Applied CTEs & Recursive Queries & Verification in PostgreSQL",
+                "lang": "PostgreSQL",
+                "code": "WITH RECURSIVE nums AS (\n  SELECT 1 AS n\n  UNION ALL\n  SELECT n + 1 FROM nums WHERE n < 4\n)\nSELECT * FROM nums;\n\n-- Applied check from practice:\nWITH RECURSIVE t AS (SELECT 1 n UNION ALL SELECT n+1 FROM t WHERE n<3) SELECT * FROM t;",
+                "output": "1\n2\n3\n4",
+                "lineByLine": [
+                  "Demonstrates combining the core WITH CTEs & WITH RECURSIVE pattern with verified practice logic.",
+                  "Avoids pitfall: Omitting WHERE depth limit in recursive CTE, causing infinite recursion. Fix: Always add a depth counter or cycle check.",
+                  "Applies best practice cleanly: Always add a depth counter or cycle check."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying WITH CTEs & WITH RECURSIVE in day-to-day PostgreSQL development",
+              "Structuring clean tables/collections, keys, and indexes for fast low-latency queries",
+              "Writing safe parameterized reads, joins/aggregations, and ACID-safe multi-step updates"
+            ],
+            "commonErrors": [
+              "Omitting WHERE depth limit in recursive CTE, causing infinite recursion. Fix: Always add a depth counter or cycle check.",
+              "Forgetting to re-test CTEs & Recursive Queries behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Always add a depth counter or cycle check.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean CTEs & Recursive Queries syntax with defensive checks, you make your PostgreSQL code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In PostgreSQL (CTEs & Recursive Queries), which practice should you follow to avoid common mistakes?",
+            "solution": "WITH RECURSIVE t AS (SELECT 1 n UNION ALL SELECT n+1 FROM t WHERE n<3) SELECT * FROM t;"
           }
         ],
         "practicalTask": {
@@ -3078,6 +4428,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "PostgreSQL combines rock-solid ACID relational integrity with CTEs, Window Functions, and JSONB.",
             "practice": "Write a Window Function calculating running total of daily_revenue ordered by day.",
+            "solution": "SELECT day, daily_revenue, SUM(daily_revenue) OVER (ORDER BY day) AS running_total FROM sales;"
+          },
+          {
+            "title": "Window Functions & Analytics: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Window Functions & JSONB Indexing. Here you practice applying Window Functions & Analytics reliably in PostgreSQL, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real PostgreSQL projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Window Functions & JSONB Indexing) in this module",
+              "Basic familiarity with running or testing PostgreSQL snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `SELECT name, track, score, RANK() OVER (PARTITION BY track ORDER BY score DESC) FROM students;`.",
+              "Inspect the typical pitfall developers hit here: Using JSON instead of JSONB (JSON stores raw text without indexing or deduplication).",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "SELECT name, track, score, RANK() OVER (PARTITION BY track ORDER BY score DESC) FROM students;",
+            "examples": [
+              {
+                "title": "Applied Window Functions & Analytics & Verification in PostgreSQL",
+                "lang": "PostgreSQL",
+                "code": "WITH ranked AS (\n  SELECT name, track, score,\n         DENSE_RANK() OVER (PARTITION BY track ORDER BY score DESC) AS rnk\n  FROM students\n)\nSELECT * FROM ranked WHERE rnk <= 2;\n\n-- JSONB containment query\nSELECT title FROM courses WHERE meta @> '{\"free\": true}'::jsonb;\n\n-- Applied check from practice:\nSELECT day, daily_revenue, SUM(daily_revenue) OVER (ORDER BY day) AS running_total FROM sales;",
+                "output": "Returns top 2 students in every track plus courses whose JSONB meta contains free: true.",
+                "lineByLine": [
+                  "Demonstrates combining the core Window Functions & JSONB Indexing pattern with verified practice logic.",
+                  "Avoids pitfall: Using JSON instead of JSONB (JSON stores raw text without indexing or deduplication).",
+                  "Applies best practice cleanly: Inspect slow queries with EXPLAIN (ANALYZE, BUFFERS) before guessing indexes."
+                ]
+              }
+            ],
+            "useCases": [
+              "Production SaaS backends",
+              "Financial ledgers (SERIALIZABLE/READ COMMITTED)",
+              "Geospatial (PostGIS) & vector search (pgvector)"
+            ],
+            "commonErrors": [
+              "Using JSON instead of JSONB (JSON stores raw text without indexing or deduplication).",
+              "Forgetting to re-test Window Functions & Analytics behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Inspect slow queries with EXPLAIN (ANALYZE, BUFFERS) before guessing indexes.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Window Functions & Analytics syntax with defensive checks, you make your PostgreSQL code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In PostgreSQL (Window Functions & Analytics), which practice should you follow to avoid common mistakes?",
             "solution": "SELECT day, daily_revenue, SUM(daily_revenue) OVER (ORDER BY day) AS running_total FROM sales;"
           }
         ],
@@ -3147,6 +4542,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "JSONB Operators (->, ->>, @>) & Arrays helps you structure and query PostgreSQL data accurately.",
             "practice": "Check if JSONB column prefs contains theme='dark'.",
             "solution": "SELECT * FROM users WHERE prefs @> '{\"theme\":\"dark\"}'::jsonb;"
+          },
+          {
+            "title": "Arrays & JSONB Semi-Structured Data: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind JSONB Operators (->, ->>, @>) & Arrays. Here you practice applying Arrays & JSONB Semi-Structured Data reliably in PostgreSQL, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real PostgreSQL projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (JSONB Operators (->, ->>, @>) & Arrays) in this module",
+              "Basic familiarity with running or testing PostgreSQL snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `SELECT title, meta->>'author' FROM courses WHERE meta @> '{\"free\": true}';`.",
+              "Inspect the typical pitfall developers hit here: Using JSON instead of JSONB (loses GIN indexing).",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "SELECT title, meta->>'author' FROM courses WHERE meta @> '{\"free\": true}';",
+            "examples": [
+              {
+                "title": "Applied Arrays & JSONB Semi-Structured Data & Verification in PostgreSQL",
+                "lang": "PostgreSQL",
+                "code": "SELECT title FROM courses WHERE tags @> ARRAY['sql', 'backend'];\n\n-- Applied check from practice:\nSELECT * FROM users WHERE prefs @> '{\"theme\":\"dark\"}'::jsonb;",
+                "output": "Returns courses tagged both sql and backend.",
+                "lineByLine": [
+                  "Demonstrates combining the core JSONB Operators (->, ->>, @>) & Arrays pattern with verified practice logic.",
+                  "Avoids pitfall: Using JSON instead of JSONB (loses GIN indexing).",
+                  "Applies best practice cleanly: Validate JSONB shapes with CHECK constraints."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying JSONB Operators (->, ->>, @>) & Arrays in day-to-day PostgreSQL development",
+              "Structuring clean tables/collections, keys, and indexes for fast low-latency queries",
+              "Writing safe parameterized reads, joins/aggregations, and ACID-safe multi-step updates"
+            ],
+            "commonErrors": [
+              "Using JSON instead of JSONB (loses GIN indexing).",
+              "Forgetting to re-test Arrays & JSONB Semi-Structured Data behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Validate JSONB shapes with CHECK constraints.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Arrays & JSONB Semi-Structured Data syntax with defensive checks, you make your PostgreSQL code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In PostgreSQL (Arrays & JSONB Semi-Structured Data), which practice should you follow to avoid common mistakes?",
+            "solution": "SELECT * FROM users WHERE prefs @> '{\"theme\":\"dark\"}'::jsonb;"
           }
         ],
         "practicalTask": {
@@ -3215,6 +4655,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "to_tsvector and plainto_tsquery helps you structure and query PostgreSQL data accurately.",
             "practice": "Rank matches using ts_rank().",
             "solution": "ORDER BY ts_rank(vec, query) DESC"
+          },
+          {
+            "title": "Full-Text Search (tsvector & tsquery): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind to_tsvector and plainto_tsquery. Here you practice applying Full-Text Search (tsvector & tsquery) reliably in PostgreSQL, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real PostgreSQL projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (to_tsvector and plainto_tsquery) in this module",
+              "Basic familiarity with running or testing PostgreSQL snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `SELECT title FROM courses WHERE to_tsvector('english', title || ' ' || body) @@ plainto_tsquery('english', 'database');`.",
+              "Inspect the typical pitfall developers hit here: Using slow ILIKE '%word%' for full document bodies. Fix: Store a GENERATED ALWAYS AS (to_tsvector(...)) STORED column with a GIN index.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "SELECT title FROM courses WHERE to_tsvector('english', title || ' ' || body) @@ plainto_tsquery('english', 'database');",
+            "examples": [
+              {
+                "title": "Applied Full-Text Search (tsvector & tsquery) & Verification in PostgreSQL",
+                "lang": "PostgreSQL",
+                "code": "SELECT to_tsvector('english', 'Learning PostgreSQL databases') @@ plainto_tsquery('english', 'learn database');\n\n-- Applied check from practice:\nORDER BY ts_rank(vec, query) DESC",
+                "output": "true",
+                "lineByLine": [
+                  "Demonstrates combining the core to_tsvector and plainto_tsquery pattern with verified practice logic.",
+                  "Avoids pitfall: Using slow ILIKE '%word%' for full document bodies. Fix: Store a GENERATED ALWAYS AS (to_tsvector(...)) STORED column with a GIN index.",
+                  "Applies best practice cleanly: Store a GENERATED ALWAYS AS (to_tsvector(...)) STORED column with a GIN index."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying to_tsvector and plainto_tsquery in day-to-day PostgreSQL development",
+              "Structuring clean tables/collections, keys, and indexes for fast low-latency queries",
+              "Writing safe parameterized reads, joins/aggregations, and ACID-safe multi-step updates"
+            ],
+            "commonErrors": [
+              "Using slow ILIKE '%word%' for full document bodies. Fix: Store a GENERATED ALWAYS AS (to_tsvector(...)) STORED column with a GIN index.",
+              "Forgetting to re-test Full-Text Search (tsvector & tsquery) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Store a GENERATED ALWAYS AS (to_tsvector(...)) STORED column with a GIN index.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Full-Text Search (tsvector & tsquery) syntax with defensive checks, you make your PostgreSQL code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In PostgreSQL (Full-Text Search (tsvector & tsquery)), which practice should you follow to avoid common mistakes?",
+            "solution": "ORDER BY ts_rank(vec, query) DESC"
           }
         ],
         "practicalTask": {
@@ -3282,6 +4767,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Partial & Expression Indexes helps you structure and query PostgreSQL data accurately.",
             "practice": "Index only unread notifications.",
+            "solution": "CREATE INDEX idx_unread ON notifications(user_id) WHERE read = false;"
+          },
+          {
+            "title": "Indexes: B-Tree, GIN & Partial Indexes: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Partial & Expression Indexes. Here you practice applying Indexes: B-Tree, GIN & Partial Indexes reliably in PostgreSQL, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real PostgreSQL projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Partial & Expression Indexes) in this module",
+              "Basic familiarity with running or testing PostgreSQL snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `CREATE INDEX idx_pending_jobs ON jobs(created_at) WHERE status = 'pending';`.",
+              "Inspect the typical pitfall developers hit here: Running plain CREATE INDEX on huge live tables (locks writes; use CONCURRENTLY).",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "CREATE INDEX idx_pending_jobs ON jobs(created_at) WHERE status = 'pending';",
+            "examples": [
+              {
+                "title": "Applied Indexes: B-Tree, GIN & Partial Indexes & Verification in PostgreSQL",
+                "lang": "PostgreSQL",
+                "code": "CREATE INDEX idx_lower_email ON users (LOWER(email));\n\n-- Applied check from practice:\nCREATE INDEX idx_unread ON notifications(user_id) WHERE read = false;",
+                "output": "Supports instant case-insensitive email lookups.",
+                "lineByLine": [
+                  "Demonstrates combining the core Partial & Expression Indexes pattern with verified practice logic.",
+                  "Avoids pitfall: Running plain CREATE INDEX on huge live tables (locks writes; use CONCURRENTLY).",
+                  "Applies best practice cleanly: Always match the exact WHERE/expression in queries."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Partial & Expression Indexes in day-to-day PostgreSQL development",
+              "Structuring clean tables/collections, keys, and indexes for fast low-latency queries",
+              "Writing safe parameterized reads, joins/aggregations, and ACID-safe multi-step updates"
+            ],
+            "commonErrors": [
+              "Running plain CREATE INDEX on huge live tables (locks writes; use CONCURRENTLY).",
+              "Forgetting to re-test Indexes: B-Tree, GIN & Partial Indexes behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Always match the exact WHERE/expression in queries.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Indexes: B-Tree, GIN & Partial Indexes syntax with defensive checks, you make your PostgreSQL code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In PostgreSQL (Indexes: B-Tree, GIN & Partial Indexes), which practice should you follow to avoid common mistakes?",
             "solution": "CREATE INDEX idx_unread ON notifications(user_id) WHERE read = false;"
           }
         ],
@@ -3352,6 +4882,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Reading Seq Scan vs Index Scan helps you structure and query PostgreSQL data accurately.",
             "practice": "What does actual rows=50000 vs estimated rows=1 suggest?",
             "solution": "Stale table statistics—run ANALYZE table_name;."
+          },
+          {
+            "title": "Query Tuning with EXPLAIN ANALYZE: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Reading Seq Scan vs Index Scan. Here you practice applying Query Tuning with EXPLAIN ANALYZE reliably in PostgreSQL, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real PostgreSQL projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Reading Seq Scan vs Index Scan) in this module",
+              "Basic familiarity with running or testing PostgreSQL snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `EXPLAIN (ANALYZE, BUFFERS) SELECT * FROM users WHERE email = 'a@b.com';`.",
+              "Inspect the typical pitfall developers hit here: Running EXPLAIN ANALYZE on INSERT/DELETE without wrapping in BEGIN ... ROLLBACK. Fix: Wrap write benchmarks in BEGIN; EXPLAIN ANALYZE ...; ROLLBACK;.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "EXPLAIN (ANALYZE, BUFFERS) SELECT * FROM users WHERE email = 'a@b.com';",
+            "examples": [
+              {
+                "title": "Applied Query Tuning with EXPLAIN ANALYZE & Verification in PostgreSQL",
+                "lang": "PostgreSQL",
+                "code": "-- Example output:\n-- Index Scan using idx_users_email on users (actual time=0.02..0.03 rows=1)\n\n-- Applied check from practice:\nStale table statistics—run ANALYZE table_name;.",
+                "output": "Confirms fast 0.03ms Index Scan.",
+                "lineByLine": [
+                  "Demonstrates combining the core Reading Seq Scan vs Index Scan pattern with verified practice logic.",
+                  "Avoids pitfall: Running EXPLAIN ANALYZE on INSERT/DELETE without wrapping in BEGIN ... ROLLBACK. Fix: Wrap write benchmarks in BEGIN; EXPLAIN ANALYZE ...; ROLLBACK;.",
+                  "Applies best practice cleanly: Wrap write benchmarks in BEGIN; EXPLAIN ANALYZE ...; ROLLBACK;."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Reading Seq Scan vs Index Scan in day-to-day PostgreSQL development",
+              "Structuring clean tables/collections, keys, and indexes for fast low-latency queries",
+              "Writing safe parameterized reads, joins/aggregations, and ACID-safe multi-step updates"
+            ],
+            "commonErrors": [
+              "Running EXPLAIN ANALYZE on INSERT/DELETE without wrapping in BEGIN ... ROLLBACK. Fix: Wrap write benchmarks in BEGIN; EXPLAIN ANALYZE ...; ROLLBACK;.",
+              "Forgetting to re-test Query Tuning with EXPLAIN ANALYZE behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Wrap write benchmarks in BEGIN; EXPLAIN ANALYZE ...; ROLLBACK;.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Query Tuning with EXPLAIN ANALYZE syntax with defensive checks, you make your PostgreSQL code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In PostgreSQL (Query Tuning with EXPLAIN ANALYZE), which practice should you follow to avoid common mistakes?",
+            "solution": "Stale table statistics—run ANALYZE table_name;."
           }
         ],
         "practicalTask": {
@@ -3419,6 +4994,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "SELECT ... FOR UPDATE & Deadlock Avoidance helps you structure and query PostgreSQL data accurately.",
             "practice": "Which lock clause prevents concurrent workers from grabbing the same queued row?",
+            "solution": "FOR UPDATE SKIP LOCKED"
+          },
+          {
+            "title": "MVCC, Isolation & Row-Level Locks: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind SELECT ... FOR UPDATE & Deadlock Avoidance. Here you practice applying MVCC, Isolation & Row-Level Locks reliably in PostgreSQL, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real PostgreSQL projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (SELECT ... FOR UPDATE & Deadlock Avoidance) in this module",
+              "Basic familiarity with running or testing PostgreSQL snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `BEGIN;`.",
+              "Inspect the typical pitfall developers hit here: Holding transactions open while waiting on slow external HTTP calls. Fix: Complete external HTTP calls BEFORE opening a DB transaction.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "BEGIN;\nSELECT stock FROM items WHERE id = 1 FOR UPDATE;\nUPDATE items SET stock = stock - 1 WHERE id = 1;\nCOMMIT;",
+            "examples": [
+              {
+                "title": "Applied MVCC, Isolation & Row-Level Locks & Verification in PostgreSQL",
+                "lang": "PostgreSQL",
+                "code": "SELECT id FROM jobs WHERE status = 'queued' ORDER BY id LIMIT 1 FOR UPDATE SKIP LOCKED;\n-- Key takeaway verified: FOR UPDATE SKIP LOCKED",
+                "output": "Workers claim distinct jobs concurrently without blocking each other.",
+                "lineByLine": [
+                  "Demonstrates combining the core SELECT ... FOR UPDATE & Deadlock Avoidance pattern with verified practice logic.",
+                  "Avoids pitfall: Holding transactions open while waiting on slow external HTTP calls. Fix: Complete external HTTP calls BEFORE opening a DB transaction.",
+                  "Applies best practice cleanly: Complete external HTTP calls BEFORE opening a DB transaction."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying SELECT ... FOR UPDATE & Deadlock Avoidance in day-to-day PostgreSQL development",
+              "Structuring clean tables/collections, keys, and indexes for fast low-latency queries",
+              "Writing safe parameterized reads, joins/aggregations, and ACID-safe multi-step updates"
+            ],
+            "commonErrors": [
+              "Holding transactions open while waiting on slow external HTTP calls. Fix: Complete external HTTP calls BEFORE opening a DB transaction.",
+              "Forgetting to re-test MVCC, Isolation & Row-Level Locks behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Complete external HTTP calls BEFORE opening a DB transaction.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean MVCC, Isolation & Row-Level Locks syntax with defensive checks, you make your PostgreSQL code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In PostgreSQL (MVCC, Isolation & Row-Level Locks), which practice should you follow to avoid common mistakes?",
             "solution": "FOR UPDATE SKIP LOCKED"
           }
         ],
@@ -3490,6 +5110,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "pg_dump, Connection Pools & Least Privilege helps you structure and query PostgreSQL data accurately.",
             "practice": "Which command exports a compressed Postgres backup?",
+            "solution": "pg_dump -Fc mydb > backup.dump"
+          },
+          {
+            "title": "Backups, Migrations & Production Pooling: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind pg_dump, Connection Pools & Least Privilege. Here you practice applying Backups, Migrations & Production Pooling reliably in PostgreSQL, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real PostgreSQL projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (pg_dump, Connection Pools & Least Privilege) in this module",
+              "Basic familiarity with running or testing PostgreSQL snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `pg_dump -Fc -f backup.dump mydb`.",
+              "Inspect the typical pitfall developers hit here: Using superuser credentials inside application .env files. Fix: Always verify backups by running a test restore.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "pg_dump -Fc -f backup.dump mydb",
+            "examples": [
+              {
+                "title": "Applied Backups, Migrations & Production Pooling & Verification in PostgreSQL",
+                "lang": "PostgreSQL",
+                "code": "# Production app rules:\n# 1. Pool connections (max ~10-20 per worker)\n# 2. Enforce SSL (?sslmode=require)\n# 3. Never connect app as superuser 'postgres'\n\n-- Applied check from practice:\npg_dump -Fc mydb > backup.dump",
+                "output": "Safer, faster, resilient production database.",
+                "lineByLine": [
+                  "Demonstrates combining the core pg_dump, Connection Pools & Least Privilege pattern with verified practice logic.",
+                  "Avoids pitfall: Using superuser credentials inside application .env files. Fix: Always verify backups by running a test restore.",
+                  "Applies best practice cleanly: Always verify backups by running a test restore."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying pg_dump, Connection Pools & Least Privilege in day-to-day PostgreSQL development",
+              "Structuring clean tables/collections, keys, and indexes for fast low-latency queries",
+              "Writing safe parameterized reads, joins/aggregations, and ACID-safe multi-step updates"
+            ],
+            "commonErrors": [
+              "Using superuser credentials inside application .env files. Fix: Always verify backups by running a test restore.",
+              "Forgetting to re-test Backups, Migrations & Production Pooling behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Always verify backups by running a test restore.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Backups, Migrations & Production Pooling syntax with defensive checks, you make your PostgreSQL code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In PostgreSQL (Backups, Migrations & Production Pooling), which practice should you follow to avoid common mistakes?",
             "solution": "pg_dump -Fc mydb > backup.dump"
           }
         ],

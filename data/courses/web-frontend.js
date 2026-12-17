@@ -166,6 +166,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Emphasis, Code & Quotes lets you html offers semantic inline tags like <strong> for importance, <em> for stress, and <code> for inline code in HTML. Key rule to remember: Let CSS handle visual spacing, not empty <br> tags.",
             "practice": "Write a paragraph marking 'Required' as strong.",
             "solution": "<p><strong>Required:</strong> Enter your email.</p>"
+          },
+          {
+            "title": "Text Formatting & Inline Semantics: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Emphasis, Code & Quotes. Here you practice applying Text Formatting & Inline Semantics reliably in HTML, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real HTML projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Emphasis, Code & Quotes) in this module",
+              "Basic familiarity with running or testing HTML snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `<p><strong>Note:</strong> Run <code>npm start</code>.</p>`.",
+              "Inspect the typical pitfall developers hit here: Using <br><br> repeatedly instead of separate <p> tags.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "<p><strong>Note:</strong> Run <code>npm start</code>.</p>",
+            "examples": [
+              {
+                "title": "Applied Text Formatting & Inline Semantics & Verification in HTML",
+                "lang": "HTML",
+                "code": "<p><strong>Tip:</strong> Save with <code>Ctrl+S</code>.</p>\n\n<!-- Applied check from practice: -->\n<p><strong>Required:</strong> Enter your email.</p>",
+                "output": "Displays bold Tip and monospace Ctrl+S.",
+                "lineByLine": [
+                  "Demonstrates combining the core Emphasis, Code & Quotes pattern with verified practice logic.",
+                  "Avoids pitfall: Using <br><br> repeatedly instead of separate <p> tags.",
+                  "Applies best practice cleanly: Let CSS handle visual spacing, not empty <br> tags."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Emphasis, Code & Quotes in day-to-day HTML development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Using <br><br> repeatedly instead of separate <p> tags.",
+              "Forgetting to re-test Text Formatting & Inline Semantics behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Let CSS handle visual spacing, not empty <br> tags.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Text Formatting & Inline Semantics syntax with defensive checks, you make your HTML code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In HTML (Text Formatting & Inline Semantics), which practice should you follow to avoid common mistakes?",
+            "solution": "<p><strong>Required:</strong> Enter your email.</p>"
           }
         ],
         "practicalTask": {
@@ -236,6 +281,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Absolute, Relative & Hash Links lets you relative paths (about.html) link pages in your site; #ids jump to headings on the same page in HTML. Key rule to remember: Use relative paths without leading slash for static multi-page sites.",
             "practice": "Link to projects.html cleanly.",
+            "solution": "<a href=\"projects.html\">View Projects</a>"
+          },
+          {
+            "title": "Links, Anchors & Relative Paths: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Absolute, Relative & Hash Links. Here you practice applying Links, Anchors & Relative Paths reliably in HTML, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real HTML projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Absolute, Relative & Hash Links) in this module",
+              "Basic familiarity with running or testing HTML snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `<a href=\"#contact\">Jump to Contact</a>`.",
+              "Inspect the typical pitfall developers hit here: Starting internal links with '/' when hosted under a GitHub Pages subfolder. Fix: Use relative paths without leading slash for static multi-page sites.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "<a href=\"#contact\">Jump to Contact</a>",
+            "examples": [
+              {
+                "title": "Applied Links, Anchors & Relative Paths & Verification in HTML",
+                "lang": "HTML",
+                "code": "<nav>\n  <a href=\"index.html\">Home</a> |\n  <a href=\"#skills\">Skills</a>\n</nav>\n\n<!-- Applied check from practice: -->\n<a href=\"projects.html\">View Projects</a>",
+                "output": "Clickable Home page link and smooth in-page #skills anchor.",
+                "lineByLine": [
+                  "Demonstrates combining the core Absolute, Relative & Hash Links pattern with verified practice logic.",
+                  "Avoids pitfall: Starting internal links with '/' when hosted under a GitHub Pages subfolder. Fix: Use relative paths without leading slash for static multi-page sites.",
+                  "Applies best practice cleanly: Use relative paths without leading slash for static multi-page sites."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Absolute, Relative & Hash Links in day-to-day HTML development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Starting internal links with '/' when hosted under a GitHub Pages subfolder. Fix: Use relative paths without leading slash for static multi-page sites.",
+              "Forgetting to re-test Links, Anchors & Relative Paths behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use relative paths without leading slash for static multi-page sites.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Links, Anchors & Relative Paths syntax with defensive checks, you make your HTML code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In HTML (Links, Anchors & Relative Paths), which practice should you follow to avoid common mistakes?",
             "solution": "<a href=\"projects.html\">View Projects</a>"
           }
         ],
@@ -308,6 +398,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "<img>, alt Text & <figure> lets you the alt attribute describes an image for screen readers and displays if the image fails to load in HTML. Key rule to remember: Use <picture> or srcset for responsive image resolutions.",
             "practice": "Write an accessible <img> tag for a student avatar.",
             "solution": "<img src=\"avatar.jpg\" alt=\"Portrait of Asha\" width=\"64\" height=\"64\">"
+          },
+          {
+            "title": "Images, Alt Text & Responsive Media: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind <img>, alt Text & <figure>. Here you practice applying Images, Alt Text & Responsive Media reliably in HTML, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real HTML projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (<img>, alt Text & <figure>) in this module",
+              "Basic familiarity with running or testing HTML snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `<img src=\"logo.png\" alt=\"Techspace logo\" width=\"120\" height=\"40\">`.",
+              "Inspect the typical pitfall developers hit here: Omitting alt attributes completely. Fix: Use <picture> or srcset for responsive image resolutions.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "<img src=\"logo.png\" alt=\"Techspace logo\" width=\"120\" height=\"40\">",
+            "examples": [
+              {
+                "title": "Applied Images, Alt Text & Responsive Media & Verification in HTML",
+                "lang": "HTML",
+                "code": "<figure>\n  <img src=\"chart.png\" alt=\"Monthly course progress chart\" width=\"400\" height=\"220\" loading=\"lazy\">\n  <figcaption>Weekly Progress</figcaption>\n</figure>\n\n<!-- Applied check from practice: -->\n<img src=\"avatar.jpg\" alt=\"Portrait of Asha\" width=\"64\" height=\"64\">",
+                "output": "Renders image with caption and zero layout shift.",
+                "lineByLine": [
+                  "Demonstrates combining the core <img>, alt Text & <figure> pattern with verified practice logic.",
+                  "Avoids pitfall: Omitting alt attributes completely. Fix: Use <picture> or srcset for responsive image resolutions.",
+                  "Applies best practice cleanly: Use <picture> or srcset for responsive image resolutions."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying <img>, alt Text & <figure> in day-to-day HTML development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Omitting alt attributes completely. Fix: Use <picture> or srcset for responsive image resolutions.",
+              "Forgetting to re-test Images, Alt Text & Responsive Media behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use <picture> or srcset for responsive image resolutions.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Images, Alt Text & Responsive Media syntax with defensive checks, you make your HTML code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In HTML (Images, Alt Text & Responsive Media), which practice should you follow to avoid common mistakes?",
+            "solution": "<img src=\"avatar.jpg\" alt=\"Portrait of Asha\" width=\"64\" height=\"64\">"
           }
         ],
         "practicalTask": {
@@ -378,6 +513,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "<ul>, <ol> and <dl> Lists lets you use <ul> for unordered items, <ol> for ordered steps, and <dl>/<dt>/<dd> for term definitions in HTML. Key rule to remember: Direct children of <ul> and <ol> must always be <li>.",
             "practice": "Create a 2-step numbered checklist.",
+            "solution": "<ol><li>Plan layout</li><li>Test mobile</li></ol>"
+          },
+          {
+            "title": "Lists & Navigation Menus: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind <ul>, <ol> and <dl> Lists. Here you practice applying Lists & Navigation Menus reliably in HTML, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real HTML projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (<ul>, <ol> and <dl> Lists) in this module",
+              "Basic familiarity with running or testing HTML snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `<ol><li>Open editor</li><li>Write HTML</li></ol>`.",
+              "Inspect the typical pitfall developers hit here: Placing <div> directly inside <ul> instead of <li>.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "<ol><li>Open editor</li><li>Write HTML</li></ol>",
+            "examples": [
+              {
+                "title": "Applied Lists & Navigation Menus & Verification in HTML",
+                "lang": "HTML",
+                "code": "<dl>\n  <dt>HTML</dt><dd>Page structure</dd>\n  <dt>CSS</dt><dd>Visual styling</dd>\n</dl>\n\n<!-- Applied check from practice: -->\n<ol><li>Plan layout</li><li>Test mobile</li></ol>",
+                "output": "HTML\n  Page structure\nCSS\n  Visual styling",
+                "lineByLine": [
+                  "Demonstrates combining the core <ul>, <ol> and <dl> Lists pattern with verified practice logic.",
+                  "Avoids pitfall: Placing <div> directly inside <ul> instead of <li>.",
+                  "Applies best practice cleanly: Direct children of <ul> and <ol> must always be <li>."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying <ul>, <ol> and <dl> Lists in day-to-day HTML development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Placing <div> directly inside <ul> instead of <li>.",
+              "Forgetting to re-test Lists & Navigation Menus behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Direct children of <ul> and <ol> must always be <li>.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Lists & Navigation Menus syntax with defensive checks, you make your HTML code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In HTML (Lists & Navigation Menus), which practice should you follow to avoid common mistakes?",
             "solution": "<ol><li>Plan layout</li><li>Test mobile</li></ol>"
           }
         ],
@@ -450,6 +630,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "<table>, <thead>, <tbody> & scope lets you tables organize 2d data using <th> header cells with scope='col' or scope='row' in HTML. Key rule to remember: Reserve <table> strictly for real tabular data.",
             "practice": "Add a second row for CSS / Beginner.",
             "solution": "<tr><td>CSS</td><td>Beginner</td></tr>"
+          },
+          {
+            "title": "Accessible HTML Tables: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind <table>, <thead>, <tbody> & scope. Here you practice applying Accessible HTML Tables reliably in HTML, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real HTML projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (<table>, <thead>, <tbody> & scope) in this module",
+              "Basic familiarity with running or testing HTML snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `<table><thead><tr><th scope=\"col\">Name</th></tr></thead><tbody><tr><td>HTML</td></tr></tbody></table>`.",
+              "Inspect the typical pitfall developers hit here: Using <table> for page layout instead of CSS Grid/Flexbox.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "<table><thead><tr><th scope=\"col\">Name</th></tr></thead><tbody><tr><td>HTML</td></tr></tbody></table>",
+            "examples": [
+              {
+                "title": "Applied Accessible HTML Tables & Verification in HTML",
+                "lang": "HTML",
+                "code": "<table>\n  <thead><tr><th scope=\"col\">Course</th><th scope=\"col\">Level</th></tr></thead>\n  <tbody><tr><td>HTML</td><td>Beginner</td></tr></tbody>\n</table>\n\n<!-- Applied check from practice: -->\n<tr><td>CSS</td><td>Beginner</td></tr>",
+                "output": "Clean 2-column headered table.",
+                "lineByLine": [
+                  "Demonstrates combining the core <table>, <thead>, <tbody> & scope pattern with verified practice logic.",
+                  "Avoids pitfall: Using <table> for page layout instead of CSS Grid/Flexbox.",
+                  "Applies best practice cleanly: Reserve <table> strictly for real tabular data."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying <table>, <thead>, <tbody> & scope in day-to-day HTML development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Using <table> for page layout instead of CSS Grid/Flexbox.",
+              "Forgetting to re-test Accessible HTML Tables behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Reserve <table> strictly for real tabular data.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Accessible HTML Tables syntax with defensive checks, you make your HTML code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In HTML (Accessible HTML Tables), which practice should you follow to avoid common mistakes?",
+            "solution": "<tr><td>CSS</td><td>Beginner</td></tr>"
           }
         ],
         "practicalTask": {
@@ -518,6 +743,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Semantic landmarks improve accessibility, SEO, and code readability at zero runtime cost.",
             "practice": "Refactor a <div>-heavy header/content/footer snippet into <header>, <main>, and <footer>.",
             "solution": "<header><h1>Site</h1></header><main><p>Content</p></main><footer><small>2026</small></footer>"
+          },
+          {
+            "title": "Semantic Landmarks & Page Layout: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Semantic HTML5 Landmarks. Here you practice applying Semantic Landmarks & Page Layout reliably in HTML, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real HTML projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Semantic HTML5 Landmarks) in this module",
+              "Basic familiarity with running or testing HTML snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `<header><nav>...</nav></header>`.",
+              "Inspect the typical pitfall developers hit here: Using <div> with click handlers instead of <button> or <a>.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "<header><nav>...</nav></header>\n<main><section>...</section></main>\n<footer>...</footer>",
+            "examples": [
+              {
+                "title": "Applied Semantic Landmarks & Page Layout & Verification in HTML",
+                "lang": "HTML",
+                "code": "<header>\n  <nav aria-label=\"Main\"><a href=\"#posts\">Posts</a></nav>\n</header>\n<main>\n  <article>\n    <h1>Why Semantics Matter</h1>\n    <p>Screen readers can jump directly to main content.</p>\n  </article>\n</main>\n<footer><p>&copy; 2026 Techspace</p></footer>\n\n<!-- Applied check from practice: -->\n<header><h1>Site</h1></header><main><p>Content</p></main><footer><small>2026</small></footer>",
+                "output": "Renders an accessible layout where assistive tech identifies banner, navigation, main, and contentinfo landmarks.",
+                "lineByLine": [
+                  "Demonstrates combining the core Semantic HTML5 Landmarks pattern with verified practice logic.",
+                  "Avoids pitfall: Using <div> with click handlers instead of <button> or <a>.",
+                  "Applies best practice cleanly: Reserve <div> for purely visual styling wrappers when no semantic tag fits."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Semantic HTML5 Landmarks in day-to-day HTML development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Using <div> with click handlers instead of <button> or <a>.",
+              "Forgetting to re-test Semantic Landmarks & Page Layout behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Reserve <div> for purely visual styling wrappers when no semantic tag fits.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Semantic Landmarks & Page Layout syntax with defensive checks, you make your HTML code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In HTML (Semantic Landmarks & Page Layout), which practice should you follow to avoid common mistakes?",
+            "solution": "<header><h1>Site</h1></header><main><p>Content</p></main><footer><small>2026</small></footer>"
           }
         ],
         "practicalTask": {
@@ -585,6 +855,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Labels, semantic input types, and validation attributes make forms accessible and reliable.",
             "practice": "Build a contact form with Name (required), Email (type=email), and a Submit button.",
+            "solution": "<form><label for=\"n\">Name</label><input id=\"n\" required><label for=\"e\">Email</label><input id=\"e\" type=\"email\" required><button type=\"submit\">Send</button></form>"
+          },
+          {
+            "title": "HTML5 Forms & Input Types: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Accessible Forms & Native Validation. Here you practice applying HTML5 Forms & Input Types reliably in HTML, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real HTML projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Accessible Forms & Native Validation) in this module",
+              "Basic familiarity with running or testing HTML snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `<label for=\"email\">Email</label>`.",
+              "Inspect the typical pitfall developers hit here: Using placeholder text instead of a real <label>.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "<label for=\"email\">Email</label>\n<input id=\"email\" type=\"email\" required>",
+            "examples": [
+              {
+                "title": "Applied HTML5 Forms & Input Types & Verification in HTML",
+                "lang": "HTML",
+                "code": "<form action=\"/signup\" method=\"post\">\n  <label for=\"uname\">Username</label>\n  <input id=\"uname\" name=\"username\" type=\"text\" required minlength=\"3\">\n\n  <label for=\"uemail\">Email</label>\n  <input id=\"uemail\" name=\"email\" type=\"email\" required>\n\n  <button type=\"submit\">Create Account</button>\n</form>\n\n<!-- Applied check from practice: -->\n<form><label for=\"n\">Name</label><input id=\"n\" required><label for=\"e\">Email</label><input id=\"e\" type=\"email\" required><button type=\"submit\">Send</button></form>",
+                "output": "Displays labeled inputs that automatically block submission if email format or minlength fails.",
+                "lineByLine": [
+                  "Demonstrates combining the core Accessible Forms & Native Validation pattern with verified practice logic.",
+                  "Avoids pitfall: Using placeholder text instead of a real <label>.",
+                  "Applies best practice cleanly: Always pair client-side HTML validation with server-side validation."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Accessible Forms & Native Validation in day-to-day HTML development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Using placeholder text instead of a real <label>.",
+              "Forgetting to re-test HTML5 Forms & Input Types behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Always pair client-side HTML validation with server-side validation.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean HTML5 Forms & Input Types syntax with defensive checks, you make your HTML code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In HTML (HTML5 Forms & Input Types), which practice should you follow to avoid common mistakes?",
             "solution": "<form><label for=\"n\">Name</label><input id=\"n\" required><label for=\"e\">Email</label><input id=\"e\" type=\"email\" required><button type=\"submit\">Send</button></form>"
           }
         ],
@@ -658,6 +973,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Grouping Radio & Checkbox Controls lets you wrap related radio buttons or checkboxes in <fieldset> with a <legend> prompt in HTML. Key rule to remember: Give every control a clear name and label.",
             "practice": "Add a checkbox labeled 'Accept Terms'.",
             "solution": "<input type=\"checkbox\" id=\"terms\" required><label for=\"terms\">Accept Terms</label>"
+          },
+          {
+            "title": "Select, Radio, Checkboxes & Datalist: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Grouping Radio & Checkbox Controls. Here you practice applying Select, Radio, Checkboxes & Datalist reliably in HTML, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real HTML projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Grouping Radio & Checkbox Controls) in this module",
+              "Basic familiarity with running or testing HTML snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `<fieldset><legend>Level</legend><input type=\"radio\" id=\"b\" name=\"lvl\"><label for=\"b\">Beginner</label></fieldset>`.",
+              "Inspect the typical pitfall developers hit here: Using different name attributes on radio buttons of the same group. Fix: Give every control a clear name and label.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "<fieldset><legend>Level</legend><input type=\"radio\" id=\"b\" name=\"lvl\"><label for=\"b\">Beginner</label></fieldset>",
+            "examples": [
+              {
+                "title": "Applied Select, Radio, Checkboxes & Datalist & Verification in HTML",
+                "lang": "HTML",
+                "code": "<label for=\"track\">Track</label>\n<select id=\"track\" name=\"track\">\n  <option value=\"fe\">Frontend</option>\n  <option value=\"be\">Backend</option>\n</select>\n\n<!-- Applied check from practice: -->\n<input type=\"checkbox\" id=\"terms\" required><label for=\"terms\">Accept Terms</label>",
+                "output": "Accessible dropdown labeled 'Track'.",
+                "lineByLine": [
+                  "Demonstrates combining the core Grouping Radio & Checkbox Controls pattern with verified practice logic.",
+                  "Avoids pitfall: Using different name attributes on radio buttons of the same group. Fix: Give every control a clear name and label.",
+                  "Applies best practice cleanly: Give every control a clear name and label."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Grouping Radio & Checkbox Controls in day-to-day HTML development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Using different name attributes on radio buttons of the same group. Fix: Give every control a clear name and label.",
+              "Forgetting to re-test Select, Radio, Checkboxes & Datalist behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Give every control a clear name and label.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Select, Radio, Checkboxes & Datalist syntax with defensive checks, you make your HTML code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In HTML (Select, Radio, Checkboxes & Datalist), which practice should you follow to avoid common mistakes?",
+            "solution": "<input type=\"checkbox\" id=\"terms\" required><label for=\"terms\">Accept Terms</label>"
           }
         ],
         "practicalTask": {
@@ -728,6 +1088,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "<video>, <audio> & Sandboxed <iframe> lets you html5 plays native mp4/webm video without plugins and isolates embedded pages via <iframe sandbox> in HTML. Key rule to remember: Keep sandbox minimal (only grant allow-scripts when needed).",
             "practice": "Write a titled sandboxed iframe.",
+            "solution": "<iframe title=\"Demo\" sandbox=\"allow-scripts\" src=\"app.html\"></iframe>"
+          },
+          {
+            "title": "Audio, Video & Embedded Iframes: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind <video>, <audio> & Sandboxed <iframe>. Here you practice applying Audio, Video & Embedded Iframes reliably in HTML, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real HTML projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (<video>, <audio> & Sandboxed <iframe>) in this module",
+              "Basic familiarity with running or testing HTML snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `<iframe title=\"Preview\" sandbox=\"allow-scripts\" src=\"demo.html\"></iframe>`.",
+              "Inspect the typical pitfall developers hit here: Autoplaying loud audio/video unmuted (browsers block it!). Fix: Keep sandbox minimal (only grant allow-scripts when needed).",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "<iframe title=\"Preview\" sandbox=\"allow-scripts\" src=\"demo.html\"></iframe>",
+            "examples": [
+              {
+                "title": "Applied Audio, Video & Embedded Iframes & Verification in HTML",
+                "lang": "HTML",
+                "code": "<video controls width=\"360\">\n  <source src=\"intro.mp4\" type=\"video/mp4\">\n  Your browser does not support HTML video.\n</video>\n\n<!-- Applied check from practice: -->\n<iframe title=\"Demo\" sandbox=\"allow-scripts\" src=\"app.html\"></iframe>",
+                "output": "Displays playable video player with fallback text.",
+                "lineByLine": [
+                  "Demonstrates combining the core <video>, <audio> & Sandboxed <iframe> pattern with verified practice logic.",
+                  "Avoids pitfall: Autoplaying loud audio/video unmuted (browsers block it!). Fix: Keep sandbox minimal (only grant allow-scripts when needed).",
+                  "Applies best practice cleanly: Keep sandbox minimal (only grant allow-scripts when needed)."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying <video>, <audio> & Sandboxed <iframe> in day-to-day HTML development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Autoplaying loud audio/video unmuted (browsers block it!). Fix: Keep sandbox minimal (only grant allow-scripts when needed).",
+              "Forgetting to re-test Audio, Video & Embedded Iframes behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Keep sandbox minimal (only grant allow-scripts when needed).",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Audio, Video & Embedded Iframes syntax with defensive checks, you make your HTML code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In HTML (Audio, Video & Embedded Iframes), which practice should you follow to avoid common mistakes?",
             "solution": "<iframe title=\"Demo\" sandbox=\"allow-scripts\" src=\"app.html\"></iframe>"
           }
         ],
@@ -800,6 +1205,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Native Accordions with <details> & <summary> lets you <details> and <summary> create an accessible expand/collapse widget natively in html in HTML. Key rule to remember: Use native <details>/<dialog> before importing heavy JS modal libraries.",
             "practice": "Create a collapsed hint box.",
             "solution": "<details><summary>Hint</summary><p>Check closing tags.</p></details>"
+          },
+          {
+            "title": "Interactive <details> & <dialog> Elements: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Native Accordions with <details> & <summary>. Here you practice applying Interactive <details> & <dialog> Elements reliably in HTML, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real HTML projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Native Accordions with <details> & <summary>) in this module",
+              "Basic familiarity with running or testing HTML snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `<details><summary>Show Answer</summary><p>42</p></details>`.",
+              "Inspect the typical pitfall developers hit here: Putting a clickable button inside <summary> (nested interactive elements break accessibility). Fix: Use native <details>/<dialog> before importing heavy JS modal libraries.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "<details><summary>Show Answer</summary><p>42</p></details>",
+            "examples": [
+              {
+                "title": "Applied Interactive <details> & <dialog> Elements & Verification in HTML",
+                "lang": "HTML",
+                "code": "<details>\n  <summary>What does HTML stand for?</summary>\n  <p>HyperText Markup Language.</p>\n</details>\n\n<!-- Applied check from practice: -->\n<details><summary>Hint</summary><p>Check closing tags.</p></details>",
+                "output": "Collapsed FAQ toggle expanding smoothly on click.",
+                "lineByLine": [
+                  "Demonstrates combining the core Native Accordions with <details> & <summary> pattern with verified practice logic.",
+                  "Avoids pitfall: Putting a clickable button inside <summary> (nested interactive elements break accessibility). Fix: Use native <details>/<dialog> before importing heavy JS modal libraries.",
+                  "Applies best practice cleanly: Use native <details>/<dialog> before importing heavy JS modal libraries."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Native Accordions with <details> & <summary> in day-to-day HTML development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Putting a clickable button inside <summary> (nested interactive elements break accessibility). Fix: Use native <details>/<dialog> before importing heavy JS modal libraries.",
+              "Forgetting to re-test Interactive <details> & <dialog> Elements behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use native <details>/<dialog> before importing heavy JS modal libraries.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Interactive <details> & <dialog> Elements syntax with defensive checks, you make your HTML code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In HTML (Interactive <details> & <dialog> Elements), which practice should you follow to avoid common mistakes?",
+            "solution": "<details><summary>Hint</summary><p>Check closing tags.</p></details>"
           }
         ],
         "practicalTask": {
@@ -870,6 +1320,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Inline <svg> Basics lets you svg describes scalable shapes in xml tags so icons stay razor-sharp on retina displays in HTML. Key rule to remember: Optimize SVGs with SVGO and mark decorative icons aria-hidden='true'.",
             "practice": "Draw a green circle SVG.",
             "solution": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"8\" fill=\"green\"/></svg>"
+          },
+          {
+            "title": "SVG Graphics & Inline Icons: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Inline <svg> Basics. Here you practice applying SVG Graphics & Inline Icons reliably in HTML, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real HTML projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Inline <svg> Basics) in this module",
+              "Basic familiarity with running or testing HTML snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"10\"/></svg>`.",
+              "Inspect the typical pitfall developers hit here: Leaving decorative SVGs unhidden so screen readers announce raw paths. Fix: Optimize SVGs with SVGO and mark decorative icons aria-hidden='true'.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"10\"/></svg>",
+            "examples": [
+              {
+                "title": "Applied SVG Graphics & Inline Icons & Verification in HTML",
+                "lang": "HTML",
+                "code": "<svg width=\"32\" height=\"32\" viewBox=\"0 0 32 32\" aria-hidden=\"true\">\n  <rect x=\"2\" y=\"2\" width=\"28\" height=\"28\" rx=\"6\" fill=\"#0284c7\"/>\n</svg>\n\n<!-- Applied check from practice: -->\n<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"8\" fill=\"green\"/></svg>",
+                "output": "Draws a crisp rounded blue square icon.",
+                "lineByLine": [
+                  "Demonstrates combining the core Inline <svg> Basics pattern with verified practice logic.",
+                  "Avoids pitfall: Leaving decorative SVGs unhidden so screen readers announce raw paths. Fix: Optimize SVGs with SVGO and mark decorative icons aria-hidden='true'.",
+                  "Applies best practice cleanly: Optimize SVGs with SVGO and mark decorative icons aria-hidden='true'."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Inline <svg> Basics in day-to-day HTML development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Leaving decorative SVGs unhidden so screen readers announce raw paths. Fix: Optimize SVGs with SVGO and mark decorative icons aria-hidden='true'.",
+              "Forgetting to re-test SVG Graphics & Inline Icons behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Optimize SVGs with SVGO and mark decorative icons aria-hidden='true'.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean SVG Graphics & Inline Icons syntax with defensive checks, you make your HTML code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In HTML (SVG Graphics & Inline Icons), which practice should you follow to avoid common mistakes?",
+            "solution": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"8\" fill=\"green\"/></svg>"
           }
         ],
         "practicalTask": {
@@ -939,6 +1434,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Meta Description, OpenGraph & Icons lets you meta tags inside <head> provide page summaries, share cards (og:title), and tab favicons in HTML. Key rule to remember: Give every page a unique descriptive <title>.",
             "practice": "Add a page title and meta description.",
             "solution": "<title>Courses — Techspace</title><meta name=\"description\" content=\"Browse 90 tech courses.\">"
+          },
+          {
+            "title": "SEO Meta Tags, OpenGraph & Favicons: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Meta Description, OpenGraph & Icons. Here you practice applying SEO Meta Tags, OpenGraph & Favicons reliably in HTML, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real HTML projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Meta Description, OpenGraph & Icons) in this module",
+              "Basic familiarity with running or testing HTML snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `<meta name=\"description\" content=\"Learn HTML step by step.\">`.",
+              "Inspect the typical pitfall developers hit here: Leaving identical generic <title> across every page. Fix: Give every page a unique descriptive <title>.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "<meta name=\"description\" content=\"Learn HTML step by step.\">",
+            "examples": [
+              {
+                "title": "Applied SEO Meta Tags, OpenGraph & Favicons & Verification in HTML",
+                "lang": "HTML",
+                "code": "<meta name=\"description\" content=\"Techspace interactive coding courses.\">\n<meta property=\"og:title\" content=\"Techspace\">\n\n<!-- Applied check from practice: -->\n<title>Courses — Techspace</title><meta name=\"description\" content=\"Browse 90 tech courses.\">",
+                "output": "Improves search snippets and link preview cards.",
+                "lineByLine": [
+                  "Demonstrates combining the core Meta Description, OpenGraph & Icons pattern with verified practice logic.",
+                  "Avoids pitfall: Leaving identical generic <title> across every page. Fix: Give every page a unique descriptive <title>.",
+                  "Applies best practice cleanly: Give every page a unique descriptive <title>."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Meta Description, OpenGraph & Icons in day-to-day HTML development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Leaving identical generic <title> across every page. Fix: Give every page a unique descriptive <title>.",
+              "Forgetting to re-test SEO Meta Tags, OpenGraph & Favicons behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Give every page a unique descriptive <title>.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean SEO Meta Tags, OpenGraph & Favicons syntax with defensive checks, you make your HTML code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In HTML (SEO Meta Tags, OpenGraph & Favicons), which practice should you follow to avoid common mistakes?",
+            "solution": "<title>Courses — Techspace</title><meta name=\"description\" content=\"Browse 90 tech courses.\">"
           }
         ],
         "practicalTask": {
@@ -1006,6 +1546,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Keyboard Focus, Skip Links & ARIA lets you native <button> and <a> work automatically with tab/enter; aria attributes fill gaps when building custom widgets in HTML. Key rule to remember: Test your entire page using only the Tab and Enter keys.",
             "practice": "Write a Skip link targeting #content.",
+            "solution": "<a href=\"#content\" class=\"skip-link\">Skip to content</a>"
+          },
+          {
+            "title": "Web Accessibility (ARIA, Focus & Skip Links): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Keyboard Focus, Skip Links & ARIA. Here you practice applying Web Accessibility (ARIA, Focus & Skip Links) reliably in HTML, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real HTML projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Keyboard Focus, Skip Links & ARIA) in this module",
+              "Basic familiarity with running or testing HTML snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `<a href=\"#main\" class=\"skip-link\">Skip to main content</a>`.",
+              "Inspect the typical pitfall developers hit here: Setting outline: none on :focus without providing a clear custom focus style. Fix: Test your entire page using only the Tab and Enter keys.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "<a href=\"#main\" class=\"skip-link\">Skip to main content</a>",
+            "examples": [
+              {
+                "title": "Applied Web Accessibility (ARIA, Focus & Skip Links) & Verification in HTML",
+                "lang": "HTML",
+                "code": "<button type=\"button\" aria-expanded=\"false\" aria-controls=\"menu\">Menu</button>\n\n<!-- Applied check from practice: -->\n<a href=\"#content\" class=\"skip-link\">Skip to content</a>",
+                "output": "Screen reader announces 'Menu, button, collapsed'.",
+                "lineByLine": [
+                  "Demonstrates combining the core Keyboard Focus, Skip Links & ARIA pattern with verified practice logic.",
+                  "Avoids pitfall: Setting outline: none on :focus without providing a clear custom focus style. Fix: Test your entire page using only the Tab and Enter keys.",
+                  "Applies best practice cleanly: Test your entire page using only the Tab and Enter keys."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Keyboard Focus, Skip Links & ARIA in day-to-day HTML development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Setting outline: none on :focus without providing a clear custom focus style. Fix: Test your entire page using only the Tab and Enter keys.",
+              "Forgetting to re-test Web Accessibility (ARIA, Focus & Skip Links) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Test your entire page using only the Tab and Enter keys.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Web Accessibility (ARIA, Focus & Skip Links) syntax with defensive checks, you make your HTML code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In HTML (Web Accessibility (ARIA, Focus & Skip Links)), which practice should you follow to avoid common mistakes?",
             "solution": "<a href=\"#content\" class=\"skip-link\">Skip to content</a>"
           }
         ],
@@ -1078,6 +1663,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "defer Scripts & W3C Validation lets you adding defer to <script> tags lets html parse without blocking page rendering in HTML. Key rule to remember: Keep HTML clean, valid, and tested across mobile and desktop.",
             "practice": "Make <script src='quiz.js'> non-blocking.",
+            "solution": "<script src=\"quiz.js\" defer></script>"
+          },
+          {
+            "title": "HTML Performance, Validation & Deployment: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind defer Scripts & W3C Validation. Here you practice applying HTML Performance, Validation & Deployment reliably in HTML, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real HTML projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (defer Scripts & W3C Validation) in this module",
+              "Basic familiarity with running or testing HTML snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `<script src=\"app.js\" defer></script>`.",
+              "Inspect the typical pitfall developers hit here: Putting heavy blocking <script> tags inside <head> without defer. Fix: Keep HTML clean, valid, and tested across mobile and desktop.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "<script src=\"app.js\" defer></script>",
+            "examples": [
+              {
+                "title": "Applied HTML Performance, Validation & Deployment & Verification in HTML",
+                "lang": "HTML",
+                "code": "<!DOCTYPE html>\n<html lang=\"en\">\n<head><meta charset=\"UTF-8\"><title>Fast</title><script src=\"app.js\" defer></script></head>\n<body><h1>Loaded Fast</h1></body>\n</html>\n\n<!-- Applied check from practice: -->\n<script src=\"quiz.js\" defer></script>",
+                "output": "Page renders heading immediately while app.js downloads in parallel.",
+                "lineByLine": [
+                  "Demonstrates combining the core defer Scripts & W3C Validation pattern with verified practice logic.",
+                  "Avoids pitfall: Putting heavy blocking <script> tags inside <head> without defer. Fix: Keep HTML clean, valid, and tested across mobile and desktop.",
+                  "Applies best practice cleanly: Keep HTML clean, valid, and tested across mobile and desktop."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying defer Scripts & W3C Validation in day-to-day HTML development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Putting heavy blocking <script> tags inside <head> without defer. Fix: Keep HTML clean, valid, and tested across mobile and desktop.",
+              "Forgetting to re-test HTML Performance, Validation & Deployment behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Keep HTML clean, valid, and tested across mobile and desktop.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean HTML Performance, Validation & Deployment syntax with defensive checks, you make your HTML code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In HTML (HTML Performance, Validation & Deployment), which practice should you follow to avoid common mistakes?",
             "solution": "<script src=\"quiz.js\" defer></script>"
           }
         ],
@@ -1223,6 +1853,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Selectors, Specificity & Cascade lets you css applies rules based on selector specificity (inline > id > class > element) and source order in CSS. Key rule to remember: Keep selector nesting shallow (1–2 levels).",
             "practice": "Style every <button class='primary'> blue.",
             "solution": ".primary { background: #0284c7; color: white; }"
+          },
+          {
+            "title": "CSS Syntax, Cascade & Selectors: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Selectors, Specificity & Cascade. Here you practice applying CSS Syntax, Cascade & Selectors reliably in CSS, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real CSS projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Selectors, Specificity & Cascade) in this module",
+              "Basic familiarity with running or testing CSS snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `.btn { background: #0284c7; color: #fff; }`.",
+              "Inspect the typical pitfall developers hit here: Using !important everywhere instead of simplifying selectors.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": ".btn { background: #0284c7; color: #fff; }",
+            "examples": [
+              {
+                "title": "Applied CSS Syntax, Cascade & Selectors & Verification in CSS",
+                "lang": "CSS",
+                "code": ".card .title { font-weight: 700; }\n.btn:hover { opacity: 0.9; }\n\n/* Applied check from practice: */\n.primary { background: #0284c7; color: white; }",
+                "output": "Applies bold card titles and smooth hover feedback.",
+                "lineByLine": [
+                  "Demonstrates combining the core Selectors, Specificity & Cascade pattern with verified practice logic.",
+                  "Avoids pitfall: Using !important everywhere instead of simplifying selectors.",
+                  "Applies best practice cleanly: Keep selector nesting shallow (1–2 levels)."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Selectors, Specificity & Cascade in day-to-day CSS development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Using !important everywhere instead of simplifying selectors.",
+              "Forgetting to re-test CSS Syntax, Cascade & Selectors behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Keep selector nesting shallow (1–2 levels).",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean CSS Syntax, Cascade & Selectors syntax with defensive checks, you make your CSS code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In CSS (CSS Syntax, Cascade & Selectors), which practice should you follow to avoid common mistakes?",
+            "solution": ".primary { background: #0284c7; color: white; }"
           }
         ],
         "practicalTask": {
@@ -1294,6 +1969,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "HSL Colors & Linear Gradients lets you hsl(hue, saturation%, lightness%) makes creating lighter/darker shades intuitive, while linear-gradient creates smooth backdrops in CSS. Key rule to remember: Test contrast in both light and dark modes.",
             "practice": "Create a 90deg teal-to-blue gradient.",
+            "solution": "background: linear-gradient(90deg, #0d9488, #0284c7);"
+          },
+          {
+            "title": "Colors, Backgrounds & Gradients: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind HSL Colors & Linear Gradients. Here you practice applying Colors, Backgrounds & Gradients reliably in CSS, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real CSS projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (HSL Colors & Linear Gradients) in this module",
+              "Basic familiarity with running or testing CSS snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `background: linear-gradient(135deg, #0284c7, #6366f1);`.",
+              "Inspect the typical pitfall developers hit here: Putting light gray text over light backgrounds (fails WCAG contrast). Fix: Test contrast in both light and dark modes.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "background: linear-gradient(135deg, #0284c7, #6366f1);",
+            "examples": [
+              {
+                "title": "Applied Colors, Backgrounds & Gradients & Verification in CSS",
+                "lang": "CSS",
+                "code": ".hero {\n  background: linear-gradient(135deg, #0284c7 0%, #6366f1 100%);\n  color: #ffffff;\n  padding: 32px;\n}\n\n/* Applied check from practice: */\nbackground: linear-gradient(90deg, #0d9488, #0284c7);",
+                "output": "Renders a crisp diagonal blue-to-indigo banner with readable white text.",
+                "lineByLine": [
+                  "Demonstrates combining the core HSL Colors & Linear Gradients pattern with verified practice logic.",
+                  "Avoids pitfall: Putting light gray text over light backgrounds (fails WCAG contrast). Fix: Test contrast in both light and dark modes.",
+                  "Applies best practice cleanly: Test contrast in both light and dark modes."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying HSL Colors & Linear Gradients in day-to-day CSS development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Putting light gray text over light backgrounds (fails WCAG contrast). Fix: Test contrast in both light and dark modes.",
+              "Forgetting to re-test Colors, Backgrounds & Gradients behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Test contrast in both light and dark modes.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Colors, Backgrounds & Gradients syntax with defensive checks, you make your CSS code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In CSS (Colors, Backgrounds & Gradients), which practice should you follow to avoid common mistakes?",
             "solution": "background: linear-gradient(90deg, #0d9488, #0284c7);"
           }
         ],
@@ -1367,6 +2087,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "rem Units, Line Height & Measure lets you use rem for scalable font sizes, unitless line-height (1.6), and max-width: 65ch for comfortable reading lines in CSS. Key rule to remember: Use rem for typography and clamp() for hero titles.",
             "practice": "Make an h1 scale between 1.5rem and 2.5rem.",
             "solution": "h1 { font-size: clamp(1.5rem, 3vw, 2.5rem); }"
+          },
+          {
+            "title": "Typography, Web Fonts & Readability: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind rem Units, Line Height & Measure. Here you practice applying Typography, Web Fonts & Readability reliably in CSS, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real CSS projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (rem Units, Line Height & Measure) in this module",
+              "Basic familiarity with running or testing CSS snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `h1 { font-size: clamp(1.8rem, 4vw, 3rem); }`.",
+              "Inspect the typical pitfall developers hit here: Setting fixed px font sizes on everything, ignoring browser zoom preferences. Fix: Use rem for typography and clamp() for hero titles.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "h1 { font-size: clamp(1.8rem, 4vw, 3rem); }\np { max-width: 65ch; }",
+            "examples": [
+              {
+                "title": "Applied Typography, Web Fonts & Readability & Verification in CSS",
+                "lang": "CSS",
+                "code": "article p {\n  font-size: 1rem;\n  line-height: 1.65;\n  max-width: 65ch;\n}\n\n/* Applied check from practice: */\nh1 { font-size: clamp(1.5rem, 3vw, 2.5rem); }",
+                "output": "Renders well-spaced readable paragraphs scaling smoothly across screens.",
+                "lineByLine": [
+                  "Demonstrates combining the core rem Units, Line Height & Measure pattern with verified practice logic.",
+                  "Avoids pitfall: Setting fixed px font sizes on everything, ignoring browser zoom preferences. Fix: Use rem for typography and clamp() for hero titles.",
+                  "Applies best practice cleanly: Use rem for typography and clamp() for hero titles."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying rem Units, Line Height & Measure in day-to-day CSS development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Setting fixed px font sizes on everything, ignoring browser zoom preferences. Fix: Use rem for typography and clamp() for hero titles.",
+              "Forgetting to re-test Typography, Web Fonts & Readability behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use rem for typography and clamp() for hero titles.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Typography, Web Fonts & Readability syntax with defensive checks, you make your CSS code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In CSS (Typography, Web Fonts & Readability), which practice should you follow to avoid common mistakes?",
+            "solution": "h1 { font-size: clamp(1.5rem, 3vw, 2.5rem); }"
           }
         ],
         "practicalTask": {
@@ -1434,6 +2199,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Content + padding + border + margin form the box model; border-box keeps widths predictable.",
             "practice": "Style a .badge class with 6px 12px padding, 1px solid border, and pill border-radius: 999px.",
+            "solution": ".badge { display: inline-block; padding: 6px 12px; border: 1px solid #0284c7; border-radius: 999px; }"
+          },
+          {
+            "title": "The CSS Box Model & Sizing: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind The Box Model & box-sizing: border-box. Here you practice applying The CSS Box Model & Sizing reliably in CSS, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real CSS projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (The Box Model & box-sizing: border-box) in this module",
+              "Basic familiarity with running or testing CSS snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `*, *::before, *::after { box-sizing: border-box; }`.",
+              "Inspect the typical pitfall developers hit here: Forgetting border-box so two 50%-width columns wrap onto two lines when given padding. Fix: Always include * { box-sizing: border-box; } at the top of your stylesheet.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "*, *::before, *::after { box-sizing: border-box; }\n.card { width: 300px; padding: 20px; border: 1px solid #cbd5e1; }",
+            "examples": [
+              {
+                "title": "Applied The CSS Box Model & Sizing & Verification in CSS",
+                "lang": "CSS",
+                "code": "* { box-sizing: border-box; }\n.card {\n  width: 280px;\n  padding: 24px;\n  border: 2px solid #0284c7;\n  margin: 16px auto;\n  border-radius: 12px;\n}\n\n/* Applied check from practice: */\n.badge { display: inline-block; padding: 6px 12px; border: 1px solid #0284c7; border-radius: 999px; }",
+                "output": "Card stays exactly 280px wide total instead of expanding to 332px.",
+                "lineByLine": [
+                  "Demonstrates combining the core The Box Model & box-sizing: border-box pattern with verified practice logic.",
+                  "Avoids pitfall: Forgetting border-box so two 50%-width columns wrap onto two lines when given padding. Fix: Always include * { box-sizing: border-box; } at the top of your stylesheet.",
+                  "Applies best practice cleanly: Always include * { box-sizing: border-box; } at the top of your stylesheet."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying The Box Model & box-sizing: border-box in day-to-day CSS development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Forgetting border-box so two 50%-width columns wrap onto two lines when given padding. Fix: Always include * { box-sizing: border-box; } at the top of your stylesheet.",
+              "Forgetting to re-test The CSS Box Model & Sizing behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Always include * { box-sizing: border-box; } at the top of your stylesheet.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean The CSS Box Model & Sizing syntax with defensive checks, you make your CSS code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In CSS (The CSS Box Model & Sizing), which practice should you follow to avoid common mistakes?",
             "solution": ".badge { display: inline-block; padding: 6px 12px; border: 1px solid #0284c7; border-radius: 999px; }"
           }
         ],
@@ -1506,6 +2316,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "block, inline, inline-block & overflow lets you block elements fill available width; inline elements flow with text; inline-block allows padding/width inline in CSS. Key rule to remember: Use inline-block or flex for pill badges.",
             "practice": "Make a <span> accept padding properly.",
             "solution": "span.pill { display: inline-block; padding: 6px 12px; }"
+          },
+          {
+            "title": "Display, Block, Inline & Overflow: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind block, inline, inline-block & overflow. Here you practice applying Display, Block, Inline & Overflow reliably in CSS, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real CSS projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (block, inline, inline-block & overflow) in this module",
+              "Basic familiarity with running or testing CSS snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `.tag { display: inline-block; padding: 4px 10px; }`.",
+              "Inspect the typical pitfall developers hit here: Giving a plain inline <span> a width and wondering why it ignores it. Fix: Use inline-block or flex for pill badges.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": ".tag { display: inline-block; padding: 4px 10px; }",
+            "examples": [
+              {
+                "title": "Applied Display, Block, Inline & Overflow & Verification in CSS",
+                "lang": "CSS",
+                "code": "pre {\n  overflow-x: auto;\n  padding: 16px;\n}\n\n/* Applied check from practice: */\nspan.pill { display: inline-block; padding: 6px 12px; }",
+                "output": "Long code lines scroll inside <pre> instead of breaking mobile page width.",
+                "lineByLine": [
+                  "Demonstrates combining the core block, inline, inline-block & overflow pattern with verified practice logic.",
+                  "Avoids pitfall: Giving a plain inline <span> a width and wondering why it ignores it. Fix: Use inline-block or flex for pill badges.",
+                  "Applies best practice cleanly: Use inline-block or flex for pill badges."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying block, inline, inline-block & overflow in day-to-day CSS development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Giving a plain inline <span> a width and wondering why it ignores it. Fix: Use inline-block or flex for pill badges.",
+              "Forgetting to re-test Display, Block, Inline & Overflow behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use inline-block or flex for pill badges.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Display, Block, Inline & Overflow syntax with defensive checks, you make your CSS code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In CSS (Display, Block, Inline & Overflow), which practice should you follow to avoid common mistakes?",
+            "solution": "span.pill { display: inline-block; padding: 6px 12px; }"
           }
         ],
         "practicalTask": {
@@ -1574,6 +2429,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "relative, absolute, fixed & sticky lets you position: sticky keeps navbars pinned on scroll; position: relative on a parent anchors position: absolute children in CSS. Key rule to remember: Use sticky instead of fixed when header shouldn't overlap initial content.",
             "practice": "Pin a header to the top on scroll.",
+            "solution": "header { position: sticky; top: 0; }"
+          },
+          {
+            "title": "Positioning & Z-Index Layering: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind relative, absolute, fixed & sticky. Here you practice applying Positioning & Z-Index Layering reliably in CSS, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real CSS projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (relative, absolute, fixed & sticky) in this module",
+              "Basic familiarity with running or testing CSS snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `.navbar { position: sticky; top: 0; z-index: 100; }`.",
+              "Inspect the typical pitfall developers hit here: Using z-index: 999999 everywhere until modals overlap unpredictably. Fix: Use sticky instead of fixed when header shouldn't overlap initial content.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": ".navbar { position: sticky; top: 0; z-index: 100; }",
+            "examples": [
+              {
+                "title": "Applied Positioning & Z-Index Layering & Verification in CSS",
+                "lang": "CSS",
+                "code": ".card { position: relative; }\n.corner-badge { position: absolute; top: 12px; right: 12px; }\n\n/* Applied check from practice: */\nheader { position: sticky; top: 0; }",
+                "output": "Pins badge neatly inside top-right corner of .card.",
+                "lineByLine": [
+                  "Demonstrates combining the core relative, absolute, fixed & sticky pattern with verified practice logic.",
+                  "Avoids pitfall: Using z-index: 999999 everywhere until modals overlap unpredictably. Fix: Use sticky instead of fixed when header shouldn't overlap initial content.",
+                  "Applies best practice cleanly: Use sticky instead of fixed when header shouldn't overlap initial content."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying relative, absolute, fixed & sticky in day-to-day CSS development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Using z-index: 999999 everywhere until modals overlap unpredictably. Fix: Use sticky instead of fixed when header shouldn't overlap initial content.",
+              "Forgetting to re-test Positioning & Z-Index Layering behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use sticky instead of fixed when header shouldn't overlap initial content.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Positioning & Z-Index Layering syntax with defensive checks, you make your CSS code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In CSS (Positioning & Z-Index Layering), which practice should you follow to avoid common mistakes?",
             "solution": "header { position: sticky; top: 0; }"
           }
         ],
@@ -1648,6 +2548,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Use Flexbox for 1D alignment and CSS Grid for 2D responsive grids.",
             "practice": "Write CSS for a 3-column desktop grid that collapses to 1 column below 600px.",
             "solution": ".grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }\n@media (max-width: 600px) { .grid { grid-template-columns: 1fr; } }"
+          },
+          {
+            "title": "Flexbox 1D Layouts: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Flexbox & CSS Grid Layouts. Here you practice applying Flexbox 1D Layouts reliably in CSS, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real CSS projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Flexbox & CSS Grid Layouts) in this module",
+              "Basic familiarity with running or testing CSS snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }`.",
+              "Inspect the typical pitfall developers hit here: Applying justify-content to child items instead of the flex container.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": ".grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }",
+            "examples": [
+              {
+                "title": "Applied Flexbox 1D Layouts & Verification in CSS",
+                "lang": "CSS",
+                "code": ".navbar {\n  display: flex;\n  justify-content: space-between;\n  align-items: center;\n  gap: 16px;\n}\n.cards {\n  display: grid;\n  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));\n  gap: 20px;\n}\n\n/* Applied check from practice: */\n.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }\n@media (max-width: 600px) { .grid { grid-template-columns: 1fr; } }",
+                "output": "Navbar items sit cleanly on opposite ends; cards automatically wrap from 4 columns on desktop to 1 column on phones.",
+                "lineByLine": [
+                  "Demonstrates combining the core Flexbox & CSS Grid Layouts pattern with verified practice logic.",
+                  "Avoids pitfall: Applying justify-content to child items instead of the flex container.",
+                  "Applies best practice cleanly: Use gap instead of margins on individual flex/grid children."
+                ]
+              }
+            ],
+            "useCases": [
+              "Navigation bars",
+              "Dashboard metric cards",
+              "Photo galleries"
+            ],
+            "commonErrors": [
+              "Applying justify-content to child items instead of the flex container.",
+              "Forgetting to re-test Flexbox 1D Layouts behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use gap instead of margins on individual flex/grid children.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Flexbox 1D Layouts syntax with defensive checks, you make your CSS code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In CSS (Flexbox 1D Layouts), which practice should you follow to avoid common mistakes?",
+            "solution": ".grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }\n@media (max-width: 600px) { .grid { grid-template-columns: 1fr; } }"
           }
         ],
         "practicalTask": {
@@ -1720,6 +2665,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "grid-template-columns, auto-fit & gap lets you css grid arranges items in both rows and columns; repeat(auto-fit, minmax(240px, 1fr)) adapts column count without media queries in CSS. Key rule to remember: Let grid tracks control widths cleanly.",
             "practice": "Make a 3-equal-column grid with 16px gap.",
             "solution": ".row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }"
+          },
+          {
+            "title": "CSS Grid 2D Layouts: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind grid-template-columns, auto-fit & gap. Here you practice applying CSS Grid 2D Layouts reliably in CSS, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real CSS projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (grid-template-columns, auto-fit & gap) in this module",
+              "Basic familiarity with running or testing CSS snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }`.",
+              "Inspect the typical pitfall developers hit here: Overriding widths on grid children unnecessarily. Fix: Let grid tracks control widths cleanly.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": ".grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }",
+            "examples": [
+              {
+                "title": "Applied CSS Grid 2D Layouts & Verification in CSS",
+                "lang": "CSS",
+                "code": ".dashboard {\n  display: grid;\n  grid-template-columns: 240px 1fr;\n  gap: 24px;\n}\n\n/* Applied check from practice: */\n.row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }",
+                "output": "240px fixed sidebar beside fluid main area.",
+                "lineByLine": [
+                  "Demonstrates combining the core grid-template-columns, auto-fit & gap pattern with verified practice logic.",
+                  "Avoids pitfall: Overriding widths on grid children unnecessarily. Fix: Let grid tracks control widths cleanly.",
+                  "Applies best practice cleanly: Let grid tracks control widths cleanly."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying grid-template-columns, auto-fit & gap in day-to-day CSS development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Overriding widths on grid children unnecessarily. Fix: Let grid tracks control widths cleanly.",
+              "Forgetting to re-test CSS Grid 2D Layouts behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Let grid tracks control widths cleanly.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean CSS Grid 2D Layouts syntax with defensive checks, you make your CSS code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In CSS (CSS Grid 2D Layouts), which practice should you follow to avoid common mistakes?",
+            "solution": ".row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }"
           }
         ],
         "practicalTask": {
@@ -1790,6 +2780,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Media Queries & Fluid Units lets you @media rules apply layout adjustments at screen width breakpoints like max-width: 768px in CSS. Key rule to remember: Use relative %, vw, rem, and max-width: 100% on images.",
             "practice": "Collapse .nav-links below 900px.",
+            "solution": "@media (max-width: 900px) { .nav-links { display: none; } }"
+          },
+          {
+            "title": "Responsive Design & Media Queries: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Media Queries & Fluid Units. Here you practice applying Responsive Design & Media Queries reliably in CSS, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real CSS projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Media Queries & Fluid Units) in this module",
+              "Basic familiarity with running or testing CSS snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `@media (max-width: 768px) { .sidebar { display: none; } }`.",
+              "Inspect the typical pitfall developers hit here: Writing 10 conflicting device-specific pixel breakpoints. Fix: Use relative %, vw, rem, and max-width: 100% on images.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "@media (max-width: 768px) { .sidebar { display: none; } }",
+            "examples": [
+              {
+                "title": "Applied Responsive Design & Media Queries & Verification in CSS",
+                "lang": "CSS",
+                "code": ".split { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }\n@media (max-width: 700px) {\n  .split { grid-template-columns: 1fr; }\n}\n\n/* Applied check from practice: */\n@media (max-width: 900px) { .nav-links { display: none; } }",
+                "output": "Two columns on desktop collapsing smoothly to 1 stacked column on phones.",
+                "lineByLine": [
+                  "Demonstrates combining the core Media Queries & Fluid Units pattern with verified practice logic.",
+                  "Avoids pitfall: Writing 10 conflicting device-specific pixel breakpoints. Fix: Use relative %, vw, rem, and max-width: 100% on images.",
+                  "Applies best practice cleanly: Use relative %, vw, rem, and max-width: 100% on images."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Media Queries & Fluid Units in day-to-day CSS development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Writing 10 conflicting device-specific pixel breakpoints. Fix: Use relative %, vw, rem, and max-width: 100% on images.",
+              "Forgetting to re-test Responsive Design & Media Queries behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use relative %, vw, rem, and max-width: 100% on images.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Responsive Design & Media Queries syntax with defensive checks, you make your CSS code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In CSS (Responsive Design & Media Queries), which practice should you follow to avoid common mistakes?",
             "solution": "@media (max-width: 900px) { .nav-links { display: none; } }"
           }
         ],
@@ -1863,6 +2898,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "CSS custom properties power clean, instant light and dark modes.",
             "practice": "Define --card-bg and --card-text for both light and dark themes.",
             "solution": ":root{--card-bg:#fff;--card-text:#111}[data-theme='dark']{--card-bg:#111827;--card-text:#f8fafc}"
+          },
+          {
+            "title": "CSS Custom Properties & Dark Mode: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind CSS Custom Properties & Dark Mode. Here you practice applying CSS Custom Properties & Dark Mode reliably in CSS, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real CSS projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (CSS Custom Properties & Dark Mode) in this module",
+              "Basic familiarity with running or testing CSS snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `:root { --bg: #fff; }`.",
+              "Inspect the typical pitfall developers hit here: Forgetting the -- prefix on custom properties. Fix: Name variables semantically (--surface, --text-muted) rather than by color (--blue).",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": ":root { --bg: #fff; }\n[data-theme='dark'] { --bg: #0b0f19; }\nbody { background: var(--bg); }",
+            "examples": [
+              {
+                "title": "Applied CSS Custom Properties & Dark Mode & Verification in CSS",
+                "lang": "CSS",
+                "code": ":root {\n  --surface: #ffffff;\n  --text: #0f172a;\n  --accent: #0284c7;\n}\n[data-theme=\"dark\"] {\n  --surface: #111827;\n  --text: #f1f5f9;\n  --accent: #38bdf8;\n}\n.panel {\n  background: var(--surface);\n  color: var(--text);\n  border-top: 3px solid var(--accent);\n}\n\n/* Applied check from practice: */\n:root{--card-bg:#fff;--card-text:#111}[data-theme='dark']{--card-bg:#111827;--card-text:#f8fafc}",
+                "output": "Toggling data-theme='dark' on <html> switches panel colors seamlessly.",
+                "lineByLine": [
+                  "Demonstrates combining the core CSS Custom Properties & Dark Mode pattern with verified practice logic.",
+                  "Avoids pitfall: Forgetting the -- prefix on custom properties. Fix: Name variables semantically (--surface, --text-muted) rather than by color (--blue).",
+                  "Applies best practice cleanly: Name variables semantically (--surface, --text-muted) rather than by color (--blue)."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying CSS Custom Properties & Dark Mode in day-to-day CSS development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Forgetting the -- prefix on custom properties. Fix: Name variables semantically (--surface, --text-muted) rather than by color (--blue).",
+              "Forgetting to re-test CSS Custom Properties & Dark Mode behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Name variables semantically (--surface, --text-muted) rather than by color (--blue).",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean CSS Custom Properties & Dark Mode syntax with defensive checks, you make your CSS code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In CSS (CSS Custom Properties & Dark Mode), which practice should you follow to avoid common mistakes?",
+            "solution": ":root{--card-bg:#fff;--card-text:#111}[data-theme='dark']{--card-bg:#111827;--card-text:#f8fafc}"
           }
         ],
         "practicalTask": {
@@ -1933,6 +3013,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": ":focus-visible & Interactive States lets you :focus-visible shows keyboard focus outlines for tab users while hiding distracting click boxes for mouse users in CSS. Key rule to remember: Respect @media (prefers-reduced-motion: reduce).",
             "practice": "Style disabled buttons at 50% opacity.",
+            "solution": "button:disabled { opacity: 0.5; cursor: not-allowed; }"
+          },
+          {
+            "title": "States, Focus Rings & Accessibility: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind :focus-visible & Interactive States. Here you practice applying States, Focus Rings & Accessibility reliably in CSS, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real CSS projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (:focus-visible & Interactive States) in this module",
+              "Basic familiarity with running or testing CSS snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `:focus-visible { outline: 2px solid #0284c7; outline-offset: 2px; }`.",
+              "Inspect the typical pitfall developers hit here: Hiding focus outlines with outline: none without replacement. Fix: Respect @media (prefers-reduced-motion: reduce).",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": ":focus-visible { outline: 2px solid #0284c7; outline-offset: 2px; }",
+            "examples": [
+              {
+                "title": "Applied States, Focus Rings & Accessibility & Verification in CSS",
+                "lang": "CSS",
+                "code": "button:focus-visible {\n  outline: 2px solid #38bdf8;\n  outline-offset: 3px;\n}\n\n/* Applied check from practice: */\nbutton:disabled { opacity: 0.5; cursor: not-allowed; }",
+                "output": "Crisp blue focus ring appears when navigating via Tab.",
+                "lineByLine": [
+                  "Demonstrates combining the core :focus-visible & Interactive States pattern with verified practice logic.",
+                  "Avoids pitfall: Hiding focus outlines with outline: none without replacement. Fix: Respect @media (prefers-reduced-motion: reduce).",
+                  "Applies best practice cleanly: Respect @media (prefers-reduced-motion: reduce)."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying :focus-visible & Interactive States in day-to-day CSS development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Hiding focus outlines with outline: none without replacement. Fix: Respect @media (prefers-reduced-motion: reduce).",
+              "Forgetting to re-test States, Focus Rings & Accessibility behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Respect @media (prefers-reduced-motion: reduce).",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean States, Focus Rings & Accessibility syntax with defensive checks, you make your CSS code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In CSS (States, Focus Rings & Accessibility), which practice should you follow to avoid common mistakes?",
             "solution": "button:disabled { opacity: 0.5; cursor: not-allowed; }"
           }
         ],
@@ -2007,6 +3132,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "GPU-Friendly transition & transform lets you animating transform and opacity runs smoothly on the gpu without triggering costly layout reflows in CSS. Key rule to remember: Keep transitions fast (150–250ms) and disable if prefers-reduced-motion.",
             "practice": "Add a 0.2s background transition on .btn.",
             "solution": ".btn { transition: background-color 0.2s ease; }"
+          },
+          {
+            "title": "Transitions, Transforms & Subtle Animations: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind GPU-Friendly transition & transform. Here you practice applying Transitions, Transforms & Subtle Animations reliably in CSS, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real CSS projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (GPU-Friendly transition & transform) in this module",
+              "Basic familiarity with running or testing CSS snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `.card { transition: transform 0.2s ease, box-shadow 0.2s ease; }`.",
+              "Inspect the typical pitfall developers hit here: Animating height or margin on hover, causing janky layout jitter. Fix: Keep transitions fast (150–250ms) and disable if prefers-reduced-motion.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": ".card { transition: transform 0.2s ease, box-shadow 0.2s ease; }\n.card:hover { transform: translateY(-4px); }",
+            "examples": [
+              {
+                "title": "Applied Transitions, Transforms & Subtle Animations & Verification in CSS",
+                "lang": "CSS",
+                "code": ".card {\n  transition: transform 0.2s ease;\n}\n.card:hover {\n  transform: translateY(-4px);\n}\n\n/* Applied check from practice: */\n.btn { transition: background-color 0.2s ease; }",
+                "output": "Card lifts 4px smoothly on hover.",
+                "lineByLine": [
+                  "Demonstrates combining the core GPU-Friendly transition & transform pattern with verified practice logic.",
+                  "Avoids pitfall: Animating height or margin on hover, causing janky layout jitter. Fix: Keep transitions fast (150–250ms) and disable if prefers-reduced-motion.",
+                  "Applies best practice cleanly: Keep transitions fast (150–250ms) and disable if prefers-reduced-motion."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying GPU-Friendly transition & transform in day-to-day CSS development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Animating height or margin on hover, causing janky layout jitter. Fix: Keep transitions fast (150–250ms) and disable if prefers-reduced-motion.",
+              "Forgetting to re-test Transitions, Transforms & Subtle Animations behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Keep transitions fast (150–250ms) and disable if prefers-reduced-motion.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Transitions, Transforms & Subtle Animations syntax with defensive checks, you make your CSS code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In CSS (Transitions, Transforms & Subtle Animations), which practice should you follow to avoid common mistakes?",
+            "solution": ".btn { transition: background-color 0.2s ease; }"
           }
         ],
         "practicalTask": {
@@ -2078,6 +3248,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Soft Shadows & Frosted Navbar lets you subtle multi-layered box-shadows and backdrop-filter: blur() separate sticky headers and cards cleanly in CSS. Key rule to remember: Keep shadow alpha subtle (0.06–0.15 in light mode).",
             "practice": "Give .panel a subtle shadow and 12px radius.",
+            "solution": ".panel { border-radius: 12px; box-shadow: 0 8px 24px rgba(15,23,42,0.08); }"
+          },
+          {
+            "title": "Shadows, Borders & Glassmorphism: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Soft Shadows & Frosted Navbar. Here you practice applying Shadows, Borders & Glassmorphism reliably in CSS, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real CSS projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Soft Shadows & Frosted Navbar) in this module",
+              "Basic familiarity with running or testing CSS snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `header { background: rgba(255,255,255,0.85); backdrop-filter: blur(12px); }`.",
+              "Inspect the typical pitfall developers hit here: Heavy harsh black drop-shadows (box-shadow: 0 10px 20px black). Fix: Keep shadow alpha subtle (0.06–0.15 in light mode).",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "header { background: rgba(255,255,255,0.85); backdrop-filter: blur(12px); }",
+            "examples": [
+              {
+                "title": "Applied Shadows, Borders & Glassmorphism & Verification in CSS",
+                "lang": "CSS",
+                "code": ".glass-bar {\n  background: rgba(15, 23, 42, 0.85);\n  backdrop-filter: blur(12px);\n  border-bottom: 1px solid rgba(255, 255, 255, 0.1);\n}\n\n/* Applied check from practice: */\n.panel { border-radius: 12px; box-shadow: 0 8px 24px rgba(15,23,42,0.08); }",
+                "output": "Sticky bar gently blurs scrolling content underneath.",
+                "lineByLine": [
+                  "Demonstrates combining the core Soft Shadows & Frosted Navbar pattern with verified practice logic.",
+                  "Avoids pitfall: Heavy harsh black drop-shadows (box-shadow: 0 10px 20px black). Fix: Keep shadow alpha subtle (0.06–0.15 in light mode).",
+                  "Applies best practice cleanly: Keep shadow alpha subtle (0.06–0.15 in light mode)."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Soft Shadows & Frosted Navbar in day-to-day CSS development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Heavy harsh black drop-shadows (box-shadow: 0 10px 20px black). Fix: Keep shadow alpha subtle (0.06–0.15 in light mode).",
+              "Forgetting to re-test Shadows, Borders & Glassmorphism behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Keep shadow alpha subtle (0.06–0.15 in light mode).",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Shadows, Borders & Glassmorphism syntax with defensive checks, you make your CSS code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In CSS (Shadows, Borders & Glassmorphism), which practice should you follow to avoid common mistakes?",
             "solution": ".panel { border-radius: 12px; box-shadow: 0 8px 24px rgba(15,23,42,0.08); }"
           }
         ],
@@ -2151,6 +3366,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Styling Inputs & Focus States lets you reset default border/font inheritance (font-family: inherit) so inputs match your site typography in CSS. Key rule to remember: Keep tap targets at least 40px tall on mobile.",
             "practice": "Make textarea inherit page font.",
             "solution": "textarea { font-family: inherit; }"
+          },
+          {
+            "title": "Forms & Custom Input Styling: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Styling Inputs & Focus States. Here you practice applying Forms & Custom Input Styling reliably in CSS, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real CSS projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Styling Inputs & Focus States) in this module",
+              "Basic familiarity with running or testing CSS snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `input { font: inherit; padding: 10px 14px; border: 1px solid #cbd5e1; border-radius: 8px; }`.",
+              "Inspect the typical pitfall developers hit here: Forgetting font-family: inherit on buttons and inputs. Fix: Keep tap targets at least 40px tall on mobile.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "input { font: inherit; padding: 10px 14px; border: 1px solid #cbd5e1; border-radius: 8px; }",
+            "examples": [
+              {
+                "title": "Applied Forms & Custom Input Styling & Verification in CSS",
+                "lang": "CSS",
+                "code": ".input:focus {\n  outline: none;\n  border-color: #0284c7;\n  box-shadow: 0 0 0 3px rgba(2, 132, 199, 0.15);\n}\n\n/* Applied check from practice: */\ntextarea { font-family: inherit; }",
+                "output": "Input displays a soft accessible blue glow when focused.",
+                "lineByLine": [
+                  "Demonstrates combining the core Styling Inputs & Focus States pattern with verified practice logic.",
+                  "Avoids pitfall: Forgetting font-family: inherit on buttons and inputs. Fix: Keep tap targets at least 40px tall on mobile.",
+                  "Applies best practice cleanly: Keep tap targets at least 40px tall on mobile."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Styling Inputs & Focus States in day-to-day CSS development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Forgetting font-family: inherit on buttons and inputs. Fix: Keep tap targets at least 40px tall on mobile.",
+              "Forgetting to re-test Forms & Custom Input Styling behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Keep tap targets at least 40px tall on mobile.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Forms & Custom Input Styling syntax with defensive checks, you make your CSS code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In CSS (Forms & Custom Input Styling), which practice should you follow to avoid common mistakes?",
+            "solution": "textarea { font-family: inherit; }"
           }
         ],
         "practicalTask": {
@@ -2219,6 +3479,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Design Tokens & Clean Organization lets you group css into reset -> tokens (:root) -> layout -> components -> utilities in CSS. Key rule to remember: Audit styles periodically and test light/dark modes together.",
             "practice": "Create a .btn-danger modifier.",
+            "solution": ".btn-danger { background: #dc2626; color: #fff; }"
+          },
+          {
+            "title": "CSS Architecture & Maintainability: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Design Tokens & Clean Organization. Here you practice applying CSS Architecture & Maintainability reliably in CSS, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real CSS projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Design Tokens & Clean Organization) in this module",
+              "Basic familiarity with running or testing CSS snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `/* 1. Tokens  2. Base  3. Layout  4. Components */`.",
+              "Inspect the typical pitfall developers hit here: Duplicating identical .card rules 3 times in one stylesheet. Fix: Audit styles periodically and test light/dark modes together.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "/* 1. Tokens  2. Base  3. Layout  4. Components */",
+            "examples": [
+              {
+                "title": "Applied CSS Architecture & Maintainability & Verification in CSS",
+                "lang": "CSS",
+                "code": ".btn { padding: 10px 18px; border-radius: 8px; font-weight: 700; }\n.btn-primary { background: #0284c7; color: #fff; }\n\n/* Applied check from practice: */\n.btn-danger { background: #dc2626; color: #fff; }",
+                "output": "Clean composable base + modifier classes.",
+                "lineByLine": [
+                  "Demonstrates combining the core Design Tokens & Clean Organization pattern with verified practice logic.",
+                  "Avoids pitfall: Duplicating identical .card rules 3 times in one stylesheet. Fix: Audit styles periodically and test light/dark modes together.",
+                  "Applies best practice cleanly: Audit styles periodically and test light/dark modes together."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Design Tokens & Clean Organization in day-to-day CSS development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Duplicating identical .card rules 3 times in one stylesheet. Fix: Audit styles periodically and test light/dark modes together.",
+              "Forgetting to re-test CSS Architecture & Maintainability behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Audit styles periodically and test light/dark modes together.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean CSS Architecture & Maintainability syntax with defensive checks, you make your CSS code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In CSS (CSS Architecture & Maintainability), which practice should you follow to avoid common mistakes?",
             "solution": ".btn-danger { background: #dc2626; color: #fff; }"
           }
         ],
@@ -2337,6 +3642,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Compiler & Strict Mode lets you typescript adds compile-time type checking on top of javascript and compiles to clean js in TypeScript. Key rule to remember: Turn on strict: true on all new TS projects.",
             "practice": "Type a numeric variable age = 21.",
             "solution": "const age: number = 21;"
+          },
+          {
+            "title": "TypeScript Setup & Why Static Types: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Compiler & Strict Mode. Here you practice applying TypeScript Setup & Why Static Types reliably in TypeScript, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real TypeScript projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Compiler & Strict Mode) in this module",
+              "Basic familiarity with running or testing TypeScript snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `const msg: string = 'Hello TS';`.",
+              "Inspect the typical pitfall developers hit here: Leaving strict: false, which hides null/undefined bugs. Fix: Turn on strict: true on all new TS projects.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "const msg: string = 'Hello TS';",
+            "examples": [
+              {
+                "title": "Applied TypeScript Setup & Why Static Types & Verification in TypeScript",
+                "lang": "TypeScript",
+                "code": "function greet(name: string): string {\n  return `Welcome, ${name}`;\n}\nconsole.log(greet('Asha'));\n\n// Applied check from practice:\nconst age: number = 21;",
+                "output": "Welcome, Asha",
+                "lineByLine": [
+                  "Demonstrates combining the core Compiler & Strict Mode pattern with verified practice logic.",
+                  "Avoids pitfall: Leaving strict: false, which hides null/undefined bugs. Fix: Turn on strict: true on all new TS projects.",
+                  "Applies best practice cleanly: Turn on strict: true on all new TS projects."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Compiler & Strict Mode in day-to-day TypeScript development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Leaving strict: false, which hides null/undefined bugs. Fix: Turn on strict: true on all new TS projects.",
+              "Forgetting to re-test TypeScript Setup & Why Static Types behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Turn on strict: true on all new TS projects.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean TypeScript Setup & Why Static Types syntax with defensive checks, you make your TypeScript code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In TypeScript (TypeScript Setup & Why Static Types), which practice should you follow to avoid common mistakes?",
+            "solution": "const age: number = 21;"
           }
         ],
         "practicalTask": {
@@ -2406,6 +3756,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "TypeScript checks types at compile time and compiles down to clean standard JavaScript.",
             "practice": "Write a union type Role = 'student' | 'mentor' and a function returning permissions for each.",
             "solution": "type Role = 'student' | 'mentor';\nfunction perms(r: Role): string { return r === 'mentor' ? 'edit' : 'read'; }"
+          },
+          {
+            "title": "Basic Types, Inference & Union Types: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Basic Types, Inference & Union Types. Here you practice applying Basic Types, Inference & Union Types reliably in TypeScript, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real TypeScript projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Basic Types, Inference & Union Types) in this module",
+              "Basic familiarity with running or testing TypeScript snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `let score: number = 95;`.",
+              "Inspect the typical pitfall developers hit here: Using 'any' everywhere, which disables type checking completely. Fix: Enable strict: true in tsconfig.json.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "let score: number = 95;\ntype ID = string | number;\nfunction formatId(id: ID): string {\n  return typeof id === 'number' ? `#${id}` : id.toUpperCase();\n}",
+            "examples": [
+              {
+                "title": "Applied Basic Types, Inference & Union Types & Verification in TypeScript",
+                "lang": "TypeScript",
+                "code": "type Status = \"loading\" | \"success\" | \"error\";\n\nfunction renderBadge(status: Status, count?: number): string {\n  if (status === \"success\") {\n    return `Loaded ${count ?? 0} items`;\n  }\n  return `State: ${status}`;\n}\n\nconsole.log(renderBadge(\"success\", 12));\n\n// Applied check from practice:\ntype Role = 'student' | 'mentor';\nfunction perms(r: Role): string { return r === 'mentor' ? 'edit' : 'read'; }",
+                "output": "Loaded 12 items",
+                "lineByLine": [
+                  "Demonstrates combining the core Basic Types, Inference & Union Types pattern with verified practice logic.",
+                  "Avoids pitfall: Using 'any' everywhere, which disables type checking completely. Fix: Enable strict: true in tsconfig.json.",
+                  "Applies best practice cleanly: Enable strict: true in tsconfig.json."
+                ]
+              }
+            ],
+            "useCases": [
+              "Typing API response states",
+              "Component props validation",
+              "Preventing typo bugs"
+            ],
+            "commonErrors": [
+              "Using 'any' everywhere, which disables type checking completely. Fix: Enable strict: true in tsconfig.json.",
+              "Forgetting to re-test Basic Types, Inference & Union Types behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Enable strict: true in tsconfig.json.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Basic Types, Inference & Union Types syntax with defensive checks, you make your TypeScript code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In TypeScript (Basic Types, Inference & Union Types), which practice should you follow to avoid common mistakes?",
+            "solution": "type Role = 'student' | 'mentor';\nfunction perms(r: Role): string { return r === 'mentor' ? 'edit' : 'read'; }"
           }
         ],
         "practicalTask": {
@@ -2474,6 +3869,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Typed Arrays & Tuples lets you annotate lists with t[] and fixed positional pairs with [typea, typeb] in TypeScript. Key rule to remember: Prefer readonly arrays on pure helper signatures.",
             "practice": "Type a tuple holding [latitude, longitude] numbers.",
+            "solution": "const coords: [number, number] = [16.3, 80.4];"
+          },
+          {
+            "title": "Arrays, Tuples & Readonly Collections: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Typed Arrays & Tuples. Here you practice applying Arrays, Tuples & Readonly Collections reliably in TypeScript, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real TypeScript projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Typed Arrays & Tuples) in this module",
+              "Basic familiarity with running or testing TypeScript snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `const tags: string[] = ['TS', 'React'];`.",
+              "Inspect the typical pitfall developers hit here: Mutating an input array passed to a helper when readonly T[] would prevent it. Fix: Prefer readonly arrays on pure helper signatures.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "const tags: string[] = ['TS', 'React'];",
+            "examples": [
+              {
+                "title": "Applied Arrays, Tuples & Readonly Collections & Verification in TypeScript",
+                "lang": "TypeScript",
+                "code": "const entry: [string, number] = ['Python', 88];\nconsole.log(`${entry[0]}: ${entry[1]}%`);\n\n// Applied check from practice:\nconst coords: [number, number] = [16.3, 80.4];",
+                "output": "Python: 88%",
+                "lineByLine": [
+                  "Demonstrates combining the core Typed Arrays & Tuples pattern with verified practice logic.",
+                  "Avoids pitfall: Mutating an input array passed to a helper when readonly T[] would prevent it. Fix: Prefer readonly arrays on pure helper signatures.",
+                  "Applies best practice cleanly: Prefer readonly arrays on pure helper signatures."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Typed Arrays & Tuples in day-to-day TypeScript development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Mutating an input array passed to a helper when readonly T[] would prevent it. Fix: Prefer readonly arrays on pure helper signatures.",
+              "Forgetting to re-test Arrays, Tuples & Readonly Collections behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Prefer readonly arrays on pure helper signatures.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Arrays, Tuples & Readonly Collections syntax with defensive checks, you make your TypeScript code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In TypeScript (Arrays, Tuples & Readonly Collections), which practice should you follow to avoid common mistakes?",
             "solution": "const coords: [number, number] = [16.3, 80.4];"
           }
         ],
@@ -2546,6 +3986,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Function Signatures lets you typescript verifies argument count, optional parameters, and return shapes in TypeScript. Key rule to remember: Use default values (= 0) to avoid undefined checks inside the body.",
             "practice": "Write a typed multiply(a, b) returning number.",
             "solution": "const multiply = (a: number, b: number): number => a * b;"
+          },
+          {
+            "title": "Functions, Optional & Default Params: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Function Signatures. Here you practice applying Functions, Optional & Default Params reliably in TypeScript, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real TypeScript projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Function Signatures) in this module",
+              "Basic familiarity with running or testing TypeScript snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `function calc(price: number, tax = 0.1): number { return price * (1 + tax); }`.",
+              "Inspect the typical pitfall developers hit here: Putting a required parameter after an optional parameter. Fix: Use default values (= 0) to avoid undefined checks inside the body.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "function calc(price: number, tax = 0.1): number { return price * (1 + tax); }",
+            "examples": [
+              {
+                "title": "Applied Functions, Optional & Default Params & Verification in TypeScript",
+                "lang": "TypeScript",
+                "code": "function logStep(step: string, detail?: string): void {\n  console.log(detail ? `${step}: ${detail}` : step);\n}\nlogStep('Build', 'Passed');\n\n// Applied check from practice:\nconst multiply = (a: number, b: number): number => a * b;",
+                "output": "Build: Passed",
+                "lineByLine": [
+                  "Demonstrates combining the core Function Signatures pattern with verified practice logic.",
+                  "Avoids pitfall: Putting a required parameter after an optional parameter. Fix: Use default values (= 0) to avoid undefined checks inside the body.",
+                  "Applies best practice cleanly: Use default values (= 0) to avoid undefined checks inside the body."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Function Signatures in day-to-day TypeScript development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Putting a required parameter after an optional parameter. Fix: Use default values (= 0) to avoid undefined checks inside the body.",
+              "Forgetting to re-test Functions, Optional & Default Params behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use default values (= 0) to avoid undefined checks inside the body.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Functions, Optional & Default Params syntax with defensive checks, you make your TypeScript code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In TypeScript (Functions, Optional & Default Params), which practice should you follow to avoid common mistakes?",
+            "solution": "const multiply = (a: number, b: number): number => a * b;"
           }
         ],
         "practicalTask": {
@@ -2613,6 +4098,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Interfaces enforce object shapes; generics preserve type safety across reusable code.",
             "practice": "Create a generic wrap<T>(value: T): { value: T } function.",
+            "solution": "function wrap<T>(value: T): { value: T } { return { value }; }"
+          },
+          {
+            "title": "Interfaces & Type Aliases: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Interfaces & Generics. Here you practice applying Interfaces & Type Aliases reliably in TypeScript, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real TypeScript projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Interfaces & Generics) in this module",
+              "Basic familiarity with running or testing TypeScript snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `interface ApiResult<T> { ok: boolean; data: T; }`.",
+              "Inspect the typical pitfall developers hit here: Forgetting that interfaces disappear at runtime—you cannot use instanceof on an interface.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "interface ApiResult<T> { ok: boolean; data: T; }",
+            "examples": [
+              {
+                "title": "Applied Interfaces & Type Aliases & Verification in TypeScript",
+                "lang": "TypeScript",
+                "code": "interface Lesson {\n  id: number;\n  title: string;\n  completed: boolean;\n}\n\nfunction firstItem<T>(items: T[]): T | undefined {\n  return items[0];\n}\n\nconst lessons: Lesson[] = [{ id: 1, title: \"Types\", completed: true }];\nconst top = firstItem(lessons);\nconsole.log(top?.title);\n\n// Applied check from practice:\nfunction wrap<T>(value: T): { value: T } { return { value }; }",
+                "output": "Types",
+                "lineByLine": [
+                  "Demonstrates combining the core Interfaces & Generics pattern with verified practice logic.",
+                  "Avoids pitfall: Forgetting that interfaces disappear at runtime—you cannot use instanceof on an interface.",
+                  "Applies best practice cleanly: Use readonly for properties that should not be mutated."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Interfaces & Generics in day-to-day TypeScript development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Forgetting that interfaces disappear at runtime—you cannot use instanceof on an interface.",
+              "Forgetting to re-test Interfaces & Type Aliases behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use readonly for properties that should not be mutated.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Interfaces & Type Aliases syntax with defensive checks, you make your TypeScript code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In TypeScript (Interfaces & Type Aliases), which practice should you follow to avoid common mistakes?",
             "solution": "function wrap<T>(value: T): { value: T } { return { value }; }"
           }
         ],
@@ -2686,6 +4216,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Discriminated Unions lets you a discriminated union pairs a shared literal tag field (kind or status) with variant-specific fields in TypeScript. Key rule to remember: Model loading/success/error states as discriminated unions.",
             "practice": "Add a 'loading' state to Status.",
             "solution": "type Status = { state: 'loading' } | { state: 'ready'; count: number };"
+          },
+          {
+            "title": "Literal Types & Discriminated Unions: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Discriminated Unions. Here you practice applying Literal Types & Discriminated Unions reliably in TypeScript, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real TypeScript projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Discriminated Unions) in this module",
+              "Basic familiarity with running or testing TypeScript snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `type Res = { ok: true; data: string } | { ok: false; error: string };`.",
+              "Inspect the typical pitfall developers hit here: Using one interface with 5 optional fields instead of a clean union.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "type Res = { ok: true; data: string } | { ok: false; error: string };",
+            "examples": [
+              {
+                "title": "Applied Literal Types & Discriminated Unions & Verification in TypeScript",
+                "lang": "TypeScript",
+                "code": "type Result = { ok: true; value: number } | { ok: false; error: string };\nfunction show(r: Result): string {\n  return r.ok ? `Value: ${r.value}` : `Error: ${r.error}`;\n}\nconsole.log(show({ ok: true, value: 42 }));\n\n// Applied check from practice:\ntype Status = { state: 'loading' } | { state: 'ready'; count: number };",
+                "output": "Value: 42",
+                "lineByLine": [
+                  "Demonstrates combining the core Discriminated Unions pattern with verified practice logic.",
+                  "Avoids pitfall: Using one interface with 5 optional fields instead of a clean union.",
+                  "Applies best practice cleanly: Model loading/success/error states as discriminated unions."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Discriminated Unions in day-to-day TypeScript development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Using one interface with 5 optional fields instead of a clean union.",
+              "Forgetting to re-test Literal Types & Discriminated Unions behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Model loading/success/error states as discriminated unions.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Literal Types & Discriminated Unions syntax with defensive checks, you make your TypeScript code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In TypeScript (Literal Types & Discriminated Unions), which practice should you follow to avoid common mistakes?",
+            "solution": "type Status = { state: 'loading' } | { state: 'ready'; count: number };"
           }
         ],
         "practicalTask": {
@@ -2757,6 +4332,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "typeof, in & Custom Predicates lets you type narrowing refines broad unions into exact types inside conditional blocks in TypeScript. Key rule to remember: Use 'unknown' + narrowing at API boundaries.",
             "practice": "Narrow a string | null value safely.",
             "solution": "function upper(s: string | null) { return s ? s.toUpperCase() : ''; }"
+          },
+          {
+            "title": "Type Narrowing & Type Guards: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind typeof, in & Custom Predicates. Here you practice applying Type Narrowing & Type Guards reliably in TypeScript, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real TypeScript projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (typeof, in & Custom Predicates) in this module",
+              "Basic familiarity with running or testing TypeScript snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `if (typeof val === 'number') val.toFixed(2);`.",
+              "Inspect the typical pitfall developers hit here: Blindly forcing types with 'as any' instead of narrowing.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "if (typeof val === 'number') val.toFixed(2);",
+            "examples": [
+              {
+                "title": "Applied Type Narrowing & Type Guards & Verification in TypeScript",
+                "lang": "TypeScript",
+                "code": "function printLen(x: string | string[]) {\n  console.log(typeof x === 'string' ? x.length : x.length);\n}\nprintLen(['a', 'b']);\n\n// Applied check from practice:\nfunction upper(s: string | null) { return s ? s.toUpperCase() : ''; }",
+                "output": "2",
+                "lineByLine": [
+                  "Demonstrates combining the core typeof, in & Custom Predicates pattern with verified practice logic.",
+                  "Avoids pitfall: Blindly forcing types with 'as any' instead of narrowing.",
+                  "Applies best practice cleanly: Use 'unknown' + narrowing at API boundaries."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying typeof, in & Custom Predicates in day-to-day TypeScript development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Blindly forcing types with 'as any' instead of narrowing.",
+              "Forgetting to re-test Type Narrowing & Type Guards behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use 'unknown' + narrowing at API boundaries.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Type Narrowing & Type Guards syntax with defensive checks, you make your TypeScript code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In TypeScript (Type Narrowing & Type Guards), which practice should you follow to avoid common mistakes?",
+            "solution": "function upper(s: string | null) { return s ? s.toUpperCase() : ''; }"
           }
         ],
         "practicalTask": {
@@ -2826,6 +4446,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Generic Functions & Boxes lets you generics act as type placeholders (<t>) resolved automatically from call arguments in TypeScript. Key rule to remember: Let TypeScript infer <T> from arguments whenever obvious.",
             "practice": "Write a generic last<T>(arr: T[]): T | undefined.",
+            "solution": "function last<T>(arr: T[]): T | undefined { return arr[arr.length - 1]; }"
+          },
+          {
+            "title": "Generics in Functions & Interfaces: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Generic Functions & Boxes. Here you practice applying Generics in Functions & Interfaces reliably in TypeScript, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real TypeScript projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Generic Functions & Boxes) in this module",
+              "Basic familiarity with running or testing TypeScript snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `function identity<T>(x: T): T { return x; }`.",
+              "Inspect the typical pitfall developers hit here: Creating duplicate interfaces UserResponse, CourseResponse instead of ApiResponse<T>.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "function identity<T>(x: T): T { return x; }",
+            "examples": [
+              {
+                "title": "Applied Generics in Functions & Interfaces & Verification in TypeScript",
+                "lang": "TypeScript",
+                "code": "interface Box<T> { items: T[]; }\nconst nums: Box<number> = { items: [1, 2, 3] };\nconsole.log(nums.items.length);\n\n// Applied check from practice:\nfunction last<T>(arr: T[]): T | undefined { return arr[arr.length - 1]; }",
+                "output": "3",
+                "lineByLine": [
+                  "Demonstrates combining the core Generic Functions & Boxes pattern with verified practice logic.",
+                  "Avoids pitfall: Creating duplicate interfaces UserResponse, CourseResponse instead of ApiResponse<T>.",
+                  "Applies best practice cleanly: Let TypeScript infer <T> from arguments whenever obvious."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Generic Functions & Boxes in day-to-day TypeScript development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Creating duplicate interfaces UserResponse, CourseResponse instead of ApiResponse<T>.",
+              "Forgetting to re-test Generics in Functions & Interfaces behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Let TypeScript infer <T> from arguments whenever obvious.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Generics in Functions & Interfaces syntax with defensive checks, you make your TypeScript code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In TypeScript (Generics in Functions & Interfaces), which practice should you follow to avoid common mistakes?",
             "solution": "function last<T>(arr: T[]): T | undefined { return arr[arr.length - 1]; }"
           }
         ],
@@ -2898,6 +4563,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Partial, Pick, Omit & Record lets you utility types transform object interfaces cleanly: partial makes fields optional, omit drops fields, pick keeps subsets in TypeScript. Key rule to remember: Use Record<string, number> for typed dictionaries.",
             "practice": "Create a type with only 'title' from Course.",
             "solution": "type CourseTitle = Pick<Course, 'title'>;"
+          },
+          {
+            "title": "Built-in Utility Types (Partial, Pick, Omit, Record): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Partial, Pick, Omit & Record. Here you practice applying Built-in Utility Types (Partial, Pick, Omit, Record) reliably in TypeScript, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real TypeScript projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Partial, Pick, Omit & Record) in this module",
+              "Basic familiarity with running or testing TypeScript snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `type UserPatch = Partial<User>;`.",
+              "Inspect the typical pitfall developers hit here: Copy-pasting an interface just to remove 'id'. Fix: Use Record<string, number> for typed dictionaries.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "type UserPatch = Partial<User>;",
+            "examples": [
+              {
+                "title": "Applied Built-in Utility Types (Partial, Pick, Omit, Record) & Verification in TypeScript",
+                "lang": "TypeScript",
+                "code": "interface Course { id: number; title: string; hours: number; }\ntype NewCourse = Omit<Course, 'id'>;\nconst draft: NewCourse = { title: 'TS', hours: 8 };\nconsole.log(draft.title);\n\n// Applied check from practice:\ntype CourseTitle = Pick<Course, 'title'>;",
+                "output": "TS",
+                "lineByLine": [
+                  "Demonstrates combining the core Partial, Pick, Omit & Record pattern with verified practice logic.",
+                  "Avoids pitfall: Copy-pasting an interface just to remove 'id'. Fix: Use Record<string, number> for typed dictionaries.",
+                  "Applies best practice cleanly: Use Record<string, number> for typed dictionaries."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Partial, Pick, Omit & Record in day-to-day TypeScript development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Copy-pasting an interface just to remove 'id'. Fix: Use Record<string, number> for typed dictionaries.",
+              "Forgetting to re-test Built-in Utility Types (Partial, Pick, Omit, Record) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use Record<string, number> for typed dictionaries.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Built-in Utility Types (Partial, Pick, Omit, Record) syntax with defensive checks, you make your TypeScript code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In TypeScript (Built-in Utility Types (Partial, Pick, Omit, Record)), which practice should you follow to avoid common mistakes?",
+            "solution": "type CourseTitle = Pick<Course, 'title'>;"
           }
         ],
         "practicalTask": {
@@ -2968,6 +4678,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "as const Objects & String Unions lets you 'as const' freezes an object's literal values so typescript infers exact string unions in TypeScript. Key rule to remember: Prefer union strings or 'as const' maps.",
             "practice": "Create an as-const THEME object for 'light' | 'dark'.",
+            "solution": "const THEME = { LIGHT: 'light', DARK: 'dark' } as const;"
+          },
+          {
+            "title": "Enums vs const Objects (as const): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind as const Objects & String Unions. Here you practice applying Enums vs const Objects (as const) reliably in TypeScript, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real TypeScript projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (as const Objects & String Unions) in this module",
+              "Basic familiarity with running or testing TypeScript snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `const LEVEL = { BEG: 'Beginner', ADV: 'Advanced' } as const;`.",
+              "Inspect the typical pitfall developers hit here: Using numeric enums where passing 99 compiles silently in older TS. Fix: Prefer union strings or 'as const' maps.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "const LEVEL = { BEG: 'Beginner', ADV: 'Advanced' } as const;",
+            "examples": [
+              {
+                "title": "Applied Enums vs const Objects (as const) & Verification in TypeScript",
+                "lang": "TypeScript",
+                "code": "const DIFF = { B: 'Beginner', I: 'Intermediate' } as const;\ntype Diff = typeof DIFF[keyof typeof DIFF];\nconst d: Diff = DIFF.B;\nconsole.log(d);\n\n// Applied check from practice:\nconst THEME = { LIGHT: 'light', DARK: 'dark' } as const;",
+                "output": "Beginner",
+                "lineByLine": [
+                  "Demonstrates combining the core as const Objects & String Unions pattern with verified practice logic.",
+                  "Avoids pitfall: Using numeric enums where passing 99 compiles silently in older TS. Fix: Prefer union strings or 'as const' maps.",
+                  "Applies best practice cleanly: Prefer union strings or 'as const' maps."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying as const Objects & String Unions in day-to-day TypeScript development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Using numeric enums where passing 99 compiles silently in older TS. Fix: Prefer union strings or 'as const' maps.",
+              "Forgetting to re-test Enums vs const Objects (as const) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Prefer union strings or 'as const' maps.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Enums vs const Objects (as const) syntax with defensive checks, you make your TypeScript code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In TypeScript (Enums vs const Objects (as const)), which practice should you follow to avoid common mistakes?",
             "solution": "const THEME = { LIGHT: 'light', DARK: 'dark' } as const;"
           }
         ],
@@ -3042,6 +4797,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "public, private, readonly & implements lets you classes support private/protected visibility and implements interface checks in TypeScript. Key rule to remember: Keep classes small; plain functions/interfaces often suffice in React.",
             "practice": "Add a readonly id property to a class.",
             "solution": "class Item { constructor(public readonly id: number) {} }"
+          },
+          {
+            "title": "Classes, Access Modifiers & Implements: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind public, private, readonly & implements. Here you practice applying Classes, Access Modifiers & Implements reliably in TypeScript, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real TypeScript projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (public, private, readonly & implements) in this module",
+              "Basic familiarity with running or testing TypeScript snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `class Store implements Serializable { ... }`.",
+              "Inspect the typical pitfall developers hit here: Leaving fields public when mutation should go through methods. Fix: Keep classes small; plain functions/interfaces often suffice in React.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "class Store implements Serializable { ... }",
+            "examples": [
+              {
+                "title": "Applied Classes, Access Modifiers & Implements & Verification in TypeScript",
+                "lang": "TypeScript",
+                "code": "class Counter {\n  constructor(private count = 0) {}\n  inc(): number { return ++this.count; }\n}\nconst c = new Counter(5);\nconsole.log(c.inc());\n\n// Applied check from practice:\nclass Item { constructor(public readonly id: number) {} }",
+                "output": "6",
+                "lineByLine": [
+                  "Demonstrates combining the core public, private, readonly & implements pattern with verified practice logic.",
+                  "Avoids pitfall: Leaving fields public when mutation should go through methods. Fix: Keep classes small; plain functions/interfaces often suffice in React.",
+                  "Applies best practice cleanly: Keep classes small; plain functions/interfaces often suffice in React."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying public, private, readonly & implements in day-to-day TypeScript development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Leaving fields public when mutation should go through methods. Fix: Keep classes small; plain functions/interfaces often suffice in React.",
+              "Forgetting to re-test Classes, Access Modifiers & Implements behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Keep classes small; plain functions/interfaces often suffice in React.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Classes, Access Modifiers & Implements syntax with defensive checks, you make your TypeScript code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In TypeScript (Classes, Access Modifiers & Implements), which practice should you follow to avoid common mistakes?",
+            "solution": "class Item { constructor(public readonly id: number) {} }"
           }
         ],
         "practicalTask": {
@@ -3114,6 +4914,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Promise<T> & Safe API Typing lets you async functions always return promise<t>; validate or narrow fetched json before trusting fields in TypeScript. Key rule to remember: Combine TS types with runtime schema validation (like Zod) for untrusted APIs.",
             "practice": "Write return type for an async boolean checker.",
             "solution": "async function exists(): Promise<boolean> { return true; }"
+          },
+          {
+            "title": "Async TypeScript & Typed Fetch: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Promise<T> & Safe API Typing. Here you practice applying Async TypeScript & Typed Fetch reliably in TypeScript, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real TypeScript projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Promise<T> & Safe API Typing) in this module",
+              "Basic familiarity with running or testing TypeScript snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `async function load(): Promise<User[]> { ... }`.",
+              "Inspect the typical pitfall developers hit here: Casting fetch().json() directly with 'as User' without checking response.ok. Fix: Combine TS types with runtime schema validation (like Zod) for untrusted APIs.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "async function load(): Promise<User[]> { ... }",
+            "examples": [
+              {
+                "title": "Applied Async TypeScript & Typed Fetch & Verification in TypeScript",
+                "lang": "TypeScript",
+                "code": "interface Todo { id: number; title: string; }\nasync function getTodo(): Promise<Todo> {\n  return { id: 1, title: 'Learn TS' };\n}\ngetTodo().then(t => console.log(t.title));\n\n// Applied check from practice:\nasync function exists(): Promise<boolean> { return true; }",
+                "output": "Learn TS",
+                "lineByLine": [
+                  "Demonstrates combining the core Promise<T> & Safe API Typing pattern with verified practice logic.",
+                  "Avoids pitfall: Casting fetch().json() directly with 'as User' without checking response.ok. Fix: Combine TS types with runtime schema validation (like Zod) for untrusted APIs.",
+                  "Applies best practice cleanly: Combine TS types with runtime schema validation (like Zod) for untrusted APIs."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Promise<T> & Safe API Typing in day-to-day TypeScript development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Casting fetch().json() directly with 'as User' without checking response.ok. Fix: Combine TS types with runtime schema validation (like Zod) for untrusted APIs.",
+              "Forgetting to re-test Async TypeScript & Typed Fetch behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Combine TS types with runtime schema validation (like Zod) for untrusted APIs.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Async TypeScript & Typed Fetch syntax with defensive checks, you make your TypeScript code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In TypeScript (Async TypeScript & Typed Fetch), which practice should you follow to avoid common mistakes?",
+            "solution": "async function exists(): Promise<boolean> { return true; }"
           }
         ],
         "practicalTask": {
@@ -3183,6 +5028,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "import type & tsconfig Essentials lets you use 'import type { user } from ...' so type-only imports vanish completely from compiled js in TypeScript. Key rule to remember: Enable noEmit: true when Vite/Next handles bundling.",
             "practice": "Write a type-only import for Lesson.",
+            "solution": "import type { Lesson } from './models';"
+          },
+          {
+            "title": "Modules, tsconfig.json & Declaration Files: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind import type & tsconfig Essentials. Here you practice applying Modules, tsconfig.json & Declaration Files reliably in TypeScript, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real TypeScript projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (import type & tsconfig Essentials) in this module",
+              "Basic familiarity with running or testing TypeScript snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `import type { Course } from './types';`.",
+              "Inspect the typical pitfall developers hit here: Importing types with value imports when verbatimModuleSyntax is enabled. Fix: Enable noEmit: true when Vite/Next handles bundling.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "import type { Course } from './types';",
+            "examples": [
+              {
+                "title": "Applied Modules, tsconfig.json & Declaration Files & Verification in TypeScript",
+                "lang": "TypeScript",
+                "code": "// tsconfig.json key settings\nconst cfg = { strict: true, target: 'ES2022', moduleResolution: 'bundler' };\nconsole.log(cfg.strict);\n\n// Applied check from practice:\nimport type { Lesson } from './models';",
+                "output": "true",
+                "lineByLine": [
+                  "Demonstrates combining the core import type & tsconfig Essentials pattern with verified practice logic.",
+                  "Avoids pitfall: Importing types with value imports when verbatimModuleSyntax is enabled. Fix: Enable noEmit: true when Vite/Next handles bundling.",
+                  "Applies best practice cleanly: Enable noEmit: true when Vite/Next handles bundling."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying import type & tsconfig Essentials in day-to-day TypeScript development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Importing types with value imports when verbatimModuleSyntax is enabled. Fix: Enable noEmit: true when Vite/Next handles bundling.",
+              "Forgetting to re-test Modules, tsconfig.json & Declaration Files behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Enable noEmit: true when Vite/Next handles bundling.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Modules, tsconfig.json & Declaration Files syntax with defensive checks, you make your TypeScript code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In TypeScript (Modules, tsconfig.json & Declaration Files), which practice should you follow to avoid common mistakes?",
             "solution": "import type { Lesson } from './models';"
           }
         ],
@@ -3256,6 +5146,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Typed Props & Events lets you type react props with an interface and event handlers with react.changeevent<htmlinputelement> in TypeScript. Key rule to remember: Let JSX return types infer automatically.",
             "practice": "Type an onClick handler accepting no args.",
             "solution": "onClick: () => void"
+          },
+          {
+            "title": "Using TypeScript with React & Node.js: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Typed Props & Events. Here you practice applying Using TypeScript with React & Node.js reliably in TypeScript, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real TypeScript projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Typed Props & Events) in this module",
+              "Basic familiarity with running or testing TypeScript snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `function Tag({ label }: { label: string }) { return <span>{label}</span>; }`.",
+              "Inspect the typical pitfall developers hit here: Typing React.FC unnecessarily or using Function instead of () => void.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "function Tag({ label }: { label: string }) { return <span>{label}</span>; }",
+            "examples": [
+              {
+                "title": "Applied Using TypeScript with React & Node.js & Verification in TypeScript",
+                "lang": "TypeScript",
+                "code": "interface CardProps { title: string; count?: number; }\nfunction summary(p: CardProps): string {\n  return `${p.title} (${p.count ?? 0})`;\n}\nconsole.log(summary({ title: 'TS' }));\n\n// Applied check from practice:\nonClick: () => void",
+                "output": "TS (0)",
+                "lineByLine": [
+                  "Demonstrates combining the core Typed Props & Events pattern with verified practice logic.",
+                  "Avoids pitfall: Typing React.FC unnecessarily or using Function instead of () => void.",
+                  "Applies best practice cleanly: Let JSX return types infer automatically."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Typed Props & Events in day-to-day TypeScript development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Typing React.FC unnecessarily or using Function instead of () => void.",
+              "Forgetting to re-test Using TypeScript with React & Node.js behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Let JSX return types infer automatically.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Using TypeScript with React & Node.js syntax with defensive checks, you make your TypeScript code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In TypeScript (Using TypeScript with React & Node.js), which practice should you follow to avoid common mistakes?",
+            "solution": "onClick: () => void"
           }
         ],
         "practicalTask": {
@@ -3328,6 +5263,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "unknown in catch & Result Types lets you in strict typescript, catch (err) types err as 'unknown', forcing an instanceof error check in TypeScript. Key rule to remember: Keep error handling explicit and predictable.",
             "practice": "Safely extract message from unknown err.",
+            "solution": "const msg = err instanceof Error ? err.message : String(err);"
+          },
+          {
+            "title": "Error Handling & Type-Safe Patterns: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind unknown in catch & Result Types. Here you practice applying Error Handling & Type-Safe Patterns reliably in TypeScript, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real TypeScript projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (unknown in catch & Result Types) in this module",
+              "Basic familiarity with running or testing TypeScript snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `catch (err) { if (err instanceof Error) console.log(err.message); }`.",
+              "Inspect the typical pitfall developers hit here: Writing catch (err: any) to bypass safety. Fix: Keep error handling explicit and predictable.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "catch (err) { if (err instanceof Error) console.log(err.message); }",
+            "examples": [
+              {
+                "title": "Applied Error Handling & Type-Safe Patterns & Verification in TypeScript",
+                "lang": "TypeScript",
+                "code": "function parsePort(raw: string): number {\n  const n = Number(raw);\n  if (!Number.isInteger(n) || n <= 0) throw new Error('Invalid port');\n  return n;\n}\ntry { console.log(parsePort('8080')); } catch (e) { console.log(e instanceof Error ? e.message : e); }\n\n// Applied check from practice:\nconst msg = err instanceof Error ? err.message : String(err);",
+                "output": "8080",
+                "lineByLine": [
+                  "Demonstrates combining the core unknown in catch & Result Types pattern with verified practice logic.",
+                  "Avoids pitfall: Writing catch (err: any) to bypass safety. Fix: Keep error handling explicit and predictable.",
+                  "Applies best practice cleanly: Keep error handling explicit and predictable."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying unknown in catch & Result Types in day-to-day TypeScript development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Writing catch (err: any) to bypass safety. Fix: Keep error handling explicit and predictable.",
+              "Forgetting to re-test Error Handling & Type-Safe Patterns behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Keep error handling explicit and predictable.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Error Handling & Type-Safe Patterns syntax with defensive checks, you make your TypeScript code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In TypeScript (Error Handling & Type-Safe Patterns), which practice should you follow to avoid common mistakes?",
             "solution": "const msg = err instanceof Error ? err.message : String(err);"
           }
         ],
@@ -3444,6 +5424,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "React Setup & How Virtual DOM Works lets you understand react's declarative ui model and vite setup in React.js. Key rule to remember: Scaffold new apps quickly with npm create vite@latest.",
             "practice": "Write a JSX Fragment wrapping two <p> tags.",
             "solution": "<><p>One</p><p>Two</p></>"
+          },
+          {
+            "title": "React Setup & How Virtual DOM Works: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind React Setup & How Virtual DOM Works. Here you practice applying React Setup & How Virtual DOM Works reliably in React.js, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real React.js projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (React Setup & How Virtual DOM Works) in this module",
+              "Basic familiarity with running or testing React.js snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `const rootEl = <h1>Hello React!</h1>;`.",
+              "Inspect the typical pitfall developers hit here: Forgetting a single root element or <>Fragment</>. Fix: Scaffold new apps quickly with npm create vite@latest.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "const rootEl = <h1>Hello React!</h1>;",
+            "examples": [
+              {
+                "title": "Applied React Setup & How Virtual DOM Works & Verification in React.js",
+                "lang": "React.js",
+                "code": "const rootEl = <h1>Hello React!</h1>;\nconsole.log('JSX element:', rootEl.type);\n\n// Applied check from practice:\n<><p>One</p><p>Two</p></>",
+                "output": "JSX element: h1",
+                "lineByLine": [
+                  "Demonstrates combining the core React Setup & How Virtual DOM Works pattern with verified practice logic.",
+                  "Avoids pitfall: Forgetting a single root element or <>Fragment</>. Fix: Scaffold new apps quickly with npm create vite@latest.",
+                  "Applies best practice cleanly: Scaffold new apps quickly with npm create vite@latest."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying React Setup & How Virtual DOM Works in day-to-day React.js development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Forgetting a single root element or <>Fragment</>. Fix: Scaffold new apps quickly with npm create vite@latest.",
+              "Forgetting to re-test React Setup & How Virtual DOM Works behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Scaffold new apps quickly with npm create vite@latest.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean React Setup & How Virtual DOM Works syntax with defensive checks, you make your React.js code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In React.js (React Setup & How Virtual DOM Works), which practice should you follow to avoid common mistakes?",
+            "solution": "<><p>One</p><p>Two</p></>"
           }
         ],
         "practicalTask": {
@@ -3517,6 +5542,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Components accept props and return JSX describing what the UI should look like.",
             "practice": "Write a UserGreeting component taking { name, role } props.",
             "solution": "function UserGreeting({ name, role }) { return <p>Hello {name} ({role})</p>; }"
+          },
+          {
+            "title": "Functional Components & JSX Rules: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Functional Components, JSX & Props. Here you practice applying Functional Components & JSX Rules reliably in React.js, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real React.js projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Functional Components, JSX & Props) in this module",
+              "Basic familiarity with running or testing React.js snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `function Badge({ label }) {`.",
+              "Inspect the typical pitfall developers hit here: Mutating props directly instead of lifting state to the parent.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "function Badge({ label }) {\n  return <span className=\"badge\">{label}</span>;\n}",
+            "examples": [
+              {
+                "title": "Applied Functional Components & JSX Rules & Verification in React.js",
+                "lang": "React.js",
+                "code": "function CourseCard({ title, category, onSelect }) {\n  return (\n    <article className=\"card\">\n      <span className=\"tag\">{category}</span>\n      <h3>{title}</h3>\n      <button onClick={() => onSelect(title)}>Open Course</button>\n    </article>\n  );\n}\n\n// Applied check from practice:\nfunction UserGreeting({ name, role }) { return <p>Hello {name} ({role})</p>; }",
+                "output": "Renders a self-contained card displaying category, title, and a clickable button.",
+                "lineByLine": [
+                  "Demonstrates combining the core Functional Components, JSX & Props pattern with verified practice logic.",
+                  "Avoids pitfall: Mutating props directly instead of lifting state to the parent.",
+                  "Applies best practice cleanly: Keep components focused on one responsibility."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Functional Components, JSX & Props in day-to-day React.js development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Mutating props directly instead of lifting state to the parent.",
+              "Forgetting to re-test Functional Components & JSX Rules behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Keep components focused on one responsibility.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Functional Components & JSX Rules syntax with defensive checks, you make your React.js code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In React.js (Functional Components & JSX Rules), which practice should you follow to avoid common mistakes?",
+            "solution": "function UserGreeting({ name, role }) { return <p>Hello {name} ({role})</p>; }"
           }
         ],
         "practicalTask": {
@@ -3586,6 +5656,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Props & Component Composition lets you pass read-only props and children down the component tree in React.js. Key rule to remember: Keep components small and pass data via props.",
             "practice": "Pass a string prop 'badge' to <Tag />.",
+            "solution": "<Tag badge=\"Beginner\" />"
+          },
+          {
+            "title": "Props & Component Composition: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Props & Component Composition. Here you practice applying Props & Component Composition reliably in React.js, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real React.js projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Props & Component Composition) in this module",
+              "Basic familiarity with running or testing React.js snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `function Panel({ title, children }) {`.",
+              "Inspect the typical pitfall developers hit here: Trying to modify props inside a child component. Fix: Keep components small and pass data via props.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "function Panel({ title, children }) {",
+            "examples": [
+              {
+                "title": "Applied Props & Component Composition & Verification in React.js",
+                "lang": "React.js",
+                "code": "function Panel({ title, children }) {\n  return <section><h2>{title}</h2>{children}</section>;\n}\n\n// Applied check from practice:\n<Tag badge=\"Beginner\" />",
+                "output": "Renders titled panel containing nested JSX children.",
+                "lineByLine": [
+                  "Demonstrates combining the core Props & Component Composition pattern with verified practice logic.",
+                  "Avoids pitfall: Trying to modify props inside a child component. Fix: Keep components small and pass data via props.",
+                  "Applies best practice cleanly: Keep components small and pass data via props."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Props & Component Composition in day-to-day React.js development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Trying to modify props inside a child component. Fix: Keep components small and pass data via props.",
+              "Forgetting to re-test Props & Component Composition behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Keep components small and pass data via props.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Props & Component Composition syntax with defensive checks, you make your React.js code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In React.js (Props & Component Composition), which practice should you follow to avoid common mistakes?",
             "solution": "<Tag badge=\"Beginner\" />"
           }
         ],
@@ -3657,6 +5772,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Conditional Rendering lets you show loading spinners, badges, and empty states cleanly in React.js. Key rule to remember: Write count > 0 && <List /> instead of count && <List />.",
             "practice": "Render 'Saved' if saved is true else 'Save'.",
             "solution": "{saved ? 'Saved' : 'Save'}"
+          },
+          {
+            "title": "Conditional Rendering: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Conditional Rendering. Here you practice applying Conditional Rendering reliably in React.js, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real React.js projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Conditional Rendering) in this module",
+              "Basic familiarity with running or testing React.js snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `function Status({ isOnline }) {`.",
+              "Inspect the typical pitfall developers hit here: Using count && <List /> when count is 0 (renders literal '0' on screen!). Fix: Write count > 0 && <List /> instead of count && <List />.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "function Status({ isOnline }) {",
+            "examples": [
+              {
+                "title": "Applied Conditional Rendering & Verification in React.js",
+                "lang": "React.js",
+                "code": "function Status({ isOnline }) {\n  return <span>{isOnline ? 'Online' : 'Offline'}</span>;\n}\n\n// Applied check from practice:\n{saved ? 'Saved' : 'Save'}",
+                "output": "Displays Online when true, Offline when false.",
+                "lineByLine": [
+                  "Demonstrates combining the core Conditional Rendering pattern with verified practice logic.",
+                  "Avoids pitfall: Using count && <List /> when count is 0 (renders literal '0' on screen!). Fix: Write count > 0 && <List /> instead of count && <List />.",
+                  "Applies best practice cleanly: Write count > 0 && <List /> instead of count && <List />."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Conditional Rendering in day-to-day React.js development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Using count && <List /> when count is 0 (renders literal '0' on screen!). Fix: Write count > 0 && <List /> instead of count && <List />.",
+              "Forgetting to re-test Conditional Rendering behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Write count > 0 && <List /> instead of count && <List />.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Conditional Rendering syntax with defensive checks, you make your React.js code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In React.js (Conditional Rendering), which practice should you follow to avoid common mistakes?",
+            "solution": "{saved ? 'Saved' : 'Save'}"
           }
         ],
         "practicalTask": {
@@ -3726,6 +5886,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Rendering Lists & Keys lets you map arrays into jsx elements with stable unique keys in React.js. Key rule to remember: Use stable database/item IDs as keys.",
             "practice": "Map ['HTML', 'CSS'] to <li> elements.",
             "solution": "{['HTML','CSS'].map(t => <li key={t}>{t}</li>)}"
+          },
+          {
+            "title": "Rendering Lists & Keys: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Rendering Lists & Keys. Here you practice applying Rendering Lists & Keys reliably in React.js, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real React.js projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Rendering Lists & Keys) in this module",
+              "Basic familiarity with running or testing React.js snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `const items = [{ id: 1, name: 'React' }, { id: 2, name: 'Hooks' }];`.",
+              "Inspect the typical pitfall developers hit here: Using array index as key when items can be deleted or reordered. Fix: Use stable database/item IDs as keys.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "const items = [{ id: 1, name: 'React' }, { id: 2, name: 'Hooks' }];",
+            "examples": [
+              {
+                "title": "Applied Rendering Lists & Keys & Verification in React.js",
+                "lang": "React.js",
+                "code": "const items = [{ id: 1, name: 'React' }, { id: 2, name: 'Hooks' }];\n// items.map(i => <li key={i.id}>{i.name}</li>);\n\n// Applied check from practice:\n{['HTML','CSS'].map(t => <li key={t}>{t}</li>)}",
+                "output": "Renders 2 list items tracked cleanly by stable IDs.",
+                "lineByLine": [
+                  "Demonstrates combining the core Rendering Lists & Keys pattern with verified practice logic.",
+                  "Avoids pitfall: Using array index as key when items can be deleted or reordered. Fix: Use stable database/item IDs as keys.",
+                  "Applies best practice cleanly: Use stable database/item IDs as keys."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Rendering Lists & Keys in day-to-day React.js development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Using array index as key when items can be deleted or reordered. Fix: Use stable database/item IDs as keys.",
+              "Forgetting to re-test Rendering Lists & Keys behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use stable database/item IDs as keys.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Rendering Lists & Keys syntax with defensive checks, you make your React.js code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In React.js (Rendering Lists & Keys), which practice should you follow to avoid common mistakes?",
+            "solution": "{['HTML','CSS'].map(t => <li key={t}>{t}</li>)}"
           }
         ],
         "practicalTask": {
@@ -3793,6 +5998,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Use useState for minimal UI state, keys for lists, and useEffect for external synchronization.",
             "practice": "Build a ToggleButton component switching between 'Saved' and 'Save' using useState.",
+            "solution": "function SaveBtn(){ const [s,setS]=useState(false); return <button onClick={()=>setS(v=>!v)}>{s?'Saved':'Save'}</button>; }"
+          },
+          {
+            "title": "Interactive State with useState: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind useState, Lists & useEffect. Here you practice applying Interactive State with useState reliably in React.js, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real React.js projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (useState, Lists & useEffect) in this module",
+              "Basic familiarity with running or testing React.js snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `const [items, setItems] = useState([]);`.",
+              "Inspect the typical pitfall developers hit here: Using array index as key on reorderable lists.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "const [items, setItems] = useState([]);\nuseEffect(() => { /* fetch or sync */ }, []);",
+            "examples": [
+              {
+                "title": "Applied Interactive State with useState & Verification in React.js",
+                "lang": "React.js",
+                "code": "import { useState } from \"react\";\n\nexport default function LessonFilter({ lessons }) {\n  const [query, setQuery] = useState(\"\");\n  const visible = lessons.filter(l => l.title.toLowerCase().includes(query.toLowerCase()));\n\n  return (\n    <div>\n      <input value={query} onChange={e => setQuery(e.target.value)} placeholder=\"Filter...\" />\n      <ul>\n        {visible.map(item => <li key={item.id}>{item.title}</li>)}\n      </ul>\n    </div>\n  );\n}\n\n// Applied check from practice:\nfunction SaveBtn(){ const [s,setS]=useState(false); return <button onClick={()=>setS(v=>!v)}>{s?'Saved':'Save'}</button>; }",
+                "output": "Typing in the input immediately filters the rendered list without manual DOM manipulation.",
+                "lineByLine": [
+                  "Demonstrates combining the core useState, Lists & useEffect pattern with verified practice logic.",
+                  "Avoids pitfall: Using array index as key on reorderable lists.",
+                  "Applies best practice cleanly: Derive values during render instead of storing redundant state."
+                ]
+              }
+            ],
+            "useCases": [
+              "Live search filters",
+              "Fetching API data with loading/error states",
+              "Form state management"
+            ],
+            "commonErrors": [
+              "Using array index as key on reorderable lists.",
+              "Forgetting to re-test Interactive State with useState behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Derive values during render instead of storing redundant state.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Interactive State with useState syntax with defensive checks, you make your React.js code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In React.js (Interactive State with useState), which practice should you follow to avoid common mistakes?",
             "solution": "function SaveBtn(){ const [s,setS]=useState(false); return <button onClick={()=>setS(v=>!v)}>{s?'Saved':'Save'}</button>; }"
           }
         ],
@@ -3862,6 +6112,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Updating Objects & Arrays Immutably lets you never mutate state directly—create updated copies with spread, map, and filter in React.js. Key rule to remember: Always pass a brand-new array or object to state setters.",
             "practice": "Toggle done on item with id===2 using .map.",
+            "solution": "setTasks(prev => prev.map(t => t.id===2 ? {...t, done:!t.done} : t))"
+          },
+          {
+            "title": "Updating Objects & Arrays Immutably: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Updating Objects & Arrays Immutably. Here you practice applying Updating Objects & Arrays Immutably reliably in React.js, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real React.js projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Updating Objects & Arrays Immutably) in this module",
+              "Basic familiarity with running or testing React.js snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `const next = [...tasks, { id: 3, text: 'Build App' }];`.",
+              "Inspect the typical pitfall developers hit here: Calling tasks.push(item) then setTasks(tasks) (React ignores same reference!). Fix: Always pass a brand-new array or object to state setters.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "const next = [...tasks, { id: 3, text: 'Build App' }];",
+            "examples": [
+              {
+                "title": "Applied Updating Objects & Arrays Immutably & Verification in React.js",
+                "lang": "React.js",
+                "code": "const next = [...tasks, { id: 3, text: 'Build App' }];\nconst removed = next.filter(t => t.id !== 1);\n\n// Applied check from practice:\nsetTasks(prev => prev.map(t => t.id===2 ? {...t, done:!t.done} : t))",
+                "output": "Produces new array references so React detects changes.",
+                "lineByLine": [
+                  "Demonstrates combining the core Updating Objects & Arrays Immutably pattern with verified practice logic.",
+                  "Avoids pitfall: Calling tasks.push(item) then setTasks(tasks) (React ignores same reference!). Fix: Always pass a brand-new array or object to state setters.",
+                  "Applies best practice cleanly: Always pass a brand-new array or object to state setters."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Updating Objects & Arrays Immutably in day-to-day React.js development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Calling tasks.push(item) then setTasks(tasks) (React ignores same reference!). Fix: Always pass a brand-new array or object to state setters.",
+              "Forgetting to re-test Updating Objects & Arrays Immutably behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Always pass a brand-new array or object to state setters.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Updating Objects & Arrays Immutably syntax with defensive checks, you make your React.js code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In React.js (Updating Objects & Arrays Immutably), which practice should you follow to avoid common mistakes?",
             "solution": "setTasks(prev => prev.map(t => t.id===2 ? {...t, done:!t.done} : t))"
           }
         ],
@@ -3935,6 +6230,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Controlled Forms & Input Validation lets you bind form values to react state and handle onsubmit cleanly in React.js. Key rule to remember: Validate on submit and display clear inline error messages.",
             "practice": "Clear input after submit.",
             "solution": "setName('');"
+          },
+          {
+            "title": "Controlled Forms & Input Validation: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Controlled Forms & Input Validation. Here you practice applying Controlled Forms & Input Validation reliably in React.js, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real React.js projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Controlled Forms & Input Validation) in this module",
+              "Basic familiarity with running or testing React.js snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `function NameForm() {`.",
+              "Inspect the typical pitfall developers hit here: Forgetting e.preventDefault() in onSubmit. Fix: Validate on submit and display clear inline error messages.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "function NameForm() {",
+            "examples": [
+              {
+                "title": "Applied Controlled Forms & Input Validation & Verification in React.js",
+                "lang": "React.js",
+                "code": "function NameForm() {\n  const [name, setName] = useState('');\n  const submit = e => { e.preventDefault(); console.log(name); };\n  return <form onSubmit={submit}><input value={name} onChange={e => setName(e.target.value)} /></form>;\n}\n\n// Applied check from practice:\nsetName('');",
+                "output": "Prevents page reload and logs controlled input value on submit.",
+                "lineByLine": [
+                  "Demonstrates combining the core Controlled Forms & Input Validation pattern with verified practice logic.",
+                  "Avoids pitfall: Forgetting e.preventDefault() in onSubmit. Fix: Validate on submit and display clear inline error messages.",
+                  "Applies best practice cleanly: Validate on submit and display clear inline error messages."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Controlled Forms & Input Validation in day-to-day React.js development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Forgetting e.preventDefault() in onSubmit. Fix: Validate on submit and display clear inline error messages.",
+              "Forgetting to re-test Controlled Forms & Input Validation behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Validate on submit and display clear inline error messages.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Controlled Forms & Input Validation syntax with defensive checks, you make your React.js code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In React.js (Controlled Forms & Input Validation), which practice should you follow to avoid common mistakes?",
+            "solution": "setName('');"
           }
         ],
         "practicalTask": {
@@ -4005,6 +6345,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Lifting State Up & Callbacks lets you share state between sibling components via their common parent in React.js. Key rule to remember: Lift state only to the lowest common ancestor that needs it.",
             "practice": "Pass a callback onAdd to Child.",
+            "solution": "<Child onAdd={item => setItems([...items, item])} />"
+          },
+          {
+            "title": "Lifting State Up & Callbacks: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Lifting State Up & Callbacks. Here you practice applying Lifting State Up & Callbacks reliably in React.js, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real React.js projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Lifting State Up & Callbacks) in this module",
+              "Basic familiarity with running or testing React.js snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `function Parent() {`.",
+              "Inspect the typical pitfall developers hit here: Duplicating the same state inside both parent and child. Fix: Lift state only to the lowest common ancestor that needs it.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "function Parent() {",
+            "examples": [
+              {
+                "title": "Applied Lifting State Up & Callbacks & Verification in React.js",
+                "lang": "React.js",
+                "code": "function Parent() {\n  const [q, setQ] = useState('');\n  return <><Search value={q} onChange={setQ} /><Results query={q} /></>;\n}\n\n// Applied check from practice:\n<Child onAdd={item => setItems([...items, item])} />",
+                "output": "Typing in Search immediately updates sibling Results.",
+                "lineByLine": [
+                  "Demonstrates combining the core Lifting State Up & Callbacks pattern with verified practice logic.",
+                  "Avoids pitfall: Duplicating the same state inside both parent and child. Fix: Lift state only to the lowest common ancestor that needs it.",
+                  "Applies best practice cleanly: Lift state only to the lowest common ancestor that needs it."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Lifting State Up & Callbacks in day-to-day React.js development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Duplicating the same state inside both parent and child. Fix: Lift state only to the lowest common ancestor that needs it.",
+              "Forgetting to re-test Lifting State Up & Callbacks behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Lift state only to the lowest common ancestor that needs it.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Lifting State Up & Callbacks syntax with defensive checks, you make your React.js code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In React.js (Lifting State Up & Callbacks), which practice should you follow to avoid common mistakes?",
             "solution": "<Child onAdd={item => setItems([...items, item])} />"
           }
         ],
@@ -4077,6 +6462,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Side Effects & Data Fetching with useEffect lets you sync with apis, timers, and localstorage cleanly with cleanup in React.js. Key rule to remember: Avoid useEffect for derived values—compute them during render instead.",
             "practice": "When does an effect with [] dependencies run?",
             "solution": "Once after initial mount (and cleanup on unmount)."
+          },
+          {
+            "title": "Side Effects & Data Fetching with useEffect: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Side Effects & Data Fetching with useEffect. Here you practice applying Side Effects & Data Fetching with useEffect reliably in React.js, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real React.js projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Side Effects & Data Fetching with useEffect) in this module",
+              "Basic familiarity with running or testing React.js snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `useEffect(() => {`.",
+              "Inspect the typical pitfall developers hit here: Missing dependency array [] causing effect to run on every single render. Fix: Avoid useEffect for derived values—compute them during render instead.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "useEffect(() => {",
+            "examples": [
+              {
+                "title": "Applied Side Effects & Data Fetching with useEffect & Verification in React.js",
+                "lang": "React.js",
+                "code": "useEffect(() => {\n  const id = setInterval(() => console.log('tick'), 1000);\n  return () => clearInterval(id);\n}, []);\n\n// Applied check from practice:\nOnce after initial mount (and cleanup on unmount).",
+                "output": "Starts interval on mount and cleans it up cleanly on unmount.",
+                "lineByLine": [
+                  "Demonstrates combining the core Side Effects & Data Fetching with useEffect pattern with verified practice logic.",
+                  "Avoids pitfall: Missing dependency array [] causing effect to run on every single render. Fix: Avoid useEffect for derived values—compute them during render instead.",
+                  "Applies best practice cleanly: Avoid useEffect for derived values—compute them during render instead."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Side Effects & Data Fetching with useEffect in day-to-day React.js development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Missing dependency array [] causing effect to run on every single render. Fix: Avoid useEffect for derived values—compute them during render instead.",
+              "Forgetting to re-test Side Effects & Data Fetching with useEffect behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Avoid useEffect for derived values—compute them during render instead.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Side Effects & Data Fetching with useEffect syntax with defensive checks, you make your React.js code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In React.js (Side Effects & Data Fetching with useEffect), which practice should you follow to avoid common mistakes?",
+            "solution": "Once after initial mount (and cleanup on unmount)."
           }
         ],
         "practicalTask": {
@@ -4146,6 +6576,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Refs & Direct DOM Access with useRef lets you focus inputs or store mutable non-render values using useref in React.js. Key rule to remember: Use useState for UI state, useRef for DOM focus or timer IDs.",
             "practice": "Create a ref initialized to null.",
             "solution": "const boxRef = useRef(null);"
+          },
+          {
+            "title": "Refs & Direct DOM Access with useRef: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Refs & Direct DOM Access with useRef. Here you practice applying Refs & Direct DOM Access with useRef reliably in React.js, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real React.js projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Refs & Direct DOM Access with useRef) in this module",
+              "Basic familiarity with running or testing React.js snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `const inputRef = useRef(null);`.",
+              "Inspect the typical pitfall developers hit here: Using useRef for visible UI data that should re-render when changed. Fix: Use useState for UI state, useRef for DOM focus or timer IDs.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "const inputRef = useRef(null);",
+            "examples": [
+              {
+                "title": "Applied Refs & Direct DOM Access with useRef & Verification in React.js",
+                "lang": "React.js",
+                "code": "const inputRef = useRef(null);\n// inputRef.current?.focus();\n\n// Applied check from practice:\nconst boxRef = useRef(null);",
+                "output": "Focuses the DOM input directly without triggering a re-render.",
+                "lineByLine": [
+                  "Demonstrates combining the core Refs & Direct DOM Access with useRef pattern with verified practice logic.",
+                  "Avoids pitfall: Using useRef for visible UI data that should re-render when changed. Fix: Use useState for UI state, useRef for DOM focus or timer IDs.",
+                  "Applies best practice cleanly: Use useState for UI state, useRef for DOM focus or timer IDs."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Refs & Direct DOM Access with useRef in day-to-day React.js development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Using useRef for visible UI data that should re-render when changed. Fix: Use useState for UI state, useRef for DOM focus or timer IDs.",
+              "Forgetting to re-test Refs & Direct DOM Access with useRef behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use useState for UI state, useRef for DOM focus or timer IDs.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Refs & Direct DOM Access with useRef syntax with defensive checks, you make your React.js code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In React.js (Refs & Direct DOM Access with useRef), which practice should you follow to avoid common mistakes?",
+            "solution": "const boxRef = useRef(null);"
           }
         ],
         "practicalTask": {
@@ -4214,6 +6689,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Global State with Context API lets you avoid prop drilling themes or auth state across deep trees in React.js. Key rule to remember: Split contexts by update frequency (ThemeContext, AuthContext).",
             "practice": "Provide value='dark' via Provider.",
+            "solution": "<ThemeCtx.Provider value=\"dark\"><App /></ThemeCtx.Provider>"
+          },
+          {
+            "title": "Global State with Context API: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Global State with Context API. Here you practice applying Global State with Context API reliably in React.js, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real React.js projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Global State with Context API) in this module",
+              "Basic familiarity with running or testing React.js snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `const ThemeCtx = createContext('light');`.",
+              "Inspect the typical pitfall developers hit here: Putting rapidly changing state (like mouse coordinates) into a top-level Context.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "const ThemeCtx = createContext('light');",
+            "examples": [
+              {
+                "title": "Applied Global State with Context API & Verification in React.js",
+                "lang": "React.js",
+                "code": "const ThemeCtx = createContext('light');\n// const theme = useContext(ThemeCtx);\n\n// Applied check from practice:\n<ThemeCtx.Provider value=\"dark\"><App /></ThemeCtx.Provider>",
+                "output": "Any nested child reads theme directly via useContext(ThemeCtx).",
+                "lineByLine": [
+                  "Demonstrates combining the core Global State with Context API pattern with verified practice logic.",
+                  "Avoids pitfall: Putting rapidly changing state (like mouse coordinates) into a top-level Context.",
+                  "Applies best practice cleanly: Split contexts by update frequency (ThemeContext, AuthContext)."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Global State with Context API in day-to-day React.js development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Putting rapidly changing state (like mouse coordinates) into a top-level Context.",
+              "Forgetting to re-test Global State with Context API behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Split contexts by update frequency (ThemeContext, AuthContext).",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Global State with Context API syntax with defensive checks, you make your React.js code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In React.js (Global State with Context API), which practice should you follow to avoid common mistakes?",
             "solution": "<ThemeCtx.Provider value=\"dark\"><App /></ThemeCtx.Provider>"
           }
         ],
@@ -4286,6 +6806,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Custom Hooks for Reusable Logic lets you extract stateful logic into reusable use* functions in React.js. Key rule to remember: Always call hooks unconditionally at the top level of components/hooks.",
             "practice": "Create a useLocalStorage hook name.",
             "solution": "function useLocalStorage(key, initial) { ... }"
+          },
+          {
+            "title": "Custom Hooks for Reusable Logic: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Custom Hooks for Reusable Logic. Here you practice applying Custom Hooks for Reusable Logic reliably in React.js, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real React.js projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Custom Hooks for Reusable Logic) in this module",
+              "Basic familiarity with running or testing React.js snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `function useToggle(init = false) {`.",
+              "Inspect the typical pitfall developers hit here: Calling hooks conditionally inside an if block. Fix: Always call hooks unconditionally at the top level of components/hooks.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "function useToggle(init = false) {",
+            "examples": [
+              {
+                "title": "Applied Custom Hooks for Reusable Logic & Verification in React.js",
+                "lang": "React.js",
+                "code": "function useToggle(init = false) {\n  const [on, setOn] = useState(init);\n  return [on, () => setOn(v => !v)];\n}\n\n// Applied check from practice:\nfunction useLocalStorage(key, initial) { ... }",
+                "output": "Components reuse toggle state cleanly in 1 line.",
+                "lineByLine": [
+                  "Demonstrates combining the core Custom Hooks for Reusable Logic pattern with verified practice logic.",
+                  "Avoids pitfall: Calling hooks conditionally inside an if block. Fix: Always call hooks unconditionally at the top level of components/hooks.",
+                  "Applies best practice cleanly: Always call hooks unconditionally at the top level of components/hooks."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Custom Hooks for Reusable Logic in day-to-day React.js development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Calling hooks conditionally inside an if block. Fix: Always call hooks unconditionally at the top level of components/hooks.",
+              "Forgetting to re-test Custom Hooks for Reusable Logic behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Always call hooks unconditionally at the top level of components/hooks.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Custom Hooks for Reusable Logic syntax with defensive checks, you make your React.js code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In React.js (Custom Hooks for Reusable Logic), which practice should you follow to avoid common mistakes?",
+            "solution": "function useLocalStorage(key, initial) { ... }"
           }
         ],
         "practicalTask": {
@@ -4357,6 +6922,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Client-Side Routing with React Router lets you navigate multi-view spas with routes, route, and link in React.js. Key rule to remember: Read :id parameter using useParams().",
             "practice": "Link to '/projects' with React Router.",
             "solution": "<Link to=\"/projects\">Projects</Link>"
+          },
+          {
+            "title": "Client-Side Routing with React Router: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Client-Side Routing with React Router. Here you practice applying Client-Side Routing with React Router reliably in React.js, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real React.js projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Client-Side Routing with React Router) in this module",
+              "Basic familiarity with running or testing React.js snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `<Routes>`.",
+              "Inspect the typical pitfall developers hit here: Using <a href> which triggers full browser reload and wipes React state. Fix: Read :id parameter using useParams().",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "<Routes>",
+            "examples": [
+              {
+                "title": "Applied Client-Side Routing with React Router & Verification in React.js",
+                "lang": "React.js",
+                "code": "<Routes>\n  <Route path=\"/\" element={<Home />} />\n  <Route path=\"/course/:id\" element={<Course />} />\n</Routes>\n\n// Applied check from practice:\n<Link to=\"/projects\">Projects</Link>",
+                "output": "Renders matching view without full page reloads.",
+                "lineByLine": [
+                  "Demonstrates combining the core Client-Side Routing with React Router pattern with verified practice logic.",
+                  "Avoids pitfall: Using <a href> which triggers full browser reload and wipes React state. Fix: Read :id parameter using useParams().",
+                  "Applies best practice cleanly: Read :id parameter using useParams()."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Client-Side Routing with React Router in day-to-day React.js development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Using <a href> which triggers full browser reload and wipes React state. Fix: Read :id parameter using useParams().",
+              "Forgetting to re-test Client-Side Routing with React Router behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Read :id parameter using useParams().",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Client-Side Routing with React Router syntax with defensive checks, you make your React.js code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In React.js (Client-Side Routing with React Router), which practice should you follow to avoid common mistakes?",
+            "solution": "<Link to=\"/projects\">Projects</Link>"
           }
         ],
         "practicalTask": {
@@ -4426,6 +7036,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Performance & Error Boundaries lets you prevent unnecessary re-renders and catch ui crashes gracefully in React.js. Key rule to remember: Keep state local where it changes so parent trees stay fast.",
             "practice": "Which hook caches a callback function reference across renders?",
+            "solution": "useCallback(() => ..., [deps])"
+          },
+          {
+            "title": "Performance & Error Boundaries: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Performance & Error Boundaries. Here you practice applying Performance & Error Boundaries reliably in React.js, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real React.js projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Performance & Error Boundaries) in this module",
+              "Basic familiarity with running or testing React.js snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `const MemoCard = memo(function Card({ title }) {`.",
+              "Inspect the typical pitfall developers hit here: Wrapping every single tiny element in useMemo prematurely. Fix: Keep state local where it changes so parent trees stay fast.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "const MemoCard = memo(function Card({ title }) {",
+            "examples": [
+              {
+                "title": "Applied Performance & Error Boundaries & Verification in React.js",
+                "lang": "React.js",
+                "code": "const MemoCard = memo(function Card({ title }) {\n  return <div>{title}</div>;\n});\n\n// Applied check from practice:\nuseCallback(() => ..., [deps])",
+                "output": "Skips re-rendering Card when its props haven't changed.",
+                "lineByLine": [
+                  "Demonstrates combining the core Performance & Error Boundaries pattern with verified practice logic.",
+                  "Avoids pitfall: Wrapping every single tiny element in useMemo prematurely. Fix: Keep state local where it changes so parent trees stay fast.",
+                  "Applies best practice cleanly: Keep state local where it changes so parent trees stay fast."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Performance & Error Boundaries in day-to-day React.js development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Wrapping every single tiny element in useMemo prematurely. Fix: Keep state local where it changes so parent trees stay fast.",
+              "Forgetting to re-test Performance & Error Boundaries behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Keep state local where it changes so parent trees stay fast.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Performance & Error Boundaries syntax with defensive checks, you make your React.js code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In React.js (Performance & Error Boundaries), which practice should you follow to avoid common mistakes?",
             "solution": "useCallback(() => ..., [deps])"
           }
         ],
@@ -4545,6 +7200,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "App Router maps folders to routes and keeps components server-rendered by default.",
             "practice": "Identify which needs 'use client': a static footer or an interactive search bar.",
             "solution": "The interactive search bar needs 'use client' for input state; the static footer stays a Server Component."
+          },
+          {
+            "title": "App Router & Server vs Client Components: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind App Router & Server vs Client Components. Here you practice applying App Router & Server vs Client Components reliably in Next.js, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Next.js projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (App Router & Server vs Client Components) in this module",
+              "Basic familiarity with running or testing Next.js snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `// app/courses/[id]/page.tsx`.",
+              "Inspect the typical pitfall developers hit here: Using useState inside a Server Component without adding 'use client'.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "// app/courses/[id]/page.tsx\nexport default async function Page({ params }) {\n  const { id } = await params;\n  return <h1>Course: {id}</h1>;\n}",
+            "examples": [
+              {
+                "title": "Applied App Router & Server vs Client Components & Verification in Next.js",
+                "lang": "Next.js",
+                "code": "// app/components/BookmarkBtn.tsx\n\"use client\";\nimport { useState } from \"react\";\n\nexport function BookmarkBtn() {\n  const [saved, setSaved] = useState(false);\n  return <button onClick={() => setSaved(!saved)}>{saved ? \"Saved\" : \"Save\"}</button>;\n}\n\n// Applied check from practice:\nThe interactive search bar needs 'use client' for input state; the static footer stays a Server Component.",
+                "output": "Renders an interactive client button inside a server-rendered course page.",
+                "lineByLine": [
+                  "Demonstrates combining the core App Router & Server vs Client Components pattern with verified practice logic.",
+                  "Avoids pitfall: Using useState inside a Server Component without adding 'use client'.",
+                  "Applies best practice cleanly: Push 'use client' boundaries as far down the component tree as possible."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying App Router & Server vs Client Components in day-to-day Next.js development",
+              "Coordinating shared data contracts, validation rules, and types across frontend UI and server APIs",
+              "Managing environment variables, API routing, and persistent database storage end to end"
+            ],
+            "commonErrors": [
+              "Using useState inside a Server Component without adding 'use client'.",
+              "Forgetting to re-test App Router & Server vs Client Components behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Push 'use client' boundaries as far down the component tree as possible.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean App Router & Server vs Client Components syntax with defensive checks, you make your Next.js code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Next.js (App Router & Server vs Client Components), which practice should you follow to avoid common mistakes?",
+            "solution": "The interactive search bar needs 'use client' for input state; the static footer stays a Server Component."
           }
         ],
         "practicalTask": {
@@ -4616,6 +7316,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Project Structure & File Conventions lets you understand page.tsx, layout.tsx, loading.tsx, and error.tsx in Next.js. Key rule to remember: Keep shared UI components in components/ outside app/ or in _components/.",
             "practice": "Which filename creates a UI loading fallback for a route segment?",
             "solution": "loading.tsx"
+          },
+          {
+            "title": "Project Structure & File Conventions: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Project Structure & File Conventions. Here you practice applying Project Structure & File Conventions reliably in Next.js, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Next.js projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Project Structure & File Conventions) in this module",
+              "Basic familiarity with running or testing Next.js snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `// app/layout.tsx`.",
+              "Inspect the typical pitfall developers hit here: Placing helper files inside app/ named page.tsx accidentally. Fix: Keep shared UI components in components/ outside app/ or in _components/.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "// app/layout.tsx",
+            "examples": [
+              {
+                "title": "Applied Project Structure & File Conventions & Verification in Next.js",
+                "lang": "Next.js",
+                "code": "// app/layout.tsx\nexport default function RootLayout({ children }) {\n  return <html><body>{children}</body></html>;\n}\n// Key takeaway verified: loading.tsx",
+                "output": "Wraps every child route inside a shared persistent shell.",
+                "lineByLine": [
+                  "Demonstrates combining the core Project Structure & File Conventions pattern with verified practice logic.",
+                  "Avoids pitfall: Placing helper files inside app/ named page.tsx accidentally. Fix: Keep shared UI components in components/ outside app/ or in _components/.",
+                  "Applies best practice cleanly: Keep shared UI components in components/ outside app/ or in _components/."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Project Structure & File Conventions in day-to-day Next.js development",
+              "Coordinating shared data contracts, validation rules, and types across frontend UI and server APIs",
+              "Managing environment variables, API routing, and persistent database storage end to end"
+            ],
+            "commonErrors": [
+              "Placing helper files inside app/ named page.tsx accidentally. Fix: Keep shared UI components in components/ outside app/ or in _components/.",
+              "Forgetting to re-test Project Structure & File Conventions behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Keep shared UI components in components/ outside app/ or in _components/.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Project Structure & File Conventions syntax with defensive checks, you make your Next.js code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Next.js (Project Structure & File Conventions), which practice should you follow to avoid common mistakes?",
+            "solution": "loading.tsx"
           }
         ],
         "practicalTask": {
@@ -4684,6 +7429,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Navigation with next/link & useRouter lets you prefetch routes and transition smoothly on the client in Next.js. Key rule to remember: Keep 'use client' only on components needing useRouter/usePathname.",
             "practice": "Check active path in Client Component.",
+            "solution": "const pathname = usePathname();"
+          },
+          {
+            "title": "Navigation with next/link & useRouter: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Navigation with next/link & useRouter. Here you practice applying Navigation with next/link & useRouter reliably in Next.js, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Next.js projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Navigation with next/link & useRouter) in this module",
+              "Basic familiarity with running or testing Next.js snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `import Link from 'next/link';`.",
+              "Inspect the typical pitfall developers hit here: Using plain <a> tags for internal Next.js routes. Fix: Keep 'use client' only on components needing useRouter/usePathname.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "import Link from 'next/link';",
+            "examples": [
+              {
+                "title": "Applied Navigation with next/link & useRouter & Verification in Next.js",
+                "lang": "Next.js",
+                "code": "import Link from 'next/link';\n<Link href=\"/courses\">Browse Courses</Link>\n\n// Applied check from practice:\nconst pathname = usePathname();",
+                "output": "Prefetches target route in viewport for near-instant clicks.",
+                "lineByLine": [
+                  "Demonstrates combining the core Navigation with next/link & useRouter pattern with verified practice logic.",
+                  "Avoids pitfall: Using plain <a> tags for internal Next.js routes. Fix: Keep 'use client' only on components needing useRouter/usePathname.",
+                  "Applies best practice cleanly: Keep 'use client' only on components needing useRouter/usePathname."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Navigation with next/link & useRouter in day-to-day Next.js development",
+              "Coordinating shared data contracts, validation rules, and types across frontend UI and server APIs",
+              "Managing environment variables, API routing, and persistent database storage end to end"
+            ],
+            "commonErrors": [
+              "Using plain <a> tags for internal Next.js routes. Fix: Keep 'use client' only on components needing useRouter/usePathname.",
+              "Forgetting to re-test Navigation with next/link & useRouter behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Keep 'use client' only on components needing useRouter/usePathname.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Navigation with next/link & useRouter syntax with defensive checks, you make your Next.js code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Next.js (Navigation with next/link & useRouter), which practice should you follow to avoid common mistakes?",
             "solution": "const pathname = usePathname();"
           }
         ],
@@ -4757,6 +7547,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Dynamic Routes ([slug]) & Params lets you match variable url paths like /courses/[id] in Next.js. Key rule to remember: Call notFound() from next/navigation when an ID doesn't exist.",
             "practice": "Create a catch-all docs route folder name.",
             "solution": "app/docs/[...slug]/page.tsx"
+          },
+          {
+            "title": "Dynamic Routes ([slug]) & Params: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Dynamic Routes ([slug]) & Params. Here you practice applying Dynamic Routes ([slug]) & Params reliably in Next.js, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Next.js projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Dynamic Routes ([slug]) & Params) in this module",
+              "Basic familiarity with running or testing Next.js snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `// app/courses/[id]/page.tsx`.",
+              "Inspect the typical pitfall developers hit here: Using [id] for optional multi-segment paths when [...slug] is needed. Fix: Call notFound() from next/navigation when an ID doesn't exist.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "// app/courses/[id]/page.tsx",
+            "examples": [
+              {
+                "title": "Applied Dynamic Routes ([slug]) & Params & Verification in Next.js",
+                "lang": "Next.js",
+                "code": "// app/courses/[id]/page.tsx\nexport default async function CoursePage({ params }) {\n  const { id } = await params;\n  return <h1>Course: {id}</h1>;\n}\n// Key takeaway verified: app/docs/[...slug]/page.tsx",
+                "output": "/courses/python renders 'Course: python'.",
+                "lineByLine": [
+                  "Demonstrates combining the core Dynamic Routes ([slug]) & Params pattern with verified practice logic.",
+                  "Avoids pitfall: Using [id] for optional multi-segment paths when [...slug] is needed. Fix: Call notFound() from next/navigation when an ID doesn't exist.",
+                  "Applies best practice cleanly: Call notFound() from next/navigation when an ID doesn't exist."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Dynamic Routes ([slug]) & Params in day-to-day Next.js development",
+              "Coordinating shared data contracts, validation rules, and types across frontend UI and server APIs",
+              "Managing environment variables, API routing, and persistent database storage end to end"
+            ],
+            "commonErrors": [
+              "Using [id] for optional multi-segment paths when [...slug] is needed. Fix: Call notFound() from next/navigation when an ID doesn't exist.",
+              "Forgetting to re-test Dynamic Routes ([slug]) & Params behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Call notFound() from next/navigation when an ID doesn't exist.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Dynamic Routes ([slug]) & Params syntax with defensive checks, you make your Next.js code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Next.js (Dynamic Routes ([slug]) & Params), which practice should you follow to avoid common mistakes?",
+            "solution": "app/docs/[...slug]/page.tsx"
           }
         ],
         "practicalTask": {
@@ -4829,6 +7664,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Server Data Fetching & Caching lets you fetch databases or apis directly inside async server components in Next.js. Key rule to remember: Only use NEXT_PUBLIC_ for values safe for every browser visitor.",
             "practice": "Force fresh dynamic fetch on every request.",
             "solution": "fetch(url, { cache: 'no-store' })"
+          },
+          {
+            "title": "Server Data Fetching & Caching: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Server Data Fetching & Caching. Here you practice applying Server Data Fetching & Caching reliably in Next.js, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Next.js projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Server Data Fetching & Caching) in this module",
+              "Basic familiarity with running or testing Next.js snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `export default async function Users() {`.",
+              "Inspect the typical pitfall developers hit here: Adding NEXT_PUBLIC_ prefix to secret backend API keys. Fix: Only use NEXT_PUBLIC_ for values safe for every browser visitor.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "export default async function Users() {",
+            "examples": [
+              {
+                "title": "Applied Server Data Fetching & Caching & Verification in Next.js",
+                "lang": "Next.js",
+                "code": "export default async function Users() {\n  const res = await fetch('https://api.example.com/users', { cache: 'no-store' });\n  const data = await res.json();\n  return <p>Count: {data.length}</p>;\n}\n\n// Applied check from practice:\nfetch(url, { cache: 'no-store' })",
+                "output": "Fetches fresh data on the server with zero client bundle overhead.",
+                "lineByLine": [
+                  "Demonstrates combining the core Server Data Fetching & Caching pattern with verified practice logic.",
+                  "Avoids pitfall: Adding NEXT_PUBLIC_ prefix to secret backend API keys. Fix: Only use NEXT_PUBLIC_ for values safe for every browser visitor.",
+                  "Applies best practice cleanly: Only use NEXT_PUBLIC_ for values safe for every browser visitor."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Server Data Fetching & Caching in day-to-day Next.js development",
+              "Coordinating shared data contracts, validation rules, and types across frontend UI and server APIs",
+              "Managing environment variables, API routing, and persistent database storage end to end"
+            ],
+            "commonErrors": [
+              "Adding NEXT_PUBLIC_ prefix to secret backend API keys. Fix: Only use NEXT_PUBLIC_ for values safe for every browser visitor.",
+              "Forgetting to re-test Server Data Fetching & Caching behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Only use NEXT_PUBLIC_ for values safe for every browser visitor.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Server Data Fetching & Caching syntax with defensive checks, you make your Next.js code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Next.js (Server Data Fetching & Caching), which practice should you follow to avoid common mistakes?",
+            "solution": "fetch(url, { cache: 'no-store' })"
           }
         ],
         "practicalTask": {
@@ -4897,6 +7777,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Streaming UI with loading.tsx & Suspense lets you show instant skeletons while slow data streams in in Next.js. Key rule to remember: Wrap independent slow server fetches in separate <Suspense> boundaries.",
             "practice": "What fallback prop displays while Suspense resolves?",
+            "solution": "fallback={<Spinner />}"
+          },
+          {
+            "title": "Streaming UI with loading.tsx & Suspense: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Streaming UI with loading.tsx & Suspense. Here you practice applying Streaming UI with loading.tsx & Suspense reliably in Next.js, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Next.js projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Streaming UI with loading.tsx & Suspense) in this module",
+              "Basic familiarity with running or testing Next.js snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `import { Suspense } from 'react';`.",
+              "Inspect the typical pitfall developers hit here: Blocking the entire page on one slow secondary widget. Fix: Wrap independent slow server fetches in separate <Suspense> boundaries.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "import { Suspense } from 'react';",
+            "examples": [
+              {
+                "title": "Applied Streaming UI with loading.tsx & Suspense & Verification in Next.js",
+                "lang": "Next.js",
+                "code": "import { Suspense } from 'react';\n<Suspense fallback={<p>Loading stats...</p>}><Stats /></Suspense>\n\n// Applied check from practice:\nfallback={<Spinner />}",
+                "output": "Static shell renders immediately; Stats streams in when ready.",
+                "lineByLine": [
+                  "Demonstrates combining the core Streaming UI with loading.tsx & Suspense pattern with verified practice logic.",
+                  "Avoids pitfall: Blocking the entire page on one slow secondary widget. Fix: Wrap independent slow server fetches in separate <Suspense> boundaries.",
+                  "Applies best practice cleanly: Wrap independent slow server fetches in separate <Suspense> boundaries."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Streaming UI with loading.tsx & Suspense in day-to-day Next.js development",
+              "Coordinating shared data contracts, validation rules, and types across frontend UI and server APIs",
+              "Managing environment variables, API routing, and persistent database storage end to end"
+            ],
+            "commonErrors": [
+              "Blocking the entire page on one slow secondary widget. Fix: Wrap independent slow server fetches in separate <Suspense> boundaries.",
+              "Forgetting to re-test Streaming UI with loading.tsx & Suspense behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Wrap independent slow server fetches in separate <Suspense> boundaries.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Streaming UI with loading.tsx & Suspense syntax with defensive checks, you make your Next.js code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Next.js (Streaming UI with loading.tsx & Suspense), which practice should you follow to avoid common mistakes?",
             "solution": "fallback={<Spinner />}"
           }
         ],
@@ -4968,6 +7893,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Route Handlers (GET & POST /api/*) lets you build backend rest endpoints inside app/api/*/route.ts in Next.js. Key rule to remember: Validate request JSON and return 400 on invalid fields.",
             "practice": "Return HTTP 201 from a POST handler.",
+            "solution": "NextResponse.json(item, { status: 201 })"
+          },
+          {
+            "title": "Route Handlers (GET & POST /api/*): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Route Handlers (GET & POST /api/*). Here you practice applying Route Handlers (GET & POST /api/*) reliably in Next.js, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Next.js projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Route Handlers (GET & POST /api/*)) in this module",
+              "Basic familiarity with running or testing Next.js snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `import { NextResponse } from 'next/server';`.",
+              "Inspect the typical pitfall developers hit here: Creating both page.tsx and route.ts in the exact same folder. Fix: Validate request JSON and return 400 on invalid fields.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "import { NextResponse } from 'next/server';",
+            "examples": [
+              {
+                "title": "Applied Route Handlers (GET & POST /api/*) & Verification in Next.js",
+                "lang": "Next.js",
+                "code": "import { NextResponse } from 'next/server';\nexport async function GET() {\n  return NextResponse.json({ status: 'ok' });\n}\n\n// Applied check from practice:\nNextResponse.json(item, { status: 201 })",
+                "output": "GET /api/health returns 200 JSON { status: 'ok' }.",
+                "lineByLine": [
+                  "Demonstrates combining the core Route Handlers (GET & POST /api/*) pattern with verified practice logic.",
+                  "Avoids pitfall: Creating both page.tsx and route.ts in the exact same folder. Fix: Validate request JSON and return 400 on invalid fields.",
+                  "Applies best practice cleanly: Validate request JSON and return 400 on invalid fields."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Route Handlers (GET & POST /api/*) in day-to-day Next.js development",
+              "Coordinating shared data contracts, validation rules, and types across frontend UI and server APIs",
+              "Managing environment variables, API routing, and persistent database storage end to end"
+            ],
+            "commonErrors": [
+              "Creating both page.tsx and route.ts in the exact same folder. Fix: Validate request JSON and return 400 on invalid fields.",
+              "Forgetting to re-test Route Handlers (GET & POST /api/*) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Validate request JSON and return 400 on invalid fields.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Route Handlers (GET & POST /api/*) syntax with defensive checks, you make your Next.js code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Next.js (Route Handlers (GET & POST /api/*)), which practice should you follow to avoid common mistakes?",
             "solution": "NextResponse.json(item, { status: 201 })"
           }
         ],
@@ -5041,6 +8011,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Server Actions & Form Mutations lets you run server-side mutations securely with 'use server' in Next.js. Key rule to remember: Call revalidatePath('/notes') after mutating database records.",
             "practice": "Which directive marks a Server Action?",
             "solution": "'use server'"
+          },
+          {
+            "title": "Server Actions & Form Mutations: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Server Actions & Form Mutations. Here you practice applying Server Actions & Form Mutations reliably in Next.js, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Next.js projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Server Actions & Form Mutations) in this module",
+              "Basic familiarity with running or testing Next.js snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `async function saveNote(formData) {`.",
+              "Inspect the typical pitfall developers hit here: Trusting formData values without server-side validation. Fix: Call revalidatePath('/notes') after mutating database records.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "async function saveNote(formData) {",
+            "examples": [
+              {
+                "title": "Applied Server Actions & Form Mutations & Verification in Next.js",
+                "lang": "Next.js",
+                "code": "async function saveNote(formData) {\n  'use server';\n  const text = formData.get('text');\n  console.log('Saved:', text);\n}\n// Key takeaway verified: 'use server'",
+                "output": "Submits form directly to a secure server endpoint without manual fetch boilerplate.",
+                "lineByLine": [
+                  "Demonstrates combining the core Server Actions & Form Mutations pattern with verified practice logic.",
+                  "Avoids pitfall: Trusting formData values without server-side validation. Fix: Call revalidatePath('/notes') after mutating database records.",
+                  "Applies best practice cleanly: Call revalidatePath('/notes') after mutating database records."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Server Actions & Form Mutations in day-to-day Next.js development",
+              "Coordinating shared data contracts, validation rules, and types across frontend UI and server APIs",
+              "Managing environment variables, API routing, and persistent database storage end to end"
+            ],
+            "commonErrors": [
+              "Trusting formData values without server-side validation. Fix: Call revalidatePath('/notes') after mutating database records.",
+              "Forgetting to re-test Server Actions & Form Mutations behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Call revalidatePath('/notes') after mutating database records.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Server Actions & Form Mutations syntax with defensive checks, you make your Next.js code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Next.js (Server Actions & Form Mutations), which practice should you follow to avoid common mistakes?",
+            "solution": "'use server'"
           }
         ],
         "practicalTask": {
@@ -5112,6 +8127,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Error Handling (error.tsx & not-found.tsx) lets you recover gracefully from failed loads and 404 pages in Next.js. Key rule to remember: Create custom app/not-found.tsx for friendly 404 screens.",
             "practice": "Trigger Next.js 404 screen programmatically.",
             "solution": "import { notFound } from 'next/navigation'; notFound();"
+          },
+          {
+            "title": "Error Handling (error.tsx & not-found.tsx): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Error Handling (error.tsx & not-found.tsx). Here you practice applying Error Handling (error.tsx & not-found.tsx) reliably in Next.js, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Next.js projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Error Handling (error.tsx & not-found.tsx)) in this module",
+              "Basic familiarity with running or testing Next.js snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `'use client';`.",
+              "Inspect the typical pitfall developers hit here: Forgetting 'use client' at the top of error.tsx.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "'use client';",
+            "examples": [
+              {
+                "title": "Applied Error Handling (error.tsx & not-found.tsx) & Verification in Next.js",
+                "lang": "Next.js",
+                "code": "'use client';\nexport default function Error({ error, reset }) {\n  return <button onClick={() => reset()}>Retry: {error.message}</button>;\n}\n\n// Applied check from practice:\nimport { notFound } from 'next/navigation'; notFound();",
+                "output": "Catches runtime errors in a route segment without crashing the whole app.",
+                "lineByLine": [
+                  "Demonstrates combining the core Error Handling (error.tsx & not-found.tsx) pattern with verified practice logic.",
+                  "Avoids pitfall: Forgetting 'use client' at the top of error.tsx.",
+                  "Applies best practice cleanly: Create custom app/not-found.tsx for friendly 404 screens."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Error Handling (error.tsx & not-found.tsx) in day-to-day Next.js development",
+              "Coordinating shared data contracts, validation rules, and types across frontend UI and server APIs",
+              "Managing environment variables, API routing, and persistent database storage end to end"
+            ],
+            "commonErrors": [
+              "Forgetting 'use client' at the top of error.tsx.",
+              "Forgetting to re-test Error Handling (error.tsx & not-found.tsx) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Create custom app/not-found.tsx for friendly 404 screens.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Error Handling (error.tsx & not-found.tsx) syntax with defensive checks, you make your Next.js code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Next.js (Error Handling (error.tsx & not-found.tsx)), which practice should you follow to avoid common mistakes?",
+            "solution": "import { notFound } from 'next/navigation'; notFound();"
           }
         ],
         "practicalTask": {
@@ -5182,6 +8242,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Static Generation (SSG) vs Dynamic (SSR) lets you pre-build fast static pages at build time with generatestaticparams in Next.js. Key rule to remember: Use static generation for public docs/blogs and dynamic SSR for dashboards.",
             "practice": "Which function pre-declares dynamic routes at build time?",
             "solution": "generateStaticParams()"
+          },
+          {
+            "title": "Static Generation (SSG) vs Dynamic (SSR): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Static Generation (SSG) vs Dynamic (SSR). Here you practice applying Static Generation (SSG) vs Dynamic (SSR) reliably in Next.js, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Next.js projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Static Generation (SSG) vs Dynamic (SSR)) in this module",
+              "Basic familiarity with running or testing Next.js snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `export async function generateStaticParams() {`.",
+              "Inspect the typical pitfall developers hit here: Using cookies() or headers() accidentally in a page intended to be static. Fix: Use static generation for public docs/blogs and dynamic SSR for dashboards.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "export async function generateStaticParams() {",
+            "examples": [
+              {
+                "title": "Applied Static Generation (SSG) vs Dynamic (SSR) & Verification in Next.js",
+                "lang": "Next.js",
+                "code": "export async function generateStaticParams() {\n  return [{ id: 'python' }, { id: 'javascript' }];\n}\n\n// Applied check from practice:\ngenerateStaticParams()",
+                "output": "Pre-renders /courses/python and /courses/javascript as static HTML.",
+                "lineByLine": [
+                  "Demonstrates combining the core Static Generation (SSG) vs Dynamic (SSR) pattern with verified practice logic.",
+                  "Avoids pitfall: Using cookies() or headers() accidentally in a page intended to be static. Fix: Use static generation for public docs/blogs and dynamic SSR for dashboards.",
+                  "Applies best practice cleanly: Use static generation for public docs/blogs and dynamic SSR for dashboards."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Static Generation (SSG) vs Dynamic (SSR) in day-to-day Next.js development",
+              "Coordinating shared data contracts, validation rules, and types across frontend UI and server APIs",
+              "Managing environment variables, API routing, and persistent database storage end to end"
+            ],
+            "commonErrors": [
+              "Using cookies() or headers() accidentally in a page intended to be static. Fix: Use static generation for public docs/blogs and dynamic SSR for dashboards.",
+              "Forgetting to re-test Static Generation (SSG) vs Dynamic (SSR) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use static generation for public docs/blogs and dynamic SSR for dashboards.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Static Generation (SSG) vs Dynamic (SSR) syntax with defensive checks, you make your Next.js code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Next.js (Static Generation (SSG) vs Dynamic (SSR)), which practice should you follow to avoid common mistakes?",
+            "solution": "generateStaticParams()"
           }
         ],
         "practicalTask": {
@@ -5250,6 +8355,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Image & Font Optimization lets you prevent layout shifts using next/image and next/font in Next.js. Key rule to remember: Self-host Google Fonts cleanly via next/font/google.",
             "practice": "Mark above-the-fold hero image as high priority.",
+            "solution": "<Image src=\"/hero.png\" alt=\"Hero\" width={600} height={320} priority />"
+          },
+          {
+            "title": "Image & Font Optimization: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Image & Font Optimization. Here you practice applying Image & Font Optimization reliably in Next.js, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Next.js projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Image & Font Optimization) in this module",
+              "Basic familiarity with running or testing Next.js snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `import Image from 'next/image';`.",
+              "Inspect the typical pitfall developers hit here: Using raw <img> tags for large unoptimized photos. Fix: Self-host Google Fonts cleanly via next/font/google.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "import Image from 'next/image';",
+            "examples": [
+              {
+                "title": "Applied Image & Font Optimization & Verification in Next.js",
+                "lang": "Next.js",
+                "code": "import Image from 'next/image';\n<Image src=\"/hero.png\" alt=\"Hero\" width={600} height={320} />\n\n// Applied check from practice:\n<Image src=\"/hero.png\" alt=\"Hero\" width={600} height={320} priority />",
+                "output": "Serves resized WebP/AVIF images with automatic lazy loading.",
+                "lineByLine": [
+                  "Demonstrates combining the core Image & Font Optimization pattern with verified practice logic.",
+                  "Avoids pitfall: Using raw <img> tags for large unoptimized photos. Fix: Self-host Google Fonts cleanly via next/font/google.",
+                  "Applies best practice cleanly: Self-host Google Fonts cleanly via next/font/google."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Image & Font Optimization in day-to-day Next.js development",
+              "Coordinating shared data contracts, validation rules, and types across frontend UI and server APIs",
+              "Managing environment variables, API routing, and persistent database storage end to end"
+            ],
+            "commonErrors": [
+              "Using raw <img> tags for large unoptimized photos. Fix: Self-host Google Fonts cleanly via next/font/google.",
+              "Forgetting to re-test Image & Font Optimization behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Self-host Google Fonts cleanly via next/font/google.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Image & Font Optimization syntax with defensive checks, you make your Next.js code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Next.js (Image & Font Optimization), which practice should you follow to avoid common mistakes?",
             "solution": "<Image src=\"/hero.png\" alt=\"Hero\" width={600} height={320} priority />"
           }
         ],
@@ -5322,6 +8472,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Metadata API & SEO lets you define static metadata or dynamic generatemetadata per route in Next.js. Key rule to remember: Set metadataBase in root layout for OpenGraph URLs.",
             "practice": "Export dynamic metadata function name.",
             "solution": "export async function generateMetadata({ params }) { ... }"
+          },
+          {
+            "title": "Metadata API & SEO: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Metadata API & SEO. Here you practice applying Metadata API & SEO reliably in Next.js, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Next.js projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Metadata API & SEO) in this module",
+              "Basic familiarity with running or testing Next.js snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `export const metadata = {`.",
+              "Inspect the typical pitfall developers hit here: Putting manual <head> tags inside child page.tsx files. Fix: Set metadataBase in root layout for OpenGraph URLs.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "export const metadata = {",
+            "examples": [
+              {
+                "title": "Applied Metadata API & SEO & Verification in Next.js",
+                "lang": "Next.js",
+                "code": "export const metadata = {\n  title: 'Python Course — Techspace',\n  description: 'Learn Python from basics to production.'\n};\n\n// Applied check from practice:\nexport async function generateMetadata({ params }) { ... }",
+                "output": "Injects clean <title> and <meta> tags on the server.",
+                "lineByLine": [
+                  "Demonstrates combining the core Metadata API & SEO pattern with verified practice logic.",
+                  "Avoids pitfall: Putting manual <head> tags inside child page.tsx files. Fix: Set metadataBase in root layout for OpenGraph URLs.",
+                  "Applies best practice cleanly: Set metadataBase in root layout for OpenGraph URLs."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Metadata API & SEO in day-to-day Next.js development",
+              "Coordinating shared data contracts, validation rules, and types across frontend UI and server APIs",
+              "Managing environment variables, API routing, and persistent database storage end to end"
+            ],
+            "commonErrors": [
+              "Putting manual <head> tags inside child page.tsx files. Fix: Set metadataBase in root layout for OpenGraph URLs.",
+              "Forgetting to re-test Metadata API & SEO behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Set metadataBase in root layout for OpenGraph URLs.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Metadata API & SEO syntax with defensive checks, you make your Next.js code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Next.js (Metadata API & SEO), which practice should you follow to avoid common mistakes?",
+            "solution": "export async function generateMetadata({ params }) { ... }"
           }
         ],
         "practicalTask": {
@@ -5393,6 +8588,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Middleware & Route Protection lets you run fast edge logic before requests reach pages in Next.js. Key rule to remember: Always re-verify auth inside Server Actions and Route Handlers too.",
             "practice": "Match only /dashboard paths in middleware.",
             "solution": "export const config = { matcher: ['/dashboard/:path*'] };"
+          },
+          {
+            "title": "Middleware & Route Protection: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Middleware & Route Protection. Here you practice applying Middleware & Route Protection reliably in Next.js, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Next.js projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Middleware & Route Protection) in this module",
+              "Basic familiarity with running or testing Next.js snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `import { NextResponse } from 'next/server';`.",
+              "Inspect the typical pitfall developers hit here: Running heavy database queries inside Edge middleware. Fix: Always re-verify auth inside Server Actions and Route Handlers too.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "import { NextResponse } from 'next/server';",
+            "examples": [
+              {
+                "title": "Applied Middleware & Route Protection & Verification in Next.js",
+                "lang": "Next.js",
+                "code": "import { NextResponse } from 'next/server';\nexport function middleware(req) {\n  return NextResponse.next();\n}\n\n// Applied check from practice:\nexport const config = { matcher: ['/dashboard/:path*'] };",
+                "output": "Intercepts matching routes for redirects, headers, or session cookie checks.",
+                "lineByLine": [
+                  "Demonstrates combining the core Middleware & Route Protection pattern with verified practice logic.",
+                  "Avoids pitfall: Running heavy database queries inside Edge middleware. Fix: Always re-verify auth inside Server Actions and Route Handlers too.",
+                  "Applies best practice cleanly: Always re-verify auth inside Server Actions and Route Handlers too."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Middleware & Route Protection in day-to-day Next.js development",
+              "Coordinating shared data contracts, validation rules, and types across frontend UI and server APIs",
+              "Managing environment variables, API routing, and persistent database storage end to end"
+            ],
+            "commonErrors": [
+              "Running heavy database queries inside Edge middleware. Fix: Always re-verify auth inside Server Actions and Route Handlers too.",
+              "Forgetting to re-test Middleware & Route Protection behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Always re-verify auth inside Server Actions and Route Handlers too.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Middleware & Route Protection syntax with defensive checks, you make your Next.js code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Next.js (Middleware & Route Protection), which practice should you follow to avoid common mistakes?",
+            "solution": "export const config = { matcher: ['/dashboard/:path*'] };"
           }
         ],
         "practicalTask": {
@@ -5461,6 +8701,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Environment Variables & Security lets you separate public next_public_ config from server-only secrets in Next.js. Key rule to remember: Add .env.local to .gitignore.",
             "practice": "Which env var prefix exposes a variable to browser JS?",
+            "solution": "NEXT_PUBLIC_"
+          },
+          {
+            "title": "Environment Variables & Security: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Environment Variables & Security. Here you practice applying Environment Variables & Security reliably in Next.js, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Next.js projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Environment Variables & Security) in this module",
+              "Basic familiarity with running or testing Next.js snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `const dbUrl = process.env.DATABASE_URL; // server-only`.",
+              "Inspect the typical pitfall developers hit here: Prefixing API secrets with NEXT_PUBLIC_. Fix: Add .env.local to .gitignore.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "const dbUrl = process.env.DATABASE_URL; // server-only",
+            "examples": [
+              {
+                "title": "Applied Environment Variables & Security & Verification in Next.js",
+                "lang": "Next.js",
+                "code": "const dbUrl = process.env.DATABASE_URL; // server-only\nconst appName = process.env.NEXT_PUBLIC_APP_NAME;\n// Key takeaway verified: NEXT_PUBLIC_",
+                "output": "Server secrets stay invisible to client bundles.",
+                "lineByLine": [
+                  "Demonstrates combining the core Environment Variables & Security pattern with verified practice logic.",
+                  "Avoids pitfall: Prefixing API secrets with NEXT_PUBLIC_. Fix: Add .env.local to .gitignore.",
+                  "Applies best practice cleanly: Add .env.local to .gitignore."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Environment Variables & Security in day-to-day Next.js development",
+              "Coordinating shared data contracts, validation rules, and types across frontend UI and server APIs",
+              "Managing environment variables, API routing, and persistent database storage end to end"
+            ],
+            "commonErrors": [
+              "Prefixing API secrets with NEXT_PUBLIC_. Fix: Add .env.local to .gitignore.",
+              "Forgetting to re-test Environment Variables & Security behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Add .env.local to .gitignore.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Environment Variables & Security syntax with defensive checks, you make your Next.js code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Next.js (Environment Variables & Security), which practice should you follow to avoid common mistakes?",
             "solution": "NEXT_PUBLIC_"
           }
         ],
@@ -5531,6 +8816,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Build & Deployment Checklist lets you verify production builds locally with next build and next start in Next.js. Key rule to remember: Use next.config.* images.unoptimized: true if exporting purely static HTML.",
             "practice": "Which command creates the production .next build?",
+            "solution": "npm run build"
+          },
+          {
+            "title": "Build & Deployment Checklist: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Build & Deployment Checklist. Here you practice applying Build & Deployment Checklist reliably in Next.js, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Next.js projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Build & Deployment Checklist) in this module",
+              "Basic familiarity with running or testing Next.js snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `// Terminal:`.",
+              "Inspect the typical pitfall developers hit here: Deploying without testing 'npm run build' locally first. Fix: Use next.config.* images.unoptimized: true if exporting purely static HTML.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "// Terminal:",
+            "examples": [
+              {
+                "title": "Applied Build & Deployment Checklist & Verification in Next.js",
+                "lang": "Next.js",
+                "code": "// Terminal:\n// npm run build && npm run start\nconsole.log('Production bundle verified');\n// Key takeaway verified: npm run build",
+                "output": "Catches TypeScript, ESLint, and SSR mismatches before pushing.",
+                "lineByLine": [
+                  "Demonstrates combining the core Build & Deployment Checklist pattern with verified practice logic.",
+                  "Avoids pitfall: Deploying without testing 'npm run build' locally first. Fix: Use next.config.* images.unoptimized: true if exporting purely static HTML.",
+                  "Applies best practice cleanly: Use next.config.* images.unoptimized: true if exporting purely static HTML."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Build & Deployment Checklist in day-to-day Next.js development",
+              "Coordinating shared data contracts, validation rules, and types across frontend UI and server APIs",
+              "Managing environment variables, API routing, and persistent database storage end to end"
+            ],
+            "commonErrors": [
+              "Deploying without testing 'npm run build' locally first. Fix: Use next.config.* images.unoptimized: true if exporting purely static HTML.",
+              "Forgetting to re-test Build & Deployment Checklist behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use next.config.* images.unoptimized: true if exporting purely static HTML.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Build & Deployment Checklist syntax with defensive checks, you make your Next.js code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Next.js (Build & Deployment Checklist), which practice should you follow to avoid common mistakes?",
             "solution": "npm run build"
           }
         ],
@@ -5649,6 +8979,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Angular combines TypeScript classes, templates, signals, and DI into one cohesive framework.",
             "practice": "Write a computed signal doubling a count signal.",
             "solution": "count = signal(3); doubled = computed(() => this.count() * 2);"
+          },
+          {
+            "title": "Components, Signals & Control Flow: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Components, Signals & Control Flow. Here you practice applying Components, Signals & Control Flow reliably in Angular, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Angular projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Components, Signals & Control Flow) in this module",
+              "Basic familiarity with running or testing Angular snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `@Component({ selector: 'app-counter', standalone: true, template: `<button (click)=\"inc()\">{{ count() }}</button>` })`.",
+              "Inspect the typical pitfall developers hit here: Forgetting track in @for loops, which hurts DOM diffing performance. Fix: Use standalone components and signals in modern Angular 17+.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "@Component({ selector: 'app-counter', standalone: true, template: `<button (click)=\"inc()\">{{ count() }}</button>` })",
+            "examples": [
+              {
+                "title": "Applied Components, Signals & Control Flow & Verification in Angular",
+                "lang": "Angular",
+                "code": "import { Component, signal, computed } from '@angular/core';\n\n@Component({\n  selector: 'app-courses',\n  standalone: true,\n  template: `\n    <p>Total: {{ total() }}</p>\n    @for (c of courses(); track c) {\n      <div>{{ c }}</div>\n    }\n  `\n})\nexport class CoursesComponent {\n  courses = signal(['Angular', 'TypeScript', 'RxJS']);\n  total = computed(() => this.courses().length);\n}\n\n// Applied check from practice:\ncount = signal(3); doubled = computed(() => this.count() * 2);",
+                "output": "Renders 'Total: 3' followed by Angular, TypeScript, and RxJS.",
+                "lineByLine": [
+                  "Demonstrates combining the core Components, Signals & Control Flow pattern with verified practice logic.",
+                  "Avoids pitfall: Forgetting track in @for loops, which hurts DOM diffing performance. Fix: Use standalone components and signals in modern Angular 17+.",
+                  "Applies best practice cleanly: Use standalone components and signals in modern Angular 17+."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Components, Signals & Control Flow in day-to-day Angular development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Forgetting track in @for loops, which hurts DOM diffing performance. Fix: Use standalone components and signals in modern Angular 17+.",
+              "Forgetting to re-test Components, Signals & Control Flow behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use standalone components and signals in modern Angular 17+.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Components, Signals & Control Flow syntax with defensive checks, you make your Angular code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Angular (Components, Signals & Control Flow), which practice should you follow to avoid common mistakes?",
+            "solution": "count = signal(3); doubled = computed(() => this.count() * 2);"
           }
         ],
         "practicalTask": {
@@ -5717,6 +9092,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Angular CLI & Project Structure lets you scaffold standalone apps cleanly using ng new and ng generate in Angular. Key rule to remember: Use standalone: true components across new apps.",
             "practice": "Generate a service via Angular CLI.",
+            "solution": "ng generate service services/course"
+          },
+          {
+            "title": "Angular CLI & Project Structure: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Angular CLI & Project Structure. Here you practice applying Angular CLI & Project Structure reliably in Angular, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Angular projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Angular CLI & Project Structure) in this module",
+              "Basic familiarity with running or testing Angular snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `// ng new techspace-ng --standalone`.",
+              "Inspect the typical pitfall developers hit here: Creating NgModules needlessly in modern Angular 17+. Fix: Use standalone: true components across new apps.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "// ng new techspace-ng --standalone",
+            "examples": [
+              {
+                "title": "Applied Angular CLI & Project Structure & Verification in Angular",
+                "lang": "Angular",
+                "code": "// ng new techspace-ng --standalone\n// ng generate component course-card\n// Key takeaway verified: ng generate service services/course",
+                "output": "Creates modular component, HTML template, and spec test.",
+                "lineByLine": [
+                  "Demonstrates combining the core Angular CLI & Project Structure pattern with verified practice logic.",
+                  "Avoids pitfall: Creating NgModules needlessly in modern Angular 17+. Fix: Use standalone: true components across new apps.",
+                  "Applies best practice cleanly: Use standalone: true components across new apps."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Angular CLI & Project Structure in day-to-day Angular development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Creating NgModules needlessly in modern Angular 17+. Fix: Use standalone: true components across new apps.",
+              "Forgetting to re-test Angular CLI & Project Structure behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use standalone: true components across new apps.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Angular CLI & Project Structure syntax with defensive checks, you make your Angular code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Angular (Angular CLI & Project Structure), which practice should you follow to avoid common mistakes?",
             "solution": "ng generate service services/course"
           }
         ],
@@ -5788,6 +9208,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Templates, Interpolation & Property Binding lets you bind data with {{ expr }}, [prop], and (event) in Angular. Key rule to remember: Use [property] for booleans/objects and {{ }} for text.",
             "practice": "Bind an image src property dynamically.",
             "solution": "<img [src]=\"avatarUrl\" alt=\"Avatar\">"
+          },
+          {
+            "title": "Templates, Interpolation & Property Binding: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Templates, Interpolation & Property Binding. Here you practice applying Templates, Interpolation & Property Binding reliably in Angular, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Angular projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Templates, Interpolation & Property Binding) in this module",
+              "Basic familiarity with running or testing Angular snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `<button [disabled]=\"isLoading()\" (click)=\"save()\">`.",
+              "Inspect the typical pitfall developers hit here: Writing disabled=\"{{isLoading()}}\" (always truthy string!). Fix: Use [property] for booleans/objects and {{ }} for text.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "<button [disabled]=\"isLoading()\" (click)=\"save()\">",
+            "examples": [
+              {
+                "title": "Applied Templates, Interpolation & Property Binding & Verification in Angular",
+                "lang": "Angular",
+                "code": "<button [disabled]=\"isLoading()\" (click)=\"save()\">\n  {{ isLoading() ? 'Saving...' : 'Save' }}\n</button>\n\n// Applied check from practice:\n<img [src]=\"avatarUrl\" alt=\"Avatar\">",
+                "output": "Disables button while loading and updates label automatically.",
+                "lineByLine": [
+                  "Demonstrates combining the core Templates, Interpolation & Property Binding pattern with verified practice logic.",
+                  "Avoids pitfall: Writing disabled=\"{{isLoading()}}\" (always truthy string!). Fix: Use [property] for booleans/objects and {{ }} for text.",
+                  "Applies best practice cleanly: Use [property] for booleans/objects and {{ }} for text."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Templates, Interpolation & Property Binding in day-to-day Angular development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Writing disabled=\"{{isLoading()}}\" (always truthy string!). Fix: Use [property] for booleans/objects and {{ }} for text.",
+              "Forgetting to re-test Templates, Interpolation & Property Binding behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use [property] for booleans/objects and {{ }} for text.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Templates, Interpolation & Property Binding syntax with defensive checks, you make your Angular code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Angular (Templates, Interpolation & Property Binding), which practice should you follow to avoid common mistakes?",
+            "solution": "<img [src]=\"avatarUrl\" alt=\"Avatar\">"
           }
         ],
         "practicalTask": {
@@ -5858,6 +9323,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Modern Control Flow (@if, @for, @switch) lets you render conditions and lists cleanly with built-in @if and @for in Angular. Key rule to remember: Track by unique ID rather than $index on mutable lists.",
             "practice": "Write an @if/@else block for isLoggedIn().",
             "solution": "@if (isLoggedIn()) { <p>Welcome</p> } @else { <p>Sign in</p> }"
+          },
+          {
+            "title": "Modern Control Flow (@if, @for, @switch): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Modern Control Flow (@if, @for, @switch). Here you practice applying Modern Control Flow (@if, @for, @switch) reliably in Angular, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Angular projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Modern Control Flow (@if, @for, @switch)) in this module",
+              "Basic familiarity with running or testing Angular snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `@if (items().length > 0) {`.",
+              "Inspect the typical pitfall developers hit here: Omitting 'track item.id' in @for loops. Fix: Track by unique ID rather than $index on mutable lists.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "@if (items().length > 0) {",
+            "examples": [
+              {
+                "title": "Applied Modern Control Flow (@if, @for, @switch) & Verification in Angular",
+                "lang": "Angular",
+                "code": "@if (items().length > 0) {\n  @for (item of items(); track item.id) { <p>{{ item.name }}</p> }\n} @else { <p>Empty</p> }\n\n// Applied check from practice:\n@if (isLoggedIn()) { <p>Welcome</p> } @else { <p>Sign in</p> }",
+                "output": "Renders items efficiently and falls back to Empty cleanly.",
+                "lineByLine": [
+                  "Demonstrates combining the core Modern Control Flow (@if, @for, @switch) pattern with verified practice logic.",
+                  "Avoids pitfall: Omitting 'track item.id' in @for loops. Fix: Track by unique ID rather than $index on mutable lists.",
+                  "Applies best practice cleanly: Track by unique ID rather than $index on mutable lists."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Modern Control Flow (@if, @for, @switch) in day-to-day Angular development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Omitting 'track item.id' in @for loops. Fix: Track by unique ID rather than $index on mutable lists.",
+              "Forgetting to re-test Modern Control Flow (@if, @for, @switch) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Track by unique ID rather than $index on mutable lists.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Modern Control Flow (@if, @for, @switch) syntax with defensive checks, you make your Angular code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Angular (Modern Control Flow (@if, @for, @switch)), which practice should you follow to avoid common mistakes?",
+            "solution": "@if (isLoggedIn()) { <p>Welcome</p> } @else { <p>Sign in</p> }"
           }
         ],
         "practicalTask": {
@@ -5927,6 +9437,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Signals: signal, computed & effect lets you manage fine-grained reactive state without manual subscriptions in Angular. Key rule to remember: Keep derived values in computed() rather than effect().",
             "practice": "Increment a count signal by 1.",
             "solution": "count.update(n => n + 1);"
+          },
+          {
+            "title": "Signals: signal, computed & effect: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Signals: signal, computed & effect. Here you practice applying Signals: signal, computed & effect reliably in Angular, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Angular projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Signals: signal, computed & effect) in this module",
+              "Basic familiarity with running or testing Angular snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `const price = signal(100);`.",
+              "Inspect the typical pitfall developers hit here: Mutating an array signal in place instead of using .update(arr => [...arr, x]).",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "const price = signal(100);",
+            "examples": [
+              {
+                "title": "Applied Signals: signal, computed & effect & Verification in Angular",
+                "lang": "Angular",
+                "code": "const price = signal(100);\nconst withTax = computed(() => price() * 1.18);\n\n// Applied check from practice:\ncount.update(n => n + 1);",
+                "output": "withTax updates automatically whenever price changes.",
+                "lineByLine": [
+                  "Demonstrates combining the core Signals: signal, computed & effect pattern with verified practice logic.",
+                  "Avoids pitfall: Mutating an array signal in place instead of using .update(arr => [...arr, x]).",
+                  "Applies best practice cleanly: Keep derived values in computed() rather than effect()."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Signals: signal, computed & effect in day-to-day Angular development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Mutating an array signal in place instead of using .update(arr => [...arr, x]).",
+              "Forgetting to re-test Signals: signal, computed & effect behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Keep derived values in computed() rather than effect().",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Signals: signal, computed & effect syntax with defensive checks, you make your Angular code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Angular (Signals: signal, computed & effect), which practice should you follow to avoid common mistakes?",
+            "solution": "count.update(n => n + 1);"
           }
         ],
         "practicalTask": {
@@ -5995,6 +9550,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Component Inputs & Outputs lets you pass data down via input() and emit events up via output() in Angular. Key rule to remember: Emit user actions upward with this.selected.emit(id).",
             "practice": "Emit an event on button click.",
+            "solution": "(click)=\"selected.emit(title())\""
+          },
+          {
+            "title": "Component Inputs & Outputs: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Component Inputs & Outputs. Here you practice applying Component Inputs & Outputs reliably in Angular, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Angular projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Component Inputs & Outputs) in this module",
+              "Basic familiarity with running or testing Angular snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `title = input.required<string>();`.",
+              "Inspect the typical pitfall developers hit here: Mutating an input signal from inside the child. Fix: Emit user actions upward with this.selected.emit(id).",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "title = input.required<string>();",
+            "examples": [
+              {
+                "title": "Applied Component Inputs & Outputs & Verification in Angular",
+                "lang": "Angular",
+                "code": "title = input.required<string>();\nselected = output<string>();\n\n// Applied check from practice:\n(click)=\"selected.emit(title())\"",
+                "output": "Enforces required parent inputs at compile time.",
+                "lineByLine": [
+                  "Demonstrates combining the core Component Inputs & Outputs pattern with verified practice logic.",
+                  "Avoids pitfall: Mutating an input signal from inside the child. Fix: Emit user actions upward with this.selected.emit(id).",
+                  "Applies best practice cleanly: Emit user actions upward with this.selected.emit(id)."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Component Inputs & Outputs in day-to-day Angular development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Mutating an input signal from inside the child. Fix: Emit user actions upward with this.selected.emit(id).",
+              "Forgetting to re-test Component Inputs & Outputs behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Emit user actions upward with this.selected.emit(id).",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Component Inputs & Outputs syntax with defensive checks, you make your Angular code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Angular (Component Inputs & Outputs), which practice should you follow to avoid common mistakes?",
             "solution": "(click)=\"selected.emit(title())\""
           }
         ],
@@ -6067,6 +9667,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Dependency Injection & Services lets you share state and business logic cleanly via @injectable services in Angular. Key rule to remember: Prefer inject() function for concise field injection.",
             "practice": "Inject CourseService inside a component.",
             "solution": "private courseSvc = inject(CourseService);"
+          },
+          {
+            "title": "Dependency Injection & Services: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Dependency Injection & Services. Here you practice applying Dependency Injection & Services reliably in Angular, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Angular projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Dependency Injection & Services) in this module",
+              "Basic familiarity with running or testing Angular snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `@Injectable({ providedIn: 'root' })`.",
+              "Inspect the typical pitfall developers hit here: Instantiating services manually with 'new CourseService()'. Fix: Prefer inject() function for concise field injection.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "@Injectable({ providedIn: 'root' })",
+            "examples": [
+              {
+                "title": "Applied Dependency Injection & Services & Verification in Angular",
+                "lang": "Angular",
+                "code": "@Injectable({ providedIn: 'root' })\nexport class CourseService {\n  getAll() { return ['Angular', 'TS']; }\n}\n\n// Applied check from practice:\nprivate courseSvc = inject(CourseService);",
+                "output": "Inject anywhere cleanly with private svc = inject(CourseService).",
+                "lineByLine": [
+                  "Demonstrates combining the core Dependency Injection & Services pattern with verified practice logic.",
+                  "Avoids pitfall: Instantiating services manually with 'new CourseService()'. Fix: Prefer inject() function for concise field injection.",
+                  "Applies best practice cleanly: Prefer inject() function for concise field injection."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Dependency Injection & Services in day-to-day Angular development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Instantiating services manually with 'new CourseService()'. Fix: Prefer inject() function for concise field injection.",
+              "Forgetting to re-test Dependency Injection & Services behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Prefer inject() function for concise field injection.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Dependency Injection & Services syntax with defensive checks, you make your Angular code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Angular (Dependency Injection & Services), which practice should you follow to avoid common mistakes?",
+            "solution": "private courseSvc = inject(CourseService);"
           }
         ],
         "practicalTask": {
@@ -6134,6 +9779,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "HTTP Client & API Requests lets you fetch and post typed json using httpclient and observable/tosignal in Angular. Key rule to remember: Type every HttpClient.get<T>() call explicitly.",
             "practice": "Send a POST request with HttpClient.",
+            "solution": "this.http.post('/api/items', payload)"
+          },
+          {
+            "title": "HTTP Client & API Requests: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind HTTP Client & API Requests. Here you practice applying HTTP Client & API Requests reliably in Angular, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Angular projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (HTTP Client & API Requests) in this module",
+              "Basic familiarity with running or testing Angular snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `http.get<Course[]>('/api/courses').subscribe(data => courses.set(data));`.",
+              "Inspect the typical pitfall developers hit here: Forgetting provideHttpClient() in standalone app config. Fix: Type every HttpClient.get<T>() call explicitly.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "http.get<Course[]>('/api/courses').subscribe(data => courses.set(data));",
+            "examples": [
+              {
+                "title": "Applied HTTP Client & API Requests & Verification in Angular",
+                "lang": "Angular",
+                "code": "http.get<Course[]>('/api/courses').subscribe(data => courses.set(data));\n\n// Applied check from practice:\nthis.http.post('/api/items', payload)",
+                "output": "Fetches typed Course[] array from backend API.",
+                "lineByLine": [
+                  "Demonstrates combining the core HTTP Client & API Requests pattern with verified practice logic.",
+                  "Avoids pitfall: Forgetting provideHttpClient() in standalone app config. Fix: Type every HttpClient.get<T>() call explicitly.",
+                  "Applies best practice cleanly: Type every HttpClient.get<T>() call explicitly."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying HTTP Client & API Requests in day-to-day Angular development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Forgetting provideHttpClient() in standalone app config. Fix: Type every HttpClient.get<T>() call explicitly.",
+              "Forgetting to re-test HTTP Client & API Requests behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Type every HttpClient.get<T>() call explicitly.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean HTTP Client & API Requests syntax with defensive checks, you make your Angular code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Angular (HTTP Client & API Requests), which practice should you follow to avoid common mistakes?",
             "solution": "this.http.post('/api/items', payload)"
           }
         ],
@@ -6203,6 +9893,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "RxJS Observables & Operators lets you transform async streams with pipe, map, debouncetime, and switchmap in Angular. Key rule to remember: Use takeUntilDestroyed() or async pipe for zero memory leaks.",
             "practice": "Which RxJS operator cancels previous in-flight requests?",
             "solution": "switchMap"
+          },
+          {
+            "title": "RxJS Observables & Operators: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind RxJS Observables & Operators. Here you practice applying RxJS Observables & Operators reliably in Angular, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Angular projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (RxJS Observables & Operators) in this module",
+              "Basic familiarity with running or testing Angular snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `search$.pipe(debounceTime(300), switchMap(q => api.search(q)))`.",
+              "Inspect the typical pitfall developers hit here: Subscribing inside components without unsubscribing (use async pipe or takeUntilDestroyed).",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "search$.pipe(debounceTime(300), switchMap(q => api.search(q)))",
+            "examples": [
+              {
+                "title": "Applied RxJS Observables & Operators & Verification in Angular",
+                "lang": "Angular",
+                "code": "search$.pipe(debounceTime(300), switchMap(q => api.search(q)))\n// Key takeaway verified: switchMap",
+                "output": "Waits 300ms after typing and cancels stale HTTP requests.",
+                "lineByLine": [
+                  "Demonstrates combining the core RxJS Observables & Operators pattern with verified practice logic.",
+                  "Avoids pitfall: Subscribing inside components without unsubscribing (use async pipe or takeUntilDestroyed).",
+                  "Applies best practice cleanly: Use takeUntilDestroyed() or async pipe for zero memory leaks."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying RxJS Observables & Operators in day-to-day Angular development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Subscribing inside components without unsubscribing (use async pipe or takeUntilDestroyed).",
+              "Forgetting to re-test RxJS Observables & Operators behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use takeUntilDestroyed() or async pipe for zero memory leaks.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean RxJS Observables & Operators syntax with defensive checks, you make your Angular code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Angular (RxJS Observables & Operators), which practice should you follow to avoid common mistakes?",
+            "solution": "switchMap"
           }
         ],
         "practicalTask": {
@@ -6270,6 +10005,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Template-Driven vs Reactive Forms lets you build scalable validated forms with formbuilder and validators in Angular. Key rule to remember: Check form.controls.email.touched && form.controls.email.invalid.",
             "practice": "Require minimum length 6 on a password control.",
+            "solution": "password: ['', [Validators.required, Validators.minLength(6)]]"
+          },
+          {
+            "title": "Template-Driven vs Reactive Forms: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Template-Driven vs Reactive Forms. Here you practice applying Template-Driven vs Reactive Forms reliably in Angular, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Angular projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Template-Driven vs Reactive Forms) in this module",
+              "Basic familiarity with running or testing Angular snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `form = this.fb.group({ email: ['', [Validators.required, Validators.email]] });`.",
+              "Inspect the typical pitfall developers hit here: Showing validation errors before the user touches the field. Fix: Check form.controls.email.touched && form.controls.email.invalid.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "form = this.fb.group({ email: ['', [Validators.required, Validators.email]] });",
+            "examples": [
+              {
+                "title": "Applied Template-Driven vs Reactive Forms & Verification in Angular",
+                "lang": "Angular",
+                "code": "form = this.fb.group({ email: ['', [Validators.required, Validators.email]] });\n\n// Applied check from practice:\npassword: ['', [Validators.required, Validators.minLength(6)]]",
+                "output": "Tracks valid, touched, and errors state automatically in TypeScript.",
+                "lineByLine": [
+                  "Demonstrates combining the core Template-Driven vs Reactive Forms pattern with verified practice logic.",
+                  "Avoids pitfall: Showing validation errors before the user touches the field. Fix: Check form.controls.email.touched && form.controls.email.invalid.",
+                  "Applies best practice cleanly: Check form.controls.email.touched && form.controls.email.invalid."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Template-Driven vs Reactive Forms in day-to-day Angular development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Showing validation errors before the user touches the field. Fix: Check form.controls.email.touched && form.controls.email.invalid.",
+              "Forgetting to re-test Template-Driven vs Reactive Forms behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Check form.controls.email.touched && form.controls.email.invalid.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Template-Driven vs Reactive Forms syntax with defensive checks, you make your Angular code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Angular (Template-Driven vs Reactive Forms), which practice should you follow to avoid common mistakes?",
             "solution": "password: ['', [Validators.required, Validators.minLength(6)]]"
           }
         ],
@@ -6339,6 +10119,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Angular Router & Lazy Loading lets you navigate views cleanly and split bundles per route in Angular. Key rule to remember: Add routerLinkActive='active' on nav links.",
             "practice": "Bind a route link in template.",
             "solution": "<a routerLink=\"/courses\">Courses</a>"
+          },
+          {
+            "title": "Angular Router & Lazy Loading: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Angular Router & Lazy Loading. Here you practice applying Angular Router & Lazy Loading reliably in Angular, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Angular projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Angular Router & Lazy Loading) in this module",
+              "Basic familiarity with running or testing Angular snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `{ path: 'courses', loadComponent: () => import('./courses').then(m => m.Courses) }`.",
+              "Inspect the typical pitfall developers hit here: Importing every heavy page component eagerly in app.routes.ts. Fix: Add routerLinkActive='active' on nav links.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "{ path: 'courses', loadComponent: () => import('./courses').then(m => m.Courses) }",
+            "examples": [
+              {
+                "title": "Applied Angular Router & Lazy Loading & Verification in Angular",
+                "lang": "Angular",
+                "code": "{ path: 'courses', loadComponent: () => import('./courses').then(m => m.Courses) }\n\n// Applied check from practice:\n<a routerLink=\"/courses\">Courses</a>",
+                "output": "Downloads the Courses chunk only when the user visits /courses.",
+                "lineByLine": [
+                  "Demonstrates combining the core Angular Router & Lazy Loading pattern with verified practice logic.",
+                  "Avoids pitfall: Importing every heavy page component eagerly in app.routes.ts. Fix: Add routerLinkActive='active' on nav links.",
+                  "Applies best practice cleanly: Add routerLinkActive='active' on nav links."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Angular Router & Lazy Loading in day-to-day Angular development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Importing every heavy page component eagerly in app.routes.ts. Fix: Add routerLinkActive='active' on nav links.",
+              "Forgetting to re-test Angular Router & Lazy Loading behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Add routerLinkActive='active' on nav links.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Angular Router & Lazy Loading syntax with defensive checks, you make your Angular code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Angular (Angular Router & Lazy Loading), which practice should you follow to avoid common mistakes?",
+            "solution": "<a routerLink=\"/courses\">Courses</a>"
           }
         ],
         "practicalTask": {
@@ -6406,6 +10231,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Route Guards & Interceptors lets you protect authenticated routes and attach auth headers globally in Angular. Key rule to remember: Use HTTP interceptors to handle global 401/error responses cleanly.",
             "practice": "Register functional interceptor in app.config.",
+            "solution": "provideHttpClient(withInterceptors([authInterceptor]))"
+          },
+          {
+            "title": "Route Guards & Interceptors: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Route Guards & Interceptors. Here you practice applying Route Guards & Interceptors reliably in Angular, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Angular projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Route Guards & Interceptors) in this module",
+              "Basic familiarity with running or testing Angular snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `export const authGuard: CanActivateFn = () => inject(Auth).isLoggedIn() || createUrlTree(['/login']);`.",
+              "Inspect the typical pitfall developers hit here: Checking auth only in the UI without backend API verification. Fix: Use HTTP interceptors to handle global 401/error responses cleanly.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "export const authGuard: CanActivateFn = () => inject(Auth).isLoggedIn() || createUrlTree(['/login']);",
+            "examples": [
+              {
+                "title": "Applied Route Guards & Interceptors & Verification in Angular",
+                "lang": "Angular",
+                "code": "export const authGuard: CanActivateFn = () => inject(Auth).isLoggedIn() || createUrlTree(['/login']);\n\n// Applied check from practice:\nprovideHttpClient(withInterceptors([authInterceptor]))",
+                "output": "Redirects unauthenticated users to /login before loading protected routes.",
+                "lineByLine": [
+                  "Demonstrates combining the core Route Guards & Interceptors pattern with verified practice logic.",
+                  "Avoids pitfall: Checking auth only in the UI without backend API verification. Fix: Use HTTP interceptors to handle global 401/error responses cleanly.",
+                  "Applies best practice cleanly: Use HTTP interceptors to handle global 401/error responses cleanly."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Route Guards & Interceptors in day-to-day Angular development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Checking auth only in the UI without backend API verification. Fix: Use HTTP interceptors to handle global 401/error responses cleanly.",
+              "Forgetting to re-test Route Guards & Interceptors behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use HTTP interceptors to handle global 401/error responses cleanly.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Route Guards & Interceptors syntax with defensive checks, you make your Angular code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Angular (Route Guards & Interceptors), which practice should you follow to avoid common mistakes?",
             "solution": "provideHttpClient(withInterceptors([authInterceptor]))"
           }
         ],
@@ -6475,6 +10345,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Pipes & Custom Formatting lets you format dates, currency, and text cleanly inside templates in Angular. Key rule to remember: Keep custom pipes pure: true (default).",
             "practice": "Uppercase a title in an Angular template.",
             "solution": "{{ title | uppercase }}"
+          },
+          {
+            "title": "Pipes & Custom Formatting: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Pipes & Custom Formatting. Here you practice applying Pipes & Custom Formatting reliably in Angular, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Angular projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Pipes & Custom Formatting) in this module",
+              "Basic familiarity with running or testing Angular snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `<p>{{ 49.5 | currency:'USD' }} &middot; {{ today | date:'mediumDate' }}</p>`.",
+              "Inspect the typical pitfall developers hit here: Calling heavy methods directly inside templates instead of pure pipes or computed signals.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "<p>{{ 49.5 | currency:'USD' }} &middot; {{ today | date:'mediumDate' }}</p>",
+            "examples": [
+              {
+                "title": "Applied Pipes & Custom Formatting & Verification in Angular",
+                "lang": "Angular",
+                "code": "<p>{{ 49.5 | currency:'USD' }} &middot; {{ today | date:'mediumDate' }}</p>\n\n// Applied check from practice:\n{{ title | uppercase }}",
+                "output": "$49.50 · Dec 17, 2026",
+                "lineByLine": [
+                  "Demonstrates combining the core Pipes & Custom Formatting pattern with verified practice logic.",
+                  "Avoids pitfall: Calling heavy methods directly inside templates instead of pure pipes or computed signals.",
+                  "Applies best practice cleanly: Keep custom pipes pure: true (default)."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Pipes & Custom Formatting in day-to-day Angular development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Calling heavy methods directly inside templates instead of pure pipes or computed signals.",
+              "Forgetting to re-test Pipes & Custom Formatting behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Keep custom pipes pure: true (default).",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Pipes & Custom Formatting syntax with defensive checks, you make your Angular code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Angular (Pipes & Custom Formatting), which practice should you follow to avoid common mistakes?",
+            "solution": "{{ title | uppercase }}"
           }
         ],
         "practicalTask": {
@@ -6542,6 +10457,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Content Projection (ng-content) lets you build flexible wrapper cards and modals using <ng-content> in Angular. Key rule to remember: Use multi-slot select attributes cleanly.",
             "practice": "Project default content in a wrapper.",
+            "solution": "<ng-content></ng-content>"
+          },
+          {
+            "title": "Content Projection (ng-content): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Content Projection (ng-content). Here you practice applying Content Projection (ng-content) reliably in Angular, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Angular projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Content Projection (ng-content)) in this module",
+              "Basic familiarity with running or testing Angular snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `<div class=\"card\"><ng-content select=\"[card-header]\"></ng-content><ng-content></ng-content></div>`.",
+              "Inspect the typical pitfall developers hit here: Duplicating wrapper HTML across 10 components. Fix: Use multi-slot select attributes cleanly.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "<div class=\"card\"><ng-content select=\"[card-header]\"></ng-content><ng-content></ng-content></div>",
+            "examples": [
+              {
+                "title": "Applied Content Projection (ng-content) & Verification in Angular",
+                "lang": "Angular",
+                "code": "<div class=\"card\"><ng-content select=\"[card-header]\"></ng-content><ng-content></ng-content></div>\n\n// Applied check from practice:\n<ng-content></ng-content>",
+                "output": "Projects custom header and body markup into designated slots.",
+                "lineByLine": [
+                  "Demonstrates combining the core Content Projection (ng-content) pattern with verified practice logic.",
+                  "Avoids pitfall: Duplicating wrapper HTML across 10 components. Fix: Use multi-slot select attributes cleanly.",
+                  "Applies best practice cleanly: Use multi-slot select attributes cleanly."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Content Projection (ng-content) in day-to-day Angular development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Duplicating wrapper HTML across 10 components. Fix: Use multi-slot select attributes cleanly.",
+              "Forgetting to re-test Content Projection (ng-content) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use multi-slot select attributes cleanly.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Content Projection (ng-content) syntax with defensive checks, you make your Angular code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Angular (Content Projection (ng-content)), which practice should you follow to avoid common mistakes?",
             "solution": "<ng-content></ng-content>"
           }
         ],
@@ -6613,6 +10573,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Testing Components & Services lets you write reliable unit tests with testbed and jasmine/vitest in Angular. Key rule to remember: Test services directly without TestBed when possible.",
             "practice": "Trigger change detection in a test.",
             "solution": "fixture.detectChanges();"
+          },
+          {
+            "title": "Testing Components & Services: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Testing Components & Services. Here you practice applying Testing Components & Services reliably in Angular, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Angular projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Testing Components & Services) in this module",
+              "Basic familiarity with running or testing Angular snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `const fixture = TestBed.createComponent(AppComponent);`.",
+              "Inspect the typical pitfall developers hit here: Forgetting fixture.detectChanges() before querying DOM. Fix: Test services directly without TestBed when possible.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "const fixture = TestBed.createComponent(AppComponent);",
+            "examples": [
+              {
+                "title": "Applied Testing Components & Services & Verification in Angular",
+                "lang": "Angular",
+                "code": "const fixture = TestBed.createComponent(AppComponent);\nfixture.detectChanges();\nexpect(fixture.nativeElement.textContent).toContain('Techspace');\n\n// Applied check from practice:\nfixture.detectChanges();",
+                "output": "Verifies component DOM output automatically.",
+                "lineByLine": [
+                  "Demonstrates combining the core Testing Components & Services pattern with verified practice logic.",
+                  "Avoids pitfall: Forgetting fixture.detectChanges() before querying DOM. Fix: Test services directly without TestBed when possible.",
+                  "Applies best practice cleanly: Test services directly without TestBed when possible."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Testing Components & Services in day-to-day Angular development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Forgetting fixture.detectChanges() before querying DOM. Fix: Test services directly without TestBed when possible.",
+              "Forgetting to re-test Testing Components & Services behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Test services directly without TestBed when possible.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Testing Components & Services syntax with defensive checks, you make your Angular code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Angular (Testing Components & Services), which practice should you follow to avoid common mistakes?",
+            "solution": "fixture.detectChanges();"
           }
         ],
         "practicalTask": {
@@ -6680,6 +10685,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Production Builds & Optimization lets you ship fast tree-shaken bundles with ng build and @defer blocks in Angular. Key rule to remember: Use @defer for heavy charts, editors, and below-the-fold widgets.",
             "practice": "Run a production Angular build.",
+            "solution": "ng build"
+          },
+          {
+            "title": "Production Builds & Optimization: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Production Builds & Optimization. Here you practice applying Production Builds & Optimization reliably in Angular, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Angular projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Production Builds & Optimization) in this module",
+              "Basic familiarity with running or testing Angular snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `@defer (on viewport) { <app-heavy-chart /> } @placeholder { <p>Loading chart...</p> }`.",
+              "Inspect the typical pitfall developers hit here: Shipping development builds without running ng build. Fix: Use @defer for heavy charts, editors, and below-the-fold widgets.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "@defer (on viewport) { <app-heavy-chart /> } @placeholder { <p>Loading chart...</p> }",
+            "examples": [
+              {
+                "title": "Applied Production Builds & Optimization & Verification in Angular",
+                "lang": "Angular",
+                "code": "@defer (on viewport) { <app-heavy-chart /> } @placeholder { <p>Loading chart...</p> }\n// Key takeaway verified: ng build",
+                "output": "Defers loading heavy chart code until scrolled into view.",
+                "lineByLine": [
+                  "Demonstrates combining the core Production Builds & Optimization pattern with verified practice logic.",
+                  "Avoids pitfall: Shipping development builds without running ng build. Fix: Use @defer for heavy charts, editors, and below-the-fold widgets.",
+                  "Applies best practice cleanly: Use @defer for heavy charts, editors, and below-the-fold widgets."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Production Builds & Optimization in day-to-day Angular development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Shipping development builds without running ng build. Fix: Use @defer for heavy charts, editors, and below-the-fold widgets.",
+              "Forgetting to re-test Production Builds & Optimization behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use @defer for heavy charts, editors, and below-the-fold widgets.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Production Builds & Optimization syntax with defensive checks, you make your Angular code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Angular (Production Builds & Optimization), which practice should you follow to avoid common mistakes?",
             "solution": "ng build"
           }
         ],
@@ -6798,6 +10848,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Composition API with ref(), computed(), and directives makes Vue templates expressive and concise.",
             "practice": "Create a counter using ref(0) and @click='count++'.",
             "solution": "<script setup>import { ref } from 'vue'; const count = ref(0);</script><template><button @click=\"count++\">{{ count }}</button></template>"
+          },
+          {
+            "title": "Composition API & Directives: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind <script setup>, ref() & Directives. Here you practice applying Composition API & Directives reliably in Vue.js, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Vue.js projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (<script setup>, ref() & Directives) in this module",
+              "Basic familiarity with running or testing Vue.js snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `<script setup>`.",
+              "Inspect the typical pitfall developers hit here: Forgetting .value when reading/writing a ref() inside <script setup>. Fix: Use computed() for derived lists instead of watchers.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "<script setup>\nimport { ref } from 'vue';\nconst name = ref('');\n</script>\n<template><input v-model=\"name\"><p>{{ name }}</p></template>",
+            "examples": [
+              {
+                "title": "Applied Composition API & Directives & Verification in Vue.js",
+                "lang": "Vue.js",
+                "code": "<script setup>\nimport { ref, computed } from 'vue';\nconst query = ref('');\nconst topics = ref(['Directives', 'Computed', 'Composables']);\nconst filtered = computed(() =>\n  topics.value.filter(t => t.toLowerCase().includes(query.value.toLowerCase()))\n);\n</script>\n\n<template>\n  <input v-model=\"query\" placeholder=\"Search Vue topics\" />\n  <ul>\n    <li v-for=\"t in filtered\" :key=\"t\">{{ t }}</li>\n  </ul>\n</template>\n\n<!-- Applied check from practice: -->\n<script setup>import { ref } from 'vue'; const count = ref(0);</script><template><button @click=\"count++\">{{ count }}</button></template>",
+                "output": "Typing in the input immediately updates the filtered <ul> list.",
+                "lineByLine": [
+                  "Demonstrates combining the core <script setup>, ref() & Directives pattern with verified practice logic.",
+                  "Avoids pitfall: Forgetting .value when reading/writing a ref() inside <script setup>. Fix: Use computed() for derived lists instead of watchers.",
+                  "Applies best practice cleanly: Use computed() for derived lists instead of watchers."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying <script setup>, ref() & Directives in day-to-day Vue.js development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Forgetting .value when reading/writing a ref() inside <script setup>. Fix: Use computed() for derived lists instead of watchers.",
+              "Forgetting to re-test Composition API & Directives behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use computed() for derived lists instead of watchers.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Composition API & Directives syntax with defensive checks, you make your Vue.js code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Vue.js (Composition API & Directives), which practice should you follow to avoid common mistakes?",
+            "solution": "<script setup>import { ref } from 'vue'; const count = ref(0);</script><template><button @click=\"count++\">{{ count }}</button></template>"
           }
         ],
         "practicalTask": {
@@ -6866,6 +10961,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Single-File Components (.vue) lets you keep template, script setup, and scoped css cleanly in one file in Vue.js. Key rule to remember: Enable <script setup> in all Vue 3 components.",
             "practice": "How do you isolate CSS to one .vue file?",
+            "solution": "<style scoped>"
+          },
+          {
+            "title": "Single-File Components (.vue): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Single-File Components (.vue). Here you practice applying Single-File Components (.vue) reliably in Vue.js, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Vue.js projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Single-File Components (.vue)) in this module",
+              "Basic familiarity with running or testing Vue.js snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `<template><p class=\"hi\">Hello Vue!</p></template>`.",
+              "Inspect the typical pitfall developers hit here: Putting multiple unrelated components in one giant file. Fix: Enable <script setup> in all Vue 3 components.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "<template><p class=\"hi\">Hello Vue!</p></template>",
+            "examples": [
+              {
+                "title": "Applied Single-File Components (.vue) & Verification in Vue.js",
+                "lang": "Vue.js",
+                "code": "<template><p class=\"hi\">Hello Vue!</p></template>\n<style scoped>.hi { color: #0284c7; }</style>\n\n<!-- Applied check from practice: -->\n<style scoped>",
+                "output": "Applies .hi blue style strictly to this component only.",
+                "lineByLine": [
+                  "Demonstrates combining the core Single-File Components (.vue) pattern with verified practice logic.",
+                  "Avoids pitfall: Putting multiple unrelated components in one giant file. Fix: Enable <script setup> in all Vue 3 components.",
+                  "Applies best practice cleanly: Enable <script setup> in all Vue 3 components."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Single-File Components (.vue) in day-to-day Vue.js development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Putting multiple unrelated components in one giant file. Fix: Enable <script setup> in all Vue 3 components.",
+              "Forgetting to re-test Single-File Components (.vue) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Enable <script setup> in all Vue 3 components.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Single-File Components (.vue) syntax with defensive checks, you make your Vue.js code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Vue.js (Single-File Components (.vue)), which practice should you follow to avoid common mistakes?",
             "solution": "<style scoped>"
           }
         ],
@@ -6937,6 +11077,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Reactive State: ref() vs reactive() lets you track primitives and objects reactively with ref() and reactive() in Vue.js. Key rule to remember: Prefer ref() consistently to avoid reactive destructuring traps.",
             "practice": "Create a reactive string ref initialized to 'Vue'.",
             "solution": "const name = ref('Vue');"
+          },
+          {
+            "title": "Reactive State: ref() vs reactive(): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Reactive State: ref() vs reactive(). Here you practice applying Reactive State: ref() vs reactive() reliably in Vue.js, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Vue.js projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Reactive State: ref() vs reactive()) in this module",
+              "Basic familiarity with running or testing Vue.js snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `import { ref } from 'vue';`.",
+              "Inspect the typical pitfall developers hit here: Destructuring a reactive() object (breaks reactivity unless using toRefs). Fix: Prefer ref() consistently to avoid reactive destructuring traps.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "import { ref } from 'vue';",
+            "examples": [
+              {
+                "title": "Applied Reactive State: ref() vs reactive() & Verification in Vue.js",
+                "lang": "Vue.js",
+                "code": "import { ref } from 'vue';\nconst count = ref(0);\ncount.value++;\n\n<!-- Applied check from practice: -->\nconst name = ref('Vue');",
+                "output": "count becomes 1 and updates the DOM automatically.",
+                "lineByLine": [
+                  "Demonstrates combining the core Reactive State: ref() vs reactive() pattern with verified practice logic.",
+                  "Avoids pitfall: Destructuring a reactive() object (breaks reactivity unless using toRefs). Fix: Prefer ref() consistently to avoid reactive destructuring traps.",
+                  "Applies best practice cleanly: Prefer ref() consistently to avoid reactive destructuring traps."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Reactive State: ref() vs reactive() in day-to-day Vue.js development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Destructuring a reactive() object (breaks reactivity unless using toRefs). Fix: Prefer ref() consistently to avoid reactive destructuring traps.",
+              "Forgetting to re-test Reactive State: ref() vs reactive() behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Prefer ref() consistently to avoid reactive destructuring traps.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Reactive State: ref() vs reactive() syntax with defensive checks, you make your Vue.js code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Vue.js (Reactive State: ref() vs reactive()), which practice should you follow to avoid common mistakes?",
+            "solution": "const name = ref('Vue');"
           }
         ],
         "practicalTask": {
@@ -7004,6 +11189,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Template Directives (v-bind, v-on, v-show) lets you bind attributes with :prop, events with @click, and visibility with v-show in Vue.js. Key rule to remember: Use v-if for lazy mounting and v-show for frequent toggles.",
             "practice": "Shorthand for v-on:submit.prevent?",
+            "solution": "@submit.prevent"
+          },
+          {
+            "title": "Template Directives (v-bind, v-on, v-show): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Template Directives (v-bind, v-on, v-show). Here you practice applying Template Directives (v-bind, v-on, v-show) reliably in Vue.js, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Vue.js projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Template Directives (v-bind, v-on, v-show)) in this module",
+              "Basic familiarity with running or testing Vue.js snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `<button :disabled=\"busy\" @click=\"submit\">Send</button>`.",
+              "Inspect the typical pitfall developers hit here: Using v-if on elements toggled 20 times a second (prefer v-show for frequent toggles). Fix: Use v-if for lazy mounting and v-show for frequent toggles.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "<button :disabled=\"busy\" @click=\"submit\">Send</button>",
+            "examples": [
+              {
+                "title": "Applied Template Directives (v-bind, v-on, v-show) & Verification in Vue.js",
+                "lang": "Vue.js",
+                "code": "<button :disabled=\"busy\" @click=\"submit\">Send</button>\n<!-- Key takeaway verified: @submit.prevent -->",
+                "output": "Binds disabled attribute dynamically and calls submit on click.",
+                "lineByLine": [
+                  "Demonstrates combining the core Template Directives (v-bind, v-on, v-show) pattern with verified practice logic.",
+                  "Avoids pitfall: Using v-if on elements toggled 20 times a second (prefer v-show for frequent toggles). Fix: Use v-if for lazy mounting and v-show for frequent toggles.",
+                  "Applies best practice cleanly: Use v-if for lazy mounting and v-show for frequent toggles."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Template Directives (v-bind, v-on, v-show) in day-to-day Vue.js development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Using v-if on elements toggled 20 times a second (prefer v-show for frequent toggles). Fix: Use v-if for lazy mounting and v-show for frequent toggles.",
+              "Forgetting to re-test Template Directives (v-bind, v-on, v-show) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use v-if for lazy mounting and v-show for frequent toggles.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Template Directives (v-bind, v-on, v-show) syntax with defensive checks, you make your Vue.js code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Vue.js (Template Directives (v-bind, v-on, v-show)), which practice should you follow to avoid common mistakes?",
             "solution": "@submit.prevent"
           }
         ],
@@ -7073,6 +11303,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Two-Way Binding with v-model lets you sync form inputs, checkboxes, and modifiers cleanly in Vue.js. Key rule to remember: Use v-model.trim on text inputs.",
             "practice": "Bind checkbox boolean state cleanly.",
             "solution": "<input type=\"checkbox\" v-model=\"agreed\" />"
+          },
+          {
+            "title": "Two-Way Binding with v-model: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Two-Way Binding with v-model. Here you practice applying Two-Way Binding with v-model reliably in Vue.js, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Vue.js projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Two-Way Binding with v-model) in this module",
+              "Basic familiarity with running or testing Vue.js snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `<input v-model.trim=\"username\" placeholder=\"Username\" />`.",
+              "Inspect the typical pitfall developers hit here: Forgetting .number on numeric inputs (v-model yields strings by default). Fix: Use v-model.trim on text inputs.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "<input v-model.trim=\"username\" placeholder=\"Username\" />",
+            "examples": [
+              {
+                "title": "Applied Two-Way Binding with v-model & Verification in Vue.js",
+                "lang": "Vue.js",
+                "code": "<input v-model.trim=\"username\" placeholder=\"Username\" />\n\n<!-- Applied check from practice: -->\n<input type=\"checkbox\" v-model=\"agreed\" />",
+                "output": "Automatically trims whitespace and updates username.value.",
+                "lineByLine": [
+                  "Demonstrates combining the core Two-Way Binding with v-model pattern with verified practice logic.",
+                  "Avoids pitfall: Forgetting .number on numeric inputs (v-model yields strings by default). Fix: Use v-model.trim on text inputs.",
+                  "Applies best practice cleanly: Use v-model.trim on text inputs."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Two-Way Binding with v-model in day-to-day Vue.js development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Forgetting .number on numeric inputs (v-model yields strings by default). Fix: Use v-model.trim on text inputs.",
+              "Forgetting to re-test Two-Way Binding with v-model behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use v-model.trim on text inputs.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Two-Way Binding with v-model syntax with defensive checks, you make your Vue.js code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Vue.js (Two-Way Binding with v-model), which practice should you follow to avoid common mistakes?",
+            "solution": "<input type=\"checkbox\" v-model=\"agreed\" />"
           }
         ],
         "practicalTask": {
@@ -7141,6 +11416,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Computed Properties & Watchers lets you cache derived state with computed() and react to side effects with watch() in Vue.js. Key rule to remember: Keep computed() pure; use watch() or watchEffect() for side effects.",
             "practice": "Watch count changes cleanly.",
             "solution": "watch(count, (val) => console.log('New:', val));"
+          },
+          {
+            "title": "Computed Properties & Watchers: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Computed Properties & Watchers. Here you practice applying Computed Properties & Watchers reliably in Vue.js, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Vue.js projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Computed Properties & Watchers) in this module",
+              "Basic familiarity with running or testing Vue.js snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `const full = computed(() => `${first.value} ${last.value}`);`.",
+              "Inspect the typical pitfall developers hit here: Mutating external state inside a computed() getter. Fix: Keep computed() pure; use watch() or watchEffect() for side effects.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "const full = computed(() => `${first.value} ${last.value}`);",
+            "examples": [
+              {
+                "title": "Applied Computed Properties & Watchers & Verification in Vue.js",
+                "lang": "Vue.js",
+                "code": "const full = computed(() => `${first.value} ${last.value}`);\n\n<!-- Applied check from practice: -->\nwatch(count, (val) => console.log('New:', val));",
+                "output": "Recomputes only when first or last changes.",
+                "lineByLine": [
+                  "Demonstrates combining the core Computed Properties & Watchers pattern with verified practice logic.",
+                  "Avoids pitfall: Mutating external state inside a computed() getter. Fix: Keep computed() pure; use watch() or watchEffect() for side effects.",
+                  "Applies best practice cleanly: Keep computed() pure; use watch() or watchEffect() for side effects."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Computed Properties & Watchers in day-to-day Vue.js development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Mutating external state inside a computed() getter. Fix: Keep computed() pure; use watch() or watchEffect() for side effects.",
+              "Forgetting to re-test Computed Properties & Watchers behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Keep computed() pure; use watch() or watchEffect() for side effects.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Computed Properties & Watchers syntax with defensive checks, you make your Vue.js code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Vue.js (Computed Properties & Watchers), which practice should you follow to avoid common mistakes?",
+            "solution": "watch(count, (val) => console.log('New:', val));"
           }
         ],
         "practicalTask": {
@@ -7208,6 +11528,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Conditional & List Rendering (v-if, v-for) lets you render dynamic lists with unique :key bindings in Vue.js. Key rule to remember: Wrap v-for inside <template> when filtering conditionally, or use a computed list.",
             "practice": "Render an empty state with v-else.",
+            "solution": "<p v-if=\"list.length\">Items</p><p v-else>Empty</p>"
+          },
+          {
+            "title": "Conditional & List Rendering (v-if, v-for): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Conditional & List Rendering (v-if, v-for). Here you practice applying Conditional & List Rendering (v-if, v-for) reliably in Vue.js, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Vue.js projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Conditional & List Rendering (v-if, v-for)) in this module",
+              "Basic familiarity with running or testing Vue.js snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `<li v-for=\"c in courses\" :key=\"c.id\">{{ c.title }}</li>`.",
+              "Inspect the typical pitfall developers hit here: Using v-if and v-for on the exact same element (v-if runs first in Vue 3!). Fix: Wrap v-for inside <template> when filtering conditionally, or use a computed list.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "<li v-for=\"c in courses\" :key=\"c.id\">{{ c.title }}</li>",
+            "examples": [
+              {
+                "title": "Applied Conditional & List Rendering (v-if, v-for) & Verification in Vue.js",
+                "lang": "Vue.js",
+                "code": "<li v-for=\"c in courses\" :key=\"c.id\">{{ c.title }}</li>\n\n<!-- Applied check from practice: -->\n<p v-if=\"list.length\">Items</p><p v-else>Empty</p>",
+                "output": "Renders each course tracked efficiently by c.id.",
+                "lineByLine": [
+                  "Demonstrates combining the core Conditional & List Rendering (v-if, v-for) pattern with verified practice logic.",
+                  "Avoids pitfall: Using v-if and v-for on the exact same element (v-if runs first in Vue 3!). Fix: Wrap v-for inside <template> when filtering conditionally, or use a computed list.",
+                  "Applies best practice cleanly: Wrap v-for inside <template> when filtering conditionally, or use a computed list."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Conditional & List Rendering (v-if, v-for) in day-to-day Vue.js development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Using v-if and v-for on the exact same element (v-if runs first in Vue 3!). Fix: Wrap v-for inside <template> when filtering conditionally, or use a computed list.",
+              "Forgetting to re-test Conditional & List Rendering (v-if, v-for) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Wrap v-for inside <template> when filtering conditionally, or use a computed list.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Conditional & List Rendering (v-if, v-for) syntax with defensive checks, you make your Vue.js code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Vue.js (Conditional & List Rendering (v-if, v-for)), which practice should you follow to avoid common mistakes?",
             "solution": "<p v-if=\"list.length\">Items</p><p v-else>Empty</p>"
           }
         ],
@@ -7278,6 +11643,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Props & Custom Events (defineProps / defineEmits) lets you pass typed props down and emit events upward cleanly in Vue.js. Key rule to remember: Emit an event to the parent when a child needs data changed.",
             "practice": "Emit 'save' event with payload.",
             "solution": "emit('save', data);"
+          },
+          {
+            "title": "Props & Custom Events (defineProps / defineEmits): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Props & Custom Events (defineProps / defineEmits). Here you practice applying Props & Custom Events (defineProps / defineEmits) reliably in Vue.js, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Vue.js projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Props & Custom Events (defineProps / defineEmits)) in this module",
+              "Basic familiarity with running or testing Vue.js snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `const props = defineProps({ title: String });`.",
+              "Inspect the typical pitfall developers hit here: Mutating props.title directly inside the child. Fix: Emit an event to the parent when a child needs data changed.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "const props = defineProps({ title: String });",
+            "examples": [
+              {
+                "title": "Applied Props & Custom Events (defineProps / defineEmits) & Verification in Vue.js",
+                "lang": "Vue.js",
+                "code": "const props = defineProps({ title: String });\nconst emit = defineEmits(['select']);\n\n<!-- Applied check from practice: -->\nemit('save', data);",
+                "output": "Parent receives @select event when child calls emit('select', id).",
+                "lineByLine": [
+                  "Demonstrates combining the core Props & Custom Events (defineProps / defineEmits) pattern with verified practice logic.",
+                  "Avoids pitfall: Mutating props.title directly inside the child. Fix: Emit an event to the parent when a child needs data changed.",
+                  "Applies best practice cleanly: Emit an event to the parent when a child needs data changed."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Props & Custom Events (defineProps / defineEmits) in day-to-day Vue.js development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Mutating props.title directly inside the child. Fix: Emit an event to the parent when a child needs data changed.",
+              "Forgetting to re-test Props & Custom Events (defineProps / defineEmits) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Emit an event to the parent when a child needs data changed.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Props & Custom Events (defineProps / defineEmits) syntax with defensive checks, you make your Vue.js code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Vue.js (Props & Custom Events (defineProps / defineEmits)), which practice should you follow to avoid common mistakes?",
+            "solution": "emit('save', data);"
           }
         ],
         "practicalTask": {
@@ -7345,6 +11755,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Slots & Reusable Layout Components lets you compose flexible cards and modals with default and named slots in Vue.js. Key rule to remember: Use #header shorthand for named slots.",
             "practice": "Pass content into a named slot 'footer'.",
+            "solution": "<template #footer>Footer text</template>"
+          },
+          {
+            "title": "Slots & Reusable Layout Components: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Slots & Reusable Layout Components. Here you practice applying Slots & Reusable Layout Components reliably in Vue.js, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Vue.js projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Slots & Reusable Layout Components) in this module",
+              "Basic familiarity with running or testing Vue.js snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `<div class=\"card\"><slot name=\"header\" /><slot /></div>`.",
+              "Inspect the typical pitfall developers hit here: Over-complicating wrapper components with 15 string props. Fix: Use #header shorthand for named slots.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "<div class=\"card\"><slot name=\"header\" /><slot /></div>",
+            "examples": [
+              {
+                "title": "Applied Slots & Reusable Layout Components & Verification in Vue.js",
+                "lang": "Vue.js",
+                "code": "<div class=\"card\"><slot name=\"header\" /><slot /></div>\n\n<!-- Applied check from practice: -->\n<template #footer>Footer text</template>",
+                "output": "Renders parent-provided header and body markup cleanly.",
+                "lineByLine": [
+                  "Demonstrates combining the core Slots & Reusable Layout Components pattern with verified practice logic.",
+                  "Avoids pitfall: Over-complicating wrapper components with 15 string props. Fix: Use #header shorthand for named slots.",
+                  "Applies best practice cleanly: Use #header shorthand for named slots."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Slots & Reusable Layout Components in day-to-day Vue.js development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Over-complicating wrapper components with 15 string props. Fix: Use #header shorthand for named slots.",
+              "Forgetting to re-test Slots & Reusable Layout Components behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use #header shorthand for named slots.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Slots & Reusable Layout Components syntax with defensive checks, you make your Vue.js code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Vue.js (Slots & Reusable Layout Components), which practice should you follow to avoid common mistakes?",
             "solution": "<template #footer>Footer text</template>"
           }
         ],
@@ -7414,6 +11869,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Lifecycle Hooks (onMounted, onUnmounted) lets you run setup fetches and cleanup timers safely in Vue.js. Key rule to remember: Register all lifecycle hooks synchronously inside <script setup>.",
             "practice": "Which hook runs right before a component is removed?",
+            "solution": "onUnmounted"
+          },
+          {
+            "title": "Lifecycle Hooks (onMounted, onUnmounted): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Lifecycle Hooks (onMounted, onUnmounted). Here you practice applying Lifecycle Hooks (onMounted, onUnmounted) reliably in Vue.js, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Vue.js projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Lifecycle Hooks (onMounted, onUnmounted)) in this module",
+              "Basic familiarity with running or testing Vue.js snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `onMounted(() => console.log('Mounted!'));`.",
+              "Inspect the typical pitfall developers hit here: Calling onMounted inside an async callback after await. Fix: Register all lifecycle hooks synchronously inside <script setup>.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "onMounted(() => console.log('Mounted!'));",
+            "examples": [
+              {
+                "title": "Applied Lifecycle Hooks (onMounted, onUnmounted) & Verification in Vue.js",
+                "lang": "Vue.js",
+                "code": "onMounted(() => console.log('Mounted!'));\nonUnmounted(() => clearInterval(timer));\n<!-- Key takeaway verified: onUnmounted -->",
+                "output": "Logs once DOM mounts and cleans up interval on leave.",
+                "lineByLine": [
+                  "Demonstrates combining the core Lifecycle Hooks (onMounted, onUnmounted) pattern with verified practice logic.",
+                  "Avoids pitfall: Calling onMounted inside an async callback after await. Fix: Register all lifecycle hooks synchronously inside <script setup>.",
+                  "Applies best practice cleanly: Register all lifecycle hooks synchronously inside <script setup>."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Lifecycle Hooks (onMounted, onUnmounted) in day-to-day Vue.js development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Calling onMounted inside an async callback after await. Fix: Register all lifecycle hooks synchronously inside <script setup>.",
+              "Forgetting to re-test Lifecycle Hooks (onMounted, onUnmounted) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Register all lifecycle hooks synchronously inside <script setup>.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Lifecycle Hooks (onMounted, onUnmounted) syntax with defensive checks, you make your Vue.js code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Vue.js (Lifecycle Hooks (onMounted, onUnmounted)), which practice should you follow to avoid common mistakes?",
             "solution": "onUnmounted"
           }
         ],
@@ -7486,6 +11986,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Composables (use* Reusable Logic) lets you share reactive state and logic cleanly across components in Vue.js. Key rule to remember: Name composables useFeature.js inside src/composables/.",
             "practice": "Create a useOnline() composable signature.",
             "solution": "export function useOnline() { const online = ref(true); return { online }; }"
+          },
+          {
+            "title": "Composables (use* Reusable Logic): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Composables (use* Reusable Logic). Here you practice applying Composables (use* Reusable Logic) reliably in Vue.js, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Vue.js projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Composables (use* Reusable Logic)) in this module",
+              "Basic familiarity with running or testing Vue.js snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `export function useCounter() {`.",
+              "Inspect the typical pitfall developers hit here: Forgetting to return reactive refs from the composable. Fix: Name composables useFeature.js inside src/composables/.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "export function useCounter() {",
+            "examples": [
+              {
+                "title": "Applied Composables (use* Reusable Logic) & Verification in Vue.js",
+                "lang": "Vue.js",
+                "code": "export function useCounter() {\n  const n = ref(0);\n  return { n, inc: () => n.value++ };\n}\n\n<!-- Applied check from practice: -->\nexport function useOnline() { const online = ref(true); return { online }; }",
+                "output": "Any component imports useCounter() with isolated state.",
+                "lineByLine": [
+                  "Demonstrates combining the core Composables (use* Reusable Logic) pattern with verified practice logic.",
+                  "Avoids pitfall: Forgetting to return reactive refs from the composable. Fix: Name composables useFeature.js inside src/composables/.",
+                  "Applies best practice cleanly: Name composables useFeature.js inside src/composables/."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Composables (use* Reusable Logic) in day-to-day Vue.js development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Forgetting to return reactive refs from the composable. Fix: Name composables useFeature.js inside src/composables/.",
+              "Forgetting to re-test Composables (use* Reusable Logic) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Name composables useFeature.js inside src/composables/.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Composables (use* Reusable Logic) syntax with defensive checks, you make your Vue.js code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Vue.js (Composables (use* Reusable Logic)), which practice should you follow to avoid common mistakes?",
+            "solution": "export function useOnline() { const online = ref(true); return { online }; }"
           }
         ],
         "practicalTask": {
@@ -7553,6 +12098,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Vue Router Navigation lets you build multi-page spas with routerlink, routerview, and route params in Vue.js. Key rule to remember: Lazy-load routes with () => import('./views/Course.vue').",
             "practice": "Navigate programmatically with useRouter().",
+            "solution": "const router = useRouter(); router.push('/projects');"
+          },
+          {
+            "title": "Vue Router Navigation: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Vue Router Navigation. Here you practice applying Vue Router Navigation reliably in Vue.js, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Vue.js projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Vue Router Navigation) in this module",
+              "Basic familiarity with running or testing Vue.js snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `<RouterLink to=\"/courses/vue\">Open Vue</RouterLink>`.",
+              "Inspect the typical pitfall developers hit here: Reloading with window.location.href instead of router.push().",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "<RouterLink to=\"/courses/vue\">Open Vue</RouterLink>",
+            "examples": [
+              {
+                "title": "Applied Vue Router Navigation & Verification in Vue.js",
+                "lang": "Vue.js",
+                "code": "<RouterLink to=\"/courses/vue\">Open Vue</RouterLink>\n\n<!-- Applied check from practice: -->\nconst router = useRouter(); router.push('/projects');",
+                "output": "Switches view immediately without reloading the page.",
+                "lineByLine": [
+                  "Demonstrates combining the core Vue Router Navigation pattern with verified practice logic.",
+                  "Avoids pitfall: Reloading with window.location.href instead of router.push().",
+                  "Applies best practice cleanly: Lazy-load routes with () => import('./views/Course.vue')."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Vue Router Navigation in day-to-day Vue.js development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Reloading with window.location.href instead of router.push().",
+              "Forgetting to re-test Vue Router Navigation behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Lazy-load routes with () => import('./views/Course.vue').",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Vue Router Navigation syntax with defensive checks, you make your Vue.js code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Vue.js (Vue Router Navigation), which practice should you follow to avoid common mistakes?",
             "solution": "const router = useRouter(); router.push('/projects');"
           }
         ],
@@ -7625,6 +12215,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "State Management with Pinia lets you manage shared app-wide stores cleanly using pinia in Vue.js. Key rule to remember: Keep local state local; use Pinia for auth, cart, or shared progress.",
             "practice": "Define a getter inside a setup Pinia store.",
             "solution": "const count = computed(() => items.value.length);"
+          },
+          {
+            "title": "State Management with Pinia: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind State Management with Pinia. Here you practice applying State Management with Pinia reliably in Vue.js, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Vue.js projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (State Management with Pinia) in this module",
+              "Basic familiarity with running or testing Vue.js snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `export const useCart = defineStore('cart', () => {`.",
+              "Inspect the typical pitfall developers hit here: Putting single-component UI toggles into a global Pinia store. Fix: Keep local state local; use Pinia for auth, cart, or shared progress.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "export const useCart = defineStore('cart', () => {",
+            "examples": [
+              {
+                "title": "Applied State Management with Pinia & Verification in Vue.js",
+                "lang": "Vue.js",
+                "code": "export const useCart = defineStore('cart', () => {\n  const items = ref([]);\n  return { items };\n});\n\n<!-- Applied check from practice: -->\nconst count = computed(() => items.value.length);",
+                "output": "Shares reactive items store across unrelated pages with DevTools support.",
+                "lineByLine": [
+                  "Demonstrates combining the core State Management with Pinia pattern with verified practice logic.",
+                  "Avoids pitfall: Putting single-component UI toggles into a global Pinia store. Fix: Keep local state local; use Pinia for auth, cart, or shared progress.",
+                  "Applies best practice cleanly: Keep local state local; use Pinia for auth, cart, or shared progress."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying State Management with Pinia in day-to-day Vue.js development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Putting single-component UI toggles into a global Pinia store. Fix: Keep local state local; use Pinia for auth, cart, or shared progress.",
+              "Forgetting to re-test State Management with Pinia behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Keep local state local; use Pinia for auth, cart, or shared progress.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean State Management with Pinia syntax with defensive checks, you make your Vue.js code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Vue.js (State Management with Pinia), which practice should you follow to avoid common mistakes?",
+            "solution": "const count = computed(() => items.value.length);"
           }
         ],
         "practicalTask": {
@@ -7694,6 +12329,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Fetching Data & Error/Loading States lets you handle async api calls gracefully with loading and error refs in Vue.js. Key rule to remember: Wrap reusable fetch logic in a useFetch composable.",
             "practice": "Check HTTP status before parsing JSON.",
             "solution": "if (!res.ok) throw new Error(res.statusText);"
+          },
+          {
+            "title": "Fetching Data & Error/Loading States: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Fetching Data & Error/Loading States. Here you practice applying Fetching Data & Error/Loading States reliably in Vue.js, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Vue.js projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Fetching Data & Error/Loading States) in this module",
+              "Basic familiarity with running or testing Vue.js snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `const loading = ref(true);`.",
+              "Inspect the typical pitfall developers hit here: Ignoring !res.ok on fetch() responses. Fix: Wrap reusable fetch logic in a useFetch composable.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "const loading = ref(true);",
+            "examples": [
+              {
+                "title": "Applied Fetching Data & Error/Loading States & Verification in Vue.js",
+                "lang": "Vue.js",
+                "code": "const loading = ref(true);\ntry { data.value = await fetch('/api').then(r => r.json()); } finally { loading.value = false; }\n\n<!-- Applied check from practice: -->\nif (!res.ok) throw new Error(res.statusText);",
+                "output": "Guarantees loading spinner stops even if the request fails.",
+                "lineByLine": [
+                  "Demonstrates combining the core Fetching Data & Error/Loading States pattern with verified practice logic.",
+                  "Avoids pitfall: Ignoring !res.ok on fetch() responses. Fix: Wrap reusable fetch logic in a useFetch composable.",
+                  "Applies best practice cleanly: Wrap reusable fetch logic in a useFetch composable."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Fetching Data & Error/Loading States in day-to-day Vue.js development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Ignoring !res.ok on fetch() responses. Fix: Wrap reusable fetch logic in a useFetch composable.",
+              "Forgetting to re-test Fetching Data & Error/Loading States behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Wrap reusable fetch logic in a useFetch composable.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Fetching Data & Error/Loading States syntax with defensive checks, you make your Vue.js code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Vue.js (Fetching Data & Error/Loading States), which practice should you follow to avoid common mistakes?",
+            "solution": "if (!res.ok) throw new Error(res.statusText);"
           }
         ],
         "practicalTask": {
@@ -7761,6 +12441,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Transitions & Dynamic Classes lets you animate enter/leave elements smoothly with <transition> and :class in Vue.js. Key rule to remember: Pair <Transition name=\"fade\"> with .fade-enter-active CSS.",
             "practice": "Bind conditional 'error' class when hasError is true.",
+            "solution": ":class=\"{ error: hasError }\""
+          },
+          {
+            "title": "Transitions & Dynamic Classes: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Transitions & Dynamic Classes. Here you practice applying Transitions & Dynamic Classes reliably in Vue.js, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Vue.js projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Transitions & Dynamic Classes) in this module",
+              "Basic familiarity with running or testing Vue.js snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `<div :class=\"{ active: isOpen }\">Panel</div>`.",
+              "Inspect the typical pitfall developers hit here: Hardcoding string concatenation for conditional classes. Fix: Pair <Transition name=\"fade\"> with .fade-enter-active CSS.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "<div :class=\"{ active: isOpen }\">Panel</div>",
+            "examples": [
+              {
+                "title": "Applied Transitions & Dynamic Classes & Verification in Vue.js",
+                "lang": "Vue.js",
+                "code": "<div :class=\"{ active: isOpen }\">Panel</div>\n\n<!-- Applied check from practice: -->\n:class=\"{ error: hasError }\"",
+                "output": "Toggles .active class reactively whenever isOpen flips.",
+                "lineByLine": [
+                  "Demonstrates combining the core Transitions & Dynamic Classes pattern with verified practice logic.",
+                  "Avoids pitfall: Hardcoding string concatenation for conditional classes. Fix: Pair <Transition name=\"fade\"> with .fade-enter-active CSS.",
+                  "Applies best practice cleanly: Pair <Transition name=\"fade\"> with .fade-enter-active CSS."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Transitions & Dynamic Classes in day-to-day Vue.js development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Hardcoding string concatenation for conditional classes. Fix: Pair <Transition name=\"fade\"> with .fade-enter-active CSS.",
+              "Forgetting to re-test Transitions & Dynamic Classes behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Pair <Transition name=\"fade\"> with .fade-enter-active CSS.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Transitions & Dynamic Classes syntax with defensive checks, you make your Vue.js code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Vue.js (Transitions & Dynamic Classes), which practice should you follow to avoid common mistakes?",
             "solution": ":class=\"{ error: hasError }\""
           }
         ],
@@ -7830,6 +12555,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Testing & Production Build (Vite) lets you test components with vitest and bundle with vite build in Vue.js. Key rule to remember: Verify dist/ locally with npm run preview.",
             "practice": "Command to preview built Vite production bundle?",
+            "solution": "npm run preview"
+          },
+          {
+            "title": "Testing & Production Build (Vite): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Testing & Production Build (Vite). Here you practice applying Testing & Production Build (Vite) reliably in Vue.js, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Vue.js projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Testing & Production Build (Vite)) in this module",
+              "Basic familiarity with running or testing Vue.js snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `// npm run build -> outputs optimized dist/ folder`.",
+              "Inspect the typical pitfall developers hit here: Shipping unbuilt src/ files directly. Fix: Verify dist/ locally with npm run preview.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "// npm run build -> outputs optimized dist/ folder",
+            "examples": [
+              {
+                "title": "Applied Testing & Production Build (Vite) & Verification in Vue.js",
+                "lang": "Vue.js",
+                "code": "// npm run build -> outputs optimized dist/ folder\nconsole.log('Ready for static deploy');\n<!-- Key takeaway verified: npm run preview -->",
+                "output": "Produces minified tree-shaken CSS/JS assets.",
+                "lineByLine": [
+                  "Demonstrates combining the core Testing & Production Build (Vite) pattern with verified practice logic.",
+                  "Avoids pitfall: Shipping unbuilt src/ files directly. Fix: Verify dist/ locally with npm run preview.",
+                  "Applies best practice cleanly: Verify dist/ locally with npm run preview."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Testing & Production Build (Vite) in day-to-day Vue.js development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Shipping unbuilt src/ files directly. Fix: Verify dist/ locally with npm run preview.",
+              "Forgetting to re-test Testing & Production Build (Vite) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Verify dist/ locally with npm run preview.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Testing & Production Build (Vite) syntax with defensive checks, you make your Vue.js code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Vue.js (Testing & Production Build (Vite)), which practice should you follow to avoid common mistakes?",
             "solution": "npm run preview"
           }
         ],
@@ -7946,6 +12716,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Tailwind utilities compose responsive, dark-mode-ready UIs without leaving your markup.",
             "practice": "Write Tailwind classes for a centered button with sky-600 background, white bold text, and rounded-lg corners.",
             "solution": "class=\"rounded-lg bg-sky-600 px-5 py-2.5 font-semibold text-white hover:bg-sky-700\""
+          },
+          {
+            "title": "Utility-First Styling & Responsive Prefixes: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Spacing, Flex/Grid & Responsive Prefixes. Here you practice applying Utility-First Styling & Responsive Prefixes reliably in Tailwind CSS, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Tailwind CSS projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Spacing, Flex/Grid & Responsive Prefixes) in this module",
+              "Basic familiarity with running or testing Tailwind CSS snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `<div class=\"grid grid-cols-1 md:grid-cols-3 gap-6 p-6\">...</div>`.",
+              "Inspect the typical pitfall developers hit here: Building dynamic class strings like `bg-${color}-500` which Tailwind's purge scanner cannot detect. Fix: Always write complete class names statically so Tailwind includes them in the final CSS build.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "<div class=\"grid grid-cols-1 md:grid-cols-3 gap-6 p-6\">...</div>",
+            "examples": [
+              {
+                "title": "Applied Utility-First Styling & Responsive Prefixes & Verification in Tailwind CSS",
+                "lang": "Tailwind CSS",
+                "code": "<article class=\"rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:border-sky-500 dark:border-slate-800 dark:bg-slate-900\">\n  <span class=\"inline-block rounded-full bg-sky-100 px-3 py-1 text-xs font-semibold text-sky-700\">Beginner</span>\n  <h3 class=\"mt-3 text-lg font-bold text-slate-900 dark:text-white\">Tailwind CSS</h3>\n  <p class=\"mt-2 text-sm text-slate-600 dark:text-slate-300\">Style modern responsive interfaces fast.</p>\n</article>\n\n/* Applied check from practice: */\nclass=\"rounded-lg bg-sky-600 px-5 py-2.5 font-semibold text-white hover:bg-sky-700\"",
+                "output": "Renders a polished card with smooth hover lift and automatic dark-mode palette.",
+                "lineByLine": [
+                  "Demonstrates combining the core Spacing, Flex/Grid & Responsive Prefixes pattern with verified practice logic.",
+                  "Avoids pitfall: Building dynamic class strings like `bg-${color}-500` which Tailwind's purge scanner cannot detect. Fix: Always write complete class names statically so Tailwind includes them in the final CSS build.",
+                  "Applies best practice cleanly: Always write complete class names statically so Tailwind includes them in the final CSS build."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Spacing, Flex/Grid & Responsive Prefixes in day-to-day Tailwind CSS development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Building dynamic class strings like `bg-${color}-500` which Tailwind's purge scanner cannot detect. Fix: Always write complete class names statically so Tailwind includes them in the final CSS build.",
+              "Forgetting to re-test Utility-First Styling & Responsive Prefixes behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Always write complete class names statically so Tailwind includes them in the final CSS build.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Utility-First Styling & Responsive Prefixes syntax with defensive checks, you make your Tailwind CSS code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Tailwind CSS (Utility-First Styling & Responsive Prefixes), which practice should you follow to avoid common mistakes?",
+            "solution": "class=\"rounded-lg bg-sky-600 px-5 py-2.5 font-semibold text-white hover:bg-sky-700\""
           }
         ],
         "practicalTask": {
@@ -8013,6 +12828,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Setup, JIT Engine & Mental Model lets you understand how tailwind scans files and emits only the css classes you actually use in Tailwind CSS. Key rule to remember: Always map variants to complete static class strings.",
             "practice": "Why must class names never be concatenated dynamically?",
+            "solution": "Tailwind scans source text statically to detect used classes."
+          },
+          {
+            "title": "Setup, JIT Engine & Mental Model: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Setup, JIT Engine & Mental Model. Here you practice applying Setup, JIT Engine & Mental Model reliably in Tailwind CSS, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Tailwind CSS projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Setup, JIT Engine & Mental Model) in this module",
+              "Basic familiarity with running or testing Tailwind CSS snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `<div class=\"p-6 bg-white rounded-xl shadow\">Ready</div>`.",
+              "Inspect the typical pitfall developers hit here: Writing dynamic template strings like `text-${color}-500` (purged at build!). Fix: Always map variants to complete static class strings.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "<div class=\"p-6 bg-white rounded-xl shadow\">Ready</div>",
+            "examples": [
+              {
+                "title": "Applied Setup, JIT Engine & Mental Model & Verification in Tailwind CSS",
+                "lang": "Tailwind CSS",
+                "code": "<div class=\"p-6 bg-white rounded-xl shadow\">Ready</div>\n/* Key takeaway verified: Tailwind scans source text statically to detect used classes. */",
+                "output": "Generates tiny CSS containing only p-6, bg-white, rounded-xl, shadow.",
+                "lineByLine": [
+                  "Demonstrates combining the core Setup, JIT Engine & Mental Model pattern with verified practice logic.",
+                  "Avoids pitfall: Writing dynamic template strings like `text-${color}-500` (purged at build!). Fix: Always map variants to complete static class strings.",
+                  "Applies best practice cleanly: Always map variants to complete static class strings."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Setup, JIT Engine & Mental Model in day-to-day Tailwind CSS development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Writing dynamic template strings like `text-${color}-500` (purged at build!). Fix: Always map variants to complete static class strings.",
+              "Forgetting to re-test Setup, JIT Engine & Mental Model behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Always map variants to complete static class strings.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Setup, JIT Engine & Mental Model syntax with defensive checks, you make your Tailwind CSS code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Tailwind CSS (Setup, JIT Engine & Mental Model), which practice should you follow to avoid common mistakes?",
             "solution": "Tailwind scans source text statically to detect used classes."
           }
         ],
@@ -8082,6 +12942,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Spacing Scale: Padding, Margin & Gap lets you use consistent rem spacing utilities (p-4, px-6, mt-4, space-y-4) in Tailwind CSS. Key rule to remember: Prefer gap-* on flex/grid containers over margin on children.",
             "practice": "Add horizontal padding 1.5rem and vertical 0.75rem.",
             "solution": "class=\"px-6 py-3\""
+          },
+          {
+            "title": "Spacing Scale: Padding, Margin & Gap: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Spacing Scale: Padding, Margin & Gap. Here you practice applying Spacing Scale: Padding, Margin & Gap reliably in Tailwind CSS, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Tailwind CSS projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Spacing Scale: Padding, Margin & Gap) in this module",
+              "Basic familiarity with running or testing Tailwind CSS snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `<div class=\"p-6 space-y-3\"><h2>Title</h2><p>Body</p></div>`.",
+              "Inspect the typical pitfall developers hit here: Mixing arbitrary p-[13px] everywhere instead of standard scale.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "<div class=\"p-6 space-y-3\"><h2>Title</h2><p>Body</p></div>",
+            "examples": [
+              {
+                "title": "Applied Spacing Scale: Padding, Margin & Gap & Verification in Tailwind CSS",
+                "lang": "Tailwind CSS",
+                "code": "<div class=\"p-6 space-y-3\"><h2>Title</h2><p>Body</p></div>\n\n/* Applied check from practice: */\nclass=\"px-6 py-3\"",
+                "output": "Adds 1.5rem padding and 0.75rem vertical gap between children.",
+                "lineByLine": [
+                  "Demonstrates combining the core Spacing Scale: Padding, Margin & Gap pattern with verified practice logic.",
+                  "Avoids pitfall: Mixing arbitrary p-[13px] everywhere instead of standard scale.",
+                  "Applies best practice cleanly: Prefer gap-* on flex/grid containers over margin on children."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Spacing Scale: Padding, Margin & Gap in day-to-day Tailwind CSS development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Mixing arbitrary p-[13px] everywhere instead of standard scale.",
+              "Forgetting to re-test Spacing Scale: Padding, Margin & Gap behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Prefer gap-* on flex/grid containers over margin on children.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Spacing Scale: Padding, Margin & Gap syntax with defensive checks, you make your Tailwind CSS code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Tailwind CSS (Spacing Scale: Padding, Margin & Gap), which practice should you follow to avoid common mistakes?",
+            "solution": "class=\"px-6 py-3\""
           }
         ],
         "practicalTask": {
@@ -8149,6 +13054,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Typography & Text Utilities lets you style font size, weight, tracking, leading, and truncation cleanly in Tailwind CSS. Key rule to remember: Use max-w-prose for comfortable 65ch paragraph widths.",
             "practice": "Truncate overflowing single-line text with ellipsis.",
+            "solution": "class=\"truncate\""
+          },
+          {
+            "title": "Typography & Text Utilities: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Typography & Text Utilities. Here you practice applying Typography & Text Utilities reliably in Tailwind CSS, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Tailwind CSS projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Typography & Text Utilities) in this module",
+              "Basic familiarity with running or testing Tailwind CSS snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `<h1 class=\"text-3xl font-extrabold tracking-tight text-slate-900\">Techspace</h1>`.",
+              "Inspect the typical pitfall developers hit here: Overusing text-xs for readable body copy. Fix: Use max-w-prose for comfortable 65ch paragraph widths.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "<h1 class=\"text-3xl font-extrabold tracking-tight text-slate-900\">Techspace</h1>",
+            "examples": [
+              {
+                "title": "Applied Typography & Text Utilities & Verification in Tailwind CSS",
+                "lang": "Tailwind CSS",
+                "code": "<h1 class=\"text-3xl font-extrabold tracking-tight text-slate-900\">Techspace</h1>\n\n/* Applied check from practice: */\nclass=\"truncate\"",
+                "output": "Bold, crisp tight-tracked headline.",
+                "lineByLine": [
+                  "Demonstrates combining the core Typography & Text Utilities pattern with verified practice logic.",
+                  "Avoids pitfall: Overusing text-xs for readable body copy. Fix: Use max-w-prose for comfortable 65ch paragraph widths.",
+                  "Applies best practice cleanly: Use max-w-prose for comfortable 65ch paragraph widths."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Typography & Text Utilities in day-to-day Tailwind CSS development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Overusing text-xs for readable body copy. Fix: Use max-w-prose for comfortable 65ch paragraph widths.",
+              "Forgetting to re-test Typography & Text Utilities behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use max-w-prose for comfortable 65ch paragraph widths.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Typography & Text Utilities syntax with defensive checks, you make your Tailwind CSS code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Tailwind CSS (Typography & Text Utilities), which practice should you follow to avoid common mistakes?",
             "solution": "class=\"truncate\""
           }
         ],
@@ -8218,6 +13168,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Colors, Opacity & Gradients lets you apply semantic palette shades (50–950), slash opacity, and bg-gradient-to-r in Tailwind CSS. Key rule to remember: Use /opacity modifier (bg-black/50) instead of separate opacity-50 (which fades child text too!).",
             "practice": "Create a soft 10% sky-blue badge background.",
             "solution": "class=\"bg-sky-500/10 text-sky-600\""
+          },
+          {
+            "title": "Colors, Opacity & Gradients: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Colors, Opacity & Gradients. Here you practice applying Colors, Opacity & Gradients reliably in Tailwind CSS, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Tailwind CSS projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Colors, Opacity & Gradients) in this module",
+              "Basic familiarity with running or testing Tailwind CSS snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `<div class=\"bg-gradient-to-r from-sky-500 to-indigo-600 text-white p-4\">Banner</div>`.",
+              "Inspect the typical pitfall developers hit here: Low-contrast text-slate-400 on white backgrounds. Fix: Use /opacity modifier (bg-black/50) instead of separate opacity-50 (which fades child text too!).",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "<div class=\"bg-gradient-to-r from-sky-500 to-indigo-600 text-white p-4\">Banner</div>",
+            "examples": [
+              {
+                "title": "Applied Colors, Opacity & Gradients & Verification in Tailwind CSS",
+                "lang": "Tailwind CSS",
+                "code": "<div class=\"bg-gradient-to-r from-sky-500 to-indigo-600 text-white p-4\">Banner</div>\n\n/* Applied check from practice: */\nclass=\"bg-sky-500/10 text-sky-600\"",
+                "output": "Horizontal sky-to-indigo gradient banner with white text.",
+                "lineByLine": [
+                  "Demonstrates combining the core Colors, Opacity & Gradients pattern with verified practice logic.",
+                  "Avoids pitfall: Low-contrast text-slate-400 on white backgrounds. Fix: Use /opacity modifier (bg-black/50) instead of separate opacity-50 (which fades child text too!).",
+                  "Applies best practice cleanly: Use /opacity modifier (bg-black/50) instead of separate opacity-50 (which fades child text too!)."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Colors, Opacity & Gradients in day-to-day Tailwind CSS development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Low-contrast text-slate-400 on white backgrounds. Fix: Use /opacity modifier (bg-black/50) instead of separate opacity-50 (which fades child text too!).",
+              "Forgetting to re-test Colors, Opacity & Gradients behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use /opacity modifier (bg-black/50) instead of separate opacity-50 (which fades child text too!).",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Colors, Opacity & Gradients syntax with defensive checks, you make your Tailwind CSS code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Tailwind CSS (Colors, Opacity & Gradients), which practice should you follow to avoid common mistakes?",
+            "solution": "class=\"bg-sky-500/10 text-sky-600\""
           }
         ],
         "practicalTask": {
@@ -8285,6 +13280,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Flexbox Alignment & Navbars lets you build navbars, centered hero actions, and toolbars with flex in Tailwind CSS. Key rule to remember: Combine flex-1 and min-w-0 when text needs truncation inside flex.",
             "practice": "Center an item both horizontally and vertically.",
+            "solution": "class=\"flex items-center justify-center\""
+          },
+          {
+            "title": "Flexbox Alignment & Navbars: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Flexbox Alignment & Navbars. Here you practice applying Flexbox Alignment & Navbars reliably in Tailwind CSS, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Tailwind CSS projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Flexbox Alignment & Navbars) in this module",
+              "Basic familiarity with running or testing Tailwind CSS snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `<nav class=\"flex items-center justify-between gap-4 px-6 py-4\">Logo + Links</nav>`.",
+              "Inspect the typical pitfall developers hit here: Using flex without gap, forcing manual mr-4 classes. Fix: Combine flex-1 and min-w-0 when text needs truncation inside flex.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "<nav class=\"flex items-center justify-between gap-4 px-6 py-4\">Logo + Links</nav>",
+            "examples": [
+              {
+                "title": "Applied Flexbox Alignment & Navbars & Verification in Tailwind CSS",
+                "lang": "Tailwind CSS",
+                "code": "<nav class=\"flex items-center justify-between gap-4 px-6 py-4\">Logo + Links</nav>\n\n/* Applied check from practice: */\nclass=\"flex items-center justify-center\"",
+                "output": "Aligns logo and links on opposite sides vertically centered.",
+                "lineByLine": [
+                  "Demonstrates combining the core Flexbox Alignment & Navbars pattern with verified practice logic.",
+                  "Avoids pitfall: Using flex without gap, forcing manual mr-4 classes. Fix: Combine flex-1 and min-w-0 when text needs truncation inside flex.",
+                  "Applies best practice cleanly: Combine flex-1 and min-w-0 when text needs truncation inside flex."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Flexbox Alignment & Navbars in day-to-day Tailwind CSS development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Using flex without gap, forcing manual mr-4 classes. Fix: Combine flex-1 and min-w-0 when text needs truncation inside flex.",
+              "Forgetting to re-test Flexbox Alignment & Navbars behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Combine flex-1 and min-w-0 when text needs truncation inside flex.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Flexbox Alignment & Navbars syntax with defensive checks, you make your Tailwind CSS code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Tailwind CSS (Flexbox Alignment & Navbars), which practice should you follow to avoid common mistakes?",
             "solution": "class=\"flex items-center justify-center\""
           }
         ],
@@ -8354,6 +13394,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "CSS Grid & Auto-Responsive Cards lets you lay out 1-to-4 column responsive grids cleanly in Tailwind CSS. Key rule to remember: Use col-span-2 for featured wide dashboard cards.",
             "practice": "Make a card span 2 columns on md screens.",
             "solution": "class=\"md:col-span-2\""
+          },
+          {
+            "title": "CSS Grid & Auto-Responsive Cards: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind CSS Grid & Auto-Responsive Cards. Here you practice applying CSS Grid & Auto-Responsive Cards reliably in Tailwind CSS, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Tailwind CSS projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (CSS Grid & Auto-Responsive Cards) in this module",
+              "Basic familiarity with running or testing Tailwind CSS snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `<div class=\"grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6\">...</div>`.",
+              "Inspect the typical pitfall developers hit here: Forgetting grid-cols-1 before md:grid-cols-3. Fix: Use col-span-2 for featured wide dashboard cards.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "<div class=\"grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6\">...</div>",
+            "examples": [
+              {
+                "title": "Applied CSS Grid & Auto-Responsive Cards & Verification in Tailwind CSS",
+                "lang": "Tailwind CSS",
+                "code": "<div class=\"grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6\">...</div>\n\n/* Applied check from practice: */\nclass=\"md:col-span-2\"",
+                "output": "1 column on phones, 2 on tablets, 4 on desktops.",
+                "lineByLine": [
+                  "Demonstrates combining the core CSS Grid & Auto-Responsive Cards pattern with verified practice logic.",
+                  "Avoids pitfall: Forgetting grid-cols-1 before md:grid-cols-3. Fix: Use col-span-2 for featured wide dashboard cards.",
+                  "Applies best practice cleanly: Use col-span-2 for featured wide dashboard cards."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying CSS Grid & Auto-Responsive Cards in day-to-day Tailwind CSS development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Forgetting grid-cols-1 before md:grid-cols-3. Fix: Use col-span-2 for featured wide dashboard cards.",
+              "Forgetting to re-test CSS Grid & Auto-Responsive Cards behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use col-span-2 for featured wide dashboard cards.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean CSS Grid & Auto-Responsive Cards syntax with defensive checks, you make your Tailwind CSS code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Tailwind CSS (CSS Grid & Auto-Responsive Cards), which practice should you follow to avoid common mistakes?",
+            "solution": "class=\"md:col-span-2\""
           }
         ],
         "practicalTask": {
@@ -8421,6 +13506,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Borders, Rings & Shadows lets you polish cards and focus states with border, rounded-*, ring-*, and shadow-* in Tailwind CSS. Key rule to remember: Use divide-y divide-slate-200 for clean stacked lists.",
             "practice": "Add subtle dividers between vertical list items.",
+            "solution": "class=\"divide-y divide-slate-200\""
+          },
+          {
+            "title": "Borders, Rings & Shadows: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Borders, Rings & Shadows. Here you practice applying Borders, Rings & Shadows reliably in Tailwind CSS, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Tailwind CSS projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Borders, Rings & Shadows) in this module",
+              "Basic familiarity with running or testing Tailwind CSS snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `<button class=\"rounded-lg border border-slate-200 shadow-sm focus:ring-2 focus:ring-sky-500\">Save</button>`.",
+              "Inspect the typical pitfall developers hit here: Using outline-none without focus:ring-*. Fix: Use divide-y divide-slate-200 for clean stacked lists.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "<button class=\"rounded-lg border border-slate-200 shadow-sm focus:ring-2 focus:ring-sky-500\">Save</button>",
+            "examples": [
+              {
+                "title": "Applied Borders, Rings & Shadows & Verification in Tailwind CSS",
+                "lang": "Tailwind CSS",
+                "code": "<button class=\"rounded-lg border border-slate-200 shadow-sm focus:ring-2 focus:ring-sky-500\">Save</button>\n\n/* Applied check from practice: */\nclass=\"divide-y divide-slate-200\"",
+                "output": "Crisp card button with accessible blue focus ring.",
+                "lineByLine": [
+                  "Demonstrates combining the core Borders, Rings & Shadows pattern with verified practice logic.",
+                  "Avoids pitfall: Using outline-none without focus:ring-*. Fix: Use divide-y divide-slate-200 for clean stacked lists.",
+                  "Applies best practice cleanly: Use divide-y divide-slate-200 for clean stacked lists."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Borders, Rings & Shadows in day-to-day Tailwind CSS development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Using outline-none without focus:ring-*. Fix: Use divide-y divide-slate-200 for clean stacked lists.",
+              "Forgetting to re-test Borders, Rings & Shadows behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use divide-y divide-slate-200 for clean stacked lists.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Borders, Rings & Shadows syntax with defensive checks, you make your Tailwind CSS code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Tailwind CSS (Borders, Rings & Shadows), which practice should you follow to avoid common mistakes?",
             "solution": "class=\"divide-y divide-slate-200\""
           }
         ],
@@ -8490,6 +13620,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Hover, Focus & Group-Hover States lets you animate parent-child interactions cleanly using group and group-hover: in Tailwind CSS. Key rule to remember: Add transition duration-200 for smooth state shifts.",
             "practice": "Highlight an input sibling hint using peer.",
             "solution": "<input class=\"peer\" /><span class=\"peer-focus:text-sky-600\">Hint</span>"
+          },
+          {
+            "title": "Hover, Focus & Group-Hover States: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Hover, Focus & Group-Hover States. Here you practice applying Hover, Focus & Group-Hover States reliably in Tailwind CSS, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Tailwind CSS projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Hover, Focus & Group-Hover States) in this module",
+              "Basic familiarity with running or testing Tailwind CSS snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `<a class=\"group block p-4\"><h3 class=\"group-hover:text-sky-600\">Course</h3></a>`.",
+              "Inspect the typical pitfall developers hit here: Writing custom CSS rules just to color a child icon on card hover. Fix: Add transition duration-200 for smooth state shifts.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "<a class=\"group block p-4\"><h3 class=\"group-hover:text-sky-600\">Course</h3></a>",
+            "examples": [
+              {
+                "title": "Applied Hover, Focus & Group-Hover States & Verification in Tailwind CSS",
+                "lang": "Tailwind CSS",
+                "code": "<a class=\"group block p-4\"><h3 class=\"group-hover:text-sky-600\">Course</h3></a>\n\n/* Applied check from practice: */\n<input class=\"peer\" /><span class=\"peer-focus:text-sky-600\">Hint</span>",
+                "output": "Hovering anywhere on the card highlights the heading.",
+                "lineByLine": [
+                  "Demonstrates combining the core Hover, Focus & Group-Hover States pattern with verified practice logic.",
+                  "Avoids pitfall: Writing custom CSS rules just to color a child icon on card hover. Fix: Add transition duration-200 for smooth state shifts.",
+                  "Applies best practice cleanly: Add transition duration-200 for smooth state shifts."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Hover, Focus & Group-Hover States in day-to-day Tailwind CSS development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Writing custom CSS rules just to color a child icon on card hover. Fix: Add transition duration-200 for smooth state shifts.",
+              "Forgetting to re-test Hover, Focus & Group-Hover States behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Add transition duration-200 for smooth state shifts.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Hover, Focus & Group-Hover States syntax with defensive checks, you make your Tailwind CSS code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Tailwind CSS (Hover, Focus & Group-Hover States), which practice should you follow to avoid common mistakes?",
+            "solution": "<input class=\"peer\" /><span class=\"peer-focus:text-sky-600\">Hint</span>"
           }
         ],
         "practicalTask": {
@@ -8557,6 +13732,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Mobile-First Responsive Breakpoints lets you target sm (640px), md (768px), lg (1024px), and xl (1280px) in Tailwind CSS. Key rule to remember: Design mobile layout first, then layer md: and lg:.",
             "practice": "Hide an element on mobile and show at lg (1024px+).",
+            "solution": "class=\"hidden lg:block\""
+          },
+          {
+            "title": "Mobile-First Responsive Breakpoints: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Mobile-First Responsive Breakpoints. Here you practice applying Mobile-First Responsive Breakpoints reliably in Tailwind CSS, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Tailwind CSS projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Mobile-First Responsive Breakpoints) in this module",
+              "Basic familiarity with running or testing Tailwind CSS snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `<div class=\"flex flex-col md:flex-row gap-4\">...</div>`.",
+              "Inspect the typical pitfall developers hit here: Writing sm:block thinking sm means 'small phones only' (it means >=640px!). Fix: Design mobile layout first, then layer md: and lg:.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "<div class=\"flex flex-col md:flex-row gap-4\">...</div>",
+            "examples": [
+              {
+                "title": "Applied Mobile-First Responsive Breakpoints & Verification in Tailwind CSS",
+                "lang": "Tailwind CSS",
+                "code": "<div class=\"flex flex-col md:flex-row gap-4\">...</div>\n\n/* Applied check from practice: */\nclass=\"hidden lg:block\"",
+                "output": "Stacks vertically on mobile, switches side-by-side at 768px+.",
+                "lineByLine": [
+                  "Demonstrates combining the core Mobile-First Responsive Breakpoints pattern with verified practice logic.",
+                  "Avoids pitfall: Writing sm:block thinking sm means 'small phones only' (it means >=640px!). Fix: Design mobile layout first, then layer md: and lg:.",
+                  "Applies best practice cleanly: Design mobile layout first, then layer md: and lg:."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Mobile-First Responsive Breakpoints in day-to-day Tailwind CSS development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Writing sm:block thinking sm means 'small phones only' (it means >=640px!). Fix: Design mobile layout first, then layer md: and lg:.",
+              "Forgetting to re-test Mobile-First Responsive Breakpoints behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Design mobile layout first, then layer md: and lg:.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Mobile-First Responsive Breakpoints syntax with defensive checks, you make your Tailwind CSS code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Tailwind CSS (Mobile-First Responsive Breakpoints), which practice should you follow to avoid common mistakes?",
             "solution": "class=\"hidden lg:block\""
           }
         ],
@@ -8626,6 +13846,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Dark Mode Variants (dark:) lets you support seamless dark themes with dark: utilities in Tailwind CSS. Key rule to remember: Configure darkMode: 'class' (or @custom-variant dark) for manual toggles.",
             "practice": "Make a badge dark-mode aware.",
             "solution": "class=\"bg-sky-100 text-sky-800 dark:bg-sky-900/40 dark:text-sky-300\""
+          },
+          {
+            "title": "Dark Mode Variants (dark:): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Dark Mode Variants (dark:). Here you practice applying Dark Mode Variants (dark:) reliably in Tailwind CSS, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Tailwind CSS projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Dark Mode Variants (dark:)) in this module",
+              "Basic familiarity with running or testing Tailwind CSS snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `<div class=\"bg-white text-slate-900 dark:bg-slate-900 dark:text-slate-100 p-6\">Card</div>`.",
+              "Inspect the typical pitfall developers hit here: Changing background to dark without updating text and border colors. Fix: Configure darkMode: 'class' (or @custom-variant dark) for manual toggles.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "<div class=\"bg-white text-slate-900 dark:bg-slate-900 dark:text-slate-100 p-6\">Card</div>",
+            "examples": [
+              {
+                "title": "Applied Dark Mode Variants (dark:) & Verification in Tailwind CSS",
+                "lang": "Tailwind CSS",
+                "code": "<div class=\"bg-white text-slate-900 dark:bg-slate-900 dark:text-slate-100 p-6\">Card</div>\n\n/* Applied check from practice: */\nclass=\"bg-sky-100 text-sky-800 dark:bg-sky-900/40 dark:text-sky-300\"",
+                "output": "Automatically switches surface and text colors in dark mode.",
+                "lineByLine": [
+                  "Demonstrates combining the core Dark Mode Variants (dark:) pattern with verified practice logic.",
+                  "Avoids pitfall: Changing background to dark without updating text and border colors. Fix: Configure darkMode: 'class' (or @custom-variant dark) for manual toggles.",
+                  "Applies best practice cleanly: Configure darkMode: 'class' (or @custom-variant dark) for manual toggles."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Dark Mode Variants (dark:) in day-to-day Tailwind CSS development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Changing background to dark without updating text and border colors. Fix: Configure darkMode: 'class' (or @custom-variant dark) for manual toggles.",
+              "Forgetting to re-test Dark Mode Variants (dark:) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Configure darkMode: 'class' (or @custom-variant dark) for manual toggles.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Dark Mode Variants (dark:) syntax with defensive checks, you make your Tailwind CSS code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Tailwind CSS (Dark Mode Variants (dark:)), which practice should you follow to avoid common mistakes?",
+            "solution": "class=\"bg-sky-100 text-sky-800 dark:bg-sky-900/40 dark:text-sky-300\""
           }
         ],
         "practicalTask": {
@@ -8693,6 +13958,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Forms & Input Styling lets you build clean accessible form controls with focus-visible rings in Tailwind CSS. Key rule to remember: Check @tailwindcss/forms plugin for normalized checkboxes/selects.",
             "practice": "Make a submit button full width on mobile and auto on sm+.",
+            "solution": "class=\"w-full sm:w-auto\""
+          },
+          {
+            "title": "Forms & Input Styling: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Forms & Input Styling. Here you practice applying Forms & Input Styling reliably in Tailwind CSS, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Tailwind CSS projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Forms & Input Styling) in this module",
+              "Basic familiarity with running or testing Tailwind CSS snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `<input type=\"email\" class=\"w-full rounded-lg border border-slate-300 px-3 py-2 focus:border-sky-500 focus:outline-none focus:ring-2 focus:ring-sky-500/30\" />`.",
+              "Inspect the typical pitfall developers hit here: Leaving browser default tiny inputs unstyled. Fix: Check @tailwindcss/forms plugin for normalized checkboxes/selects.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "<input type=\"email\" class=\"w-full rounded-lg border border-slate-300 px-3 py-2 focus:border-sky-500 focus:outline-none focus:ring-2 focus:ring-sky-500/30\" />",
+            "examples": [
+              {
+                "title": "Applied Forms & Input Styling & Verification in Tailwind CSS",
+                "lang": "Tailwind CSS",
+                "code": "<input type=\"email\" class=\"w-full rounded-lg border border-slate-300 px-3 py-2 focus:border-sky-500 focus:outline-none focus:ring-2 focus:ring-sky-500/30\" />\n\n/* Applied check from practice: */\nclass=\"w-full sm:w-auto\"",
+                "output": "Consistent accessible text field.",
+                "lineByLine": [
+                  "Demonstrates combining the core Forms & Input Styling pattern with verified practice logic.",
+                  "Avoids pitfall: Leaving browser default tiny inputs unstyled. Fix: Check @tailwindcss/forms plugin for normalized checkboxes/selects.",
+                  "Applies best practice cleanly: Check @tailwindcss/forms plugin for normalized checkboxes/selects."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Forms & Input Styling in day-to-day Tailwind CSS development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Leaving browser default tiny inputs unstyled. Fix: Check @tailwindcss/forms plugin for normalized checkboxes/selects.",
+              "Forgetting to re-test Forms & Input Styling behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Check @tailwindcss/forms plugin for normalized checkboxes/selects.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Forms & Input Styling syntax with defensive checks, you make your Tailwind CSS code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Tailwind CSS (Forms & Input Styling), which practice should you follow to avoid common mistakes?",
             "solution": "class=\"w-full sm:w-auto\""
           }
         ],
@@ -8762,6 +14072,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Positioning, Sticky Headers & Overlays lets you build sticky navbars and modal backdrops cleanly in Tailwind CSS. Key rule to remember: Combine fixed inset-0 bg-slate-950/60 backdrop-blur-sm for modals.",
             "practice": "Center a modal inside fixed inset-0.",
             "solution": "class=\"fixed inset-0 flex items-center justify-center\""
+          },
+          {
+            "title": "Positioning, Sticky Headers & Overlays: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Positioning, Sticky Headers & Overlays. Here you practice applying Positioning, Sticky Headers & Overlays reliably in Tailwind CSS, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Tailwind CSS projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Positioning, Sticky Headers & Overlays) in this module",
+              "Basic familiarity with running or testing Tailwind CSS snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `<header class=\"sticky top-0 z-50 bg-white/80 backdrop-blur border-b\">Nav</header>`.",
+              "Inspect the typical pitfall developers hit here: Forgetting z-index on sticky headers over relative cards. Fix: Combine fixed inset-0 bg-slate-950/60 backdrop-blur-sm for modals.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "<header class=\"sticky top-0 z-50 bg-white/80 backdrop-blur border-b\">Nav</header>",
+            "examples": [
+              {
+                "title": "Applied Positioning, Sticky Headers & Overlays & Verification in Tailwind CSS",
+                "lang": "Tailwind CSS",
+                "code": "<header class=\"sticky top-0 z-50 bg-white/80 backdrop-blur border-b\">Nav</header>\n\n/* Applied check from practice: */\nclass=\"fixed inset-0 flex items-center justify-center\"",
+                "output": "Frosted sticky navigation bar.",
+                "lineByLine": [
+                  "Demonstrates combining the core Positioning, Sticky Headers & Overlays pattern with verified practice logic.",
+                  "Avoids pitfall: Forgetting z-index on sticky headers over relative cards. Fix: Combine fixed inset-0 bg-slate-950/60 backdrop-blur-sm for modals.",
+                  "Applies best practice cleanly: Combine fixed inset-0 bg-slate-950/60 backdrop-blur-sm for modals."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Positioning, Sticky Headers & Overlays in day-to-day Tailwind CSS development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Forgetting z-index on sticky headers over relative cards. Fix: Combine fixed inset-0 bg-slate-950/60 backdrop-blur-sm for modals.",
+              "Forgetting to re-test Positioning, Sticky Headers & Overlays behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Combine fixed inset-0 bg-slate-950/60 backdrop-blur-sm for modals.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Positioning, Sticky Headers & Overlays syntax with defensive checks, you make your Tailwind CSS code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Tailwind CSS (Positioning, Sticky Headers & Overlays), which practice should you follow to avoid common mistakes?",
+            "solution": "class=\"fixed inset-0 flex items-center justify-center\""
           }
         ],
         "practicalTask": {
@@ -8829,6 +14184,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Container, Max-Width & Aspect Ratios lets you center page content cleanly with max-w-7xl mx-auto and aspect-video in Tailwind CSS. Key rule to remember: Always wrap page sections in a centered max-w-* container.",
             "practice": "Force a thumbnail to stay 16:9.",
+            "solution": "class=\"aspect-video object-cover\""
+          },
+          {
+            "title": "Container, Max-Width & Aspect Ratios: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Container, Max-Width & Aspect Ratios. Here you practice applying Container, Max-Width & Aspect Ratios reliably in Tailwind CSS, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Tailwind CSS projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Container, Max-Width & Aspect Ratios) in this module",
+              "Basic familiarity with running or testing Tailwind CSS snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `<div class=\"mx-auto max-w-6xl px-4 sm:px-6 lg:px-8\">Content</div>`.",
+              "Inspect the typical pitfall developers hit here: Letting text span 100% of an ultrawide 2560px monitor. Fix: Always wrap page sections in a centered max-w-* container.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "<div class=\"mx-auto max-w-6xl px-4 sm:px-6 lg:px-8\">Content</div>",
+            "examples": [
+              {
+                "title": "Applied Container, Max-Width & Aspect Ratios & Verification in Tailwind CSS",
+                "lang": "Tailwind CSS",
+                "code": "<div class=\"mx-auto max-w-6xl px-4 sm:px-6 lg:px-8\">Content</div>\n\n/* Applied check from practice: */\nclass=\"aspect-video object-cover\"",
+                "output": "Centered responsive page container with comfortable side gutters.",
+                "lineByLine": [
+                  "Demonstrates combining the core Container, Max-Width & Aspect Ratios pattern with verified practice logic.",
+                  "Avoids pitfall: Letting text span 100% of an ultrawide 2560px monitor. Fix: Always wrap page sections in a centered max-w-* container.",
+                  "Applies best practice cleanly: Always wrap page sections in a centered max-w-* container."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Container, Max-Width & Aspect Ratios in day-to-day Tailwind CSS development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Letting text span 100% of an ultrawide 2560px monitor. Fix: Always wrap page sections in a centered max-w-* container.",
+              "Forgetting to re-test Container, Max-Width & Aspect Ratios behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Always wrap page sections in a centered max-w-* container.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Container, Max-Width & Aspect Ratios syntax with defensive checks, you make your Tailwind CSS code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Tailwind CSS (Container, Max-Width & Aspect Ratios), which practice should you follow to avoid common mistakes?",
             "solution": "class=\"aspect-video object-cover\""
           }
         ],
@@ -8899,6 +14299,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Customization & Theme Variables lets you extend fonts, brand colors, and custom animations cleanly in Tailwind CSS. Key rule to remember: Define brand colors once in theme config.",
             "practice": "Use an arbitrary width only as a one-off.",
             "solution": "class=\"w-[340px]\""
+          },
+          {
+            "title": "Customization & Theme Variables: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Customization & Theme Variables. Here you practice applying Customization & Theme Variables reliably in Tailwind CSS, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Tailwind CSS projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Customization & Theme Variables) in this module",
+              "Basic familiarity with running or testing Tailwind CSS snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `// In Tailwind v4 @theme { --color-brand: #0284c7; }`.",
+              "Inspect the typical pitfall developers hit here: Overusing arbitrary hexes bg-[#123456] in 40 files. Fix: Define brand colors once in theme config.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "// In Tailwind v4 @theme { --color-brand: #0284c7; }",
+            "examples": [
+              {
+                "title": "Applied Customization & Theme Variables & Verification in Tailwind CSS",
+                "lang": "Tailwind CSS",
+                "code": "// In Tailwind v4 @theme { --color-brand: #0284c7; }\n// Usage: class=\"bg-brand text-white\"\n\n/* Applied check from practice: */\nclass=\"w-[340px]\"",
+                "output": "Enables custom bg-brand and text-brand utilities everywhere.",
+                "lineByLine": [
+                  "Demonstrates combining the core Customization & Theme Variables pattern with verified practice logic.",
+                  "Avoids pitfall: Overusing arbitrary hexes bg-[#123456] in 40 files. Fix: Define brand colors once in theme config.",
+                  "Applies best practice cleanly: Define brand colors once in theme config."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Customization & Theme Variables in day-to-day Tailwind CSS development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Overusing arbitrary hexes bg-[#123456] in 40 files. Fix: Define brand colors once in theme config.",
+              "Forgetting to re-test Customization & Theme Variables behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Define brand colors once in theme config.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Customization & Theme Variables syntax with defensive checks, you make your Tailwind CSS code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Tailwind CSS (Customization & Theme Variables), which practice should you follow to avoid common mistakes?",
+            "solution": "class=\"w-[340px]\""
           }
         ],
         "practicalTask": {
@@ -8967,6 +14412,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Component Extraction & Clean Markup lets you keep templates readable by extracting react/vue components—not giant @apply files in Tailwind CSS. Key rule to remember: Use prettier-plugin-tailwindcss to sort utility classes automatically.",
             "practice": "What is the recommended way to reuse a 10-class Tailwind button?",
+            "solution": "Extract a reusable HTML/React/Vue <Button> component."
+          },
+          {
+            "title": "Component Extraction & Clean Markup: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Component Extraction & Clean Markup. Here you practice applying Component Extraction & Clean Markup reliably in Tailwind CSS, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Tailwind CSS projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Component Extraction & Clean Markup) in this module",
+              "Basic familiarity with running or testing Tailwind CSS snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `// Extract <Card> component instead of repeating 15 utilities 20 times`.",
+              "Inspect the typical pitfall developers hit here: Overusing @apply to recreate traditional CSS stylesheets. Fix: Use prettier-plugin-tailwindcss to sort utility classes automatically.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "// Extract <Card> component instead of repeating 15 utilities 20 times",
+            "examples": [
+              {
+                "title": "Applied Component Extraction & Clean Markup & Verification in Tailwind CSS",
+                "lang": "Tailwind CSS",
+                "code": "// Extract <Card> component instead of repeating 15 utilities 20 times\nconsole.log('Clean reusable component markup');\n\n/* Applied check from practice: */\nExtract a reusable HTML/React/Vue <Button> component.",
+                "output": "Single source of truth for card styling.",
+                "lineByLine": [
+                  "Demonstrates combining the core Component Extraction & Clean Markup pattern with verified practice logic.",
+                  "Avoids pitfall: Overusing @apply to recreate traditional CSS stylesheets. Fix: Use prettier-plugin-tailwindcss to sort utility classes automatically.",
+                  "Applies best practice cleanly: Use prettier-plugin-tailwindcss to sort utility classes automatically."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Component Extraction & Clean Markup in day-to-day Tailwind CSS development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Overusing @apply to recreate traditional CSS stylesheets. Fix: Use prettier-plugin-tailwindcss to sort utility classes automatically.",
+              "Forgetting to re-test Component Extraction & Clean Markup behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use prettier-plugin-tailwindcss to sort utility classes automatically.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Component Extraction & Clean Markup syntax with defensive checks, you make your Tailwind CSS code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Tailwind CSS (Component Extraction & Clean Markup), which practice should you follow to avoid common mistakes?",
             "solution": "Extract a reusable HTML/React/Vue <Button> component."
           }
         ],
@@ -9085,6 +14575,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Bootstrap's container -> row -> col-12/col-md-* hierarchy handles responsive grids cleanly.",
             "practice": "Create a 2-column desktop / 1-column mobile layout using Bootstrap grid classes.",
             "solution": "<div class=\"row g-3\"><div class=\"col-12 col-md-6\">Left</div><div class=\"col-12 col-md-6\">Right</div></div>"
+          },
+          {
+            "title": "12-Column Grid & Components: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Container, Row, Columns & Cards. Here you practice applying 12-Column Grid & Components reliably in Bootstrap, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Bootstrap projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Container, Row, Columns & Cards) in this module",
+              "Basic familiarity with running or testing Bootstrap snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `<div class=\"container\"><div class=\"row g-4\"><div class=\"col-md-4\">Card</div></div></div>`.",
+              "Inspect the typical pitfall developers hit here: Placing .col-* directly inside .container without a .row wrapper. Fix: Include Bootstrap's bundle JS only when using interactive dropdowns/modals.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "<div class=\"container\"><div class=\"row g-4\"><div class=\"col-md-4\">Card</div></div></div>",
+            "examples": [
+              {
+                "title": "Applied 12-Column Grid & Components & Verification in Bootstrap",
+                "lang": "Bootstrap",
+                "code": "<div class=\"container py-4\">\n  <div class=\"row g-3\">\n    <div class=\"col-12 col-md-4\">\n      <div class=\"card p-3 h-100\">\n        <h5 class=\"card-title\">Course 1</h5>\n        <p class=\"card-text\">Learn Bootstrap Grid.</p>\n      </div>\n    </div>\n  </div>\n</div>\n\n/* Applied check from practice: */\n<div class=\"row g-3\"><div class=\"col-12 col-md-6\">Left</div><div class=\"col-12 col-md-6\">Right</div></div>",
+                "output": "Displays 1 column on phones and 3 equal-height cards per row on tablets/desktops.",
+                "lineByLine": [
+                  "Demonstrates combining the core Container, Row, Columns & Cards pattern with verified practice logic.",
+                  "Avoids pitfall: Placing .col-* directly inside .container without a .row wrapper. Fix: Include Bootstrap's bundle JS only when using interactive dropdowns/modals.",
+                  "Applies best practice cleanly: Include Bootstrap's bundle JS only when using interactive dropdowns/modals."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Container, Row, Columns & Cards in day-to-day Bootstrap development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Placing .col-* directly inside .container without a .row wrapper. Fix: Include Bootstrap's bundle JS only when using interactive dropdowns/modals.",
+              "Forgetting to re-test 12-Column Grid & Components behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Include Bootstrap's bundle JS only when using interactive dropdowns/modals.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean 12-Column Grid & Components syntax with defensive checks, you make your Bootstrap code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Bootstrap (12-Column Grid & Components), which practice should you follow to avoid common mistakes?",
+            "solution": "<div class=\"row g-3\"><div class=\"col-12 col-md-6\">Left</div><div class=\"col-12 col-md-6\">Right</div></div>"
           }
         ],
         "practicalTask": {
@@ -9153,6 +14688,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Setup & Reboot Defaults lets you include bootstrap 5 css/js via cdn or npm and understand reboot css in Bootstrap. Key rule to remember: In Bootstrap 5, always use data-bs-toggle / data-bs-target.",
             "practice": "Which prefix do Bootstrap 5 JS attributes use?",
             "solution": "data-bs-*"
+          },
+          {
+            "title": "Setup & Reboot Defaults: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Setup & Reboot Defaults. Here you practice applying Setup & Reboot Defaults reliably in Bootstrap, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Bootstrap projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Setup & Reboot Defaults) in this module",
+              "Basic familiarity with running or testing Bootstrap snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `<link href=\"https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css\" rel=\"stylesheet\">`.",
+              "Inspect the typical pitfall developers hit here: Loading Bootstrap 4 docs examples on Bootstrap 5 (attributes changed to data-bs-*!). Fix: In Bootstrap 5, always use data-bs-toggle / data-bs-target.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "<link href=\"https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css\" rel=\"stylesheet\">",
+            "examples": [
+              {
+                "title": "Applied Setup & Reboot Defaults & Verification in Bootstrap",
+                "lang": "Bootstrap",
+                "code": "<link href=\"https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css\" rel=\"stylesheet\">\n/* Key takeaway verified: data-bs-* */",
+                "output": "Applies border-box sizing and clean typography defaults automatically.",
+                "lineByLine": [
+                  "Demonstrates combining the core Setup & Reboot Defaults pattern with verified practice logic.",
+                  "Avoids pitfall: Loading Bootstrap 4 docs examples on Bootstrap 5 (attributes changed to data-bs-*!). Fix: In Bootstrap 5, always use data-bs-toggle / data-bs-target.",
+                  "Applies best practice cleanly: In Bootstrap 5, always use data-bs-toggle / data-bs-target."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Setup & Reboot Defaults in day-to-day Bootstrap development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Loading Bootstrap 4 docs examples on Bootstrap 5 (attributes changed to data-bs-*!). Fix: In Bootstrap 5, always use data-bs-toggle / data-bs-target.",
+              "Forgetting to re-test Setup & Reboot Defaults behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "In Bootstrap 5, always use data-bs-toggle / data-bs-target.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Setup & Reboot Defaults syntax with defensive checks, you make your Bootstrap code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Bootstrap (Setup & Reboot Defaults), which practice should you follow to avoid common mistakes?",
+            "solution": "data-bs-*"
           }
         ],
         "practicalTask": {
@@ -9220,6 +14800,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Containers & Breakpoints lets you wrap layouts in .container, .container-md, or .container-fluid in Bootstrap. Key rule to remember: Use .container-fluid for full-bleed dashboards.",
             "practice": "Make a full-width edge-to-edge container.",
+            "solution": "<div class=\"container-fluid\">...</div>"
+          },
+          {
+            "title": "Containers & Breakpoints: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Containers & Breakpoints. Here you practice applying Containers & Breakpoints reliably in Bootstrap, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Bootstrap projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Containers & Breakpoints) in this module",
+              "Basic familiarity with running or testing Bootstrap snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `<div class=\"container-lg py-4\">Centered content</div>`.",
+              "Inspect the typical pitfall developers hit here: Nesting .container inside another .container. Fix: Use .container-fluid for full-bleed dashboards.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "<div class=\"container-lg py-4\">Centered content</div>",
+            "examples": [
+              {
+                "title": "Applied Containers & Breakpoints & Verification in Bootstrap",
+                "lang": "Bootstrap",
+                "code": "<div class=\"container-lg py-4\">Centered content</div>\n\n/* Applied check from practice: */\n<div class=\"container-fluid\">...</div>",
+                "output": "Full width below lg, centered max-width container at 992px+.",
+                "lineByLine": [
+                  "Demonstrates combining the core Containers & Breakpoints pattern with verified practice logic.",
+                  "Avoids pitfall: Nesting .container inside another .container. Fix: Use .container-fluid for full-bleed dashboards.",
+                  "Applies best practice cleanly: Use .container-fluid for full-bleed dashboards."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Containers & Breakpoints in day-to-day Bootstrap development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Nesting .container inside another .container. Fix: Use .container-fluid for full-bleed dashboards.",
+              "Forgetting to re-test Containers & Breakpoints behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use .container-fluid for full-bleed dashboards.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Containers & Breakpoints syntax with defensive checks, you make your Bootstrap code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Bootstrap (Containers & Breakpoints), which practice should you follow to avoid common mistakes?",
             "solution": "<div class=\"container-fluid\">...</div>"
           }
         ],
@@ -9292,6 +14917,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Responsive Rows, Columns & Gutters lets you build multi-device grids with row-cols-* and g-4 gutters in Bootstrap. Key rule to remember: Use gy-4 and gx-3 when vertical and horizontal spacing differ.",
             "practice": "Set 4 cards per row on lg screens with gap 3.",
             "solution": "<div class=\"row row-cols-1 row-cols-lg-4 g-3\">"
+          },
+          {
+            "title": "Responsive Rows, Columns & Gutters: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Responsive Rows, Columns & Gutters. Here you practice applying Responsive Rows, Columns & Gutters reliably in Bootstrap, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Bootstrap projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Responsive Rows, Columns & Gutters) in this module",
+              "Basic familiarity with running or testing Bootstrap snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `<div class=\"row row-cols-1 row-cols-md-3 g-4\">`.",
+              "Inspect the typical pitfall developers hit here: Putting margins directly on .col elements instead of g-* gutters.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "<div class=\"row row-cols-1 row-cols-md-3 g-4\">",
+            "examples": [
+              {
+                "title": "Applied Responsive Rows, Columns & Gutters & Verification in Bootstrap",
+                "lang": "Bootstrap",
+                "code": "<div class=\"row row-cols-1 row-cols-md-3 g-4\">\n  <div class=\"col\">Card 1</div>\n  <div class=\"col\">Card 2</div>\n</div>\n\n/* Applied check from practice: */\n<div class=\"row row-cols-1 row-cols-lg-4 g-3\">",
+                "output": "1 card per row on mobile, 3 equal cards per row on tablets/desktops.",
+                "lineByLine": [
+                  "Demonstrates combining the core Responsive Rows, Columns & Gutters pattern with verified practice logic.",
+                  "Avoids pitfall: Putting margins directly on .col elements instead of g-* gutters.",
+                  "Applies best practice cleanly: Use gy-4 and gx-3 when vertical and horizontal spacing differ."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Responsive Rows, Columns & Gutters in day-to-day Bootstrap development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Putting margins directly on .col elements instead of g-* gutters.",
+              "Forgetting to re-test Responsive Rows, Columns & Gutters behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use gy-4 and gx-3 when vertical and horizontal spacing differ.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Responsive Rows, Columns & Gutters syntax with defensive checks, you make your Bootstrap code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Bootstrap (Responsive Rows, Columns & Gutters), which practice should you follow to avoid common mistakes?",
+            "solution": "<div class=\"row row-cols-1 row-cols-lg-4 g-3\">"
           }
         ],
         "practicalTask": {
@@ -9359,6 +15029,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Flex & Alignment Utilities lets you align items using d-flex, justify-content-between, align-items-center in Bootstrap. Key rule to remember: Use ms-auto / me-auto instead of ml-auto / mr-auto.",
             "practice": "Center items horizontally with Bootstrap Flex.",
+            "solution": "class=\"d-flex justify-content-center\""
+          },
+          {
+            "title": "Flex & Alignment Utilities: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Flex & Alignment Utilities. Here you practice applying Flex & Alignment Utilities reliably in Bootstrap, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Bootstrap projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Flex & Alignment Utilities) in this module",
+              "Basic familiarity with running or testing Bootstrap snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `<div class=\"d-flex justify-content-between align-items-center gap-2\"><span>Title</span><button class=\"btn btn-primary\">Go</button></div>`.",
+              "Inspect the typical pitfall developers hit here: Forgetting Bootstrap 5 renamed ml/mr to ms/me (start/end for RTL support). Fix: Use ms-auto / me-auto instead of ml-auto / mr-auto.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "<div class=\"d-flex justify-content-between align-items-center gap-2\"><span>Title</span><button class=\"btn btn-primary\">Go</button></div>",
+            "examples": [
+              {
+                "title": "Applied Flex & Alignment Utilities & Verification in Bootstrap",
+                "lang": "Bootstrap",
+                "code": "<div class=\"d-flex justify-content-between align-items-center gap-2\"><span>Title</span><button class=\"btn btn-primary\">Go</button></div>\n\n/* Applied check from practice: */\nclass=\"d-flex justify-content-center\"",
+                "output": "Pushes title left and button right, vertically centered.",
+                "lineByLine": [
+                  "Demonstrates combining the core Flex & Alignment Utilities pattern with verified practice logic.",
+                  "Avoids pitfall: Forgetting Bootstrap 5 renamed ml/mr to ms/me (start/end for RTL support). Fix: Use ms-auto / me-auto instead of ml-auto / mr-auto.",
+                  "Applies best practice cleanly: Use ms-auto / me-auto instead of ml-auto / mr-auto."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Flex & Alignment Utilities in day-to-day Bootstrap development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Forgetting Bootstrap 5 renamed ml/mr to ms/me (start/end for RTL support). Fix: Use ms-auto / me-auto instead of ml-auto / mr-auto.",
+              "Forgetting to re-test Flex & Alignment Utilities behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use ms-auto / me-auto instead of ml-auto / mr-auto.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Flex & Alignment Utilities syntax with defensive checks, you make your Bootstrap code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Bootstrap (Flex & Alignment Utilities), which practice should you follow to avoid common mistakes?",
             "solution": "class=\"d-flex justify-content-center\""
           }
         ],
@@ -9428,6 +15143,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Spacing & Display Utilities lets you adjust margin/padding (m-*, p-*, mt-3, py-5) and responsive visibility in Bootstrap. Key rule to remember: Use d-none d-md-block to show elements only on tablets+.",
             "practice": "Add top margin level 4 and bottom padding level 3.",
             "solution": "class=\"mt-4 pb-3\""
+          },
+          {
+            "title": "Spacing & Display Utilities: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Spacing & Display Utilities. Here you practice applying Spacing & Display Utilities reliably in Bootstrap, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Bootstrap projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Spacing & Display Utilities) in this module",
+              "Basic familiarity with running or testing Bootstrap snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `<section class=\"py-5 px-3 mb-4 bg-body-tertiary rounded-3\">Section</section>`.",
+              "Inspect the typical pitfall developers hit here: Using p-10 (Bootstrap scale runs 0 to 5 + auto). Fix: Use d-none d-md-block to show elements only on tablets+.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "<section class=\"py-5 px-3 mb-4 bg-body-tertiary rounded-3\">Section</section>",
+            "examples": [
+              {
+                "title": "Applied Spacing & Display Utilities & Verification in Bootstrap",
+                "lang": "Bootstrap",
+                "code": "<section class=\"py-5 px-3 mb-4 bg-body-tertiary rounded-3\">Section</section>\n\n/* Applied check from practice: */\nclass=\"mt-4 pb-3\"",
+                "output": "Clean padded rounded section adapting to theme.",
+                "lineByLine": [
+                  "Demonstrates combining the core Spacing & Display Utilities pattern with verified practice logic.",
+                  "Avoids pitfall: Using p-10 (Bootstrap scale runs 0 to 5 + auto). Fix: Use d-none d-md-block to show elements only on tablets+.",
+                  "Applies best practice cleanly: Use d-none d-md-block to show elements only on tablets+."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Spacing & Display Utilities in day-to-day Bootstrap development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Using p-10 (Bootstrap scale runs 0 to 5 + auto). Fix: Use d-none d-md-block to show elements only on tablets+.",
+              "Forgetting to re-test Spacing & Display Utilities behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use d-none d-md-block to show elements only on tablets+.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Spacing & Display Utilities syntax with defensive checks, you make your Bootstrap code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Bootstrap (Spacing & Display Utilities), which practice should you follow to avoid common mistakes?",
+            "solution": "class=\"mt-4 pb-3\""
           }
         ],
         "practicalTask": {
@@ -9496,6 +15256,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Typography, Colors & Badges lets you style headings, muted text, and pill badges consistently in Bootstrap. Key rule to remember: Use text-bg-success, text-bg-warning, text-bg-danger for automatic contrast.",
             "practice": "Create a muted secondary paragraph.",
             "solution": "<p class=\"text-body-secondary\">Details</p>"
+          },
+          {
+            "title": "Typography, Colors & Badges: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Typography, Colors & Badges. Here you practice applying Typography, Colors & Badges reliably in Bootstrap, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Bootstrap projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Typography, Colors & Badges) in this module",
+              "Basic familiarity with running or testing Bootstrap snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `<span class=\"badge rounded-pill text-bg-primary\">New</span>`.",
+              "Inspect the typical pitfall developers hit here: Combining bg-warning with white text manually. Fix: Use text-bg-success, text-bg-warning, text-bg-danger for automatic contrast.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "<span class=\"badge rounded-pill text-bg-primary\">New</span>",
+            "examples": [
+              {
+                "title": "Applied Typography, Colors & Badges & Verification in Bootstrap",
+                "lang": "Bootstrap",
+                "code": "<span class=\"badge rounded-pill text-bg-primary\">New</span>\n\n/* Applied check from practice: */\n<p class=\"text-body-secondary\">Details</p>",
+                "output": "Accessible rounded blue pill badge with high-contrast text.",
+                "lineByLine": [
+                  "Demonstrates combining the core Typography, Colors & Badges pattern with verified practice logic.",
+                  "Avoids pitfall: Combining bg-warning with white text manually. Fix: Use text-bg-success, text-bg-warning, text-bg-danger for automatic contrast.",
+                  "Applies best practice cleanly: Use text-bg-success, text-bg-warning, text-bg-danger for automatic contrast."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Typography, Colors & Badges in day-to-day Bootstrap development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Combining bg-warning with white text manually. Fix: Use text-bg-success, text-bg-warning, text-bg-danger for automatic contrast.",
+              "Forgetting to re-test Typography, Colors & Badges behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use text-bg-success, text-bg-warning, text-bg-danger for automatic contrast.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Typography, Colors & Badges syntax with defensive checks, you make your Bootstrap code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Bootstrap (Typography, Colors & Badges), which practice should you follow to avoid common mistakes?",
+            "solution": "<p class=\"text-body-secondary\">Details</p>"
           }
         ],
         "practicalTask": {
@@ -9563,6 +15368,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Buttons & Button Groups lets you use .btn variants, outline buttons, sizes, and .btn-group in Bootstrap. Key rule to remember: Use <button type=\"button\"> for actions and <a class=\"btn\"> for navigation.",
             "practice": "Group two buttons together cleanly.",
+            "solution": "<div class=\"btn-group\"><button class=\"btn btn-primary\">A</button><button class=\"btn btn-primary\">B</button></div>"
+          },
+          {
+            "title": "Buttons & Button Groups: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Buttons & Button Groups. Here you practice applying Buttons & Button Groups reliably in Bootstrap, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Bootstrap projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Buttons & Button Groups) in this module",
+              "Basic familiarity with running or testing Bootstrap snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `<button type=\"button\" class=\"btn btn-outline-primary btn-sm\">Explore</button>`.",
+              "Inspect the typical pitfall developers hit here: Using <a class=\"btn\"> without role=\"button\" when triggering JS actions. Fix: Use <button type=\"button\"> for actions and <a class=\"btn\"> for navigation.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "<button type=\"button\" class=\"btn btn-outline-primary btn-sm\">Explore</button>",
+            "examples": [
+              {
+                "title": "Applied Buttons & Button Groups & Verification in Bootstrap",
+                "lang": "Bootstrap",
+                "code": "<button type=\"button\" class=\"btn btn-outline-primary btn-sm\">Explore</button>\n\n/* Applied check from practice: */\n<div class=\"btn-group\"><button class=\"btn btn-primary\">A</button><button class=\"btn btn-primary\">B</button></div>",
+                "output": "Clean outlined primary small button.",
+                "lineByLine": [
+                  "Demonstrates combining the core Buttons & Button Groups pattern with verified practice logic.",
+                  "Avoids pitfall: Using <a class=\"btn\"> without role=\"button\" when triggering JS actions. Fix: Use <button type=\"button\"> for actions and <a class=\"btn\"> for navigation.",
+                  "Applies best practice cleanly: Use <button type=\"button\"> for actions and <a class=\"btn\"> for navigation."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Buttons & Button Groups in day-to-day Bootstrap development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Using <a class=\"btn\"> without role=\"button\" when triggering JS actions. Fix: Use <button type=\"button\"> for actions and <a class=\"btn\"> for navigation.",
+              "Forgetting to re-test Buttons & Button Groups behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use <button type=\"button\"> for actions and <a class=\"btn\"> for navigation.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Buttons & Button Groups syntax with defensive checks, you make your Bootstrap code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Bootstrap (Buttons & Button Groups), which practice should you follow to avoid common mistakes?",
             "solution": "<div class=\"btn-group\"><button class=\"btn btn-primary\">A</button><button class=\"btn btn-primary\">B</button></div>"
           }
         ],
@@ -9636,6 +15486,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Responsive Navbars lets you build collapsing mobile navigation bars with navbar-expand-lg in Bootstrap. Key rule to remember: Pair navbar with sticky-top for persistent navigation.",
             "practice": "Make a navbar stay pinned at top.",
             "solution": "<nav class=\"navbar sticky-top ...\">"
+          },
+          {
+            "title": "Responsive Navbars: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Responsive Navbars. Here you practice applying Responsive Navbars reliably in Bootstrap, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Bootstrap projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Responsive Navbars) in this module",
+              "Basic familiarity with running or testing Bootstrap snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `<nav class=\"navbar navbar-expand-lg bg-body-tertiary\">`.",
+              "Inspect the typical pitfall developers hit here: Forgetting Bootstrap JS bundle when clicking navbar-toggler. Fix: Pair navbar with sticky-top for persistent navigation.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "<nav class=\"navbar navbar-expand-lg bg-body-tertiary\">",
+            "examples": [
+              {
+                "title": "Applied Responsive Navbars & Verification in Bootstrap",
+                "lang": "Bootstrap",
+                "code": "<nav class=\"navbar navbar-expand-lg bg-body-tertiary\">\n  <div class=\"container\">\n    <a class=\"navbar-brand fw-bold\" href=\"#\">Techspace</a>\n  </div>\n</nav>\n\n/* Applied check from practice: */\n<nav class=\"navbar sticky-top ...\">",
+                "output": "Horizontal menu on desktop, hamburger collapse on mobile.",
+                "lineByLine": [
+                  "Demonstrates combining the core Responsive Navbars pattern with verified practice logic.",
+                  "Avoids pitfall: Forgetting Bootstrap JS bundle when clicking navbar-toggler. Fix: Pair navbar with sticky-top for persistent navigation.",
+                  "Applies best practice cleanly: Pair navbar with sticky-top for persistent navigation."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Responsive Navbars in day-to-day Bootstrap development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Forgetting Bootstrap JS bundle when clicking navbar-toggler. Fix: Pair navbar with sticky-top for persistent navigation.",
+              "Forgetting to re-test Responsive Navbars behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Pair navbar with sticky-top for persistent navigation.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Responsive Navbars syntax with defensive checks, you make your Bootstrap code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Bootstrap (Responsive Navbars), which practice should you follow to avoid common mistakes?",
+            "solution": "<nav class=\"navbar sticky-top ...\">"
           }
         ],
         "practicalTask": {
@@ -9705,6 +15600,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Cards & List Groups lets you compose course cards, headers, footers, and clean stacked lists in Bootstrap. Key rule to remember: Put shared footer buttons inside .card-footer.",
             "practice": "Make all cards in a row stretch to matching height.",
+            "solution": "class=\"card h-100\""
+          },
+          {
+            "title": "Cards & List Groups: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Cards & List Groups. Here you practice applying Cards & List Groups reliably in Bootstrap, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Bootstrap projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Cards & List Groups) in this module",
+              "Basic familiarity with running or testing Bootstrap snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `<div class=\"card h-100 shadow-sm\">`.",
+              "Inspect the typical pitfall developers hit here: Placing text directly inside .card without .card-body padding. Fix: Put shared footer buttons inside .card-footer.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "<div class=\"card h-100 shadow-sm\">",
+            "examples": [
+              {
+                "title": "Applied Cards & List Groups & Verification in Bootstrap",
+                "lang": "Bootstrap",
+                "code": "<div class=\"card h-100 shadow-sm\">\n  <div class=\"card-body\"><h5 class=\"card-title\">Python</h5></div>\n</div>\n\n/* Applied check from practice: */\nclass=\"card h-100\"",
+                "output": "Equal-height card filling its grid cell cleanly.",
+                "lineByLine": [
+                  "Demonstrates combining the core Cards & List Groups pattern with verified practice logic.",
+                  "Avoids pitfall: Placing text directly inside .card without .card-body padding. Fix: Put shared footer buttons inside .card-footer.",
+                  "Applies best practice cleanly: Put shared footer buttons inside .card-footer."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Cards & List Groups in day-to-day Bootstrap development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Placing text directly inside .card without .card-body padding. Fix: Put shared footer buttons inside .card-footer.",
+              "Forgetting to re-test Cards & List Groups behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Put shared footer buttons inside .card-footer.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Cards & List Groups syntax with defensive checks, you make your Bootstrap code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Bootstrap (Cards & List Groups), which practice should you follow to avoid common mistakes?",
             "solution": "class=\"card h-100\""
           }
         ],
@@ -9778,6 +15718,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Forms & Validation Feedback lets you style inputs with form-label, form-control, and .was-validated in Bootstrap. Key rule to remember: Always associate <label class=\"form-label\" for=\"...\">.",
             "practice": "Style a <select> dropdown in Bootstrap 5.",
             "solution": "<select class=\"form-select\">...</select>"
+          },
+          {
+            "title": "Forms & Validation Feedback: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Forms & Validation Feedback. Here you practice applying Forms & Validation Feedback reliably in Bootstrap, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Bootstrap projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Forms & Validation Feedback) in this module",
+              "Basic familiarity with running or testing Bootstrap snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `<div class=\"mb-3\">`.",
+              "Inspect the typical pitfall developers hit here: Using .form-group (removed in Bootstrap 5; use .mb-3!).",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "<div class=\"mb-3\">",
+            "examples": [
+              {
+                "title": "Applied Forms & Validation Feedback & Verification in Bootstrap",
+                "lang": "Bootstrap",
+                "code": "<div class=\"mb-3\">\n  <label for=\"em\" class=\"form-label\">Email</label>\n  <input type=\"email\" class=\"form-control\" id=\"em\" required>\n  <div class=\"invalid-feedback\">Enter a valid email.</div>\n</div>\n\n/* Applied check from practice: */\n<select class=\"form-select\">...</select>",
+                "output": "Shows red border + helpful message when invalid after validation.",
+                "lineByLine": [
+                  "Demonstrates combining the core Forms & Validation Feedback pattern with verified practice logic.",
+                  "Avoids pitfall: Using .form-group (removed in Bootstrap 5; use .mb-3!).",
+                  "Applies best practice cleanly: Always associate <label class=\"form-label\" for=\"...\">."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Forms & Validation Feedback in day-to-day Bootstrap development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Using .form-group (removed in Bootstrap 5; use .mb-3!).",
+              "Forgetting to re-test Forms & Validation Feedback behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Always associate <label class=\"form-label\" for=\"...\">.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Forms & Validation Feedback syntax with defensive checks, you make your Bootstrap code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Bootstrap (Forms & Validation Feedback), which practice should you follow to avoid common mistakes?",
+            "solution": "<select class=\"form-select\">...</select>"
           }
         ],
         "practicalTask": {
@@ -9845,6 +15830,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Modals, Offcanvas & Toasts lets you show dialogs, slide-out drawers, and notification toasts via data-bs-* in Bootstrap. Key rule to remember: Keep modal markup as a direct child of <body>.",
             "practice": "Open an Offcanvas drawer via button attribute.",
+            "solution": "data-bs-toggle=\"offcanvas\" data-bs-target=\"#menu\""
+          },
+          {
+            "title": "Modals, Offcanvas & Toasts: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Modals, Offcanvas & Toasts. Here you practice applying Modals, Offcanvas & Toasts reliably in Bootstrap, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Bootstrap projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Modals, Offcanvas & Toasts) in this module",
+              "Basic familiarity with running or testing Bootstrap snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `<button class=\"btn btn-primary\" data-bs-toggle=\"modal\" data-bs-target=\"#infoModal\">Open</button>`.",
+              "Inspect the typical pitfall developers hit here: Placing a modal inside a parent with transform/overflow:hidden (clips backdrop). Fix: Keep modal markup as a direct child of <body>.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "<button class=\"btn btn-primary\" data-bs-toggle=\"modal\" data-bs-target=\"#infoModal\">Open</button>",
+            "examples": [
+              {
+                "title": "Applied Modals, Offcanvas & Toasts & Verification in Bootstrap",
+                "lang": "Bootstrap",
+                "code": "<button class=\"btn btn-primary\" data-bs-toggle=\"modal\" data-bs-target=\"#infoModal\">Open</button>\n\n/* Applied check from practice: */\ndata-bs-toggle=\"offcanvas\" data-bs-target=\"#menu\"",
+                "output": "Opens #infoModal cleanly with Escape-key and backdrop close.",
+                "lineByLine": [
+                  "Demonstrates combining the core Modals, Offcanvas & Toasts pattern with verified practice logic.",
+                  "Avoids pitfall: Placing a modal inside a parent with transform/overflow:hidden (clips backdrop). Fix: Keep modal markup as a direct child of <body>.",
+                  "Applies best practice cleanly: Keep modal markup as a direct child of <body>."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Modals, Offcanvas & Toasts in day-to-day Bootstrap development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Placing a modal inside a parent with transform/overflow:hidden (clips backdrop). Fix: Keep modal markup as a direct child of <body>.",
+              "Forgetting to re-test Modals, Offcanvas & Toasts behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Keep modal markup as a direct child of <body>.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Modals, Offcanvas & Toasts syntax with defensive checks, you make your Bootstrap code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Bootstrap (Modals, Offcanvas & Toasts), which practice should you follow to avoid common mistakes?",
             "solution": "data-bs-toggle=\"offcanvas\" data-bs-target=\"#menu\""
           }
         ],
@@ -9916,6 +15946,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Accordions & Tabs lets you organize faqs and module outlines with .accordion and .nav-tabs in Bootstrap. Key rule to remember: Give each collapse panel a unique id like #c1, #c2.",
             "practice": "Make an accordion panel start collapsed.",
             "solution": "Add class=\"accordion-button collapsed\" and omit .show on .accordion-collapse"
+          },
+          {
+            "title": "Accordions & Tabs: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Accordions & Tabs. Here you practice applying Accordions & Tabs reliably in Bootstrap, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Bootstrap projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Accordions & Tabs) in this module",
+              "Basic familiarity with running or testing Bootstrap snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `<div class=\"accordion\" id=\"faq\">`.",
+              "Inspect the typical pitfall developers hit here: Duplicate IDs on multiple accordion items. Fix: Give each collapse panel a unique id like #c1, #c2.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "<div class=\"accordion\" id=\"faq\">",
+            "examples": [
+              {
+                "title": "Applied Accordions & Tabs & Verification in Bootstrap",
+                "lang": "Bootstrap",
+                "code": "<div class=\"accordion\" id=\"faq\">\n  <div class=\"accordion-item\"><h2 class=\"accordion-header\"><button class=\"accordion-button\" data-bs-toggle=\"collapse\" data-bs-target=\"#c1\">Topic 1</button></h2></div>\n</div>\n\n/* Applied check from practice: */\nAdd class=\"accordion-button collapsed\" and omit .show on .accordion-collapse",
+                "output": "Smooth accessible collapsible panel.",
+                "lineByLine": [
+                  "Demonstrates combining the core Accordions & Tabs pattern with verified practice logic.",
+                  "Avoids pitfall: Duplicate IDs on multiple accordion items. Fix: Give each collapse panel a unique id like #c1, #c2.",
+                  "Applies best practice cleanly: Give each collapse panel a unique id like #c1, #c2."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Accordions & Tabs in day-to-day Bootstrap development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Duplicate IDs on multiple accordion items. Fix: Give each collapse panel a unique id like #c1, #c2.",
+              "Forgetting to re-test Accordions & Tabs behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Give each collapse panel a unique id like #c1, #c2.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Accordions & Tabs syntax with defensive checks, you make your Bootstrap code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Bootstrap (Accordions & Tabs), which practice should you follow to avoid common mistakes?",
+            "solution": "Add class=\"accordion-button collapsed\" and omit .show on .accordion-collapse"
           }
         ],
         "practicalTask": {
@@ -9986,6 +16061,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             "recap": "Tables & Responsive Wrappers lets you prevent wide tables from breaking mobile pages using .table-responsive in Bootstrap. Key rule to remember: Use .align-middle on cells with buttons/badges.",
             "practice": "Add bordered styling to a Bootstrap table.",
             "solution": "<table class=\"table table-bordered\">"
+          },
+          {
+            "title": "Tables & Responsive Wrappers: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Tables & Responsive Wrappers. Here you practice applying Tables & Responsive Wrappers reliably in Bootstrap, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Bootstrap projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Tables & Responsive Wrappers) in this module",
+              "Basic familiarity with running or testing Bootstrap snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `<div class=\"table-responsive\">`.",
+              "Inspect the typical pitfall developers hit here: Putting wide 8-column tables without .table-responsive. Fix: Use .align-middle on cells with buttons/badges.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "<div class=\"table-responsive\">",
+            "examples": [
+              {
+                "title": "Applied Tables & Responsive Wrappers & Verification in Bootstrap",
+                "lang": "Bootstrap",
+                "code": "<div class=\"table-responsive\">\n  <table class=\"table table-striped table-hover\">...</table>\n</div>\n\n/* Applied check from practice: */\n<table class=\"table table-bordered\">",
+                "output": "Striped hoverable table that scrolls cleanly inside mobile viewports.",
+                "lineByLine": [
+                  "Demonstrates combining the core Tables & Responsive Wrappers pattern with verified practice logic.",
+                  "Avoids pitfall: Putting wide 8-column tables without .table-responsive. Fix: Use .align-middle on cells with buttons/badges.",
+                  "Applies best practice cleanly: Use .align-middle on cells with buttons/badges."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Tables & Responsive Wrappers in day-to-day Bootstrap development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Putting wide 8-column tables without .table-responsive. Fix: Use .align-middle on cells with buttons/badges.",
+              "Forgetting to re-test Tables & Responsive Wrappers behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use .align-middle on cells with buttons/badges.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Tables & Responsive Wrappers syntax with defensive checks, you make your Bootstrap code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Bootstrap (Tables & Responsive Wrappers), which practice should you follow to avoid common mistakes?",
+            "solution": "<table class=\"table table-bordered\">"
           }
         ],
         "practicalTask": {
@@ -10053,6 +16173,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Dark Mode Support (data-bs-theme) lets you toggle built-in bootstrap 5.3 dark mode cleanly in Bootstrap. Key rule to remember: Use semantic bg-body and bg-body-tertiary so themes adapt automatically.",
             "practice": "Switch a single card to dark theme.",
+            "solution": "<div class=\"card\" data-bs-theme=\"dark\">"
+          },
+          {
+            "title": "Dark Mode Support (data-bs-theme): Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Dark Mode Support (data-bs-theme). Here you practice applying Dark Mode Support (data-bs-theme) reliably in Bootstrap, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Bootstrap projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Dark Mode Support (data-bs-theme)) in this module",
+              "Basic familiarity with running or testing Bootstrap snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `<html lang=\"en\" data-bs-theme=\"dark\">`.",
+              "Inspect the typical pitfall developers hit here: Hardcoding bg-white and text-dark instead of bg-body and text-body.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "<html lang=\"en\" data-bs-theme=\"dark\">",
+            "examples": [
+              {
+                "title": "Applied Dark Mode Support (data-bs-theme) & Verification in Bootstrap",
+                "lang": "Bootstrap",
+                "code": "<html lang=\"en\" data-bs-theme=\"dark\">\n\n/* Applied check from practice: */\n<div class=\"card\" data-bs-theme=\"dark\">",
+                "output": "Automatically switches all cards, navbars, modals, and inputs to dark palette.",
+                "lineByLine": [
+                  "Demonstrates combining the core Dark Mode Support (data-bs-theme) pattern with verified practice logic.",
+                  "Avoids pitfall: Hardcoding bg-white and text-dark instead of bg-body and text-body.",
+                  "Applies best practice cleanly: Use semantic bg-body and bg-body-tertiary so themes adapt automatically."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Dark Mode Support (data-bs-theme) in day-to-day Bootstrap development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Hardcoding bg-white and text-dark instead of bg-body and text-body.",
+              "Forgetting to re-test Dark Mode Support (data-bs-theme) behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Use semantic bg-body and bg-body-tertiary so themes adapt automatically.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Dark Mode Support (data-bs-theme) syntax with defensive checks, you make your Bootstrap code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Bootstrap (Dark Mode Support (data-bs-theme)), which practice should you follow to avoid common mistakes?",
             "solution": "<div class=\"card\" data-bs-theme=\"dark\">"
           }
         ],
@@ -10124,6 +16289,51 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "recap": "Customizing Bootstrap with Sass lets you override $primary, $border-radius, and import only needed modules in Bootstrap. Key rule to remember: Override Sass variables BEFORE importing bootstrap.scss.",
             "practice": "Change Bootstrap's primary brand color in Sass.",
+            "solution": "$primary: #6366f1;"
+          },
+          {
+            "title": "Customizing Bootstrap with Sass: Patterns, Edge Cases & Practice",
+            "overview": "In the previous subtopic you learned the core idea behind Customizing Bootstrap with Sass. Here you practice applying Customizing Bootstrap with Sass reliably in Bootstrap, handling boundary conditions, and spotting common mistakes early.",
+            "why": "Knowing syntax is step one—real Bootstrap projects depend on choosing the right pattern, catching invalid inputs cleanly, and avoiding subtle bugs under edge cases.",
+            "prerequisites": [
+              "Completed Lesson 1 (Customizing Bootstrap with Sass) in this module",
+              "Basic familiarity with running or testing Bootstrap snippets"
+            ],
+            "steps": [
+              "Review the core syntax rule: `// custom.scss`.",
+              "Inspect the typical pitfall developers hit here: Editing compiled bootstrap.css directly (breaks upgrades!). Fix: Override Sass variables BEFORE importing bootstrap.scss.",
+              "Apply the defensive pattern shown below and verify every line produces predictable results.",
+              "Modify one input condition to test an edge case (empty input, zero, or unexpected type) before marking complete."
+            ],
+            "syntax": "// custom.scss",
+            "examples": [
+              {
+                "title": "Applied Customizing Bootstrap with Sass & Verification in Bootstrap",
+                "lang": "Bootstrap",
+                "code": "// custom.scss\n$primary: #0284c7;\n$border-radius: 0.75rem;\n@import \"bootstrap/scss/bootstrap\";\n\n/* Applied check from practice: */\n$primary: #6366f1;",
+                "output": "Rebrands every Bootstrap button, badge, and link to #0284c7.",
+                "lineByLine": [
+                  "Demonstrates combining the core Customizing Bootstrap with Sass pattern with verified practice logic.",
+                  "Avoids pitfall: Editing compiled bootstrap.css directly (breaks upgrades!). Fix: Override Sass variables BEFORE importing bootstrap.scss.",
+                  "Applies best practice cleanly: Override Sass variables BEFORE importing bootstrap.scss."
+                ]
+              }
+            ],
+            "useCases": [
+              "Applying Customizing Bootstrap with Sass in day-to-day Bootstrap development",
+              "Building responsive web interfaces that work cleanly across mobile, tablet, and desktop viewports",
+              "Structuring reusable UI components, predictable state updates, and accessible semantic markup"
+            ],
+            "commonErrors": [
+              "Editing compiled bootstrap.css directly (breaks upgrades!). Fix: Override Sass variables BEFORE importing bootstrap.scss.",
+              "Forgetting to re-test Customizing Bootstrap with Sass behavior when inputs change from the ideal happy path."
+            ],
+            "bestPractices": [
+              "Override Sass variables BEFORE importing bootstrap.scss.",
+              "Open the Techspace Playground via the Playground button above to test variations interactively."
+            ],
+            "recap": "By combining clean Customizing Bootstrap with Sass syntax with defensive checks, you make your Bootstrap code easier to read, test, and debug.",
+            "practice": "Modify the example above by changing one variable, value, or filter condition, and predict the output before running it. Also verify: In Bootstrap (Customizing Bootstrap with Sass), which practice should you follow to avoid common mistakes?",
             "solution": "$primary: #6366f1;"
           }
         ],

@@ -113,7 +113,7 @@ window.TECHSPACE_COURSES = window.TECHSPACE_COURSES || {};
         if (loadedScripts.has(src)) return Promise.resolve();
         return new Promise((resolve, reject) => {
             const s = document.createElement("script");
-            s.src = src + "?v=4";
+            s.src = src + "?v=6";
             s.onload = () => {
                 loadedScripts.add(src);
                 resolve();
