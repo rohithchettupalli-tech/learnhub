@@ -185,6 +185,10 @@ window.TECHSPACE_COURSES = window.TECHSPACE_COURSES || {};
             });
         });
 
+        const flatIndexByLesson = new Map(
+            flatLessons.map((entry, index) => [`${entry.modIdx}:${entry.lessonIdx}`, index])
+        );
+
         Store.setCourseTotal(courseId, flatLessons.length);
 
         const uiState = {
@@ -250,19 +254,27 @@ window.TECHSPACE_COURSES = window.TECHSPACE_COURSES || {};
 
         function renderOutline() {
             uiState.view = "outline";
-            const prog = Store.getCourseProgress(courseId, flatLessons.length);
-            const isSaved = Store.isCourseSaved(courseId);
+            const progressState = Store.get();
+            const completedLessons = progressState.completedLessons[courseId] || [];
+            const completedLessonKeys = new Set(completedLessons);
+            const progressTotal = flatLessons.length || progressState.courseTotals[courseId] || 0;
+            const prog = {
+                done: completedLessons.length,
+                total: progressTotal,
+                pct: progressTotal > 0 ? Math.min(100, Math.round((completedLessons.length / progressTotal) * 100)) : 0
+            };
+            const isSaved = (progressState.savedCourses || []).includes(courseId);
             const diff = course.difficulty || (techMeta ? techMeta.difficulty : "Beginner");
             const category = course.category || (techMeta ? techMeta.category : "Technology");
 
             const modulesHtml = (course.modules || []).map((mod, modIdx) => {
                 const isExpanded = uiState.expandedModules.has(modIdx);
                 const modLessons = mod.lessons || [];
-                const modDoneCount = modLessons.filter(l => Store.isLessonComplete(courseId, `${modIdx}:${l.title}`)).length;
+                const modDoneCount = modLessons.filter(l => completedLessonKeys.has(`${modIdx}:${l.title}`)).length;
 
                 const subtopicsHtml = modLessons.map((l, lIdx) => {
-                    const done = Store.isLessonComplete(courseId, `${modIdx}:${l.title}`);
-                    const flatIdx = flatLessons.findIndex(x => x.modIdx === modIdx && x.lessonIdx === lIdx);
+                    const done = completedLessonKeys.has(`${modIdx}:${l.title}`);
+                    const flatIdx = flatIndexByLesson.get(`${modIdx}:${lIdx}`) ?? -1;
                     return `
                         <button type="button" class="subtopic-btn ${done ? "completed" : ""}" data-flat-index="${flatIdx}">
                             <span class="subtopic-name">${lIdx + 1}. ${escapeHtml(l.title)}</span>

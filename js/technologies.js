@@ -46,6 +46,10 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
     function renderCards() {
+        const state = Store.get();
+        const savedCourseIds = new Set(state.savedCourses || []);
+        const completedLessonsByCourse = state.completedLessons || {};
+        const courseTotals = state.courseTotals || {};
         const q = searchInput.value.trim().toLowerCase();
         const diff = difficultyFilter.value;
         const sort = sortSelect.value;
@@ -57,7 +61,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 if (!matchesCat) return false;
             }
             if (diff !== "all" && t.difficulty !== diff) return false;
-            if (savedOnly && !Store.isCourseSaved(t.id)) return false;
+            if (savedOnly && !savedCourseIds.has(t.id)) return false;
             if (q) {
                 const hay = `${t.name} ${t.category} ${(t.tags || []).join(" ")} ${t.desc}`.toLowerCase();
                 if (!hay.includes(q)) return false;
@@ -83,8 +87,14 @@ document.addEventListener("DOMContentLoaded", () => {
         noResults.style.display = "none";
 
         techGrid.innerHTML = list.map(t => {
-            const isSaved = Store.isCourseSaved(t.id);
-            const prog = Store.getCourseProgress(t.id);
+            const isSaved = savedCourseIds.has(t.id);
+            const completedCount = (completedLessonsByCourse[t.id] || []).length;
+            const totalLessons = courseTotals[t.id] || 0;
+            const prog = {
+                done: completedCount,
+                total: totalLessons,
+                pct: totalLessons > 0 ? Math.min(100, Math.round((completedCount / totalLessons) * 100)) : 0
+            };
             const diffBadge = `badge-${t.difficulty.toLowerCase()}`;
             return `
                 <article class="card">

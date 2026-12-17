@@ -58,21 +58,31 @@
         };
     }
 
+    let stateCache = null;
+    let stateCacheRaw = null;
+
     function loadState() {
         try {
             const raw = localStorage.getItem(STORAGE_KEY);
-            if (!raw) return defaultState();
-            const parsed = JSON.parse(raw);
-            return Object.assign(defaultState(), parsed || {});
+            if (stateCache && raw === stateCacheRaw) return stateCache;
+            const parsed = raw ? JSON.parse(raw) : null;
+            stateCache = Object.assign(defaultState(), parsed || {});
+            stateCacheRaw = raw;
+            return stateCache;
         } catch (err) {
             console.warn("Could not read Techspace state:", err);
-            return defaultState();
+            stateCache = defaultState();
+            stateCacheRaw = null;
+            return stateCache;
         }
     }
 
     function saveState(state) {
         try {
-            localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+            const raw = JSON.stringify(state);
+            localStorage.setItem(STORAGE_KEY, raw);
+            stateCache = state;
+            stateCacheRaw = raw;
         } catch (err) {
             console.warn("Could not save Techspace state:", err);
         }
