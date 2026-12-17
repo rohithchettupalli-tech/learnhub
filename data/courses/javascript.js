@@ -47,12 +47,17 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "practice": "Open DevTools on any site and run `document.title` in the Console.",
             "solution": "// In the Console:\ndocument.title\n// or in code:\nconsole.log('Hello from JS');",
-            "recap": "You learned the core behavior and best practices for What is JavaScript?.",
+            "recap": "What is JavaScript? enables you to javascript is the programming language of the web. Remember: Prefer clear const/let scoping and descriptive names when using What is JavaScript?.",
             "why": "What is JavaScript? is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying What is JavaScript? in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "const message = \"Hello, JavaScript!\";\nconsole.log(message);",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using What is JavaScript?.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -81,12 +86,17 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "practice": "List three differences between the two languages in your own words.",
             "solution": "// 1. JS is dynamically typed; Java is statically typed.\n// 2. JS runs in browsers/Node; Java runs on the JVM.\n// 3. JS is prototype-based; Java is class-based.\nconsole.log('Different languages, similar names');",
-            "recap": "You learned the core behavior and best practices for JavaScript vs Java.",
+            "recap": "JavaScript vs Java enables you to despite the name, they are different languages. Remember: Prefer clear const/let scoping and descriptive names when using JavaScript vs Java.",
             "why": "JavaScript vs Java is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying JavaScript vs Java in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "const language = \"JavaScript\";\nconsole.log(language);",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using JavaScript vs Java.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -115,12 +125,17 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "practice": "Run `typeof window` in the browser console and `typeof process` in Node.",
             "solution": "console.log(typeof window);   // 'object' in a browser, 'undefined' in Node\nconsole.log(typeof process);  // 'undefined' in a browser, 'object' in Node",
-            "recap": "You learned the core behavior and best practices for Where JavaScript runs.",
+            "recap": "Where JavaScript runs enables you to javascript needs an engine. Remember: Prefer clear const/let scoping and descriptive names when using Where JavaScript runs.",
             "why": "Where JavaScript runs is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Where JavaScript runs in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "console.log(typeof window);   // 'object' in a browser, 'undefined' in Node\nconsole.log(typeof process);  // 'undefined' in a browser, 'object' in Node",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Where JavaScript runs.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -151,12 +166,17 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "practice": "Open DevTools on any page, change a heading in Elements and read its text from the Console.",
             "solution": "// Elements tab: double-click the heading and edit it, then in Console:\ndocument.querySelector('h1').textContent",
-            "recap": "You learned the core behavior and best practices for Browser console and DevTools.",
+            "recap": "Browser console and DevTools enables you to devtools (f12) is your built-in workshop. Remember: Prefer clear const/let scoping and descriptive names when using Browser console and DevTools.",
             "why": "Browser console and DevTools is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Browser console and DevTools in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "console.log('info');\nconsole.warn('careful');\nconsole.error('something broke');",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Browser console and DevTools.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -185,12 +205,17 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "practice": "Run `node -v`, open the REPL and compute `2 ** 10`.",
             "solution": "// terminal: node -v\n// REPL: node, then type:\nconsole.log(2 ** 10); // 1024",
-            "recap": "You learned the core behavior and best practices for Node.js overview.",
+            "recap": "Node.js overview enables you to node. Remember: Prefer clear const/let scoping and descriptive names when using Node.js overview.",
             "why": "Node.js overview is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Node.js overview in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "const os = require('os');\nconsole.log(os.platform(), os.cpus().length + ' CPUs');",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Node.js overview.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -220,12 +245,17 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "practice": "Create `hello.js`, print your name and run it from the terminal.",
             "solution": "// hello.js\nconsole.log('My name is Asha');\n// terminal: node hello.js",
-            "recap": "You learned the core behavior and best practices for Setting up VS Code.",
+            "recap": "Setting up VS Code enables you to vs code is a free editor. Remember: Prefer clear const/let scoping and descriptive names when using Setting up VS Code.",
             "why": "Setting up VS Code is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Setting up VS Code in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "// 1. mkdir hello && cd hello && code .\n// 2. create index.js containing: console.log('It works!');\n// 3. in the terminal run: node index.js",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Setting up VS Code.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -256,12 +286,17 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "practice": "Store your name and age in variables and print a sentence with them.",
             "solution": "let name = 'Asha';\nlet age = 21;\nconsole.log(`${name} is ${age} years old.`);",
-            "recap": "You learned the core behavior and best practices for Your first JavaScript program.",
+            "recap": "Your first JavaScript program enables you to a program is a list of instructions the engine runs top to bottom. Remember: Prefer clear const/let scoping and descriptive names when using Your first JavaScript program.",
             "why": "Your first JavaScript program is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Your first JavaScript program in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "let name = 'Asha';\nconsole.log('Hello, ' + name + '!');\nname = 'Ravi';",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Your first JavaScript program.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -294,23 +329,30 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "practice": "Add comments to a snippet explaining the reason for each non-obvious line.",
             "solution": "const price = 100;\n// Total with 18% GST added\nconst total = price * 1.18;\n// Round to 2 decimals for display\nconsole.log(total.toFixed(2));",
-            "recap": "You learned the core behavior and best practices for Comments and code style.",
+            "recap": "Comments and code style enables you to use `//` for single-line and `/* */` for multi-line comments. Remember: Prefer clear const/let scoping and descriptive names when using Comments and code style.",
             "why": "Comments and code style is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Comments and code style in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "// Price after 18% tax (GST rate)\nconst price = 100;\nconst total = price * 1.18;",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Comments and code style.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           }
         ],
         "practicalTask": {
-          "title": "JavaScript Foundations Mini-Challenge",
-          "goal": "Apply JavaScript Foundations concepts inside the Techspace JavaScript Playground.",
+          "title": "JavaScript Foundations Hands-On Task",
+          "goal": "Apply key concepts from JavaScript Foundations inside the interactive JavaScript Sandbox.",
           "steps": [
-            "Open the Coding Playground in Web/JS mode.",
-            "Pick two concepts from 1. JavaScript Foundations and combine them in a small working snippet.",
-            "Test edge cases and verify console output."
-          ]
+            "Review the syntax and example in \"What is JavaScript?\".",
+            "Open the JavaScript Sandbox in Techspace Playground and run the starter snippet.",
+            "Modify at least two values or conditions and verify the updated console output."
+          ],
+          "starter": "const message = \"Hello, JavaScript!\";\nconsole.log(message);",
+          "expected": "Hello, JavaScript!"
         },
         "quiz": [
           {
@@ -356,12 +398,18 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Using `var` in loops and getting a shared variable in callbacks."
             ],
             "practice": "Declare each kind, try to reassign it, and note which ones throw.",
-            "recap": "You learned the core behavior and best practices for var, let, and const.",
+            "recap": "var, let, and const enables you to `const` creates a binding that can't be reassigned; `let` creates one that can; `var` is the old form with function scope and hoisting quirks. Remember: Prefer clear const/let scoping and descriptive names when using var, let, and const.",
             "why": "var, let, and const is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying var, let, and const in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "let score = 10;\nscore = 12;\nconst player = \"Mia\";",
+            "solution": "let score = 10;\nscore = 12;\nconst player = \"Mia\";\nconsole.log(score, player);",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using var, let, and const.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -392,12 +440,17 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "practice": "Rename `x`, `y2` and `fn1` in a small snippet to meaningful names.",
             "solution": "// Before: let x = 5, y2 = 10; function fn1(){}\nlet itemCount = 5, totalPrice = 10;\nfunction calculateTotal() {}\nconsole.log(itemCount, totalPrice);",
-            "recap": "You learned the core behavior and best practices for Variable naming rules.",
+            "recap": "Variable naming rules enables you to names can contain letters, digits, `_` and `$`, can't start with a digit, can't be reserved words (`class`, `let`) and are case-sensitive. Remember: Prefer clear const/let scoping and descriptive names when using Variable naming rules.",
             "why": "Variable naming rules is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Variable naming rules in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "let userName = 'Asha';\nlet user_name = 'Ravi';\nconsole.log(userName !== user_name);",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Variable naming rules.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -427,12 +480,18 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Mixing `number` and `bigint` in one calculation, which throws."
             ],
             "practice": "Log `typeof` for one example of each primitive.",
-            "recap": "You learned the core behavior and best practices for Primitive data types.",
+            "recap": "Primitive data types enables you to javascript has seven primitives: `string`, `number`, `bigint`, `boolean`, `undefined`, `null` and `symbol`. Remember: Prefer clear const/let scoping and descriptive names when using Primitive data types.",
             "why": "Primitive data types is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Primitive data types in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "const name = \"Asha\";\nconst age = 18;\nconst active = true;",
+            "solution": "const name = \"Asha\";\nconst age = 18;\nconst active = true;\nconsole.log(typeof name, typeof age, typeof active);",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Primitive data types.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -461,12 +520,18 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Using `typeof x === 'object'` to detect real objects without excluding `null`."
             ],
             "practice": "Write `kind(x)` that returns 'array', 'null' or the normal typeof result.",
-            "recap": "You learned the core behavior and best practices for typeof operator.",
+            "recap": "typeof operator enables you to `typeof` returns the type of a value as a string: `'number'`, `'string'`, `'boolean'`, `'undefined'`, `'function'`, `'object'`, `'symbol'`, `'bigint'`. Remember: Prefer clear const/let scoping and descriptive names when using typeof operator.",
             "why": "typeof operator is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying typeof operator in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "console.log(typeof 42, typeof 'hi', typeof true);\nconsole.log(typeof undefined, typeof null);\nconsole.log(typeof [], Array.isArray([]));",
+            "solution": "console.log(typeof 42, typeof 'hi', typeof true);\nconsole.log(typeof undefined, typeof null);\nconsole.log(typeof [], Array.isArray([]));",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using typeof operator.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -496,12 +561,18 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Checking `if (value)` when `0` or `''` are valid values."
             ],
             "practice": "Write a function that returns `null` when nothing is found and test with `??`.",
-            "recap": "You learned the core behavior and best practices for Undefined and null.",
+            "recap": "Undefined and null enables you to `undefined` means 'no value has been assigned'; javascript uses it for missing arguments, uninitialised variables and absent properties. Remember: Prefer clear const/let scoping and descriptive names when using Undefined and null.",
             "why": "Undefined and null is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Undefined and null in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "let a;\nconst b = null;\nconsole.log(a, b);",
+            "solution": "let a;\nconst b = null;\nconsole.log(a, b);\nconsole.log(a == b, a === b);",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Undefined and null.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -531,12 +602,18 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Doing math on form input strings without converting them."
             ],
             "practice": "Convert `'42'`, `''`, `'4px'` and `null` to numbers and explain each result.",
-            "recap": "You learned the core behavior and best practices for Type conversion.",
+            "recap": "Type conversion enables you to explicit conversion uses `number()`, `string()`, `boolean()`, `parseint` and `parsefloat`. Remember: Prefer clear const/let scoping and descriptive names when using Type conversion.",
             "why": "Type conversion is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Type conversion in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "console.log(Number('42') + 1);\nconsole.log(Number('abc'));\nconsole.log(String(99) + '!');",
+            "solution": "console.log(Number('42') + 1);\nconsole.log(Number('abc'));\nconsole.log(String(99) + '!');\nconsole.log(parseInt('15px'));",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Type conversion.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -566,12 +643,18 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Adding a number to input from a form. Input values are strings, so `'2' + 3` gives `'23'`."
             ],
             "practice": "Predict `'3' * '4'`, `[] + 1` and `true + true`, then run them and explain each result.",
-            "recap": "You learned the core behavior and best practices for Type coercion.",
+            "recap": "Type coercion enables you to coercion is javascript converting a value's type automatically. Remember: Prefer clear const/let scoping and descriptive names when using Type coercion.",
             "why": "Type coercion is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Type coercion in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "console.log('5' + 2);\nconsole.log('5' - 2);\nconsole.log(true + 1);",
+            "solution": "console.log('5' + 2);\nconsole.log('5' - 2);\nconsole.log(true + 1);\nconsole.log([] + {});",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Type coercion.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -600,25 +683,56 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Writing `if (arr)` to test for an empty array. Use `arr.length > 0`."
             ],
             "practice": "Write `isEmpty(value)` that returns true for `''`, `[]`, `{}`, `null` and `undefined`, but false for `0` and `false`.",
-            "recap": "You learned the core behavior and best practices for Truthy and falsy values.",
+            "recap": "Truthy and falsy values enables you to conditions like `if (x)` don't need a real boolean. Remember: Prefer clear const/let scoping and descriptive names when using Truthy and falsy values.",
             "why": "Truthy and falsy values is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Truthy and falsy values in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "for (const v of [0, '', null, 'hi', [], '0']) {\n  console.log(JSON.stringify(v), Boolean(v));\n}",
+            "solution": "for (const v of [0, '', null, 'hi', [], '0']) {\n  console.log(JSON.stringify(v), Boolean(v));\n}",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Truthy and falsy values.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           }
         ],
         "practicalTask": {
-          "title": "Variables and Data Types Mini-Challenge",
-          "goal": "Apply Variables and Data Types concepts inside the Techspace JavaScript Playground.",
+          "title": "Variables and Data Types Hands-On Task",
+          "goal": "Apply key concepts from Variables and Data Types inside the interactive JavaScript Sandbox.",
           "steps": [
-            "Open the Coding Playground in Web/JS mode.",
-            "Pick two concepts from 2. Variables and Data Types and combine them in a small working snippet.",
-            "Test edge cases and verify console output."
-          ]
+            "Review the syntax and example in \"var, let, and const\".",
+            "Open the JavaScript Sandbox in Techspace Playground and run the starter snippet.",
+            "Modify at least two values or conditions and verify the updated console output."
+          ],
+          "starter": "let score = 10;\nscore = 12;\nconst player = \"Mia\";\nconsole.log(score, player);",
+          "expected": "12 Mia"
         },
-        "quiz": []
+        "quiz": [
+          {
+            "q": "When working with Variables and Data Types in modern JavaScript, which practice is recommended?",
+            "options": [
+              "Prefer clear const/let scoping and descriptive names when using var, let, and const.",
+              "Using `var` in loops and getting a shared variable in callbacks.",
+              "Ignore browser console errors and deploy untested code",
+              "Use global var declarations everywhere inside functions"
+            ],
+            "answer": 0,
+            "explain": "Correct! Prefer clear const/let scoping and descriptive names when using var, let, and const."
+          },
+          {
+            "q": "Which concept was covered in \"var, let, and const\"?",
+            "options": [
+              "`const` creates a binding that can't be reassigned; `let` creates one that can; `var` is the old form with function scope and hoisting quirks.",
+              "Configuring hardware PLC ladder contacts.",
+              "Writing VHDL FPGA clock flip-flops.",
+              "Compiling x86 assembly interrupts manually."
+            ],
+            "answer": 0,
+            "explain": "That's right—var, let, and const teaches that exact JavaScript concept."
+          }
+        ]
       },
       {
         "title": "3. Operators",
@@ -650,12 +764,18 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Trusting floating-point results for exact decimal comparisons."
             ],
             "practice": "Write `isEven(n)`, and compute a total with 18% tax correctly rounded to 2 decimals.",
-            "recap": "You learned the core behavior and best practices for Arithmetic operators.",
+            "recap": "Arithmetic operators enables you to besides `+ - * /`, javascript has `%` (remainder), `**` (power) and `++`/`--`. Remember: Prefer clear const/let scoping and descriptive names when using Arithmetic operators.",
             "why": "Arithmetic operators is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Arithmetic operators in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "console.log(7 % 3, 2 ** 5);\nconsole.log(0.1 + 0.2);\nconsole.log((0.1 + 0.2).toFixed(2));",
+            "solution": "console.log(7 % 3, 2 ** 5);\nconsole.log(0.1 + 0.2);\nconsole.log((0.1 + 0.2).toFixed(2));",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Arithmetic operators.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -686,12 +806,18 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Confusing `=` (assign) with `===` (compare) in an `if`."
             ],
             "practice": "Use `??=` to give an options object default values.",
-            "recap": "You learned the core behavior and best practices for Assignment operators.",
+            "recap": "Assignment operators enables you to `=` assigns; compound operators (`+=`, `-=`, `*=`, `/=`, `%=`, `**=`) update a value using itself. Remember: Prefer clear const/let scoping and descriptive names when using Assignment operators.",
             "why": "Assignment operators is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Assignment operators in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "let x = 10;\nx += 5;\nx *= 2;",
+            "solution": "let x = 10;\nx += 5;\nx *= 2;\nx++;\nconsole.log(x);",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Assignment operators.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -720,12 +846,18 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Comparing two objects with `===` to see whether their contents match. Compare fields, or use `JSON.stringify` for simple data."
             ],
             "practice": "Predict `[] == false`, `null == 0`, `'1' === 1` and `NaN === NaN`, then run them.",
-            "recap": "You learned the core behavior and best practices for Comparison operators.",
+            "recap": "Comparison operators enables you to `===` (strict equality) compares value and type with no conversion. Remember: Prefer clear const/let scoping and descriptive names when using Comparison operators.",
             "why": "Comparison operators is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Comparison operators in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "console.log(5 == '5', 5 === '5');\nconsole.log(0 == false, 0 === false);\nconsole.log(10 > 9, 'a' < 'b');",
+            "solution": "console.log(5 == '5', 5 === '5');\nconsole.log(0 == false, 0 === false);\nconsole.log(10 > 9, 'a' < 'b');",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Comparison operators.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -754,12 +886,18 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Assuming `a || b` always gives a boolean."
             ],
             "practice": "Predict `0 || 'x'`, `'a' && 'b'`, `null ?? 5` and `!!'0'`, then check.",
-            "recap": "You learned the core behavior and best practices for Logical operators.",
+            "recap": "Logical operators enables you to `&&`, `||` and `!` don't just return true/false: `&&` returns the first falsy operand (or the last), `||` returns the first truthy operand (or the last). Remember: Prefer clear const/let scoping and descriptive names when using Logical operators.",
             "why": "Logical operators is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Logical operators in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "console.log(true && 'yes');\nconsole.log(0 || 'fallback');\nconsole.log(!0);",
+            "solution": "console.log(true && 'yes');\nconsole.log(0 || 'fallback');\nconsole.log(!0);",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Logical operators.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -788,12 +926,18 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Using `||` for a default and accidentally replacing a real `0`."
             ],
             "practice": "Write `getVolume(settings)` returning `settings.volume` or 50, and make sure a volume of 0 is respected.",
-            "recap": "You learned the core behavior and best practices for Nullish coalescing.",
+            "recap": "Nullish coalescing enables you to `a ?? b` returns `b` only when `a` is `null` or `undefined`. Remember: Prefer clear const/let scoping and descriptive names when using Nullish coalescing.",
             "why": "Nullish coalescing is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Nullish coalescing in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "const count = 0;\nconsole.log(count || 10);  // 10 (wrong)\nconsole.log(count ?? 10);  // 0 (right)",
+            "solution": "const count = 0;\nconsole.log(count || 10);  // 10 (wrong)\nconsole.log(count ?? 10);  // 0 (right)",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Nullish coalescing.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -823,12 +967,18 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Chaining `?.` everywhere, which makes broken data look normal."
             ],
             "practice": "Given nested API data with some missing parts, print each user's city or 'Unknown' without errors.",
-            "recap": "You learned the core behavior and best practices for Optional chaining.",
+            "recap": "Optional chaining enables you to reading a property of `undefined` throws a `typeerror`. Remember: Prefer clear const/let scoping and descriptive names when using Optional chaining.",
             "why": "Optional chaining is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Optional chaining in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "const user = { profile: { city: 'Chittoor' } };\nconsole.log(user.profile?.city);\nconsole.log(user.address?.street);",
+            "solution": "const user = { profile: { city: 'Chittoor' } };\nconsole.log(user.profile?.city);\nconsole.log(user.address?.street);\nconsole.log(user.greet?.());",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Optional chaining.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -857,12 +1007,18 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Nesting ternaries three levels deep."
             ],
             "practice": "Write a function returning 'Adult', 'Teen' or 'Child' using one clear structure.",
-            "recap": "You learned the core behavior and best practices for Ternary operator.",
+            "recap": "Ternary operator enables you to `condition ? valueiftrue : valueiffalse` is an expression, so it can be used inside template strings, arguments and returns, unlike `if` statements. Remember: Prefer clear const/let scoping and descriptive names when using Ternary operator.",
             "why": "Ternary operator is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Ternary operator in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "const age = 20;\nconst label = age >= 18 ? 'adult' : 'minor';\nconsole.log(label);",
+            "solution": "const age = 20;\nconst label = age >= 18 ? 'adult' : 'minor';\nconsole.log(label);",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Ternary operator.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -891,25 +1047,56 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Expecting `a || b && c` to run left to right."
             ],
             "practice": "Predict `2 + 3 * 4 ** 2` and `true || false && false`, then check.",
-            "recap": "You learned the core behavior and best practices for Operator precedence.",
+            "recap": "Operator precedence enables you to precedence decides which operator runs first: grouping `()`, then `**`, then `* / %`, then `+ -`, then comparisons, then `&&`, then `||`, then `??` and assignment. Remember: Prefer clear const/let scoping and descriptive names when using Operator precedence.",
             "why": "Operator precedence is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Operator precedence in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "console.log(2 + 3 * 4);\nconsole.log((2 + 3) * 4);\nconsole.log(true || false && false);",
+            "solution": "console.log(2 + 3 * 4);\nconsole.log((2 + 3) * 4);\nconsole.log(true || false && false);",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Operator precedence.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           }
         ],
         "practicalTask": {
-          "title": "Operators Mini-Challenge",
-          "goal": "Apply Operators concepts inside the Techspace JavaScript Playground.",
+          "title": "Operators Hands-On Task",
+          "goal": "Apply key concepts from Operators inside the interactive JavaScript Sandbox.",
           "steps": [
-            "Open the Coding Playground in Web/JS mode.",
-            "Pick two concepts from 3. Operators and combine them in a small working snippet.",
-            "Test edge cases and verify console output."
-          ]
+            "Review the syntax and example in \"Arithmetic operators\".",
+            "Open the JavaScript Sandbox in Techspace Playground and run the starter snippet.",
+            "Modify at least two values or conditions and verify the updated console output."
+          ],
+          "starter": "console.log(7 % 3, 2 ** 5);\nconsole.log(0.1 + 0.2);\nconsole.log((0.1 + 0.2).toFixed(2));",
+          "expected": "Run this snippet in the Techspace Playground or Browser Console to inspect the output."
         },
-        "quiz": []
+        "quiz": [
+          {
+            "q": "When working with Operators in modern JavaScript, which practice is recommended?",
+            "options": [
+              "Prefer clear const/let scoping and descriptive names when using Arithmetic operators.",
+              "Trusting floating-point results for exact decimal comparisons.",
+              "Ignore browser console errors and deploy untested code",
+              "Use global var declarations everywhere inside functions"
+            ],
+            "answer": 0,
+            "explain": "Correct! Prefer clear const/let scoping and descriptive names when using Arithmetic operators."
+          },
+          {
+            "q": "Which concept was covered in \"Arithmetic operators\"?",
+            "options": [
+              "Besides `+ - * /`, JavaScript has `%` (remainder), `**` (power) and `++`/`--`.",
+              "Configuring hardware PLC ladder contacts.",
+              "Writing VHDL FPGA clock flip-flops.",
+              "Compiling x86 assembly interrupts manually."
+            ],
+            "answer": 0,
+            "explain": "That's right—Arithmetic operators teaches that exact JavaScript concept."
+          }
+        ]
       },
       {
         "title": "4. Control Flow",
@@ -942,12 +1129,18 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Ordering conditions badly, so a broad test hides a more specific one."
             ],
             "practice": "Write `grade(marks)` that returns A, B, C or Fail, and handles invalid input first.",
-            "recap": "You learned the core behavior and best practices for if, else if, else.",
+            "recap": "if, else if, else enables you to branches are tested in order and only the first true one runs. Remember: Prefer clear const/let scoping and descriptive names when using if, else if, else.",
             "why": "if, else if, else is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying if, else if, else in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "const marks = 72;\nif (marks >= 90) console.log('A');\nelse if (marks >= 70) console.log('B');",
+            "solution": "const marks = 72;\nif (marks >= 90) console.log('A');\nelse if (marks >= 70) console.log('B');\nelse console.log('C');",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using if, else if, else.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -979,12 +1172,18 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Forgetting `break`, so several cases run."
             ],
             "practice": "Write `dayType(n)` returning 'weekend' for 6 and 7 using fall-through, 'weekday' otherwise.",
-            "recap": "You learned the core behavior and best practices for switch statement.",
+            "recap": "switch statement enables you to `switch` compares a value against several `case` labels using strict equality and runs the matching block. Remember: Prefer clear const/let scoping and descriptive names when using switch statement.",
             "why": "switch statement is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying switch statement in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "const day = 3;\nswitch (day) {\n  case 1: console.log('Mon'); break;",
+            "solution": "const day = 3;\nswitch (day) {\n  case 1: console.log('Mon'); break;\n  case 3: console.log('Wed'); break;\n  default: console.log('Other');\n}",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using switch statement.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -1012,12 +1211,18 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Using `<=` with `array.length` and reading past the end."
             ],
             "practice": "Print the multiplication table of 7, then the sum of an array using `for...of`.",
-            "recap": "You learned the core behavior and best practices for for loop.",
+            "recap": "for loop enables you to a classic `for` has three parts: initialisation, condition and update. Remember: Prefer clear const/let scoping and descriptive names when using for loop.",
             "why": "for loop is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying for loop in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "for (let i = 1; i <= 3; i++) console.log('Round', i);\nfor (const fruit of ['apple', 'mango']) console.log(fruit);",
+            "solution": "for (let i = 1; i <= 3; i++) console.log('Round', i);\nfor (const fruit of ['apple', 'mango']) console.log(fruit);",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using for loop.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -1049,12 +1254,18 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Forgetting to update the variable, creating an infinite loop."
             ],
             "practice": "Use `while` to count how many times you can halve 100 before it drops below 1.",
-            "recap": "You learned the core behavior and best practices for while loop.",
+            "recap": "while loop enables you to `while (condition)` repeats while its condition is true and checks before every pass, so it may never run. Remember: Prefer clear const/let scoping and descriptive names when using while loop.",
             "why": "while loop is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying while loop in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "let n = 3;\nwhile (n > 0) {\n  console.log(n);",
+            "solution": "let n = 3;\nwhile (n > 0) {\n  console.log(n);\n  n--;\n}\nconsole.log('Go!');",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using while loop.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -1085,12 +1296,18 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Using it where zero repetitions should be possible."
             ],
             "practice": "Generate random numbers until you get one above 0.9, counting the tries.",
-            "recap": "You learned the core behavior and best practices for do...while loop.",
+            "recap": "do...while loop enables you to `do { . Remember: Prefer clear const/let scoping and descriptive names when using do...while loop.",
             "why": "do...while loop is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying do...while loop in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "let i = 10;\ndo {\n  console.log('ran with', i);",
+            "solution": "let i = 10;\ndo {\n  console.log('ran with', i);\n  i++;\n} while (i < 5);",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using do...while loop.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -1121,12 +1338,18 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Using `continue` in `forEach`; it needs `return` instead."
             ],
             "practice": "Print numbers 1-20, skipping multiples of 3 and stopping at 15.",
-            "recap": "You learned the core behavior and best practices for break and continue.",
+            "recap": "break and continue enables you to `break` leaves the nearest loop (or `switch`) immediately. Remember: Prefer clear const/let scoping and descriptive names when using break and continue.",
             "why": "break and continue is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying break and continue in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "for (let i = 1; i <= 6; i++) {\n  if (i === 2) continue;\n  if (i === 5) break;",
+            "solution": "for (let i = 1; i <= 6; i++) {\n  if (i === 2) continue;\n  if (i === 5) break;\n  console.log(i);\n}",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using break and continue.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -1157,25 +1380,56 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Reusing the same counter name in inner and outer loops."
             ],
             "practice": "Print a 5x5 multiplication table and a triangle of stars.",
-            "recap": "You learned the core behavior and best practices for Nested loops.",
+            "recap": "Nested loops enables you to a nested loop runs the inner loop completely for each iteration of the outer loop, so the total work is outer × inner. Remember: Prefer clear const/let scoping and descriptive names when using Nested loops.",
             "why": "Nested loops is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Nested loops in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "for (let r = 1; r <= 3; r++) {\n  let row = '';\n  for (let c = 1; c <= 3; c++) row += r * c + ' ';",
+            "solution": "for (let r = 1; r <= 3; r++) {\n  let row = '';\n  for (let c = 1; c <= 3; c++) row += r * c + ' ';\n  console.log(row);\n}",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Nested loops.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           }
         ],
         "practicalTask": {
-          "title": "Control Flow Mini-Challenge",
-          "goal": "Apply Control Flow concepts inside the Techspace JavaScript Playground.",
+          "title": "Control Flow Hands-On Task",
+          "goal": "Apply key concepts from Control Flow inside the interactive JavaScript Sandbox.",
           "steps": [
-            "Open the Coding Playground in Web/JS mode.",
-            "Pick two concepts from 4. Control Flow and combine them in a small working snippet.",
-            "Test edge cases and verify console output."
-          ]
+            "Review the syntax and example in \"if, else if, else\".",
+            "Open the JavaScript Sandbox in Techspace Playground and run the starter snippet.",
+            "Modify at least two values or conditions and verify the updated console output."
+          ],
+          "starter": "const marks = 72;\nif (marks >= 90) console.log('A');\nelse if (marks >= 70) console.log('B');\nelse console.log('C');",
+          "expected": "Run this snippet in the Techspace Playground or Browser Console to inspect the output."
         },
-        "quiz": []
+        "quiz": [
+          {
+            "q": "When working with Control Flow in modern JavaScript, which practice is recommended?",
+            "options": [
+              "Prefer clear const/let scoping and descriptive names when using if, else if, else.",
+              "Ordering conditions badly, so a broad test hides a more specific one.",
+              "Ignore browser console errors and deploy untested code",
+              "Use global var declarations everywhere inside functions"
+            ],
+            "answer": 0,
+            "explain": "Correct! Prefer clear const/let scoping and descriptive names when using if, else if, else."
+          },
+          {
+            "q": "Which concept was covered in \"if, else if, else\"?",
+            "options": [
+              "Branches are tested in order and only the first true one runs.",
+              "Configuring hardware PLC ladder contacts.",
+              "Writing VHDL FPGA clock flip-flops.",
+              "Compiling x86 assembly interrupts manually."
+            ],
+            "answer": 0,
+            "explain": "That's right—if, else if, else teaches that exact JavaScript concept."
+          }
+        ]
       },
       {
         "title": "5. Strings",
@@ -1209,12 +1463,18 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Mixing quote types without escaping, e.g. `'It's'`."
             ],
             "practice": "Create a three-line string using a template literal.",
-            "recap": "You learned the core behavior and best practices for Creating strings.",
+            "recap": "Creating strings enables you to strings can use `'single'`, `\"double\"` or `` `backticks` ``. Remember: Prefer clear const/let scoping and descriptive names when using Creating strings.",
             "why": "Creating strings is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Creating strings in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "const a = 'single', b = \"double\";\nconst c = `backtick`;\nconsole.log(a, b, c);",
+            "solution": "const a = 'single', b = \"double\";\nconst c = `backtick`;\nconsole.log(a, b, c);\nconsole.log('line1\\nline2');\nconsole.log('It\\'s fine');",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Creating strings.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -1242,12 +1502,18 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Using normal quotes and expecting `${name}` to work. It only works inside backticks."
             ],
             "practice": "Build an invoice line like `3 x Pen = ₹15 (tax ₹2.70)` using variables and a calculation inside `${}`.",
-            "recap": "You learned the core behavior and best practices for Template literals.",
+            "recap": "Template literals enables you to template literals use backticks. Remember: Prefer clear const/let scoping and descriptive names when using Template literals.",
             "why": "Template literals is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Template literals in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "const item = 'pen', qty = 3, price = 5;\nconsole.log(`${qty} x ${item} = ₹${qty * price}`);",
+            "solution": "const item = 'pen', qty = 3, price = 5;\nconsole.log(`${qty} x ${item} = ₹${qty * price}`);",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Template literals.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -1276,12 +1542,18 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Using `s[s.length]`, which is `undefined`."
             ],
             "practice": "Print the first, last and middle character of a word.",
-            "recap": "You learned the core behavior and best practices for String indexing and length.",
+            "recap": "String indexing and length enables you to each character has an index starting at 0: `s[0]` is the first, `s. Remember: Prefer clear const/let scoping and descriptive names when using String indexing and length.",
             "why": "String indexing and length is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying String indexing and length in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "const s = 'JavaScript';\nconsole.log(s[0], s.length, s.at(-1));\nconsole.log(s.charAt(4));",
+            "solution": "const s = 'JavaScript';\nconsole.log(s[0], s.length, s.at(-1));\nconsole.log(s.charAt(4));",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using String indexing and length.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -1311,12 +1583,18 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Calling `s.toUpperCase()` without saving the result."
             ],
             "practice": "Normalise a username: trim, lowercase and replace spaces with underscores.",
-            "recap": "You learned the core behavior and best practices for String methods.",
+            "recap": "String methods enables you to strings are immutable: every method returns a new string and the original is never changed. Remember: Prefer clear const/let scoping and descriptive names when using String methods.",
             "why": "String methods is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying String methods in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "const s = '  Hello JS  ';\nconsole.log(s.trim().toUpperCase());\nconsole.log(s.includes('JS'));",
+            "solution": "const s = '  Hello JS  ';\nconsole.log(s.trim().toUpperCase());\nconsole.log(s.includes('JS'));\nconsole.log(s.trim().slice(0, 5));",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using String methods.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -1345,12 +1623,18 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Writing `if (s.indexOf(x))`: index 0 is falsy and -1 is truthy."
             ],
             "practice": "Check whether an email ends with '.com' and find the position of '@'.",
-            "recap": "You learned the core behavior and best practices for Searching strings.",
+            "recap": "Searching strings enables you to `indexof` returns the position of the first match or `-1`. Remember: Prefer clear const/let scoping and descriptive names when using Searching strings.",
             "why": "Searching strings is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Searching strings in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "const s = 'learn javascript';\nconsole.log(s.indexOf('java'), s.indexOf('xyz'));\nconsole.log(s.startsWith('learn'), s.endsWith('js'));",
+            "solution": "const s = 'learn javascript';\nconsole.log(s.indexOf('java'), s.indexOf('xyz'));\nconsole.log(s.startsWith('learn'), s.endsWith('js'));",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Searching strings.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -1380,12 +1664,18 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Expecting `replace('a','b')` to replace all occurrences."
             ],
             "practice": "Turn 'hello world' into 'Hello World' using `split`, `map` and `join`.",
-            "recap": "You learned the core behavior and best practices for Replacing and splitting.",
+            "recap": "Replacing and splitting enables you to `replace` changes only the first match unless you use a global regex; `replaceall` changes every match. Remember: Prefer clear const/let scoping and descriptive names when using Replacing and splitting.",
             "why": "Replacing and splitting is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Replacing and splitting in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "const s = 'a-b-c';\nconsole.log(s.replace('-', '+'));\nconsole.log(s.replaceAll('-', '+'));",
+            "solution": "const s = 'a-b-c';\nconsole.log(s.replace('-', '+'));\nconsole.log(s.replaceAll('-', '+'));\nconsole.log(s.split('-').reverse().join('-'));",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Replacing and splitting.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -1415,25 +1705,56 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Counting characters with `length` for text containing emoji."
             ],
             "practice": "Compare the `length` of 'café' written two ways, then use `normalize`.",
-            "recap": "You learned the core behavior and best practices for Unicode and encoding.",
+            "recap": "Unicode and encoding enables you to javascript strings are utf-16. Remember: Prefer clear const/let scoping and descriptive names when using Unicode and encoding.",
             "why": "Unicode and encoding is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Unicode and encoding in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "const s = 'hi😀';\nconsole.log(s.length, [...s].length);\nconsole.log('A'.codePointAt(0), String.fromCodePoint(128512));",
+            "solution": "const s = 'hi😀';\nconsole.log(s.length, [...s].length);\nconsole.log('A'.codePointAt(0), String.fromCodePoint(128512));\nconsole.log(encodeURIComponent('a b&c'));",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Unicode and encoding.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           }
         ],
         "practicalTask": {
-          "title": "Strings Mini-Challenge",
-          "goal": "Apply Strings concepts inside the Techspace JavaScript Playground.",
+          "title": "Strings Hands-On Task",
+          "goal": "Apply key concepts from Strings inside the interactive JavaScript Sandbox.",
           "steps": [
-            "Open the Coding Playground in Web/JS mode.",
-            "Pick two concepts from 5. Strings and combine them in a small working snippet.",
-            "Test edge cases and verify console output."
-          ]
+            "Review the syntax and example in \"Creating strings\".",
+            "Open the JavaScript Sandbox in Techspace Playground and run the starter snippet.",
+            "Modify at least two values or conditions and verify the updated console output."
+          ],
+          "starter": "const a = 'single', b = \"double\";\nconst c = `backtick`;\nconsole.log(a, b, c);\nconsole.log('line1\\nline2');\nconsole.log('It\\'s fine');",
+          "expected": "Run this snippet in the Techspace Playground or Browser Console to inspect the output."
         },
-        "quiz": []
+        "quiz": [
+          {
+            "q": "When working with Strings in modern JavaScript, which practice is recommended?",
+            "options": [
+              "Prefer clear const/let scoping and descriptive names when using Creating strings.",
+              "Mixing quote types without escaping, e.g. `'It's'`.",
+              "Ignore browser console errors and deploy untested code",
+              "Use global var declarations everywhere inside functions"
+            ],
+            "answer": 0,
+            "explain": "Correct! Prefer clear const/let scoping and descriptive names when using Creating strings."
+          },
+          {
+            "q": "Which concept was covered in \"Creating strings\"?",
+            "options": [
+              "Strings can use `'single'`, `\"double\"` or `` `backticks` ``.",
+              "Configuring hardware PLC ladder contacts.",
+              "Writing VHDL FPGA clock flip-flops.",
+              "Compiling x86 assembly interrupts manually."
+            ],
+            "answer": 0,
+            "explain": "That's right—Creating strings teaches that exact JavaScript concept."
+          }
+        ]
       },
       {
         "title": "6. Arrays",
@@ -1465,12 +1786,18 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Using `new Array(3).map(...)`, which skips empty slots."
             ],
             "practice": "Create an array of the numbers 1 to 10 using `Array.from`, and a 3x3 grid of zeros.",
-            "recap": "You learned the core behavior and best practices for Creating arrays.",
+            "recap": "Creating arrays enables you to an array is an ordered list. Remember: Prefer clear const/let scoping and descriptive names when using Creating arrays.",
             "why": "Creating arrays is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Creating arrays in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "const nums = [10, 20, 30];\nconsole.log(nums.length, nums[0], nums[nums.length - 1]);\nconsole.log(Array.from({ length: 3 }, (_, i) => i * 2));",
+            "solution": "const nums = [10, 20, 30];\nconsole.log(nums.length, nums[0], nums[nums.length - 1]);\nconsole.log(Array.from({ length: 3 }, (_, i) => i * 2));",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Creating arrays.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -1500,12 +1827,18 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Setting `arr[arr.length + 5]`, which creates empty slots."
             ],
             "practice": "Replace the second item of an array and read the last item with `at(-1)`.",
-            "recap": "You learned the core behavior and best practices for Indexing and updating.",
+            "recap": "Indexing and updating enables you to read with `arr[i]`, update with `arr[i] = v`. Remember: Prefer clear const/let scoping and descriptive names when using Indexing and updating.",
             "why": "Indexing and updating is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Indexing and updating in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "const a = ['x', 'y', 'z'];\na[1] = 'Y';\nconsole.log(a, a.indexOf('z'), a.includes('q'));",
+            "solution": "const a = ['x', 'y', 'z'];\na[1] = 'Y';\nconsole.log(a, a.indexOf('z'), a.includes('q'));\nconsole.log(a.at(-1));",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Indexing and updating.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -1537,12 +1870,18 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Using the return value of `push` as if it were the array."
             ],
             "practice": "Reverse a string using a stack built with `push` and `pop`.",
-            "recap": "You learned the core behavior and best practices for Array methods: push and pop.",
+            "recap": "Array methods: push and pop enables you to `push` and `pop` work at the end of an array; `unshift` and `shift` at the start. Remember: Prefer clear const/let scoping and descriptive names when using Array methods: push and pop.",
             "why": "Array methods: push and pop is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Array methods: push and pop in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "const a = [1, 2];\na.push(3);\nconsole.log(a);",
+            "solution": "const a = [1, 2];\na.push(3);\nconsole.log(a);\nconsole.log(a.pop(), a);\na.unshift(0);\nconsole.log(a);",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Array methods: push and pop.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -1572,12 +1911,18 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Using `splice` when you only want a copy. It modifies your data."
             ],
             "practice": "Remove the middle item of `[1,2,3,4,5]` with `splice`, then do the same without mutating using `slice` and spread.",
-            "recap": "You learned the core behavior and best practices for slice and splice.",
+            "recap": "slice and splice enables you to the names are similar but the behaviour is different. Remember: Prefer clear const/let scoping and descriptive names when using slice and splice.",
             "why": "slice and splice is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying slice and splice in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "const a = [1, 2, 3, 4, 5];\nconsole.log(a.slice(1, 3), a);\na.splice(1, 2, 'x');",
+            "solution": "const a = [1, 2, 3, 4, 5];\nconsole.log(a.slice(1, 3), a);\na.splice(1, 2, 'x');\nconsole.log(a);",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using slice and splice.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -1606,12 +1951,18 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Using `await` inside `forEach` and expecting it to wait."
             ],
             "practice": "Print each item with its number, then rewrite the loop with `for...of` and `break` on a condition.",
-            "recap": "You learned the core behavior and best practices for forEach.",
+            "recap": "forEach enables you to `foreach` calls a function for each item, giving you `(item, index, array)`. Remember: Prefer clear const/let scoping and descriptive names when using forEach.",
             "why": "forEach is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying forEach in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "['a', 'b'].forEach((item, index) => {\n  console.log(index, item);\n});",
+            "solution": "['a', 'b'].forEach((item, index) => {\n  console.log(index, item);\n});",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using forEach.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -1640,12 +1991,18 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Using `map` just to loop, ignoring the result. Use `forEach`."
             ],
             "practice": "Turn an array of users into an array of their names, then into `<li>` strings.",
-            "recap": "You learned the core behavior and best practices for map.",
+            "recap": "map enables you to `map` creates a new array by transforming each item with a callback. Remember: Prefer clear const/let scoping and descriptive names when using map.",
             "why": "map is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying map in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "const numbers = [1, 2, 3];\nconst doubled = numbers.map(n => n * 2);\nconsole.log(doubled);",
+            "solution": "const numbers = [1, 2, 3];\nconst doubled = numbers.map(n => n * 2);\nconsole.log(doubled);",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using map.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -1674,12 +2031,18 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Returning the item instead of a boolean, which keeps falsy items out unexpectedly."
             ],
             "practice": "From a list of numbers keep the even ones that are greater than 10.",
-            "recap": "You learned the core behavior and best practices for filter.",
+            "recap": "filter enables you to `filter` keeps items for which the callback returns a truthy value and returns a new, shorter (or equal) array. Remember: Prefer clear const/let scoping and descriptive names when using filter.",
             "why": "filter is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying filter in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "const numbers = [1, 2, 3, 4];\nconst even = numbers.filter(n => n % 2 === 0);\nconsole.log(even);",
+            "solution": "const numbers = [1, 2, 3, 4];\nconst even = numbers.filter(n => n % 2 === 0);\nconsole.log(even);",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using filter.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -1708,12 +2071,18 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Using `filter(...)[0]` instead of `find`, which processes the whole array."
             ],
             "practice": "Find the first user older than 30, and check whether every user has an email.",
-            "recap": "You learned the core behavior and best practices for find and findIndex.",
+            "recap": "find and findIndex enables you to `find` returns the first item whose callback returns true, or `undefined`. Remember: Prefer clear const/let scoping and descriptive names when using find and findIndex.",
             "why": "find and findIndex is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying find and findIndex in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "const users = [{ id: 1, n: 'Ana' }, { id: 2, n: 'Raj' }];\nconsole.log(users.find(u => u.id === 2));\nconsole.log(users.findIndex(u => u.id === 9));",
+            "solution": "const users = [{ id: 1, n: 'Ana' }, { id: 2, n: 'Raj' }];\nconsole.log(users.find(u => u.id === 2));\nconsole.log(users.findIndex(u => u.id === 9));",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using find and findIndex.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -1742,12 +2111,18 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Forgetting the initial value, which breaks on empty arrays."
             ],
             "practice": "Count how often each letter appears in a word using `reduce`.",
-            "recap": "You learned the core behavior and best practices for reduce.",
+            "recap": "reduce enables you to `reduce` folds an array into a single value. Remember: Prefer clear const/let scoping and descriptive names when using reduce.",
             "why": "reduce is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying reduce in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "const numbers = [2, 3, 4];\nconst total = numbers.reduce((sum, n) => sum + n, 0);\nconsole.log(total);",
+            "solution": "const numbers = [2, 3, 4];\nconst total = numbers.reduce((sum, n) => sum + n, 0);\nconsole.log(total);",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using reduce.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -1777,12 +2152,18 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Forgetting the compare function and sorting numbers alphabetically."
             ],
             "practice": "Sort an array of people by age, then by name for equal ages, without changing the original array.",
-            "recap": "You learned the core behavior and best practices for sort and reverse.",
+            "recap": "sort and reverse enables you to `sort()` changes the array in place and, by default, compares items as strings, so `[10, 9, 1]. Remember: Prefer clear const/let scoping and descriptive names when using sort and reverse.",
             "why": "sort and reverse is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying sort and reverse in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "const n = [10, 9, 1];\nconsole.log([...n].sort());\nconsole.log([...n].sort((a, b) => a - b));",
+            "solution": "const n = [10, 9, 1];\nconsole.log([...n].sort());\nconsole.log([...n].sort((a, b) => a - b));\nconsole.log([...n].reverse());",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using sort and reverse.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -1813,12 +2194,18 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Assuming a value exists at that index. Add defaults for safety."
             ],
             "practice": "Swap two variables, then take the first two items and the rest of an array.",
-            "recap": "You learned the core behavior and best practices for Array destructuring.",
+            "recap": "Array destructuring enables you to array destructuring assigns by position: `const [a, b] = arr`. Remember: Prefer clear const/let scoping and descriptive names when using Array destructuring.",
             "why": "Array destructuring is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Array destructuring in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "const [first, , third = 'none'] = ['x', 'y'];\nconsole.log(first, third);\nlet p = 1, q = 2;",
+            "solution": "const [first, , third = 'none'] = ['x', 'y'];\nconsole.log(first, third);\nlet p = 1, q = 2;\n[p, q] = [q, p];\nconsole.log(p, q);",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Array destructuring.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -1849,25 +2236,56 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Expecting a deep copy from `[...arr]`."
             ],
             "practice": "Merge two arrays, then split the first item from the rest.",
-            "recap": "You learned the core behavior and best practices for Spread and rest with arrays.",
+            "recap": "Spread and rest with arrays enables you to spread expands an array in place: `[. Remember: Prefer clear const/let scoping and descriptive names when using Spread and rest with arrays.",
             "why": "Spread and rest with arrays is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Spread and rest with arrays in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "const a = [1, 2], b = [...a, 3];\nconst [head, ...tail] = b;\nconsole.log(b, head, tail);",
+            "solution": "const a = [1, 2], b = [...a, 3];\nconst [head, ...tail] = b;\nconsole.log(b, head, tail);\nconst copy = [...a]; copy.push(9);\nconsole.log(a, copy);",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Spread and rest with arrays.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           }
         ],
         "practicalTask": {
-          "title": "Arrays Mini-Challenge",
-          "goal": "Apply Arrays concepts inside the Techspace JavaScript Playground.",
+          "title": "Arrays Hands-On Task",
+          "goal": "Apply key concepts from Arrays inside the interactive JavaScript Sandbox.",
           "steps": [
-            "Open the Coding Playground in Web/JS mode.",
-            "Pick two concepts from 6. Arrays and combine them in a small working snippet.",
-            "Test edge cases and verify console output."
-          ]
+            "Review the syntax and example in \"Creating arrays\".",
+            "Open the JavaScript Sandbox in Techspace Playground and run the starter snippet.",
+            "Modify at least two values or conditions and verify the updated console output."
+          ],
+          "starter": "const nums = [10, 20, 30];\nconsole.log(nums.length, nums[0], nums[nums.length - 1]);\nconsole.log(Array.from({ length: 3 }, (_, i) => i * 2));",
+          "expected": "Run this snippet in the Techspace Playground or Browser Console to inspect the output."
         },
-        "quiz": []
+        "quiz": [
+          {
+            "q": "When working with Arrays in modern JavaScript, which practice is recommended?",
+            "options": [
+              "Prefer clear const/let scoping and descriptive names when using Creating arrays.",
+              "Using `new Array(3).map(...)`, which skips empty slots.",
+              "Ignore browser console errors and deploy untested code",
+              "Use global var declarations everywhere inside functions"
+            ],
+            "answer": 0,
+            "explain": "Correct! Prefer clear const/let scoping and descriptive names when using Creating arrays."
+          },
+          {
+            "q": "Which concept was covered in \"Creating arrays\"?",
+            "options": [
+              "An array is an ordered list.",
+              "Configuring hardware PLC ladder contacts.",
+              "Writing VHDL FPGA clock flip-flops.",
+              "Compiling x86 assembly interrupts manually."
+            ],
+            "answer": 0,
+            "explain": "That's right—Creating arrays teaches that exact JavaScript concept."
+          }
+        ]
       },
       {
         "title": "7. Objects",
@@ -1900,12 +2318,18 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Thinking `const obj` makes the object immutable."
             ],
             "practice": "Create a `book` object, add a property, delete one and check with `'title' in book`.",
-            "recap": "You learned the core behavior and best practices for Object literals and properties.",
+            "recap": "Object literals and properties enables you to an object groups related values under names. Remember: Prefer clear const/let scoping and descriptive names when using Object literals and properties.",
             "why": "Object literals and properties is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Object literals and properties in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "const car = { brand: 'Tata', year: 2022 };\ncar.color = 'blue';\ndelete car.year;",
+            "solution": "const car = { brand: 'Tata', year: 2022 };\ncar.color = 'blue';\ndelete car.year;\nconsole.log(car);",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Object literals and properties.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -1934,12 +2358,18 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Using `obj.key` when `key` is a variable."
             ],
             "practice": "Read a property using a variable name and a name containing a space.",
-            "recap": "You learned the core behavior and best practices for Accessing properties.",
+            "recap": "Accessing properties enables you to dot notation (`obj. Remember: Prefer clear const/let scoping and descriptive names when using Accessing properties.",
             "why": "Accessing properties is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Accessing properties in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "const o = { name: 'Asha', 'home town': 'Chittoor' };\nconst key = 'name';\nconsole.log(o.name, o[key], o['home town']);",
+            "solution": "const o = { name: 'Asha', 'home town': 'Chittoor' };\nconst key = 'name';\nconsole.log(o.name, o[key], o['home town']);",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Accessing properties.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -1970,12 +2400,18 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Passing `obj.method` as a callback and getting `undefined` for `this`."
             ],
             "practice": "Create a `counter` object with `count` and `inc()`. Then pass `counter.inc` to `setTimeout` and fix it with `bind`.",
-            "recap": "You learned the core behavior and best practices for Methods and this.",
+            "recap": "Methods and this enables you to a method is a function stored on an object. Remember: Prefer clear const/let scoping and descriptive names when using Methods and this.",
             "why": "Methods and this is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Methods and this in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "const user = {\n  name: 'Asha',\n  hi() { return 'Hi ' + this.name; }",
+            "solution": "const user = {\n  name: 'Asha',\n  hi() { return 'Hi ' + this.name; }\n};\nconsole.log(user.hi());",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Methods and this.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -2005,12 +2441,18 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Changing a nested object in a 'copy' and altering the original."
             ],
             "practice": "Update a nested value immutably using spread at each level.",
-            "recap": "You learned the core behavior and best practices for Nested objects.",
+            "recap": "Nested objects enables you to objects can hold objects and arrays, such as `user. Remember: Prefer clear const/let scoping and descriptive names when using Nested objects.",
             "why": "Nested objects is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Nested objects in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "const user = { name: 'Asha', address: { city: 'Chittoor', geo: { lat: 13.2 } }, tags: ['a', 'b'] };\nconsole.log(user.address.geo.lat, user.tags[1]);\nconst { address: { city } } = user;",
+            "solution": "const user = { name: 'Asha', address: { city: 'Chittoor', geo: { lat: 13.2 } }, tags: ['a', 'b'] };\nconsole.log(user.address.geo.lat, user.tags[1]);\nconst { address: { city } } = user;\nconsole.log(city, user.job?.title);",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Nested objects.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -2040,12 +2482,18 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Looping with `for...in`, which also visits inherited properties."
             ],
             "practice": "Double every value in `{ a: 1, b: 2, c: 3 }` using `entries` and `fromEntries`.",
-            "recap": "You learned the core behavior and best practices for Object.keys, values, entries.",
+            "recap": "Object.keys, values, entries enables you to these static methods turn objects into arrays so you can use array tools. Remember: Prefer clear const/let scoping and descriptive names when using Object.keys, values, entries.",
             "why": "Object.keys, values, entries is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Object.keys, values, entries in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "const o = { a: 1, b: 2 };\nconsole.log(Object.keys(o));\nconsole.log(Object.values(o));",
+            "solution": "const o = { a: 1, b: 2 };\nconsole.log(Object.keys(o));\nconsole.log(Object.values(o));\nfor (const [k, v] of Object.entries(o)) console.log(k, v);",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Object.keys, values, entries.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -2074,12 +2522,18 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Destructuring from `undefined`. Provide `= {}` as a fallback."
             ],
             "practice": "Write a function taking `{ name, role = 'user', tags = [] }` and returning a summary string.",
-            "recap": "You learned the core behavior and best practices for Object destructuring.",
+            "recap": "Object destructuring enables you to object destructuring reads properties by name: `const { a, b } = obj`. Remember: Prefer clear const/let scoping and descriptive names when using Object destructuring.",
             "why": "Object destructuring is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Object destructuring in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "const user = { name: 'Asha', age: 25 };\nconst { name, age: years, role = 'guest' } = user;\nconsole.log(name, years, role);",
+            "solution": "const user = { name: 'Asha', age: 25 };\nconst { name, age: years, role = 'guest' } = user;\nconsole.log(name, years, role);",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Object destructuring.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -2110,25 +2564,56 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Using spread and assuming nested objects were copied too."
             ],
             "practice": "Copy an object with a nested array three ways (assignment, spread, structuredClone), mutate the nested array, and compare.",
-            "recap": "You learned the core behavior and best practices for Object copying.",
+            "recap": "Object copying enables you to objects are stored by reference. Remember: Prefer clear const/let scoping and descriptive names when using Object copying.",
             "why": "Object copying is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Object copying in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "const a = { x: 1, nested: { y: 2 } };\nconst shallow = { ...a };\nconst deep = structuredClone(a);",
+            "solution": "const a = { x: 1, nested: { y: 2 } };\nconst shallow = { ...a };\nconst deep = structuredClone(a);\na.nested.y = 99;\nconsole.log(shallow.nested.y, deep.nested.y);",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Object copying.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           }
         ],
         "practicalTask": {
-          "title": "Objects Mini-Challenge",
-          "goal": "Apply Objects concepts inside the Techspace JavaScript Playground.",
+          "title": "Objects Hands-On Task",
+          "goal": "Apply key concepts from Objects inside the interactive JavaScript Sandbox.",
           "steps": [
-            "Open the Coding Playground in Web/JS mode.",
-            "Pick two concepts from 7. Objects and combine them in a small working snippet.",
-            "Test edge cases and verify console output."
-          ]
+            "Review the syntax and example in \"Object literals and properties\".",
+            "Open the JavaScript Sandbox in Techspace Playground and run the starter snippet.",
+            "Modify at least two values or conditions and verify the updated console output."
+          ],
+          "starter": "const car = { brand: 'Tata', year: 2022 };\ncar.color = 'blue';\ndelete car.year;\nconsole.log(car);",
+          "expected": "Run this snippet in the Techspace Playground or Browser Console to inspect the output."
         },
-        "quiz": []
+        "quiz": [
+          {
+            "q": "When working with Objects in modern JavaScript, which practice is recommended?",
+            "options": [
+              "Prefer clear const/let scoping and descriptive names when using Object literals and properties.",
+              "Thinking `const obj` makes the object immutable.",
+              "Ignore browser console errors and deploy untested code",
+              "Use global var declarations everywhere inside functions"
+            ],
+            "answer": 0,
+            "explain": "Correct! Prefer clear const/let scoping and descriptive names when using Object literals and properties."
+          },
+          {
+            "q": "Which concept was covered in \"Object literals and properties\"?",
+            "options": [
+              "An object groups related values under names.",
+              "Configuring hardware PLC ladder contacts.",
+              "Writing VHDL FPGA clock flip-flops.",
+              "Compiling x86 assembly interrupts manually."
+            ],
+            "answer": 0,
+            "explain": "That's right—Object literals and properties teaches that exact JavaScript concept."
+          }
+        ]
       },
       {
         "title": "8. Functions",
@@ -2161,12 +2646,18 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Forgetting `return` and getting `undefined`."
             ],
             "practice": "Write `average(numbers)` handling an empty array safely.",
-            "recap": "You learned the core behavior and best practices for Function declarations.",
+            "recap": "Function declarations enables you to a declaration starts with `function name(params)`. Remember: Prefer clear const/let scoping and descriptive names when using Function declarations.",
             "why": "Function declarations is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Function declarations in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "console.log(add(2, 3));\nfunction add(a, b) {\n  return a + b;",
+            "solution": "console.log(add(2, 3));\nfunction add(a, b) {\n  return a + b;\n}",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Function declarations.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -2196,12 +2687,18 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Calling an expression before defining it."
             ],
             "practice": "Store three math functions in an object and call them by name.",
-            "recap": "You learned the core behavior and best practices for Function expressions.",
+            "recap": "Function expressions enables you to a function expression creates a function as a value, usually stored in a variable: `const f = function () {}`. Remember: Prefer clear const/let scoping and descriptive names when using Function expressions.",
             "why": "Function expressions is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Function expressions in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "const square = function (n) {\n  return n * n;\n};",
+            "solution": "const square = function (n) {\n  return n * n;\n};\nconsole.log(square(4));",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Function expressions.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -2229,12 +2726,18 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Using an arrow function as an object method that relies on `this`."
             ],
             "practice": "Rewrite three normal functions as arrows, one returning an object.",
-            "recap": "You learned the core behavior and best practices for Arrow functions.",
+            "recap": "Arrow functions enables you to arrow functions are a shorter syntax: `(a, b) => a + b`. Remember: Prefer clear const/let scoping and descriptive names when using Arrow functions.",
             "why": "Arrow functions is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Arrow functions in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "const double = number => number * 2;\nconsole.log(double(4));",
+            "solution": "const double = number => number * 2;\nconsole.log(double(4));",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Arrow functions.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -2265,12 +2768,18 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Writing code after `return`, which never runs."
             ],
             "practice": "Write `minMax(arr)` returning an object with `min` and `max`.",
-            "recap": "You learned the core behavior and best practices for Parameters and return.",
+            "recap": "Parameters and return enables you to parameters are placeholders; arguments are the actual values you pass. Remember: Prefer clear const/let scoping and descriptive names when using Parameters and return.",
             "why": "Parameters and return is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Parameters and return in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "function area(w, h) {\n  return w * h;\n}",
+            "solution": "function area(w, h) {\n  return w * h;\n}\nfunction noReturn() {}\nconsole.log(area(3, 4), noReturn());",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Parameters and return.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -2301,12 +2810,18 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Expecting a default to apply when `null` is passed."
             ],
             "practice": "Write `makeUser(name, role = 'guest', created = new Date())` and test with missing and `null` arguments.",
-            "recap": "You learned the core behavior and best practices for Default parameters.",
+            "recap": "Default parameters enables you to default values apply only when the argument is `undefined` (not `null`, `0` or `''`). Remember: Prefer clear const/let scoping and descriptive names when using Default parameters.",
             "why": "Default parameters is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Default parameters in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "function greet(name = 'friend') {\n  return `Hi, ${name}`;\n}",
+            "solution": "function greet(name = 'friend') {\n  return `Hi, ${name}`;\n}\nconsole.log(greet());\nconsole.log(greet('Ravi'));",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Default parameters.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -2336,12 +2851,18 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Putting the rest parameter before others, which is a syntax error."
             ],
             "practice": "Write `maxOf(...nums)` and call it with an array using spread.",
-            "recap": "You learned the core behavior and best practices for Rest parameters.",
+            "recap": "Rest parameters enables you to `. Remember: Prefer clear const/let scoping and descriptive names when using Rest parameters.",
             "why": "Rest parameters is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Rest parameters in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "function sum(...nums) {\n  return nums.reduce((a, b) => a + b, 0);\n}",
+            "solution": "function sum(...nums) {\n  return nums.reduce((a, b) => a + b, 0);\n}\nconsole.log(sum(1, 2, 3, 4));",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Rest parameters.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -2371,12 +2892,18 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Calling the callback immediately with parentheses: `setTimeout(run(), 100)` runs it now. Pass `run` or `() => run()`."
             ],
             "practice": "Write `retry(fn, times)` that calls `fn` up to `times` times until it doesn't throw.",
-            "recap": "You learned the core behavior and best practices for Callbacks.",
+            "recap": "Callbacks enables you to a callback is just a function you hand to other code so it can call you back at the right moment: after a click, after a timer, after each array item. Remember: Prefer clear const/let scoping and descriptive names when using Callbacks.",
             "why": "Callbacks is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Callbacks in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "function repeat(n, action) {\n  for (let i = 0; i < n; i++) action(i);\n}",
+            "solution": "function repeat(n, action) {\n  for (let i = 0; i < n; i++) action(i);\n}\nrepeat(3, i => console.log('call', i));",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Callbacks.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -2408,12 +2935,18 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Declaring a variable inside an `if` with `var` and expecting it to stay inside the block. It leaks to the whole function."
             ],
             "practice": "Declare the same name in three nested scopes and log it at each level to see which value wins (shadowing).",
-            "recap": "You learned the core behavior and best practices for Scope.",
+            "recap": "Scope enables you to scope decides where a variable can be seen. Remember: Prefer clear const/let scoping and descriptive names when using Scope.",
             "why": "Scope is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Scope in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "const g = 'global';\nfunction f() {\n  const local = 'local';",
+            "solution": "const g = 'global';\nfunction f() {\n  const local = 'local';\n  if (true) { let block = 'block'; }\n  return g + ' ' + local + ' ' + typeof block;\n}\nconsole.log(f());",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Scope.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -2445,12 +2978,18 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Creating functions in a loop with `var`: every function shares the same variable, so they all see its final value. Use `let`, which creates a new variable per iteration."
             ],
             "practice": "Write `makeAdder(n)` that returns a function adding `n` to its argument. Then build a `bankAccount()` closure with private `balance` and `deposit`/`getBalance` functions.",
-            "recap": "You learned the core behavior and best practices for Closures.",
+            "recap": "Closures enables you to a closure is a function bundled together with the variables from the place where it was created. Remember: Prefer clear const/let scoping and descriptive names when using Closures.",
             "why": "Closures is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Closures in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "function counter() {\n  let count = 0;\n  return () => ++count;",
+            "solution": "function counter() {\n  let count = 0;\n  return () => ++count;\n}\nconst next = counter();\nconsole.log(next(), next(), next());",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Closures.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -2481,12 +3020,18 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Forgetting the base case, causing infinite recursion."
             ],
             "practice": "Write a recursive `sumTo(n)`, then `flatten(array)` for arbitrarily nested arrays.",
-            "recap": "You learned the core behavior and best practices for Recursion.",
+            "recap": "Recursion enables you to a recursive function solves a problem by calling itself on a smaller version of the same problem. Remember: Prefer clear const/let scoping and descriptive names when using Recursion.",
             "why": "Recursion is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Recursion in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "function factorial(n) {\n  if (n <= 1) return 1;   // base case\n  return n * factorial(n - 1);",
+            "solution": "function factorial(n) {\n  if (n <= 1) return 1;   // base case\n  return n * factorial(n - 1);\n}\nconsole.log(factorial(5));",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Recursion.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -2516,25 +3061,56 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Forgetting to return a value inside a `map` callback written with braces. It produces an array of `undefined`."
             ],
             "practice": "Write `compose(f, g)` that returns a function running `g` then `f`. Test it with `trim` and `toUpperCase`.",
-            "recap": "You learned the core behavior and best practices for Higher-order functions.",
+            "recap": "Higher-order functions enables you to a higher-order function either accepts a function as an argument or returns one. Remember: Prefer clear const/let scoping and descriptive names when using Higher-order functions.",
             "why": "Higher-order functions is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Higher-order functions in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "const times = n => x => x * n;\nconst triple = times(3);\nconsole.log(triple(5));",
+            "solution": "const times = n => x => x * n;\nconst triple = times(3);\nconsole.log(triple(5));\nconsole.log([1, 2, 3].map(triple));",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Higher-order functions.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           }
         ],
         "practicalTask": {
-          "title": "Functions Mini-Challenge",
-          "goal": "Apply Functions concepts inside the Techspace JavaScript Playground.",
+          "title": "Functions Hands-On Task",
+          "goal": "Apply key concepts from Functions inside the interactive JavaScript Sandbox.",
           "steps": [
-            "Open the Coding Playground in Web/JS mode.",
-            "Pick two concepts from 8. Functions and combine them in a small working snippet.",
-            "Test edge cases and verify console output."
-          ]
+            "Review the syntax and example in \"Function declarations\".",
+            "Open the JavaScript Sandbox in Techspace Playground and run the starter snippet.",
+            "Modify at least two values or conditions and verify the updated console output."
+          ],
+          "starter": "console.log(add(2, 3));\nfunction add(a, b) {\n  return a + b;\n}",
+          "expected": "Run this snippet in the Techspace Playground or Browser Console to inspect the output."
         },
-        "quiz": []
+        "quiz": [
+          {
+            "q": "When working with Functions in modern JavaScript, which practice is recommended?",
+            "options": [
+              "Prefer clear const/let scoping and descriptive names when using Function declarations.",
+              "Forgetting `return` and getting `undefined`.",
+              "Ignore browser console errors and deploy untested code",
+              "Use global var declarations everywhere inside functions"
+            ],
+            "answer": 0,
+            "explain": "Correct! Prefer clear const/let scoping and descriptive names when using Function declarations."
+          },
+          {
+            "q": "Which concept was covered in \"Function declarations\"?",
+            "options": [
+              "A declaration starts with `function name(params)`.",
+              "Configuring hardware PLC ladder contacts.",
+              "Writing VHDL FPGA clock flip-flops.",
+              "Compiling x86 assembly interrupts manually."
+            ],
+            "answer": 0,
+            "explain": "That's right—Function declarations teaches that exact JavaScript concept."
+          }
+        ]
       },
       {
         "title": "9. Modern JavaScript",
@@ -2567,12 +3143,18 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Destructuring `null` or `undefined`, which throws. Give a default: `const { a } = obj ?? {}`."
             ],
             "practice": "Write `describe({ name, age = 18, city: town = 'unknown' })` and call it with different objects.",
-            "recap": "You learned the core behavior and best practices for Destructuring.",
+            "recap": "Destructuring enables you to destructuring unpacks values from arrays or objects into variables in one line. Remember: Prefer clear const/let scoping and descriptive names when using Destructuring.",
             "why": "Destructuring is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Destructuring in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "const { a, b } = { a: 1, b: 2 };\nconst [x, y] = [10, 20];\nconst show = ({ id, tag }) => id + tag;",
+            "solution": "const { a, b } = { a: 1, b: 2 };\nconst [x, y] = [10, 20];\nconst show = ({ id, tag }) => id + tag;\nconsole.log(a + b, x + y, show({ id: 7, tag: '#js' }));",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Destructuring.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -2602,12 +3184,18 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Assuming spread makes a deep copy."
             ],
             "practice": "Merge default settings with user settings and add a new array item without mutation.",
-            "recap": "You learned the core behavior and best practices for Spread syntax.",
+            "recap": "Spread syntax enables you to spread (`. Remember: Prefer clear const/let scoping and descriptive names when using Spread syntax.",
             "why": "Spread syntax is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Spread syntax in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "const a = [1, 2], b = [3];\nconsole.log([...a, ...b, 4]);\nconsole.log({ ...{ x: 1, y: 2 }, y: 9 });",
+            "solution": "const a = [1, 2], b = [3];\nconsole.log([...a, ...b, 4]);\nconsole.log({ ...{ x: 1, y: 2 }, y: 9 });\nconsole.log(Math.max(...a));",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Spread syntax.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -2636,12 +3224,18 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Placing rest in the middle of a parameter list."
             ],
             "practice": "Write `logAll(first, ...others)` that prints the first value and the count of the rest.",
-            "recap": "You learned the core behavior and best practices for Rest syntax.",
+            "recap": "Rest syntax enables you to rest (`. Remember: Prefer clear const/let scoping and descriptive names when using Rest syntax.",
             "why": "Rest syntax is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Rest syntax in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "const [first, ...others] = [1, 2, 3];\nconst { id, ...info } = { id: 5, n: 'A', age: 9 };\nconsole.log(first, others, id, info);",
+            "solution": "const [first, ...others] = [1, 2, 3];\nconst { id, ...info } = { id: 5, n: 'A', age: 9 };\nconsole.log(first, others, id, info);",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Rest syntax.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -2673,12 +3267,18 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Using a computed key without brackets."
             ],
             "practice": "Build an object with a computed key from a variable and a shorthand method.",
-            "recap": "You learned the core behavior and best practices for Enhanced object literals.",
+            "recap": "Enhanced object literals enables you to modern literals have shorthand properties (`{ name }`), shorthand methods (`{ greet() {} }`) and computed keys (`{ [key]: value }`). Remember: Prefer clear const/let scoping and descriptive names when using Enhanced object literals.",
             "why": "Enhanced object literals is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Enhanced object literals in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "const name = 'Asha', key = 'score';\nconst o = {\n  name,",
+            "solution": "const name = 'Asha', key = 'score';\nconst o = {\n  name,\n  [key + '1']: 90,\n  hi() { return 'Hi ' + this.name; }\n};\nconsole.log(o, o.hi());",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Enhanced object literals.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -2711,12 +3311,17 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "practice": "Split a helper function into `utils.js` and import it into `main.js`.",
             "solution": "// utils.js\nexport const double = n => n * 2;\n// main.js\nimport { double } from './utils.js';\nconsole.log(double(4));",
-            "recap": "You learned the core behavior and best practices for Modules: import and export.",
+            "recap": "Modules: import and export enables you to a module is a file with its own scope. Remember: Prefer clear const/let scoping and descriptive names when using Modules: import and export.",
             "why": "Modules: import and export is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Modules: import and export in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "// math.js\nexport const PI = 3.14;\nexport default function add(a, b) { return a + b; }",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Modules: import and export.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -2747,12 +3352,18 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Calling a class without `new`, which throws a TypeError."
             ],
             "practice": "Create a `BankAccount` class with private balance, `deposit`, `withdraw` that rejects overdrafts, and a `balance` getter.",
-            "recap": "You learned the core behavior and best practices for Classes.",
+            "recap": "Classes enables you to a class is a template for creating objects with the same structure and behaviour. Remember: Prefer clear const/let scoping and descriptive names when using Classes.",
             "why": "Classes is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Classes in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "class Dog {\n  constructor(name) { this.name = name; }\n  speak() { return `${this.name} says woof`; }",
+            "solution": "class Dog {\n  constructor(name) { this.name = name; }\n  speak() { return `${this.name} says woof`; }\n}\nconsole.log(new Dog('Bruno').speak());",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Classes.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -2784,12 +3395,18 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Naming the setter's backing field the same as the property, causing infinite recursion."
             ],
             "practice": "Make a `Rectangle` class with `width`, `height` and a read-only `area` getter.",
-            "recap": "You learned the core behavior and best practices for Getters and setters.",
+            "recap": "Getters and setters enables you to a getter runs code when a property is read; a setter runs when it is assigned. Remember: Prefer clear const/let scoping and descriptive names when using Getters and setters.",
             "why": "Getters and setters is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Getters and setters in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "class Temp {\n  #c = 0;\n  get f() { return this.#c * 1.8 + 32; }",
+            "solution": "class Temp {\n  #c = 0;\n  get f() { return this.#c * 1.8 + 32; }\n  set c(v) { if (v < -273) throw Error('too cold'); this.#c = v; }\n}\nconst t = new Temp(); t.c = 100;\nconsole.log(t.f);",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Getters and setters.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -2820,12 +3437,18 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Using `this` in the child's constructor before calling `super()`."
             ],
             "practice": "Create `Shape` with `area()`, then `Circle` and `Rectangle` that override it. Print each area.",
-            "recap": "You learned the core behavior and best practices for Inheritance.",
+            "recap": "Inheritance enables you to inheritance lets a child class reuse and extend a parent class. Remember: Prefer clear const/let scoping and descriptive names when using Inheritance.",
             "why": "Inheritance is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Inheritance in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "class Animal { speak() { return 'sound'; } }\nclass Cat extends Animal {\n  speak() { return super.speak() + ': meow'; }",
+            "solution": "class Animal { speak() { return 'sound'; } }\nclass Cat extends Animal {\n  speak() { return super.speak() + ': meow'; }\n}\nconsole.log(new Cat().speak());",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Inheritance.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -2855,25 +3478,56 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Calling a static method on an instance."
             ],
             "practice": "Add `static fromString('Asha,25')` to a `Person` class that returns a new instance.",
-            "recap": "You learned the core behavior and best practices for Static methods.",
+            "recap": "Static methods enables you to `static` members belong to the class, not its instances. Remember: Prefer clear const/let scoping and descriptive names when using Static methods.",
             "why": "Static methods is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Static methods in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "class MathX {\n  static double(n) { return n * 2; }\n}",
+            "solution": "class MathX {\n  static double(n) { return n * 2; }\n}\nconsole.log(MathX.double(21));",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Static methods.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           }
         ],
         "practicalTask": {
-          "title": "Modern JavaScript Mini-Challenge",
-          "goal": "Apply Modern JavaScript concepts inside the Techspace JavaScript Playground.",
+          "title": "Modern JavaScript Hands-On Task",
+          "goal": "Apply key concepts from Modern JavaScript inside the interactive JavaScript Sandbox.",
           "steps": [
-            "Open the Coding Playground in Web/JS mode.",
-            "Pick two concepts from 9. Modern JavaScript and combine them in a small working snippet.",
-            "Test edge cases and verify console output."
-          ]
+            "Review the syntax and example in \"Destructuring\".",
+            "Open the JavaScript Sandbox in Techspace Playground and run the starter snippet.",
+            "Modify at least two values or conditions and verify the updated console output."
+          ],
+          "starter": "const { a, b } = { a: 1, b: 2 };\nconst [x, y] = [10, 20];\nconst show = ({ id, tag }) => id + tag;\nconsole.log(a + b, x + y, show({ id: 7, tag: '#js' }));",
+          "expected": "Run this snippet in the Techspace Playground or Browser Console to inspect the output."
         },
-        "quiz": []
+        "quiz": [
+          {
+            "q": "When working with Modern JavaScript in modern JavaScript, which practice is recommended?",
+            "options": [
+              "Prefer clear const/let scoping and descriptive names when using Destructuring.",
+              "Destructuring `null` or `undefined`, which throws. Give a default: `const { a } = obj ?? {}`.",
+              "Ignore browser console errors and deploy untested code",
+              "Use global var declarations everywhere inside functions"
+            ],
+            "answer": 0,
+            "explain": "Correct! Prefer clear const/let scoping and descriptive names when using Destructuring."
+          },
+          {
+            "q": "Which concept was covered in \"Destructuring\"?",
+            "options": [
+              "Destructuring unpacks values from arrays or objects into variables in one line.",
+              "Configuring hardware PLC ladder contacts.",
+              "Writing VHDL FPGA clock flip-flops.",
+              "Compiling x86 assembly interrupts manually."
+            ],
+            "answer": 0,
+            "explain": "That's right—Destructuring teaches that exact JavaScript concept."
+          }
+        ]
       },
       {
         "title": "10. DOM and Browser",
@@ -2906,12 +3560,17 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "practice": "In DevTools, log `document.body.children` and `document.title`, then change the title.",
             "solution": "console.log(document.body.children, document.title);\ndocument.title = 'Changed!';",
-            "recap": "You learned the core behavior and best practices for What is the DOM?.",
+            "recap": "What is the DOM? enables you to the document object model is the browser's live, tree-shaped representation of your html. Remember: Prefer clear const/let scoping and descriptive names when using What is the DOM?.",
             "why": "What is the DOM? is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying What is the DOM? in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "console.log(document.title);\nconsole.log(document.body.children.length);\nconsole.log(document.documentElement.tagName);",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using What is the DOM?.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -2941,12 +3600,17 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "practice": "Select all `li` elements and log their text; then select the first one by class.",
             "solution": "const items = document.querySelectorAll('li');\nitems.forEach(li => console.log(li.textContent));\nconst first = document.querySelector('.item');",
-            "recap": "You learned the core behavior and best practices for Selecting elements.",
+            "recap": "Selecting elements enables you to `queryselector(css)` returns the first match and `queryselectorall(css)` returns all matches as a static list. Remember: Prefer clear const/let scoping and descriptive names when using Selecting elements.",
             "why": "Selecting elements is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Selecting elements in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "// HTML: <p id=\"message\">Old text</p>\nconst paragraph = document.querySelector(\"#message\");\nconsole.log(paragraph.textContent);",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Selecting elements.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -2976,12 +3640,17 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "practice": "Write a function that shows a user's name in a heading safely, then try a name containing `<b>` tags.",
             "solution": "function showName(name) {\n  document.querySelector('h1').textContent = name; // safe: tags stay plain text\n}\nshowName('<b>Asha</b>');",
-            "recap": "You learned the core behavior and best practices for Changing text and HTML.",
+            "recap": "Changing text and HTML enables you to `textcontent` replaces an element's text and treats everything as plain text, which is safe. Remember: Prefer clear const/let scoping and descriptive names when using Changing text and HTML.",
             "why": "Changing text and HTML is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Changing text and HTML in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "const h = document.querySelector('h1');\nh.textContent = 'Hello DOM';\nh.innerHTML = '<em>Styled</em> title';",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Changing text and HTML.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -3011,12 +3680,17 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "practice": "Make a button that toggles dark mode by toggling a class on `body`.",
             "solution": "document.querySelector('#toggle').addEventListener('click', () => {\n  document.body.classList.toggle('dark');\n});",
-            "recap": "You learned the core behavior and best practices for Changing styles and classes.",
+            "recap": "Changing styles and classes enables you to the cleanest way to change looks is to toggle css classes with `classlist. Remember: Prefer clear const/let scoping and descriptive names when using Changing styles and classes.",
             "why": "Changing styles and classes is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Changing styles and classes in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "const box = document.querySelector('.box');\nbox.classList.toggle('active');\nbox.style.backgroundColor = 'gold';",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Changing styles and classes.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -3047,12 +3721,17 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "practice": "Add a button that appends a new list item each click, with a delete button inside each item.",
             "solution": "const ul = document.querySelector('ul');\ndocument.querySelector('#add').onclick = () => {\n  const li = document.createElement('li');\n  li.textContent = 'Item ';\n  const del = document.createElement('button');\n  del.textContent = 'Delete';\n  del.onclick = () => li.remove();\n  li.append(del);\n  ul.append(li);\n};",
-            "recap": "You learned the core behavior and best practices for Creating and removing elements.",
+            "recap": "Creating and removing elements enables you to `document. Remember: Prefer clear const/let scoping and descriptive names when using Creating and removing elements.",
             "why": "Creating and removing elements is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Creating and removing elements in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "const li = document.createElement('li');\nli.textContent = 'New item';\ndocument.querySelector('ul').append(li);",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Creating and removing elements.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -3083,12 +3762,17 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "practice": "Count clicks on a button and display the total on the page.",
             "solution": "let count = 0;\ndocument.querySelector('#hello').addEventListener('click', () => {\n  count++;\n  document.querySelector('#total').textContent = count;\n});",
-            "recap": "You learned the core behavior and best practices for Events and event listeners.",
+            "recap": "Events and event listeners enables you to `addeventlistener(type, handler)` runs your function when something happens: click, input, keydown, submit. Remember: Prefer clear const/let scoping and descriptive names when using Events and event listeners.",
             "why": "Events and event listeners is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Events and event listeners in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "// HTML: <button id=\"hello\">Click</button>\ndocument.querySelector(\"#hello\").addEventListener(\"click\", () => {\n  console.log(\"Button clicked!\");",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Events and event listeners.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -3119,12 +3803,17 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "practice": "Log the key for each keypress and prevent the default action when 'Enter' is pressed in an input.",
             "solution": "input.addEventListener('keydown', e => {\n  console.log(e.key);\n  if (e.key === 'Enter') e.preventDefault();\n});",
-            "recap": "You learned the core behavior and best practices for Event object.",
+            "recap": "Event object enables you to the event object tells you what happened: `type`, `target` (where it started), `currenttarget` (where the listener is), `key` for keyboard events and `clientx`/`clienty` for mouse position. Remember: Prefer clear const/let scoping and descriptive names when using Event object.",
             "why": "Event object is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Event object in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "document.addEventListener('keydown', e => {\n  console.log(e.type, e.key);\n  if (e.key === 'Enter') e.preventDefault();",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Event object.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -3154,12 +3843,17 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "practice": "Build a list where clicking any item, including newly added ones, toggles a 'done' class using one listener.",
             "solution": "document.querySelector('ul').addEventListener('click', e => {\n  const li = e.target.closest('li');\n  if (li) li.classList.toggle('done');\n});",
-            "recap": "You learned the core behavior and best practices for Event bubbling and delegation.",
+            "recap": "Event bubbling and delegation enables you to when you click an element, the event runs on it, then 'bubbles' up through each parent to the document. Remember: Prefer clear const/let scoping and descriptive names when using Event bubbling and delegation.",
             "why": "Event bubbling and delegation is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Event bubbling and delegation in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "document.querySelector('ul').addEventListener('click', e => {\n  if (e.target.matches('li')) console.log(e.target.textContent);\n});",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Event bubbling and delegation.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -3191,12 +3885,17 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "practice": "Build a signup form that shows an error message under each invalid field.",
             "solution": "form.addEventListener('submit', e => {\n  e.preventDefault();\n  const email = form.email.value.trim();\n  form.querySelector('.err').textContent =\n    email.includes('@') ? '' : 'Enter a valid email';\n});",
-            "recap": "You learned the core behavior and best practices for Forms and validation.",
+            "recap": "Forms and validation enables you to listen to the form's `submit` event, call `preventdefault()` and read values from the fields. Remember: Prefer clear const/let scoping and descriptive names when using Forms and validation.",
             "why": "Forms and validation is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Forms and validation in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "form.addEventListener('submit', e => {\n  e.preventDefault();\n  const email = form.email.value.trim();",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Forms and validation.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -3227,25 +3926,55 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "practice": "Save a theme choice ('dark' or 'light') and re-apply it when the page loads.",
             "solution": "const saved = localStorage.getItem('theme') || 'light';\ndocument.body.dataset.theme = saved;\nbtn.onclick = () => {\n  const next = document.body.dataset.theme === 'dark' ? 'light' : 'dark';\n  document.body.dataset.theme = next;\n  localStorage.setItem('theme', next);\n};",
-            "recap": "You learned the core behavior and best practices for LocalStorage and SessionStorage.",
+            "recap": "LocalStorage and SessionStorage enables you to both store string key-value pairs in the browser. Remember: Prefer clear const/let scoping and descriptive names when using LocalStorage and SessionStorage.",
             "why": "LocalStorage and SessionStorage is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying LocalStorage and SessionStorage in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "localStorage.setItem('user', JSON.stringify({ n: 'Asha' }));\nconst u = JSON.parse(localStorage.getItem('user'));\nconsole.log(u.n);",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using LocalStorage and SessionStorage.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           }
         ],
         "practicalTask": {
-          "title": "DOM and Browser Mini-Challenge",
-          "goal": "Apply DOM and Browser concepts inside the Techspace JavaScript Playground.",
+          "title": "DOM and Browser Hands-On Task",
+          "goal": "Apply key concepts from DOM and Browser inside the interactive JavaScript Sandbox.",
           "steps": [
-            "Open the Coding Playground in Web/JS mode.",
-            "Pick two concepts from 10. DOM and Browser and combine them in a small working snippet.",
-            "Test edge cases and verify console output."
-          ]
+            "Review the syntax and example in \"What is the DOM?\".",
+            "Open the JavaScript Sandbox in Techspace Playground and run the starter snippet.",
+            "Modify at least two values or conditions and verify the updated console output."
+          ],
+          "starter": "console.log(document.title);\nconsole.log(document.body.children.length);\nconsole.log(document.documentElement.tagName);",
+          "expected": "Page title, number of body children, HTML"
         },
-        "quiz": []
+        "quiz": [
+          {
+            "q": "When working with DOM and Browser in modern JavaScript, which practice is recommended?",
+            "options": [
+              "Prefer clear const/let scoping and descriptive names when using What is the DOM?.",
+              "Running DOM code before the page has loaded. Put scripts at the end of `body` or use `defer`.",
+              "Ignore browser console errors and deploy untested code",
+              "Use global var declarations everywhere inside functions"
+            ],
+            "answer": 0,
+            "explain": "Correct! Prefer clear const/let scoping and descriptive names when using What is the DOM?."
+          },
+          {
+            "q": "Which concept was covered in \"What is the DOM?\"?",
+            "options": [
+              "The Document Object Model is the browser's live, tree-shaped representation of your HTML.",
+              "Configuring hardware PLC ladder contacts.",
+              "Writing VHDL FPGA clock flip-flops.",
+              "Compiling x86 assembly interrupts manually."
+            ],
+            "answer": 0,
+            "explain": "That's right—What is the DOM? teaches that exact JavaScript concept."
+          }
+        ]
       },
       {
         "title": "11. Asynchronous JavaScript",
@@ -3277,12 +4006,18 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Reading a result on the next line after starting an async call."
             ],
             "practice": "Predict the order of three logs mixed with a `setTimeout`, then verify.",
-            "recap": "You learned the core behavior and best practices for Synchronous vs asynchronous.",
+            "recap": "Synchronous vs asynchronous enables you to synchronous code runs line by line; each step waits for the previous one. Remember: Prefer clear const/let scoping and descriptive names when using Synchronous vs asynchronous.",
             "why": "Synchronous vs asynchronous is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Synchronous vs asynchronous in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "console.log('A');\nsetTimeout(() => console.log('C (later)'), 0);\nconsole.log('B');",
+            "solution": "console.log('A');\nsetTimeout(() => console.log('C (later)'), 0);\nconsole.log('B');",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Synchronous vs asynchronous.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -3311,12 +4046,18 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Expecting code after `setTimeout` to wait for it."
             ],
             "practice": "Build a countdown that prints 3, 2, 1, 'Go!' using `setInterval` and stops itself.",
-            "recap": "You learned the core behavior and best practices for setTimeout and setInterval.",
+            "recap": "setTimeout and setInterval enables you to `settimeout(fn, ms)` schedules `fn` to run once after at least `ms` milliseconds. Remember: Prefer clear const/let scoping and descriptive names when using setTimeout and setInterval.",
             "why": "setTimeout and setInterval is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying setTimeout and setInterval in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "console.log('start');\nsetTimeout(() => console.log('after 500ms'), 500);\nconsole.log('end');",
+            "solution": "console.log('start');\nsetTimeout(() => console.log('after 500ms'), 500);\nconsole.log('end');",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using setTimeout and setInterval.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -3348,12 +4089,17 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "practice": "Convert a nested three-step callback chain into three named functions.",
             "solution": "const getUser = (id, cb) => setTimeout(() => cb({ id }), 0);\nconst step2 = user => console.log('got', user.id);\nconst step1 = id => getUser(id, step2);\nstep1(7);",
-            "recap": "You learned the core behavior and best practices for Callback patterns.",
+            "recap": "Callback patterns enables you to callbacks are used for events, timers and node apis. Remember: Prefer clear const/let scoping and descriptive names when using Callback patterns.",
             "why": "Callback patterns is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Callback patterns in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "function getUser(id, cb) {\n  setTimeout(() => id > 0 ? cb(null, { id }) : cb(new Error('bad id')), 100);\n}",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Callback patterns.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -3381,12 +4127,18 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Creating promises that never call `resolve` or `reject`, leaving them pending forever."
             ],
             "practice": "Write `delay(ms)` returning a promise and use it to print three messages one second apart.",
-            "recap": "You learned the core behavior and best practices for Promises.",
+            "recap": "Promises enables you to a promise is an object for a value that isn't ready yet. Remember: Prefer clear const/let scoping and descriptive names when using Promises.",
             "why": "Promises is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Promises in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "const task = Promise.resolve(\"Finished\");\ntask.then(result => console.log(result));",
+            "solution": "const task = Promise.resolve(\"Finished\");\ntask.then(result => console.log(result));",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Promises.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -3416,12 +4168,18 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Forgetting to `return` a promise inside `.then`, so the chain doesn't wait for it."
             ],
             "practice": "Chain three `.then` steps that double a number, then make one throw and handle it in `.catch`.",
-            "recap": "You learned the core behavior and best practices for then, catch, finally.",
+            "recap": "then, catch, finally enables you to a promise represents a future result. Remember: Prefer clear const/let scoping and descriptive names when using then, catch, finally.",
             "why": "then, catch, finally is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying then, catch, finally in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "Promise.reject(new Error('Oops'))\n  .then(v => console.log('ok', v))\n  .catch(e => console.log('caught:', e.message))",
+            "solution": "Promise.reject(new Error('Oops'))\n  .then(v => console.log('ok', v))\n  .catch(e => console.log('caught:', e.message))\n  .finally(() => console.log('done'));",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using then, catch, finally.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -3452,12 +4210,18 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Awaiting in sequence when requests are independent, making the page slow."
             ],
             "practice": "Convert a `.then` chain to `async/await` with `try/catch`.",
-            "recap": "You learned the core behavior and best practices for async and await.",
+            "recap": "async and await enables you to an `async` function always returns a promise. Remember: Prefer clear const/let scoping and descriptive names when using async and await.",
             "why": "async and await is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying async and await in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "async function main() {\n  const result = await Promise.resolve(\"Done\");\n  console.log(result);",
+            "solution": "async function main() {\n  const result = await Promise.resolve(\"Done\");\n  console.log(result);\n}\nmain();",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using async and await.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -3490,12 +4254,17 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "practice": "Fetch a public JSON API, display three fields and handle an error state.",
             "solution": "fetch('https://jsonplaceholder.typicode.com/todos/1')\n  .then(r => r.json())\n  .then(d => console.log(d.id, d.title, d.completed))\n  .catch(() => console.log('Something went wrong'));",
-            "recap": "You learned the core behavior and best practices for Fetch API.",
+            "recap": "Fetch API enables you to `fetch(url, options)` makes http requests and returns a promise for a `response`. Remember: Prefer clear const/let scoping and descriptive names when using Fetch API.",
             "why": "Fetch API is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Fetch API in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "fetch(\"https://jsonplaceholder.typicode.com/todos/1\")\n  .then(response => {\n    if (!response.ok) throw new Error(\"Request failed\");",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Fetch API.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -3528,12 +4297,17 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "practice": "Write `getJSON(url)` that throws on non-OK status and handles network failure with a clear message.",
             "solution": "async function getJSON(url) {\n  try {\n    const res = await fetch(url);\n    if (!res.ok) throw new Error('HTTP ' + res.status);\n    return await res.json();\n  } catch (e) {\n    throw new Error('Request failed: ' + e.message);\n  }\n}",
-            "recap": "You learned the core behavior and best practices for Handling HTTP errors.",
+            "recap": "Handling HTTP errors enables you to `fetch` only rejects its promise when the network itself fails. Remember: Prefer clear const/let scoping and descriptive names when using Handling HTTP errors.",
             "why": "Handling HTTP errors is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Handling HTTP errors in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "async function load(url) {\n  const res = await fetch(url);\n  if (!res.ok) throw new Error('HTTP ' + res.status);",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Handling HTTP errors.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -3563,12 +4337,17 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "practice": "Parse a JSON string of products and compute the total price.",
             "solution": "const products = JSON.parse('[{\"name\":\"Pen\",\"price\":10},{\"name\":\"Book\",\"price\":90}]');\nconsole.log(products.reduce((sum, p) => sum + p.price, 0)); // 100",
-            "recap": "You learned the core behavior and best practices for JSON data.",
+            "recap": "JSON data enables you to json is the standard format for apis. Remember: Prefer clear const/let scoping and descriptive names when using JSON data.",
             "why": "JSON data is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying JSON data in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "const text = '[{\"n\":\"Asha\",\"age\":25},{\"n\":\"Ravi\"}]';\nconst users = JSON.parse(text);\nconsole.log(users.map(u => `${u.n} (${u.age ?? 'n/a'})`));",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using JSON data.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -3597,25 +4376,56 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Using `await` in a loop for independent requests, which runs them one at a time."
             ],
             "practice": "Fetch three simulated delays in parallel, and measure the total time vs sequential.",
-            "recap": "You learned the core behavior and best practices for Promise.all.",
+            "recap": "Promise.all enables you to `promise. Remember: Prefer clear const/let scoping and descriptive names when using Promise.all.",
             "why": "Promise.all is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Promise.all in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "const wait = (ms, v) => new Promise(r => setTimeout(() => r(v), ms));\nPromise.all([wait(300, 'a'), wait(100, 'b')])\n  .then(r => console.log(r));",
+            "solution": "const wait = (ms, v) => new Promise(r => setTimeout(() => r(v), ms));\nPromise.all([wait(300, 'a'), wait(100, 'b')])\n  .then(r => console.log(r));",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Promise.all.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           }
         ],
         "practicalTask": {
-          "title": "Asynchronous JavaScript Mini-Challenge",
-          "goal": "Apply Asynchronous JavaScript concepts inside the Techspace JavaScript Playground.",
+          "title": "Asynchronous JavaScript Hands-On Task",
+          "goal": "Apply key concepts from Asynchronous JavaScript inside the interactive JavaScript Sandbox.",
           "steps": [
-            "Open the Coding Playground in Web/JS mode.",
-            "Pick two concepts from 11. Asynchronous JavaScript and combine them in a small working snippet.",
-            "Test edge cases and verify console output."
-          ]
+            "Review the syntax and example in \"Synchronous vs asynchronous\".",
+            "Open the JavaScript Sandbox in Techspace Playground and run the starter snippet.",
+            "Modify at least two values or conditions and verify the updated console output."
+          ],
+          "starter": "console.log('A');\nsetTimeout(() => console.log('C (later)'), 0);\nconsole.log('B');",
+          "expected": "Run this snippet in the Techspace Playground or Browser Console to inspect the output."
         },
-        "quiz": []
+        "quiz": [
+          {
+            "q": "When working with Asynchronous JavaScript in modern JavaScript, which practice is recommended?",
+            "options": [
+              "Prefer clear const/let scoping and descriptive names when using Synchronous vs asynchronous.",
+              "Reading a result on the next line after starting an async call.",
+              "Ignore browser console errors and deploy untested code",
+              "Use global var declarations everywhere inside functions"
+            ],
+            "answer": 0,
+            "explain": "Correct! Prefer clear const/let scoping and descriptive names when using Synchronous vs asynchronous."
+          },
+          {
+            "q": "Which concept was covered in \"Synchronous vs asynchronous\"?",
+            "options": [
+              "Synchronous code runs line by line; each step waits for the previous one.",
+              "Configuring hardware PLC ladder contacts.",
+              "Writing VHDL FPGA clock flip-flops.",
+              "Compiling x86 assembly interrupts manually."
+            ],
+            "answer": 0,
+            "explain": "That's right—Synchronous vs asynchronous teaches that exact JavaScript concept."
+          }
+        ]
       },
       {
         "title": "12. Error Handling and Debugging",
@@ -3648,12 +4458,17 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "practice": "Deliberately cause a ReferenceError, a TypeError and a RangeError, and read each message.",
             "solution": "try { undefinedVar; } catch (e) { console.log(e.name + ': ' + e.message); }\ntry { null.x; } catch (e) { console.log(e.name + ': ' + e.message); }\ntry { new Array(-1); } catch (e) { console.log(e.name + ': ' + e.message); }",
-            "recap": "You learned the core behavior and best practices for Syntax and runtime errors.",
+            "recap": "Syntax and runtime errors enables you to a syntax error means the code isn't valid javascript, so nothing runs: missing brackets, bad commas. Remember: Prefer clear const/let scoping and descriptive names when using Syntax and runtime errors.",
             "why": "Syntax and runtime errors is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Syntax and runtime errors in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "try { new Function('let = ;'); } catch (e) { console.log(e.name); }\ntry { missingVar; } catch (e) { console.log(e.name); }\ntry { const n = 1; n(); } catch (e) { console.log(e.name); }",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Syntax and runtime errors.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -3685,12 +4500,18 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Writing an empty `catch {}`. At minimum log the error."
             ],
             "practice": "Write `safeParse(text, fallback)` that returns the parsed JSON or the fallback if parsing fails.",
-            "recap": "You learned the core behavior and best practices for try and catch.",
+            "recap": "try and catch enables you to errors happen: bad json, missing data, failed requests. Remember: Prefer clear const/let scoping and descriptive names when using try and catch.",
             "why": "try and catch is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying try and catch in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "try {\n  JSON.parse('{bad json}');\n} catch (err) {",
+            "solution": "try {\n  JSON.parse('{bad json}');\n} catch (err) {\n  console.log('Failed:', err.name);\n}\nconsole.log('still running');",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using try and catch.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -3721,12 +4542,18 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Throwing plain strings, which have no stack trace."
             ],
             "practice": "Write `setAge(n)` that throws for negative or non-numeric input, and catch it.",
-            "recap": "You learned the core behavior and best practices for throw.",
+            "recap": "throw enables you to `throw` stops the current function and sends an error up to the nearest `catch`. Remember: Prefer clear const/let scoping and descriptive names when using throw.",
             "why": "throw is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying throw in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "function div(a, b) {\n  if (b === 0) throw new Error('Cannot divide by zero');\n  return a / b;",
+            "solution": "function div(a, b) {\n  if (b === 0) throw new Error('Cannot divide by zero');\n  return a / b;\n}\ntry { div(1, 0); } catch (e) { console.log(e.message); }",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using throw.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -3758,12 +4585,18 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Putting cleanup only in `try`, so it's skipped when an error occurs."
             ],
             "practice": "Simulate loading: show 'Loading…', fetch something that fails, show the error, and always print 'Done'.",
-            "recap": "You learned the core behavior and best practices for finally.",
+            "recap": "finally enables you to `finally` runs after `try` and `catch` no matter what, even when you `return` or throw inside them. Remember: Prefer clear const/let scoping and descriptive names when using finally.",
             "why": "finally is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying finally in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "try {\n  console.log('working');\n  throw new Error('x');",
+            "solution": "try {\n  console.log('working');\n  throw new Error('x');\n} catch {\n  console.log('failed');\n} finally {\n  console.log('cleanup');\n}",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using finally.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -3796,12 +4629,17 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "practice": "Set a breakpoint inside a loop and step through it, watching the running total.",
             "solution": "function total(items) {\n  let sum = 0;\n  for (const n of items) {\n    debugger; // pauses here; watch `sum` and `n`, press F10 to step\n    sum += n;\n  }\n  return sum;\n}\nconsole.log(total([1, 2, 3]));",
-            "recap": "You learned the core behavior and best practices for Debugging with DevTools.",
+            "recap": "Debugging with DevTools enables you to use a method: reproduce the bug, find where reality differs from your expectation, form a hypothesis and test it. Remember: Prefer clear const/let scoping and descriptive names when using Debugging with DevTools.",
             "why": "Debugging with DevTools is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Debugging with DevTools in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "function total(items) {\n  let sum = 0;\n  for (const i of items) {",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Debugging with DevTools.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -3832,25 +4670,55 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "practice": "Use `console.time` to compare a `for` loop with `reduce` on a large array.",
             "solution": "const big = Array.from({ length: 100000 }, (_, i) => i);\nconsole.time('for');\nlet a = 0; for (let i = 0; i < big.length; i++) a += big[i];\nconsole.timeEnd('for');\nconsole.time('reduce');\nconsole.log(big.reduce((x, y) => x + y, 0));\nconsole.timeEnd('reduce');",
-            "recap": "You learned the core behavior and best practices for Breakpoints and console methods.",
+            "recap": "Breakpoints and console methods enables you to set a breakpoint by clicking a line number in sources. Remember: Prefer clear const/let scoping and descriptive names when using Breakpoints and console methods.",
             "why": "Breakpoints and console methods is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Breakpoints and console methods in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "console.group('Order');\nconsole.table([{ item: 'pen', qty: 2 }]);\nconsole.assert(1 === 2, 'math is broken');",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Breakpoints and console methods.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           }
         ],
         "practicalTask": {
-          "title": "Error Handling and Debugging Mini-Challenge",
-          "goal": "Apply Error Handling and Debugging concepts inside the Techspace JavaScript Playground.",
+          "title": "Error Handling and Debugging Hands-On Task",
+          "goal": "Apply key concepts from Error Handling and Debugging inside the interactive JavaScript Sandbox.",
           "steps": [
-            "Open the Coding Playground in Web/JS mode.",
-            "Pick two concepts from 12. Error Handling and Debugging and combine them in a small working snippet.",
-            "Test edge cases and verify console output."
-          ]
+            "Review the syntax and example in \"Syntax and runtime errors\".",
+            "Open the JavaScript Sandbox in Techspace Playground and run the starter snippet.",
+            "Modify at least two values or conditions and verify the updated console output."
+          ],
+          "starter": "try { new Function('let = ;'); } catch (e) { console.log(e.name); }\ntry { missingVar; } catch (e) { console.log(e.name); }\ntry { const n = 1; n(); } catch (e) { console.log(e.name); }",
+          "expected": "Run this snippet in the Techspace Playground or Browser Console to inspect the output."
         },
-        "quiz": []
+        "quiz": [
+          {
+            "q": "When working with Error Handling and Debugging in modern JavaScript, which practice is recommended?",
+            "options": [
+              "Prefer clear const/let scoping and descriptive names when using Syntax and runtime errors.",
+              "Ignoring the line number in the message.",
+              "Ignore browser console errors and deploy untested code",
+              "Use global var declarations everywhere inside functions"
+            ],
+            "answer": 0,
+            "explain": "Correct! Prefer clear const/let scoping and descriptive names when using Syntax and runtime errors."
+          },
+          {
+            "q": "Which concept was covered in \"Syntax and runtime errors\"?",
+            "options": [
+              "A syntax error means the code isn't valid JavaScript, so nothing runs: missing brackets, bad commas.",
+              "Configuring hardware PLC ladder contacts.",
+              "Writing VHDL FPGA clock flip-flops.",
+              "Compiling x86 assembly interrupts manually."
+            ],
+            "answer": 0,
+            "explain": "That's right—Syntax and runtime errors teaches that exact JavaScript concept."
+          }
+        ]
       },
       {
         "title": "13. JavaScript in Practice",
@@ -3882,12 +4750,18 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Parsing a JSON string that uses single quotes, which isn't valid JSON."
             ],
             "practice": "Convert an object with a date and a function to JSON and see what is lost. Then parse it back.",
-            "recap": "You learned the core behavior and best practices for JSON.",
+            "recap": "JSON enables you to json is a text format for sending data. Remember: Prefer clear const/let scoping and descriptive names when using JSON.",
             "why": "JSON is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying JSON in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "const text = JSON.stringify({ id: 1, tags: ['js'] });\nconsole.log(text);\nconsole.log(JSON.parse(text).tags[0]);",
+            "solution": "const text = JSON.stringify({ id: 1, tags: ['js'] });\nconsole.log(text);\nconsole.log(JSON.parse(text).tags[0]);",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using JSON.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -3917,12 +4791,18 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Forgetting that January is month 0."
             ],
             "practice": "Calculate the number of days until the next New Year.",
-            "recap": "You learned the core behavior and best practices for Date and Math.",
+            "recap": "Date and Math enables you to `new date()` creates the current moment, and `new date(y, monthindex, d)` a specific one. Remember: Prefer clear const/let scoping and descriptive names when using Date and Math.",
             "why": "Date and Math is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Date and Math in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "const d = new Date(2026, 0, 15);\nconsole.log(d.getFullYear(), d.getMonth() + 1);\nconsole.log(Math.round(2.5), Math.floor(-2.5), Math.max(3, 9));",
+            "solution": "const d = new Date(2026, 0, 15);\nconsole.log(d.getFullYear(), d.getMonth() + 1);\nconsole.log(Math.round(2.5), Math.floor(-2.5), Math.max(3, 9));\nconsole.log(Math.floor(Math.random() * 6) + 1);",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Date and Math.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -3952,12 +4832,18 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Forgetting `^` and `$`, so a pattern matches part of the text and passes bad input."
             ],
             "practice": "Write a regex to validate a 10-digit phone number, then extract all hashtags from a sentence.",
-            "recap": "You learned the core behavior and best practices for Regular expressions.",
+            "recap": "Regular expressions enables you to a regular expression (regex) describes a pattern of text. Remember: Prefer clear const/let scoping and descriptive names when using Regular expressions.",
             "why": "Regular expressions is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Regular expressions in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "const re = /\\d{3}/g;\nconsole.log(re.test('abc123'));\nconsole.log('a1b22c333'.match(/\\d+/g));",
+            "solution": "const re = /\\d{3}/g;\nconsole.log(re.test('abc123'));\nconsole.log('a1b22c333'.match(/\\d+/g));\nconsole.log(/^\\S+@\\S+\\.\\S+$/.test('me@mail.com'));",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Regular expressions.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -3987,12 +4873,18 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Using `map[key]` syntax on a Map. Use `map.get(key)`."
             ],
             "practice": "Count how often each word appears in a sentence using a Map, then list the unique words with a Set.",
-            "recap": "You learned the core behavior and best practices for Map and Set.",
+            "recap": "Map and Set enables you to a `map` stores key-value pairs like an object, but keys can be any type and the insertion order is guaranteed. Remember: Prefer clear const/let scoping and descriptive names when using Map and Set.",
             "why": "Map and Set is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Map and Set in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "const m = new Map([['a', 1]]);\nm.set('b', 2);\nconsole.log(m.get('b'), m.size);",
+            "solution": "const m = new Map([['a', 1]]);\nm.set('b', 2);\nconsole.log(m.get('b'), m.size);\nconsole.log([...new Set([1, 2, 2, 3, 3])]);",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Map and Set.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -4022,12 +4914,18 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Throwing strings instead of Error objects."
             ],
             "practice": "Create `ValidationError` extending `Error` and catch it separately.",
-            "recap": "You learned the core behavior and best practices for Error objects.",
+            "recap": "Error objects enables you to `new error('message')` creates an error with `name`, `message` and `stack`. Remember: Prefer clear const/let scoping and descriptive names when using Error objects.",
             "why": "Error objects is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Error objects in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "class AppError extends Error {}\ntry { null.x; } catch (e) { console.log(e.name); }\ntry { throw new AppError('custom'); }",
+            "solution": "class AppError extends Error {}\ntry { null.x; } catch (e) { console.log(e.name); }\ntry { throw new AppError('custom'); }\ncatch (e) { console.log(e instanceof Error, e.message); }",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Error objects.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -4057,12 +4955,17 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "practice": "Convert a CommonJS project to ES modules.",
             "solution": "// package.json: { \"type\": \"module\" }\n// before: const fs = require('fs');\nimport fs from 'node:fs';\n// before: module.exports = fn;\nexport default function fn() {}",
-            "recap": "You learned the core behavior and best practices for ES modules.",
+            "recap": "ES modules enables you to es modules are the standard module system. Remember: Prefer clear const/let scoping and descriptive names when using ES modules.",
             "why": "ES modules is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying ES modules in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "// index.html: <script type=\"module\" src=\"app.js\"></script>\nimport { greet } from './utils.js';\nconsole.log(greet('Asha'));",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using ES modules.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -4095,12 +4998,17 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "practice": "Run `npm init -y`, add a `start` script and run it.",
             "solution": "// npm init -y\n// package.json -> \"scripts\": { \"start\": \"node index.js\" }\n// npm start",
-            "recap": "You learned the core behavior and best practices for npm and package.json.",
+            "recap": "npm and package.json enables you to `package. Remember: Prefer clear const/let scoping and descriptive names when using npm and package.json.",
             "why": "npm and package.json is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying npm and package.json in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "// npm init -y && npm install express\n{\n  \"name\": \"demo\",",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using npm and package.json.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -4130,25 +5038,55 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "practice": "Read `PORT` and `NODE_ENV` and print different messages in each mode.",
             "solution": "const port = Number(process.env.PORT) || 3000;\nif (process.env.NODE_ENV === 'production') console.log('Prod on', port);\nelse console.log('Dev on', port);",
-            "recap": "You learned the core behavior and best practices for Environment variables in Node.js.",
+            "recap": "Environment variables in Node.js enables you to `process. Remember: Prefer clear const/let scoping and descriptive names when using Environment variables in Node.js.",
             "why": "Environment variables in Node.js is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Environment variables in Node.js in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "const port = Number(process.env.PORT) || 3000;\nconsole.log('Listening on', port);\n// PORT=8080 node app.js",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Environment variables in Node.js.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           }
         ],
         "practicalTask": {
-          "title": "JavaScript in Practice Mini-Challenge",
-          "goal": "Apply JavaScript in Practice concepts inside the Techspace JavaScript Playground.",
+          "title": "JavaScript in Practice Hands-On Task",
+          "goal": "Apply key concepts from JavaScript in Practice inside the interactive JavaScript Sandbox.",
           "steps": [
-            "Open the Coding Playground in Web/JS mode.",
-            "Pick two concepts from 13. JavaScript in Practice and combine them in a small working snippet.",
-            "Test edge cases and verify console output."
-          ]
+            "Review the syntax and example in \"JSON\".",
+            "Open the JavaScript Sandbox in Techspace Playground and run the starter snippet.",
+            "Modify at least two values or conditions and verify the updated console output."
+          ],
+          "starter": "const text = JSON.stringify({ id: 1, tags: ['js'] });\nconsole.log(text);\nconsole.log(JSON.parse(text).tags[0]);",
+          "expected": "Run this snippet in the Techspace Playground or Browser Console to inspect the output."
         },
-        "quiz": []
+        "quiz": [
+          {
+            "q": "When working with JavaScript in Practice in modern JavaScript, which practice is recommended?",
+            "options": [
+              "Prefer clear const/let scoping and descriptive names when using JSON.",
+              "Parsing a JSON string that uses single quotes, which isn't valid JSON.",
+              "Ignore browser console errors and deploy untested code",
+              "Use global var declarations everywhere inside functions"
+            ],
+            "answer": 0,
+            "explain": "Correct! Prefer clear const/let scoping and descriptive names when using JSON."
+          },
+          {
+            "q": "Which concept was covered in \"JSON\"?",
+            "options": [
+              "JSON is a text format for sending data.",
+              "Configuring hardware PLC ladder contacts.",
+              "Writing VHDL FPGA clock flip-flops.",
+              "Compiling x86 assembly interrupts manually."
+            ],
+            "answer": 0,
+            "explain": "That's right—JSON teaches that exact JavaScript concept."
+          }
+        ]
       },
       {
         "title": "14. Node.js and Backend Basics",
@@ -4180,12 +5118,17 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "practice": "Run `node -v`, then write a script that prints `process.platform`.",
             "solution": "// node -v\nconsole.log(process.platform);",
-            "recap": "You learned the core behavior and best practices for What is Node.js?.",
+            "recap": "What is Node.js? enables you to node. Remember: Prefer clear const/let scoping and descriptive names when using What is Node.js?.",
             "why": "What is Node.js? is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying What is Node.js? in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "// save as hello.js, run: node hello.js\nconsole.log('Node version:', process.version);",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using What is Node.js?.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -4215,12 +5158,17 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "practice": "Write a script that takes two numbers as arguments and prints their sum.",
             "solution": "// sum.js  ->  node sum.js 4 6\nconst [a, b] = process.argv.slice(2).map(Number);\nconsole.log(a + b);",
-            "recap": "You learned the core behavior and best practices for Running scripts with Node.",
+            "recap": "Running scripts with Node enables you to run a file with `node file. Remember: Prefer clear const/let scoping and descriptive names when using Running scripts with Node.",
             "why": "Running scripts with Node is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Running scripts with Node in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "// node greet.js Asha\nconst name = process.argv[2] ?? 'world';\nconsole.log(`Hello, ${name}`);",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Running scripts with Node.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -4253,12 +5201,17 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "practice": "Convert a small CommonJS file to ES modules and run it.",
             "solution": "// CommonJS: const add = (a, b) => a + b; module.exports = { add };\n// ESM:\nexport const add = (a, b) => a + b;\nimport { add } from './math.js';",
-            "recap": "You learned the core behavior and best practices for CommonJS and ES modules.",
+            "recap": "CommonJS and ES modules enables you to commonjs (`require`, `module. Remember: Prefer clear const/let scoping and descriptive names when using CommonJS and ES modules.",
             "why": "CommonJS and ES modules is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying CommonJS and ES modules in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "// CommonJS\nconst fs = require('fs');\nmodule.exports = { read: fs.readFileSync };",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using CommonJS and ES modules.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -4289,12 +5242,17 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "practice": "Install `lodash`, use `_.chunk`, then remove it with `npm uninstall`.",
             "solution": "// npm install lodash\nimport _ from 'lodash';\nconsole.log(_.chunk([1, 2, 3, 4, 5], 2)); // [[1,2],[3,4],[5]]\n// npm uninstall lodash",
-            "recap": "You learned the core behavior and best practices for npm packages.",
+            "recap": "npm packages enables you to `npm install pkg` adds a runtime dependency, `-d` a development one. Remember: Prefer clear const/let scoping and descriptive names when using npm packages.",
             "why": "npm packages is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying npm packages in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "// npm install lodash\n// npm install -D nodemon\nimport _ from 'lodash';",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using npm packages.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -4324,12 +5282,17 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "practice": "Write a script that reads a JSON file, adds a field and saves it back.",
             "solution": "import { readFile, writeFile } from 'node:fs/promises';\nconst data = JSON.parse(await readFile('data.json', 'utf8'));\ndata.updated = true;\nawait writeFile('data.json', JSON.stringify(data, null, 2));",
-            "recap": "You learned the core behavior and best practices for File system basics.",
+            "recap": "File system basics enables you to the `fs` module reads and writes files. Remember: Prefer clear const/let scoping and descriptive names when using File system basics.",
             "why": "File system basics is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying File system basics in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "import { readFile, writeFile } from 'node:fs/promises';\nawait writeFile('note.txt', 'Hi');\nconsole.log(await readFile('note.txt', 'utf8'));",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using File system basics.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -4361,12 +5324,17 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "practice": "Create a server returning 'Home' on `/` and a JSON object on `/api`, and 404 for everything else.",
             "solution": "import http from 'node:http';\nhttp.createServer((req, res) => {\n  if (req.url === '/') { res.end('Home'); }\n  else if (req.url === '/api') {\n    res.setHeader('Content-Type', 'application/json');\n    res.end(JSON.stringify({ ok: true }));\n  } else { res.statusCode = 404; res.end('Not found'); }\n}).listen(3000);",
-            "recap": "You learned the core behavior and best practices for HTTP server basics.",
+            "recap": "HTTP server basics enables you to `http. Remember: Prefer clear const/let scoping and descriptive names when using HTTP server basics.",
             "why": "HTTP server basics is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying HTTP server basics in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "import http from 'node:http';\nhttp.createServer((req, res) => {\n  res.writeHead(200, { 'Content-Type': 'text/plain' });",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using HTTP server basics.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -4397,12 +5365,17 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "practice": "Create an Express app with `/` and `/about` routes and a 404 handler.",
             "solution": "import express from 'express';\nconst app = express();\napp.get('/', (req, res) => res.send('Home'));\napp.get('/about', (req, res) => res.send('About'));\napp.use((req, res) => res.status(404).send('Not found'));\napp.listen(3000);",
-            "recap": "You learned the core behavior and best practices for Express.js introduction.",
+            "recap": "Express.js introduction enables you to express is a minimal web framework for node. Remember: Prefer clear const/let scoping and descriptive names when using Express.js introduction.",
             "why": "Express.js introduction is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Express.js introduction in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "import express from 'express';\nconst app = express();\napp.get('/', (req, res) => res.send('Hello Express'));",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Express.js introduction.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -4433,12 +5406,17 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "practice": "Add `GET /users/:id` that returns a user or a 404 JSON error.",
             "solution": "app.get('/users/:id', (req, res) => {\n  const user = users.find(u => u.id === Number(req.params.id));\n  if (!user) return res.status(404).json({ error: 'User not found' });\n  res.json(user);\n});",
-            "recap": "You learned the core behavior and best practices for Routes and request/response.",
+            "recap": "Routes and request/response enables you to a route pairs an http method with a path. Remember: Prefer clear const/let scoping and descriptive names when using Routes and request/response.",
             "why": "Routes and request/response is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Routes and request/response in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "app.get('/users/:id', (req, res) => {\n  res.json({ id: req.params.id, q: req.query.q });\n});",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Routes and request/response.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -4471,12 +5449,17 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "practice": "Design the routes and status codes for a simple 'notes' API on paper, then implement them.",
             "solution": "// GET /notes -> 200 | GET /notes/:id -> 200 or 404\n// POST /notes -> 201 | PUT /notes/:id -> 200 or 404 | DELETE /notes/:id -> 204\napp.post('/notes', (req, res) => {\n  const note = { id: Date.now(), ...req.body };\n  notes.push(note);\n  res.status(201).json(note);\n});",
-            "recap": "You learned the core behavior and best practices for REST API basics.",
+            "recap": "REST API basics enables you to rest organises an api around resources with consistent urls and http methods: `get /todos` lists, `get /todos/1` reads one, `post /todos` creates, `put`/`patch` updates and `delete` removes. Remember: Prefer clear const/let scoping and descriptive names when using REST API basics.",
             "why": "REST API basics is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying REST API basics in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "app.get('/todos', (req, res) => res.json(todos));\napp.post('/todos', (req, res) => {\n  todos.push(req.body);",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using REST API basics.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -4507,12 +5490,17 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "practice": "Make a server that reads `PORT` and fails with a clear message if `API_KEY` is missing.",
             "solution": "if (!process.env.API_KEY) {\n  console.error('Missing API_KEY');\n  process.exit(1);\n}\nconst port = process.env.PORT || 3000;",
-            "recap": "You learned the core behavior and best practices for Environment variables.",
+            "recap": "Environment variables enables you to environment variables keep configuration and secrets out of source code: ports, database urls, api keys. Remember: Prefer clear const/let scoping and descriptive names when using Environment variables.",
             "why": "Environment variables is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Environment variables in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "// .env: API_KEY=abc123\nconst key = process.env.API_KEY;\nif (!key) throw new Error('API_KEY missing');",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Environment variables.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -4545,25 +5533,55 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "practice": "Sketch a folder layout for a 'notes' API and say where validation belongs.",
             "solution": "// notes-api/\n//   src/routes/notes.js         (URL -> handler)\n//   src/controllers/notes.js    (logic)\n//   src/middleware/validate.js  <- validation goes here, before controllers\n//   server.js, .env, package.json",
-            "recap": "You learned the core behavior and best practices for Backend project structure.",
+            "recap": "Backend project structure enables you to separate responsibilities: `routes` map urls to handlers, `controllers` handle requests, `services` contain business logic, `models` talk to data, `middleware` holds shared checks. Remember: Prefer clear const/let scoping and descriptive names when using Backend project structure.",
             "why": "Backend project structure is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Backend project structure in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "// npm init -y\nproject/\n  src/",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Backend project structure.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           }
         ],
         "practicalTask": {
-          "title": "Node.js and Backend Basics Mini-Challenge",
-          "goal": "Apply Node.js and Backend Basics concepts inside the Techspace JavaScript Playground.",
+          "title": "Node.js and Backend Basics Hands-On Task",
+          "goal": "Apply key concepts from Node.js and Backend Basics inside the interactive JavaScript Sandbox.",
           "steps": [
-            "Open the Coding Playground in Web/JS mode.",
-            "Pick two concepts from 14. Node.js and Backend Basics and combine them in a small working snippet.",
-            "Test edge cases and verify console output."
-          ]
+            "Review the syntax and example in \"What is Node.js?\".",
+            "Open the JavaScript Sandbox in Techspace Playground and run the starter snippet.",
+            "Modify at least two values or conditions and verify the updated console output."
+          ],
+          "starter": "// save as hello.js, run: node hello.js\nconsole.log('Node version:', process.version);",
+          "expected": "Node version: v22.x"
         },
-        "quiz": []
+        "quiz": [
+          {
+            "q": "When working with Node.js and Backend Basics in modern JavaScript, which practice is recommended?",
+            "options": [
+              "Prefer clear const/let scoping and descriptive names when using What is Node.js?.",
+              "Writing code that blocks the event loop, which delays every request.",
+              "Ignore browser console errors and deploy untested code",
+              "Use global var declarations everywhere inside functions"
+            ],
+            "answer": 0,
+            "explain": "Correct! Prefer clear const/let scoping and descriptive names when using What is Node.js?."
+          },
+          {
+            "q": "Which concept was covered in \"What is Node.js?\"?",
+            "options": [
+              "Node.",
+              "Configuring hardware PLC ladder contacts.",
+              "Writing VHDL FPGA clock flip-flops.",
+              "Compiling x86 assembly interrupts manually."
+            ],
+            "answer": 0,
+            "explain": "That's right—What is Node.js? teaches that exact JavaScript concept."
+          }
+        ]
       },
       {
         "title": "15. Advanced Concepts",
@@ -4599,12 +5617,17 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "practice": "Draw the call stack for three nested function calls.",
             "solution": "function c() { console.log('c'); }\nfunction b() { c(); }\nfunction a() { b(); }\na();\n// stack: global -> a -> b -> c, then c, b, a pop off",
-            "recap": "You learned the core behavior and best practices for Execution context.",
+            "recap": "Execution context enables you to when code runs, javascript creates an execution context holding the variables, `this` and a link to the outer scope. Remember: Prefer clear const/let scoping and descriptive names when using Execution context.",
             "why": "Execution context is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Execution context in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "var a = 1;\nfunction outer() {\n  var a = 2;",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Execution context.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -4635,12 +5658,18 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Reading only the top line of a stack trace. The calling functions often show the real cause."
             ],
             "practice": "Write three functions calling each other and throw an error at the end. Read the stack trace from top to bottom.",
-            "recap": "You learned the core behavior and best practices for Call stack.",
+            "recap": "Call stack enables you to the call stack records which function is currently running and where to return. Remember: Prefer clear const/let scoping and descriptive names when using Call stack.",
             "why": "Call stack is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Call stack in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "function a() { return b(); }\nfunction b() { return c(); }\nfunction c() { return new Error().stack.split('\\n').length > 1; }",
+            "solution": "function a() { return b(); }\nfunction b() { return c(); }\nfunction c() { return new Error().stack.split('\\n').length > 1; }\nconsole.log(a());\ntry { (function f() { f(); })(); } catch (e) { console.log(e.name); }",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Call stack.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -4670,12 +5699,18 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Assuming `var x = 5` is hoisted with its value. Only the declaration is hoisted; the assignment stays in place."
             ],
             "practice": "Predict what each `console.log` prints, then add a `let` version and see the ReferenceError.",
-            "recap": "You learned the core behavior and best practices for Hoisting.",
+            "recap": "Hoisting enables you to before running a scope, javascript scans it and registers declarations. Remember: Prefer clear const/let scoping and descriptive names when using Hoisting.",
             "why": "Hoisting is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Hoisting in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "console.log(typeof hello);\nfunction hello() {}\nconsole.log(v);",
+            "solution": "console.log(typeof hello);\nfunction hello() {}\nconsole.log(v);\nvar v = 5;",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Hoisting.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -4708,12 +5743,17 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "practice": "Predict which `x` is used in a function defined in one scope and called from another.",
             "solution": "const x = 'global';\nfunction show() { console.log(x); }\nfunction run() { const x = 'local'; show(); }\nrun(); // 'global' (scope is where the function was defined)",
-            "recap": "You learned the core behavior and best practices for Lexical environment.",
+            "recap": "Lexical environment enables you to a lexical environment stores a scope's variables and a reference to its parent. Remember: Prefer clear const/let scoping and descriptive names when using Lexical environment.",
             "why": "Lexical environment is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Lexical environment in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "const x = 'global';\nfunction outer() {\n  const x = 'outer';",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Lexical environment.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -4743,12 +5783,18 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Putting a method inside the constructor, creating a new copy for every object. Define it in the class body instead."
             ],
             "practice": "Create `animal`, then `dog = Object.create(animal)`. Add `speak` to `animal` and call it on `dog`. Then override it on `dog`.",
-            "recap": "You learned the core behavior and best practices for Prototype chain.",
+            "recap": "Prototype chain enables you to every object has a hidden link to another object, its prototype. Remember: Prefer clear const/let scoping and descriptive names when using Prototype chain.",
             "why": "Prototype chain is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Prototype chain in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "const animal = { eats: true };\nconst dog = Object.create(animal);\ndog.barks = true;",
+            "solution": "const animal = { eats: true };\nconst dog = Object.create(animal);\ndog.barks = true;\nconsole.log(dog.eats, Object.getPrototypeOf(dog) === animal);",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Prototype chain.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -4779,12 +5825,18 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Using an arrow function as an object method and expecting `this` to be the object."
             ],
             "practice": "Write an object with a method that uses `setTimeout`. Make it print `this.name` correctly using an arrow function.",
-            "recap": "You learned the core behavior and best practices for this binding.",
+            "recap": "this binding enables you to the value of `this` depends on how a function is called: as a method (`obj. Remember: Prefer clear const/let scoping and descriptive names when using this binding.",
             "why": "this binding is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying this binding in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "const u = { n: 'Asha' };\nfunction hi() { return 'Hi ' + this.n; }\nconsole.log(hi.call(u));",
+            "solution": "const u = { n: 'Asha' };\nfunction hi() { return 'Hi ' + this.n; }\nconsole.log(hi.call(u));\nconst bound = hi.bind({ n: 'Ravi' });\nconsole.log(bound());",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using this binding.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -4814,12 +5866,18 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Believing `setTimeout(fn, 0)` runs immediately. It runs after the current code and all pending microtasks."
             ],
             "practice": "Predict the printed order of: sync log, `setTimeout`, `Promise.then`, `queueMicrotask`, sync log. Then run it and check.",
-            "recap": "You learned the core behavior and best practices for Event loop.",
+            "recap": "Event loop enables you to javascript runs your code on a single thread, one task at a time. Remember: Prefer clear const/let scoping and descriptive names when using Event loop.",
             "why": "Event loop is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Event loop in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "console.log('1 sync');\nsetTimeout(() => console.log('4 timeout'), 0);\nPromise.resolve().then(() => console.log('3 promise'));",
+            "solution": "console.log('1 sync');\nsetTimeout(() => console.log('4 timeout'), 0);\nPromise.resolve().then(() => console.log('3 promise'));\nconsole.log('2 sync');",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Event loop.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -4849,12 +5907,18 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Expecting `setTimeout(fn, 0)` to run before a resolved promise."
             ],
             "practice": "Predict and verify the order of sync code, a timer, a promise and `queueMicrotask`.",
-            "recap": "You learned the core behavior and best practices for Microtasks and macrotasks.",
+            "recap": "Microtasks and macrotasks enables you to after running a task, javascript runs every microtask (promise callbacks, `queuemicrotask`) before the next macrotask (`settimeout`, i/o, events, rendering). Remember: Prefer clear const/let scoping and descriptive names when using Microtasks and macrotasks.",
             "why": "Microtasks and macrotasks is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Microtasks and macrotasks in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "setTimeout(() => console.log('macro'), 0);\nqueueMicrotask(() => console.log('micro 1'));\nPromise.resolve().then(() => console.log('micro 2'));",
+            "solution": "setTimeout(() => console.log('macro'), 0);\nqueueMicrotask(() => console.log('micro 1'));\nPromise.resolve().then(() => console.log('micro 2'));\nconsole.log('sync');",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Microtasks and macrotasks.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -4884,12 +5948,18 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Spreading an infinite generator, hanging the program."
             ],
             "practice": "Write a generator for the Fibonacci sequence and take the first 10 values.",
-            "recap": "You learned the core behavior and best practices for Iterators and generators.",
+            "recap": "Iterators and generators enables you to an iterable has `[symbol. Remember: Prefer clear const/let scoping and descriptive names when using Iterators and generators.",
             "why": "Iterators and generators is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Iterators and generators in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "function* count(n) {\n  for (let i = 1; i <= n; i++) yield i;\n}",
+            "solution": "function* count(n) {\n  for (let i = 1; i <= n; i++) yield i;\n}\nfor (const v of count(3)) console.log(v);",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Iterators and generators.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -4921,12 +5991,17 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "practice": "Store private data for DOM-like objects in a WeakMap.",
             "solution": "const meta = new WeakMap();\nconst obj = {};\nmeta.set(obj, { secret: 42 });\nconsole.log(meta.get(obj).secret);",
-            "recap": "You learned the core behavior and best practices for WeakMap and WeakSet.",
+            "recap": "WeakMap and WeakSet enables you to `weakmap` and `weakset` hold object keys weakly: if nothing else references a key, it can be garbage-collected along with its value. Remember: Prefer clear const/let scoping and descriptive names when using WeakMap and WeakSet.",
             "why": "WeakMap and WeakSet is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying WeakMap and WeakSet in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "const meta = new WeakMap();\nlet el = { id: 1 };\nmeta.set(el, { clicks: 3 });",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using WeakMap and WeakSet.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -4958,25 +6033,55 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "practice": "Use DevTools Memory tab to take a heap snapshot before and after creating many objects.",
             "solution": "// DevTools > Memory > Heap snapshot (before)\nlet big = Array.from({ length: 1e5 }, () => ({ v: 'x' }));\n// take a snapshot (after), then:\nbig = null; // let GC collect it and snapshot again\nconsole.log('done');",
-            "recap": "You learned the core behavior and best practices for Memory and garbage collection.",
+            "recap": "Memory and garbage collection enables you to javascript frees memory automatically for values that are no longer reachable from roots (globals, the call stack). Remember: Prefer clear const/let scoping and descriptive names when using Memory and garbage collection.",
             "why": "Memory and garbage collection is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Memory and garbage collection in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "let big = new Array(1000).fill('x');\nbig = null; // unreachable, collectable\nconst timer = setInterval(() => {}, 1000);",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Memory and garbage collection.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           }
         ],
         "practicalTask": {
-          "title": "Advanced Concepts Mini-Challenge",
-          "goal": "Apply Advanced Concepts concepts inside the Techspace JavaScript Playground.",
+          "title": "Advanced Concepts Hands-On Task",
+          "goal": "Apply key concepts from Advanced Concepts inside the interactive JavaScript Sandbox.",
           "steps": [
-            "Open the Coding Playground in Web/JS mode.",
-            "Pick two concepts from 15. Advanced Concepts and combine them in a small working snippet.",
-            "Test edge cases and verify console output."
-          ]
+            "Review the syntax and example in \"Execution context\".",
+            "Open the JavaScript Sandbox in Techspace Playground and run the starter snippet.",
+            "Modify at least two values or conditions and verify the updated console output."
+          ],
+          "starter": "var a = 1;\nfunction outer() {\n  var a = 2;\n  function inner() { return a; }\n  return inner();\n}\nconsole.log(outer(), a);",
+          "expected": "Run this snippet in the Techspace Playground or Browser Console to inspect the output."
         },
-        "quiz": []
+        "quiz": [
+          {
+            "q": "When working with Advanced Concepts in modern JavaScript, which practice is recommended?",
+            "options": [
+              "Prefer clear const/let scoping and descriptive names when using Execution context.",
+              "Believing variables can't be used before their line; `var` and functions can (hoisting).",
+              "Ignore browser console errors and deploy untested code",
+              "Use global var declarations everywhere inside functions"
+            ],
+            "answer": 0,
+            "explain": "Correct! Prefer clear const/let scoping and descriptive names when using Execution context."
+          },
+          {
+            "q": "Which concept was covered in \"Execution context\"?",
+            "options": [
+              "When code runs, JavaScript creates an execution context holding the variables, `this` and a link to the outer scope.",
+              "Configuring hardware PLC ladder contacts.",
+              "Writing VHDL FPGA clock flip-flops.",
+              "Compiling x86 assembly interrupts manually."
+            ],
+            "answer": 0,
+            "explain": "That's right—Execution context teaches that exact JavaScript concept."
+          }
+        ]
       },
       {
         "title": "16. Projects and Interview Practice",
@@ -5006,7 +6111,7 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "practice": "Add a step size input and prevent the counter from going below zero.",
             "solution": "let count = 0;\nconst step = () => Number(stepInput.value) || 1;\nplus.onclick = () => { count += step(); show.textContent = count; };\nminus.onclick = () => { count = Math.max(0, count - step()); show.textContent = count; };",
-            "recap": "You learned the core behavior and best practices for Interactive counter.",
+            "recap": "Interactive counter enables you to a counter stores a number and changes it when a user clicks controls. Remember: Prefer clear const/let scoping and descriptive names when using Interactive counter.",
             "why": "Interactive counter is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "steps": [
               "Start with the core goal: A counter stores a number and changes it when a user clicks controls. This small browser example uses a button and updates the displayed count.",
@@ -5018,6 +6123,11 @@ Object.assign(window.TECHSPACE_COURSES, {
               "Applying Interactive counter in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "// HTML: <button id=\"count\">Count: 0</button>\nlet count = 0;\ndocument.querySelector(\"#count\").addEventListener(\"click\", event => {",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Interactive counter.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -5050,12 +6160,17 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "practice": "Add a 'done' toggle and a counter showing remaining tasks.",
             "solution": "const todos = [{ text: 'Learn JS', done: false }, { text: 'Practice', done: false }];\ntodos[0].done = !todos[0].done;\nconsole.log(todos.filter(t => !t.done).length + ' left');",
-            "recap": "You learned the core behavior and best practices for To-do list.",
+            "recap": "To-do list enables you to a to-do list teaches state and rendering: keep tasks in an array, write one `render()` function that rebuilds the list from the array, and call it after every change. Remember: Prefer clear const/let scoping and descriptive names when using To-do list.",
             "why": "To-do list is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying To-do list in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "const todos = [];\nconst render = () => {\n  list.innerHTML = '';",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using To-do list.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -5088,12 +6203,17 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "practice": "Add a timer and show the correct answer after each response.",
             "solution": "const qs = [{ q: '2 + 2?', o: ['3', '4'], a: 1 }];\nlet score = 0;\nfunction answer(i) {\n  if (i === qs[0].a) score++;\n  else console.log('Correct answer: ' + qs[0].o[qs[0].a]);\n  console.log('Score', score);\n}\nanswer(0);",
-            "recap": "You learned the core behavior and best practices for Quiz application.",
+            "recap": "Quiz application enables you to a quiz is data plus a loop of state changes: questions in an array, an index for the current question and a score. Remember: Prefer clear const/let scoping and descriptive names when using Quiz application.",
             "why": "Quiz application is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Quiz application in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "const qs = [{ q: '2 + 2?', o: ['3', '4'], a: 1 }];\nlet i = 0, score = 0;\nfunction show() {",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Quiz application.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -5126,12 +6246,17 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "practice": "Add a city input using Open-Meteo's geocoding API.",
             "solution": "async function city(name) {\n  const g = await fetch('https://geocoding-api.open-meteo.com/v1/search?name=' + encodeURIComponent(name));\n  const { results } = await g.json();\n  return weather(results[0].latitude, results[0].longitude);\n}",
-            "recap": "You learned the core behavior and best practices for Weather app with Fetch.",
+            "recap": "Weather app with Fetch enables you to this project uses `fetch` on a real public api. Remember: Prefer clear const/let scoping and descriptive names when using Weather app with Fetch.",
             "why": "Weather app with Fetch is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Weather app with Fetch in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "async function weather(lat, lon) {\n  const url = `https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}&current_weather=true`;\n  const res = await fetch(url);",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Weather app with Fetch.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -5164,12 +6289,17 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "practice": "Add delete buttons and save after each deletion.",
             "solution": "let notes = JSON.parse(localStorage.getItem('notes') || '[]');\nfunction remove(id) {\n  notes = notes.filter(n => n.id !== id);\n  localStorage.setItem('notes', JSON.stringify(notes));\n  render();\n}",
-            "recap": "You learned the core behavior and best practices for Notes app with LocalStorage.",
+            "recap": "Notes app with LocalStorage enables you to persisting data is the next step after state: save the array as json on every change and load it at startup inside `try/catch`. Remember: Prefer clear const/let scoping and descriptive names when using Notes app with LocalStorage.",
             "why": "Notes app with LocalStorage is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Notes app with LocalStorage in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "let notes = JSON.parse(localStorage.getItem('notes') || '[]');\nfunction draw() { list.innerHTML = notes.map(n => `<li>${n.replace(/</g, '&lt;')}</li>`).join(''); }\nsave.onclick = () => {",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Notes app with LocalStorage.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -5202,12 +6332,17 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "practice": "Show each message next to its own field and highlight it in red.",
             "solution": "form.addEventListener('submit', e => {\n  e.preventDefault();\n  for (const f of form.querySelectorAll('input')) {\n    const bad = !f.value.trim();\n    f.style.borderColor = bad ? 'red' : '';\n    f.nextElementSibling.textContent = bad ? f.name + ' is required' : '';\n  }\n});",
-            "recap": "You learned the core behavior and best practices for Form validation project.",
+            "recap": "Form validation project enables you to good validation is checked on submit, specific and friendly. Remember: Prefer clear const/let scoping and descriptive names when using Form validation project.",
             "why": "Form validation project is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Form validation project in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "form.addEventListener('submit', e => {\n  e.preventDefault();\n  const err = {};",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Form validation project.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -5240,12 +6375,17 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "practice": "Add `PUT /notes/:id` and return 404 if the note does not exist.",
             "solution": "import express from 'express';\nconst app = express(); app.use(express.json());\nconst notes = [];\napp.put('/notes/:id', (req, res) => {\n  const n = notes.find(n => n.id === Number(req.params.id));\n  if (!n) return res.status(404).json({ error: 'Not found' });\n  Object.assign(n, req.body);\n  res.json(n);\n});",
-            "recap": "You learned the core behavior and best practices for Mini REST API.",
+            "recap": "Mini REST API enables you to a rest api is the backend side of the earlier projects. Remember: Prefer clear const/let scoping and descriptive names when using Mini REST API.",
             "why": "Mini REST API is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying Mini REST API in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "import express from 'express';\nconst app = express(); app.use(express.json());\nlet notes = [], id = 1;",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using Mini REST API.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           },
           {
@@ -5278,25 +6418,55 @@ Object.assign(window.TECHSPACE_COURSES, {
             ],
             "practice": "Solve: two-sum, anagram check and first non-repeating character.",
             "solution": "const twoSum = (a, t) => { const m = new Map(); for (let i = 0; i < a.length; i++) { if (m.has(t - a[i])) return [m.get(t - a[i]), i]; m.set(a[i], i); } };\nconst isAnagram = (a, b) => [...a].sort().join('') === [...b].sort().join('');\nconst firstUnique = s => [...s].find(c => s.indexOf(c) === s.lastIndexOf(c));\nconsole.log(twoSum([2, 7, 11], 9), isAnagram('listen', 'silent'), firstUnique('aabbc'));",
-            "recap": "You learned the core behavior and best practices for JavaScript coding challenges.",
+            "recap": "JavaScript coding challenges enables you to challenges build problem-solving speed. Remember: Prefer clear const/let scoping and descriptive names when using JavaScript coding challenges.",
             "why": "JavaScript coding challenges is an essential building block in JavaScript. Mastering it helps you avoid common bugs, write clearer code, and prepare for intermediate projects.",
             "useCases": [
               "Applying JavaScript coding challenges in day-to-day JavaScript development",
               "Writing clear modular programs cleanly structured into reusable functions and data types",
               "Catching edge-case input errors early with disciplined types, bounds checks, and clean control flow"
+            ],
+            "syntax": "const fizz = n => n % 15 === 0 ? 'FizzBuzz' : n % 3 === 0 ? 'Fizz' : n % 5 === 0 ? 'Buzz' : n;\nconsole.log([1, 3, 5, 15].map(fizz));\nconst isPal = s => { const t = s.toLowerCase().replace(/[^a-z0-9]/g, ''); return t === [...t].reverse().join(''); };",
+            "bestPractices": [
+              "Prefer clear const/let scoping and descriptive names when using JavaScript coding challenges.",
+              "Test boundary inputs and inspect console output in the Techspace Playground."
             ]
           }
         ],
         "practicalTask": {
-          "title": "Projects and Interview Practice Mini-Challenge",
-          "goal": "Apply Projects and Interview Practice concepts inside the Techspace JavaScript Playground.",
+          "title": "Projects and Interview Practice Hands-On Task",
+          "goal": "Apply key concepts from Projects and Interview Practice inside the interactive JavaScript Sandbox.",
           "steps": [
-            "Open the Coding Playground in Web/JS mode.",
-            "Pick two concepts from 16. Projects and Interview Practice and combine them in a small working snippet.",
-            "Test edge cases and verify console output."
-          ]
+            "Review the syntax and example in \"Interactive counter\".",
+            "Open the JavaScript Sandbox in Techspace Playground and run the starter snippet.",
+            "Modify at least two values or conditions and verify the updated console output."
+          ],
+          "starter": "// HTML: <button id=\"count\">Count: 0</button>\nlet count = 0;\ndocument.querySelector(\"#count\").addEventListener(\"click\", event => {\n  count++;\n  event.currentTarget.textContent = `Count: ${count}`;\n});",
+          "expected": "Each click increases the displayed count by one."
         },
-        "quiz": []
+        "quiz": [
+          {
+            "q": "When working with Projects and Interview Practice in modern JavaScript, which practice is recommended?",
+            "options": [
+              "Prefer clear const/let scoping and descriptive names when using Interactive counter.",
+              "Updating a variable but forgetting to refresh the display.",
+              "Ignore browser console errors and deploy untested code",
+              "Use global var declarations everywhere inside functions"
+            ],
+            "answer": 0,
+            "explain": "Correct! Prefer clear const/let scoping and descriptive names when using Interactive counter."
+          },
+          {
+            "q": "Which concept was covered in \"Interactive counter\"?",
+            "options": [
+              "A counter stores a number and changes it when a user clicks controls.",
+              "Configuring hardware PLC ladder contacts.",
+              "Writing VHDL FPGA clock flip-flops.",
+              "Compiling x86 assembly interrupts manually."
+            ],
+            "answer": 0,
+            "explain": "That's right—Interactive counter teaches that exact JavaScript concept."
+          }
+        ]
       }
     ],
     "projects": [

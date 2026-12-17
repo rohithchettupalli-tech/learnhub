@@ -3,75 +3,122 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Techspace Professional Developer Resume & Portfolio Builder — combine your real Techspace skills, projects, education, and experience into a printable resume.">
+    <meta name="description" content="Techspace Professional Developer Resume & Portfolio Builder — combine your real Techspace skills, projects, education, and experience into an ATS-ready printable resume.">
     <title>Portfolio &amp; Resume — Techspace</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="css/styles.css?v=4">
+    <link rel="stylesheet" href="css/styles.css?v=5">
     <style>
         .resume-layout {
             display: grid;
-            grid-template-columns: 380px minmax(0, 1fr);
+            grid-template-columns: 390px minmax(0, 1fr);
             gap: 24px;
             align-items: start;
         }
         @media (max-width: 1020px) {
             .resume-layout { grid-template-columns: 1fr; }
         }
+        /* Crisp authentic white-paper A4/Letter resume sheet even on dark theme */
         .resume-sheet {
-            background: var(--bg-elevated);
-            border: 1px solid var(--border);
-            border-radius: var(--radius-xl);
-            padding: 40px 44px;
-            box-shadow: var(--shadow-md);
+            background: #ffffff;
+            color: #0f172a;
+            border: 1px solid #cbd5e1;
+            border-radius: 10px;
+            padding: 44px 48px;
+            box-shadow: 0 18px 40px rgba(2, 6, 23, 0.22);
+            font-family: "Inter", system-ui, -apple-system, sans-serif;
+            line-height: 1.5;
+        }
+        .resume-sheet.template-classic {
+            font-family: Georgia, "Times New Roman", serif;
+        }
+        .resume-sheet.template-modern .resume-header {
+            border-bottom: 3px solid #2563eb;
         }
         @media (max-width: 640px) {
-            .resume-sheet { padding: 24px 20px; }
+            .resume-sheet { padding: 24px 18px; }
         }
         .resume-header {
-            border-bottom: 2px solid var(--primary);
-            padding-bottom: 18px;
-            margin-bottom: 22px;
+            border-bottom: 2px solid #0f172a;
+            padding-bottom: 14px;
+            margin-bottom: 18px;
+            text-align: left;
+        }
+        .resume-sheet.template-classic .resume-header {
+            text-align: center;
         }
         .resume-name {
-            font-size: clamp(1.7rem, 3vw, 2.2rem);
+            font-size: clamp(1.65rem, 3vw, 2.15rem);
             font-weight: 800;
             letter-spacing: -0.02em;
-            color: var(--text);
+            color: #0f172a;
+            margin: 0;
         }
         .resume-headline {
-            font-size: 1.04rem;
+            font-size: 1rem;
             font-weight: 700;
-            color: var(--primary);
-            margin-top: 4px;
+            color: #1d4ed8;
+            margin-top: 3px;
         }
         .resume-contacts {
             display: flex;
             flex-wrap: wrap;
-            gap: 14px;
-            margin-top: 12px;
-            font-size: 0.88rem;
-            color: var(--text-secondary);
+            gap: 8px 16px;
+            margin-top: 10px;
+            font-size: 0.85rem;
+            color: #334155;
+        }
+        .resume-sheet.template-classic .resume-contacts {
+            justify-content: center;
         }
         .resume-contacts a {
-            color: var(--primary);
+            color: #1d4ed8;
             font-weight: 600;
+            text-decoration: none;
+        }
+        .resume-contacts a:hover {
+            text-decoration: underline;
         }
         .resume-section {
-            margin-top: 22px;
+            margin-top: 18px;
         }
         .resume-section-title {
-            font-size: 0.85rem;
+            font-size: 0.8rem;
             font-weight: 800;
             text-transform: uppercase;
-            letter-spacing: 0.09em;
-            color: var(--primary);
-            border-bottom: 1px solid var(--border);
-            padding-bottom: 5px;
-            margin-bottom: 12px;
+            letter-spacing: 0.1em;
+            color: #0f172a;
+            border-bottom: 1.5px solid #cbd5e1;
+            padding-bottom: 4px;
+            margin: 0 0 10px 0;
+        }
+        .resume-sheet.template-modern .resume-section-title {
+            color: #1d4ed8;
+            border-bottom-color: #93c5fd;
+        }
+        .resume-summary-text {
+            color: #1e293b;
+            font-size: 0.92rem;
+            margin: 0;
+        }
+        .resume-skills-row {
+            font-size: 0.9rem;
+            color: #1e293b;
+            margin-bottom: 4px;
+        }
+        .resume-skill-pill {
+            display: inline-block;
+            background: #eff6ff;
+            color: #1e40af;
+            border: 1px solid #bfdbfe;
+            border-radius: 999px;
+            padding: 2px 9px;
+            font-size: 0.79rem;
+            font-weight: 600;
+            margin: 2px 4px 2px 0;
         }
         .resume-item {
-            margin-bottom: 14px;
+            margin-bottom: 12px;
         }
         .resume-item-head {
             display: flex;
@@ -82,33 +129,52 @@
         }
         .resume-item-title {
             font-weight: 700;
-            font-size: 0.98rem;
-            color: var(--text);
+            font-size: 0.95rem;
+            color: #0f172a;
+        }
+        .resume-item-sub {
+            font-weight: 600;
+            color: #334155;
         }
         .resume-item-meta {
-            font-size: 0.84rem;
-            color: var(--text-muted);
+            font-size: 0.83rem;
+            color: #475569;
             font-weight: 600;
         }
         .resume-item p, .resume-item ul {
-            font-size: 0.92rem;
-            color: var(--text-secondary);
+            font-size: 0.89rem;
+            color: #1e293b;
             margin-top: 4px;
+            margin-bottom: 0;
         }
         .resume-item ul {
             padding-left: 18px;
+        }
+        .resume-item li {
+            margin-bottom: 2px;
+        }
+        .resume-muted {
+            color: #64748b;
+            font-size: 0.88rem;
+            margin: 0;
         }
         .resume-form-group {
             display: flex;
             flex-direction: column;
             gap: 10px;
         }
-        .resume-subbox {
-            background: var(--bg-subtle);
-            border: 1px solid var(--border);
-            border-radius: var(--radius-md);
-            padding: 12px;
-            margin-bottom: 8px;
+        .resume-del-btn {
+            background: transparent;
+            border: 1px solid #fecaca;
+            color: #dc2626;
+            border-radius: 4px;
+            padding: 1px 6px;
+            font-size: 0.74rem;
+            cursor: pointer;
+            margin-left: 6px;
+        }
+        .resume-del-btn:hover {
+            background: #fee2e2;
         }
         @media print {
             .site-header, .site-footer, .breadcrumbs, .no-print {
@@ -117,6 +183,10 @@
             body {
                 background: #ffffff !important;
                 color: #0f172a !important;
+            }
+            .container {
+                max-width: 100% !important;
+                padding: 0 !important;
             }
             .resume-layout {
                 grid-template-columns: 1fr !important;
@@ -128,9 +198,9 @@
             }
         }
     </style>
-    <script src="data/catalog.js"></script>
-    <script src="js/app.js?v=4"></script>
-    <script src="js/portfolio.js?v=4" defer></script>
+    <script src="data/catalog.js?v=5"></script>
+    <script src="js/app.js?v=5"></script>
+    <script src="js/portfolio.js?v=5" defer></script>
 </head>
 <body>
     <a href="#mainContent" class="skip-link">Skip to main content</a>
@@ -146,12 +216,17 @@
 
             <div class="section-header no-print" style="margin-bottom: 24px;">
                 <div>
-                    <span class="section-eyebrow">Professional Resume &amp; Showcase</span>
+                    <span class="section-eyebrow">ATS-Ready Resume &amp; Showcase</span>
                     <h1 class="section-title">Developer Portfolio &amp; Resume Builder</h1>
-                    <p class="section-subtitle">Combine your verified Techspace course skills, saved Coding Playground projects, education, and experience into an ATS-ready, printable developer resume.</p>
+                    <p class="section-subtitle">Combine your verified Techspace skills, saved Playground projects, education, certifications, and experience into an ATS-friendly, print-ready developer resume.</p>
                 </div>
                 <div class="flex-gap">
+                    <select id="resumeTemplateSelect" class="select" aria-label="Resume layout style" style="padding:7px 12px; font-size:0.86rem;">
+                        <option value="modern">Style: Modern Tech</option>
+                        <option value="classic">Style: Classic ATS</option>
+                    </select>
                     <button type="button" id="loadSampleResumeBtn" class="btn btn-secondary btn-sm">Fill Sample Template</button>
+                    <button type="button" id="clearResumeBtn" class="btn btn-ghost btn-sm">Clear</button>
                     <button type="button" id="printPortfolioBtn" class="btn btn-primary btn-sm">Print / Save PDF</button>
                 </div>
             </div>

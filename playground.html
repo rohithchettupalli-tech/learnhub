@@ -3,11 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Techspace Interactive Coding Playground — write HTML, CSS, JavaScript, and Python safely in-browser with live preview, AI error assistant, and local project saving.">
+    <meta name="description" content="Techspace Interactive Coding Playground — explore starter syntax for every language, run HTML/CSS/JS & Python 3 in-browser, and debug errors instantly with AI.">
     <title>Coding Playground — Techspace</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="css/styles.css?v=4">
+    <link rel="stylesheet" href="css/styles.css?v=5">
     <style>
         .pg-toolbar {
             display: flex;
@@ -19,7 +19,20 @@
             background: var(--bg-elevated);
             border: 1px solid var(--border);
             border-radius: var(--radius-lg);
+            margin-bottom: 12px;
+        }
+        .pg-syntax-bar {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 10px 16px;
+            background: var(--bg-subtle);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-md);
             margin-bottom: 16px;
+            font-size: 0.85rem;
         }
         .pg-grid {
             display: grid;
@@ -70,6 +83,14 @@
             background: #ffffff;
             min-height: 320px;
         }
+        .pg-syntax-guide {
+            padding: 18px;
+            background: var(--bg-subtle);
+            border-bottom: 1px solid var(--border);
+            display: none;
+            flex-direction: column;
+            gap: 10px;
+        }
         .pg-console {
             border-top: 1px solid var(--border);
             background: var(--code-bg);
@@ -77,8 +98,8 @@
             padding: 12px 14px;
             font-family: var(--font-mono);
             font-size: 0.82rem;
-            min-height: 120px;
-            max-height: 180px;
+            min-height: 140px;
+            max-height: 220px;
             overflow-y: auto;
             white-space: pre-wrap;
         }
@@ -107,9 +128,10 @@
             border-color: var(--danger);
         }
     </style>
-    <script src="data/catalog.js"></script>
-    <script src="js/app.js?v=4"></script>
-    <script src="js/playground.js?v=4" defer></script>
+    <script src="data/catalog.js?v=5"></script>
+    <script src="js/app.js?v=5"></script>
+    <script src="js/playground-langs.js?v=5"></script>
+    <script src="js/playground.js?v=5" defer></script>
 </head>
 <body>
     <a href="#mainContent" class="skip-link">Skip to main content</a>
@@ -125,19 +147,22 @@
 
             <div class="section-header" style="margin-bottom: 18px;">
                 <div>
-                    <span class="section-eyebrow">Sandboxed Studio + AI Error Fixer</span>
+                    <span class="section-eyebrow">All-Language Syntax &amp; Sandbox Studio</span>
                     <h1 class="section-title">Interactive Coding Playground</h1>
-                    <p class="section-subtitle">Write HTML/CSS/JavaScript with live preview, run JavaScript in an isolated Web Worker, execute Python 3 via Pyodide, and debug errors instantly with the built-in AI Assistant.</p>
+                    <p class="section-subtitle">Write and preview HTML/CSS/JS live, run isolated JavaScript and Python 3 in-browser, load ready-to-use basic syntax for every language, and fix errors with AI.</p>
                 </div>
             </div>
 
             <div class="pg-toolbar">
-                <div class="flex-gap" role="tablist" aria-label="Playground Runtime Mode">
+                <div class="flex-gap" style="flex-wrap:wrap;" role="tablist" aria-label="Playground Runtime Mode">
                     <button type="button" class="pill-btn active" id="modeWebBtn">HTML / CSS / JS Studio</button>
                     <button type="button" class="pill-btn" id="modeJsBtn">JavaScript Sandbox</button>
                     <button type="button" class="pill-btn" id="modePyBtn">Python 3 (Pyodide)</button>
+                    <select id="languageSyntaxSelect" class="select" aria-label="Choose any language basic syntax" style="padding:7px 12px; font-size:0.86rem; min-width:210px;">
+                        <option value="">All Languages (Basic Syntax)...</option>
+                    </select>
                 </div>
-                <div class="flex-gap">
+                <div class="flex-gap" style="flex-wrap:wrap;">
                     <select id="templateSelect" class="select" aria-label="Starter template" style="padding:7px 12px; font-size:0.86rem;">
                         <option value="starter">Template: Techspace Card</option>
                         <option value="portfolio">Template: Mini Portfolio</option>
@@ -149,6 +174,12 @@
                     <button type="button" id="saveProjBtn" class="btn btn-secondary btn-sm">Save Project</button>
                     <button type="button" id="downloadHtmlBtn" class="btn btn-ghost btn-sm">Download .html</button>
                 </div>
+            </div>
+
+            <!-- Live Syntax Reference Bar -->
+            <div class="pg-syntax-bar" id="pgSyntaxBar">
+                <div><strong>Basic Syntax Rule:</strong> <span id="pgSyntaxRule" class="text-secondary">Edit HTML, CSS, or JavaScript and preview updates safely inside the sandboxed frame.</span></div>
+                <div><code id="pgRunCmd" style="font-size:0.8rem; padding:2px 8px; background:var(--bg-elevated); border:1px solid var(--border); border-radius:4px;">Runs live in Browser Sandbox</code></div>
             </div>
 
             <div class="pg-grid">
@@ -168,7 +199,7 @@
                     <textarea id="codeEditor" class="pg-editor" spellcheck="false" aria-label="Code editor"></textarea>
                 </div>
 
-                <!-- Right: Live Preview + Console -->
+                <!-- Right: Live Preview + Multi-Language Syntax Output + Console -->
                 <div class="pg-pane">
                     <div class="pg-tabs">
                         <strong id="outputPaneTitle" style="font-size:0.9rem;">Live Preview &amp; Console</strong>
@@ -178,6 +209,13 @@
                         </div>
                     </div>
                     <iframe id="previewFrame" class="pg-preview" sandbox="allow-scripts" title="Live HTML CSS JS Preview"></iframe>
+                    <div id="syntaxGuidePane" class="pg-syntax-guide">
+                        <div class="flex-between">
+                            <strong id="syntaxPaneLangTitle" style="font-size:0.96rem;">Language Syntax &amp; Expected Output</strong>
+                            <a id="openCourseFromPgLink" href="technologies.html" class="btn btn-ghost btn-sm" style="padding:3px 10px; font-size:0.8rem;">Open Full Course &rarr;</a>
+                        </div>
+                        <p id="syntaxExpectedBox" style="margin:0; font-size:0.86rem; color:var(--text-secondary);">Compiled/cloud/database languages run locally via their CLI compiler or database shell. Use <strong>&#9654; Run</strong> to check syntax brackets &amp; view expected output, or click <strong>&#10024; AI Debug &amp; Fix</strong> to inspect errors.</p>
+                    </div>
                     <div id="consoleOutput" class="pg-console" aria-live="polite">Console output ready.</div>
                 </div>
             </div>
@@ -187,16 +225,16 @@
                 <div class="flex-between">
                     <div>
                         <span class="badge badge-accent">Playground AI Assistant</span>
-                        <h2 class="card-title mt-1">Clear Errors &amp; Debug Current Code</h2>
-                        <p class="text-muted" style="font-size:0.88rem;">Automatically inspects your active code and any console error to give step-by-step fix guidance (uses live backend if running, or built-in static analyzer).</p>
+                        <h2 class="card-title mt-1">Clear Errors &amp; Debug Any Language</h2>
+                        <p class="text-muted" style="font-size:0.88rem;">Inspects your active code and console errors to give step-by-step fix guidance across HTML/JS, Python, Java, C/C++, SQL, Go, Rust, Bash, and more.</p>
                     </div>
                     <div class="flex-gap">
-                        <input type="text" id="pgAiQuestion" class="input" placeholder="Optional: ask why an error happened..." style="min-width:240px; padding:8px 12px; font-size:0.86rem;">
+                        <input type="text" id="pgAiQuestion" class="input" placeholder="Optional: ask how to fix or explain this syntax..." style="min-width:240px; padding:8px 12px; font-size:0.86rem;">
                         <button type="button" id="pgAiAskBtn" class="btn btn-primary btn-sm">Analyze &amp; Fix &rarr;</button>
                         <a href="ai-assistant.html" class="btn btn-ghost btn-sm">Full AI Tutor</a>
                     </div>
                 </div>
-                <div id="pgAiOutput" class="pg-ai-output">No errors detected yet. If your code throws an error (or you want a code check), click <strong>&#10024; AI Debug &amp; Fix</strong> or <strong>Analyze &amp; Fix &rarr;</strong>.</div>
+                <div id="pgAiOutput" class="pg-ai-output">No errors detected yet. Switch any language from the selector above to load its basic syntax starter, or click <strong>&#10024; AI Debug &amp; Fix</strong> for guidance.</div>
             </section>
 
             <!-- Saved Local Projects -->

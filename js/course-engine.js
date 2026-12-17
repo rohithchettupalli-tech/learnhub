@@ -472,9 +472,7 @@ window.TECHSPACE_COURSES = window.TECHSPACE_COURSES || {};
                 toc.push({ id: "sec-examples", label: "Examples & Output" });
                 parts.push(`<div class="lesson-block" id="sec-examples"><h2>Code Examples &amp; Expected Output</h2>`);
                 lesson.examples.forEach((ex, i) => {
-                    const playgroundBtn = ["html", "css", "javascript", "python"].includes(courseId)
-                        ? `<a class="code-btn" href="playground.html?mode=${courseId === "python" ? "python" : "web"}">Playground</a>`
-                        : "";
+                    const playgroundBtn = `<a class="code-btn" href="playground.html?lang=${encodeURIComponent(courseId)}">Playground</a>`;
                     parts.push(`
                         <h3 style="font-size:1rem; margin:16px 0 6px;">Example ${i + 1}: ${escapeHtml(ex.title || "Practical Example")}</h3>
                         <div class="code-card">
