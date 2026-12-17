@@ -128,7 +128,7 @@ window.TECHSPACE_COURSES = window.TECHSPACE_COURSES || {};
         const root = document.getElementById("courseRoot");
         const crumbEl = document.getElementById("crumbCourse");
         const params = new URLSearchParams(location.search);
-        const courseId = (params.get("id") || "python").toLowerCase();
+        const courseId = (params.get("id") || "python").trim().toLowerCase();
         const techMeta = (window.TECHSPACE_TECHS || []).find(t => t.id === courseId);
         const bundleSrc = COURSE_BUNDLE_MAP[courseId];
 
@@ -197,13 +197,32 @@ window.TECHSPACE_COURSES = window.TECHSPACE_COURSES || {};
         };
 
         function copyText(text, btn) {
+            const markCopied = () => {
+                const orig = btn.textContent;
+                btn.textContent = "Copied!";
+                setTimeout(() => { btn.textContent = orig; }, 1400);
+            };
             if (navigator.clipboard && navigator.clipboard.writeText) {
-                navigator.clipboard.writeText(text).then(() => {
-                    const orig = btn.textContent;
-                    btn.textContent = "Copied!";
-                    setTimeout(() => { btn.textContent = orig; }, 1400);
+                navigator.clipboard.writeText(text).then(markCopied).catch(() => {
+                    fallbackCopy(text, markCopied);
                 });
+            } else {
+                fallbackCopy(text, markCopied);
             }
+        }
+
+        function fallbackCopy(text, onDone) {
+            try {
+                const ta = document.createElement("textarea");
+                ta.value = text;
+                ta.style.position = "fixed";
+                ta.style.opacity = "0";
+                document.body.appendChild(ta);
+                ta.select();
+                document.execCommand("copy");
+                document.body.removeChild(ta);
+                onDone();
+            } catch (_) {}
         }
 
         function attachCopyButtons(container) {
@@ -753,9 +772,9 @@ window.TECHSPACE_COURSES = window.TECHSPACE_COURSES || {};
                     const chosen = Number(checked.value);
                     if (chosen === q.answer) {
                         score++;
-                        fb.innerHTML = `<span style="color:var(--success);">&#10003; Correct! ${escapeHtml(q.explanation || "")}</span>`;
+                        fb.innerHTML = `<span style="color:var(--success);">&#10003; Correct! ${escapeHtml(q.explanation || q.explain || "")}</span>`;
                     } else {
-                        fb.innerHTML = `<span style="color:var(--danger);">&#10007; Incorrect. Correct answer: <strong>${escapeHtml(q.options[q.answer])}</strong>. ${escapeHtml(q.explanation || "")}</span>`;
+                        fb.innerHTML = `<span style="color:var(--danger);">&#10007; Incorrect. Correct answer: <strong>${escapeHtml(q.options[q.answer])}</strong>. ${escapeHtml(q.explanation || q.explain || "")}</span>`;
                     }
                 });
                 Store.saveQuizScore(courseId, mod.title, score, questions.length);
