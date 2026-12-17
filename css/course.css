@@ -596,6 +596,19 @@
     flex-wrap: wrap;
 }
 
+.lesson-footer-nav .btn {
+    white-space: normal;
+    text-align: center;
+    max-width: 100%;
+}
+
+@media (max-width: 640px) {
+    .lesson-footer-nav {
+        flex-direction: column;
+        align-items: stretch;
+    }
+}
+
 /* QUIZ & PROJECT PANELS */
 .quiz-question {
     background: var(--bg-subtle);

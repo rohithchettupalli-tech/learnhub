@@ -745,7 +745,10 @@ img {
 }
 
 @media (max-width: 640px) {
-    .grid-4, .grid-3, .grid-2 { grid-template-columns: 1fr; }
+    .grid-4, .grid-3, .grid-2, .hero-quick-links { grid-template-columns: 1fr; }
+    .container, .nav-inner { padding: 0 16px; }
+    .section { padding: 48px 0; }
+    .btn { max-width: 100%; }
 }
 
 .card {

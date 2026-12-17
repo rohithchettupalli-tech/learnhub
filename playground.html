@@ -159,7 +159,7 @@
                     <button type="button" class="pill-btn active" id="modeWebBtn">HTML / CSS / JS Studio</button>
                     <button type="button" class="pill-btn" id="modeJsBtn">JavaScript Sandbox</button>
                     <button type="button" class="pill-btn" id="modePyBtn">Python 3 (Pyodide)</button>
-                    <select id="languageSyntaxSelect" class="select" aria-label="Choose any language basic syntax" style="padding:7px 12px; font-size:0.86rem; min-width:210px;">
+                    <select id="languageSyntaxSelect" class="select" aria-label="Choose any language basic syntax" style="padding:7px 12px; font-size:0.86rem; max-width:100%; flex:1 1 200px;">
                         <option value="">All Languages (Basic Syntax)...</option>
                     </select>
                 </div>
@@ -230,7 +230,7 @@
                         <p class="text-muted" style="font-size:0.88rem;">Inspects your active code and console errors to give step-by-step fix guidance across HTML/JS, Python, Java, C/C++, SQL, Go, Rust, Bash, and more.</p>
                     </div>
                     <div class="flex-gap">
-                        <input type="text" id="pgAiQuestion" class="input" placeholder="Optional: ask how to fix or explain this syntax..." style="min-width:240px; padding:8px 12px; font-size:0.86rem;">
+                        <input type="text" id="pgAiQuestion" class="input" placeholder="Optional: ask how to fix or explain this syntax..." style="flex:1 1 220px; width:100%; padding:8px 12px; font-size:0.86rem;">
                         <button type="button" id="pgAiAskBtn" class="btn btn-primary btn-sm">Analyze &amp; Fix &rarr;</button>
                         <a href="ai-assistant.html" class="btn btn-ghost btn-sm">Full AI Tutor</a>
                     </div>
